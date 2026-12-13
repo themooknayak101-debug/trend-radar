@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ट्रेंड रडार</title>
+<meta name="claude:search" content="हिंदी में बना कंटेंट-क्रिएटर डैशबोर्ड जो भारत के ट्रेंडिंग विषयों को वायरल-संभावना स्कोर के साथ दिखाता है। ऊपर दो मोड हैं: निजी अकाउंट और मीडिया ग्रुप। समय-विंडो और स्रोत-भाषा फ़िल्टर, कई भारतीय भाषाओं के स्रोतों से अनुवादित विषय, हर विषय के स्रोत लिंक, SEO कैप्शन जनरेटर, हुक, 30 सेकंड की स्क्रिप्ट और कंटेंट कतार। न्यूज़रूम कंट्रोल-रूम जैसा लुक, बड़े रैंक नंबर और लाल या नीले रंग की पट्टियाँ।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f11);--ink:light-dark(#121214,#f1f1f3);--mute:light-dark(#5d5d64,#a3a3ab);--line:light-dark(#e5e5e8,#26262c);--card:light-dark(#f5f5f6,#17171b);--acc:#e4002b;--acc2:light-dark(#fde8ec,#3a0d16);--on:#fff;--good:light-dark(#0a7a45,#43d18b);--warn:light-dark(#9a5b00,#ffb547)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+body[data-mode=m]{--acc:light-dark(#1d4ed8,#4f7dff);--acc2:light-dark(#e6edff,#111d3f)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Mukta,"Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.12;margin:0}
+a{color:inherit}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.band{padding-block:clamp(22px,3.4vw,48px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-mode="p">
+
+<style>
+#top{background:var(--acc);color:var(--on);transition:background .35s}
+.bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;font-size:15px}
+.brand{font-weight:800;font-size:20px;letter-spacing:.2px}
+.live{display:inline-flex;align-items:center;gap:8px;opacity:.95}
+.dot{width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}70%{box-shadow:0 0 0 10px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:end;margin-top:clamp(18px,3vw,34px)}
+.hero h1{font-size:clamp(32px,5.2vw,52px);font-weight:800;line-height:1.05}
+.hero p{margin:10px 0 0;font-size:17px;max-width:60ch;opacity:.93}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:rgba(0,0,0,.18);padding:6px;border-radius:16px}
+.mode{border:0;border-radius:12px;padding:12px 14px;text-align:start;background:transparent;color:var(--on);min-height:64px}
+.mode b{display:block;font-size:18px;font-weight:800;line-height:1.2}
+.mode span{font-size:14px;opacity:.85}
+.mode[aria-pressed=true]{background:#fff;color:#111}
+.stale{margin-top:14px;font-size:15px;background:rgba(0,0,0,.22);border-radius:10px;padding:8px 12px;display:none}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+.ar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:14px;font-size:15px}
+.m2{border:1px solid rgba(255,255,255,.6);background:transparent;color:var(--on);border-radius:10px;min-height:40px;padding:4px 12px}
+#nb{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:25;border:0;border-radius:999px;padding:12px 22px;min-height:44px;font-weight:800;background:var(--ink);color:var(--bg);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+</style>
+<header id="top" class="band">
+ <div class="wrap">
+  <div class="bar">
+   <div class="brand">ट्रेंड रडार</div>
+   <div class="live"><i class="dot"></i><span id="clock">—</span></div>
+   <div id="lcount"></div>
+   <div id="scan">आख़िरी स्कैन: —</div>
+  </div>
+  <div class="hero">
+   <div>
+    <h1 id="ttl">आज किस विषय पर रील बनाएँ</h1>
+    <p id="sub">समाचार, X, YouTube से जुटाए गए ट्रेंड, वायरल-संभावना के हिसाब से क्रम में।</p>
+   </div>
+   <div class="modes" role="group" aria-label="अकाउंट चुनें">
+    <button class="mode" id="mP" aria-pressed="true"><b>मेरे अकाउंट</b><span>@editorrajan_ · FB editorrajan</span></button>
+    <button class="mode" id="mM" aria-pressed="false"><b>द मूकनायक</b><span>@the_mooknayak · सभी हैंडल</span></button>
+   </div>
+  </div>
+  <div class="stale" id="stale"></div>
+  <div class="ar"><a id="cl" class="m2" hidden href="https://claude.ai/artifact/HdWYu1BCimcFTrXXY9gLag" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">AI कैप्शन व गहरे विश्लेषण के लिए Claude ऐप में खोलें</a><span id="arS">ऑटो-रिफ्रेश: जाँच हो रही है…</span><button id="chk" class="m2">अभी जाँचें</button><button id="ntf" class="m2" hidden>डेस्कटॉप सूचना चालू करें</button></div>
+ </div>
+</header>
+
+<style>
+#ctl{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:var(--bg);padding-block:12px}
+.chips{display:flex;gap:8px;flex-wrap:nowrap}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:44px;font-size:15px;white-space:nowrap}
+.chip em{font-style:normal;font-weight:800;margin-inline-start:6px;color:var(--acc)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] em{color:inherit}
+.row2{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.row2 select,.row2 input{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 12px;min-height:44px;font-size:16px}
+.row2 input{flex:1 1 220px}
+</style>
+<nav id="ctl" class="band" aria-label="फ़िल्टर">
+ <div class="wrap">
+  <div class="chips scroll" id="wins" role="group" aria-label="समय-सीमा"></div>
+  <div class="row2">
+   <select id="cat" aria-label="श्रेणी"></select>
+   <select id="lng" aria-label="स्रोत की भाषा"></select>
+   <input id="q" type="search" placeholder="विषय खोजें — जैसे आरक्षण, सोना, निपाह" aria-label="विषय खोजें">
+  </div>
+ </div>
+</nav>
+
+<style>
+#best h2{font-size:clamp(24px,3vw,32px);font-weight:800}
+.lede{color:var(--mute);margin:6px 0 0}
+.grid5{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card.big{grid-column:span 2;grid-row:span 2;background:var(--acc2)}
+.rk{font-size:56px;font-weight:800;line-height:.9;color:var(--acc)}
+.big .rk{font-size:88px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px;color:var(--mute)}
+.tag{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:1px 10px;font-size:14px;color:var(--ink)}
+.card h3{font-size:20px;font-weight:800}
+.big h3{font-size:clamp(24px,3vw,34px)}
+.card p{margin:0;font-size:15.5px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.big p{-webkit-line-clamp:6;font-size:17px;color:var(--ink)}
+.vir{display:grid;gap:4px}
+.vir .l{display:flex;justify-content:space-between;font-size:14px}
+.vir .l b{font-size:22px;color:var(--acc)}
+.big .vir .l b{font-size:34px}
+.track{height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.track i{display:block;height:100%;background:var(--acc);border-radius:99px}
+.sig{display:flex;flex-wrap:wrap;gap:6px}
+.sig span{font-size:13.5px;border-radius:8px;padding:2px 8px;background:var(--bg);border:1px solid var(--line)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn{border:0;border-radius:12px;padding:10px 16px;min-height:44px;font-weight:600;background:var(--acc);color:var(--on)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.out{font-size:13.5px;color:var(--warn)}
+.tag.lg{background:var(--acc);color:var(--on);border-color:var(--acc)}
+@media(max-width:900px){.grid5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid5{grid-template-columns:1fr}.card.big{grid-column:auto;grid-row:auto}.big .rk{font-size:64px}}
+</style>
+<main>
+<section id="best" class="band">
+ <div class="wrap">
+  <h2 id="bestH">अभी के टॉप 5 विषय</h2>
+  <p class="lede" id="bestL">किसी भी विषय पर क्लिक करें — कैप्शन, हुक, स्क्रिप्ट और स्रोत खुल जाएँगे।</p>
+  <div class="grid5" id="top5"></div>
+ </div>
+</section>
+
+<style>
+#feed{background:var(--card);border-block:1px solid var(--line)}
+#feed h2{font-size:clamp(22px,2.6vw,28px);font-weight:800}
+.list{margin-top:14px;display:grid;gap:8px}
+.it{display:grid;grid-template-columns:110px minmax(0,1fr) 92px;gap:12px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-align:start;width:100%}
+.it .t{font-size:14px;color:var(--mute);line-height:1.3}
+.it h3{font-size:17px;font-weight:600}
+.it .c{font-size:13.5px;color:var(--mute)}
+.pill{justify-self:end;font-weight:800;font-size:18px;color:var(--acc);text-align:end;line-height:1.1}
+.pill small{display:block;font-weight:400;font-size:12.5px;color:var(--mute)}
+.empty{background:var(--bg);border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--mute)}
+@media(max-width:560px){.it{grid-template-columns:minmax(0,1fr) 70px}.it .t{grid-column:1/-1}}
+</style>
+<section id="feed" class="band">
+ <div class="wrap">
+  <h2 id="feedH">लाइव फ़ीड</h2>
+  <p class="lede" id="feedL"></p>
+  <div class="list" id="list"></div>
+ </div>
+</section>
+
+<style>
+#plan h2{font-size:clamp(22px,2.6vw,28px);font-weight:800}
+.qrow{display:grid;grid-template-columns:minmax(0,1fr) 150px 44px;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
+.qrow button.l{border:0;background:none;text-align:start;padding:0;font-weight:600;font-size:16px}
+.qrow select{border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px;padding:6px 8px;font-size:16px}
+.qrow .x{border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.steps span{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+</style>
+<section id="plan" class="band">
+ <div class="wrap">
+  <h2>मेरी कंटेंट कतार</h2>
+  <p class="lede">जिन विषयों पर वीडियो बनाना है, उन्हें यहाँ जोड़ें और स्थिति बदलते रहें। यह सूची सिर्फ़ इसी ब्राउज़र में रहती है।</p>
+  <div class="steps" id="qstat"></div>
+  <div id="queue"></div>
+ </div>
+</section>
+
+<style>
+#how{background:var(--ink);color:var(--bg)}
+#how h2{font-size:clamp(22px,2.6vw,28px);font-weight:800}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:16px}
+.cols h3{font-size:18px;font-weight:800;margin-bottom:6px}
+.cols p,.cols li{font-size:15.5px;opacity:.9;margin:0 0 6px}
+.cols ul{margin:0;padding-inline-start:18px}
+.w{display:grid;grid-template-columns:120px minmax(0,1fr) 40px;gap:8px;align-items:center;font-size:14.5px;margin:4px 0}
+.w i{display:block;height:8px;border-radius:9px;background:var(--acc)}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+</style>
+<section id="how" class="band">
+ <div class="wrap">
+  <h2>स्कोर कैसे बनता है, और इसकी सीमाएँ</h2>
+  <div class="cols">
+   <div>
+    <h3>वायरल-संभावना स्कोर (0–100)</h3>
+    <div class="w"><span>ताज़गी</span><i style="width:100%"></i><b>30%</b></div>
+    <div class="w"><span>जुड़ाव संकेत</span><i style="width:100%"></i><b>30%</b></div>
+    <div class="w"><span>भावनात्मक असर</span><i style="width:50%"></i><b>15%</b></div>
+    <div class="w"><span>दर्शक-मेल</span><i style="width:50%"></i><b>15%</b></div>
+    <div class="w"><span>सर्च रुचि</span><i style="width:33%"></i><b>10%</b></div>
+    <p>ताज़गी हर मिनट अपने-आप घटती है, इसलिए क्रम घड़ी के साथ बदलता है। जुड़ाव में X के व्यूज़/एंगेजमेंट और YouTube शॉर्ट्स के व्यूज़-प्रति-घंटा जैसे असली आँकड़े गिने गए हैं।</p>
+   </div>
+   <div>
+    <h3>स्रोत</h3>
+    <ul>
+     <li>समाचार: PTI/ANI आधारित रिपोर्टें, सरकारी बुलेटिन, राष्ट्रीय व क्षेत्रीय पोर्टल</li>
+     <li>X: 10 हज़ार+ व्यूज़ वाली अंग्रेज़ी पोस्टें (हिंदी पोस्ट इस टूल की पहुँच में नहीं)</li>
+     <li>YouTube: हिंदी शॉर्ट्स की व्यूज़-प्रति-घंटा रफ़्तार</li>
+     <li>Facebook: सार्वजनिक पोस्ट सीधे नहीं निकाली जा सकीं; हर विषय के साथ Facebook सर्च लिंक दिया है</li>
+     <li>भारतीय भाषाएँ: मराठी, तमिल, तेलुगु, कन्नड़, मलयालम, बांग्ला, पंजाबी, उर्दू, गुजराती और ओड़िया में भी खोज की गई; मिली ख़बरें हिंदी में अनुवाद करके जोड़ी गईं और हर कार्ड पर मूल भाषा का टैग है। इस स्कैन में गुजराती और ओड़िया में कोई नया प्रासंगिक विषय नहीं मिला।</li>
+    </ul>
+   </div>
+   <div>
+    <h3>ईमानदार चेतावनी</h3>
+    <p>कोई भी टूल 100% वायरल होने की गारंटी नहीं दे सकता — यह स्कोर संभावना का अनुमान है। पोस्ट करने से पहले मूल स्रोत खोलकर तथ्य जाँचें, ख़ासकर जातीय हिंसा, स्वास्थ्य और अदालती मामलों में।</p>
+    <p>ऑटो-रिफ्रेश: पेज हर 2 मिनट में data.json देखता है। GitHub वाले संस्करण में एक मुफ़्त ऑटोमैटिक जॉब (बिना AI) हर 30 मिनट 12 भाषाओं की ख़बरें जुटाकर, मिलती-जुलती ख़बरें जोड़कर और मशीन-अनुवाद करके यह फ़ाइल अपडेट करती है; नए विषय बिना रीलोड के “नया” टैग के साथ दिखते हैं। “स्वचालित” टैग वाले विषय सिर्फ़ शीर्षकों से बने हैं — वीडियो से पहले मूल ख़बर ज़रूर पढ़ें। बिना टैग वाले विषय Claude में गहराई से क्यूरेट किए गए हैं।</p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+#dr{position:fixed;inset:0;z-index:20;display:none}
+#dr.on{display:block}
+#dr .sh{position:absolute;inset:0;background:rgba(0,0,0,.5)}
+#dr .pn{position:absolute;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--bg);overflow-y:auto;box-shadow:-20px 0 60px rgba(0,0,0,.3)}
+.ph{background:var(--acc);color:var(--on);padding:18px max(20px,4vw) 14px;position:sticky;top:0;z-index:2}
+.ph h2{font-size:clamp(22px,3vw,30px);font-weight:800;margin-top:6px}
+.ph .cl{position:absolute;top:10px;right:12px;border:0;background:rgba(0,0,0,.2);color:#fff;border-radius:10px;min-width:44px;min-height:44px;font-size:20px}
+.tabs{display:flex;gap:6px;margin-top:12px}
+.tab{flex:none;border:0;border-radius:10px;padding:8px 14px;min-height:44px;background:rgba(0,0,0,.2);color:#fff;font-weight:600}
+.tab[aria-selected=true]{background:#fff;color:#111}
+.pb{padding:18px max(20px,4vw) 40px}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
+.seg button{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 12px;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lab{font-size:14px;color:var(--mute);margin-top:6px}
+textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px;font-size:16px;line-height:1.6;resize:vertical}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.tools small{color:var(--mute)}
+.blk{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;background:var(--card)}
+.blk h3{font-size:17px;font-weight:800;margin-bottom:6px}
+.blk p{margin:0 0 6px}
+.hk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
+.hk:last-child{border:0}
+.mini{border:1px solid var(--line);background:var(--bg);border-radius:10px;min-height:40px;padding:4px 12px;font-size:14px}
+.tl{display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.tl b{color:var(--acc)}
+.src{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
+.src a{font-weight:600;overflow-wrap:anywhere}
+.src .k{font-size:12.5px;font-weight:800;border-radius:6px;padding:2px 8px;background:var(--acc);color:var(--on)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.links a{border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;background:var(--bg)}
+.note{border-inline-start:4px solid var(--warn);padding:8px 12px;background:var(--card);border-radius:8px;font-size:15px}
+</style>
+<div id="dr" aria-hidden="true">
+ <div class="sh" id="shade"></div>
+ <div class="pn" role="dialog" aria-modal="true" aria-labelledby="dT">
+  <div class="ph">
+   <button class="cl" id="close" aria-label="बंद करें">✕</button>
+   <div class="meta" id="dM" style="color:rgba(255,255,255,.9)"></div>
+   <h2 id="dT"></h2>
+   <div class="tabs scroll" role="tablist" id="tabs">
+    <button class="tab" role="tab" data-t="cap" aria-selected="true">कैप्शन</button>
+    <button class="tab" role="tab" data-t="scr" aria-selected="false">हुक व स्क्रिप्ट</button>
+    <button class="tab" role="tab" data-t="src" aria-selected="false">स्रोत</button>
+    <button class="tab" role="tab" data-t="ana" aria-selected="false">विश्लेषण</button>
+   </div>
+  </div>
+  <div class="pb" id="dB"></div>
+ </div>
+</div>
+
+<style>
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-weight:600;z-index:30;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.on{opacity:1}
+</style>
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="nb" hidden aria-live="polite"></button>
+
+<script>
+{
+let SCAN='2026-12-13T12:48:00Z';
+const H={p:{ig:'@editorrajan_',fb:'editorrajan',name:'मेरे अकाउंट',ttl:'आज किस विषय पर रील बनाएँ',sub:'विज्ञान, टेक, अर्थव्यवस्था, राजनीति, स्वास्थ्य और राष्ट्रीय मुद्दों के ट्रेंड — समाचार, X और YouTube से जुटाए गए, वायरल-संभावना के क्रम में।',cta:'ऐसी ही ख़बरें आसान भाषा में — फ़ॉलो करें'},
+m:{ig:'@the_mooknayak',fb:'The Mooknayak',name:'द मूकनायक',ttl:'बहुजन मुद्दों पर आज की सबसे दमदार ख़बरें',sub:'दलित, आदिवासी, OBC, अल्पसंख्यक, महिलाएँ, ट्रांसजेंडर, आरक्षण, जाति जनगणना, अंबेडकर और संविधान से जुड़े ट्रेंड — वायरल-संभावना के क्रम में।',cta:'ज़मीनी और बेबाक ख़बरों के लिए फ़ॉलो करें'}};
+
+let D={p:[
+{id:'tiger',c:'राष्ट्रीय',ts:'2026-12-13T09:00:00Z',ap:1,l:['en'],t:'चेन्नई में आदमख़ोर बाघ T37 फ़रार: 9 दिन, ड्रोन, हाथी और डार्ट के बाद भी पकड़ से बाहर',
+s:'नीलगिरि में दो लोगों की जान लेने के बाद पकड़ा गया 12 साल का बाघ T37 5 दिसंबर को वंडलूर ज़ू के रेस्क्यू सेंटर से भाग निकला। ड्रोन, 300 से ज़्यादा कर्मियों और प्रशिक्षित हाथियों के साथ तलाश जारी है; 7वें दिन उसे ट्रैंक्विलाइज़र डार्ट लगा, पर वह झाड़ियों में ओझल हो गया। मामला मद्रास हाईकोर्ट और राजनीति तक पहुँच चुका है।',
+w:'थ्रिलर जैसी असली कहानी — दक्षिण भारत के मीडिया में हफ़्ते भर से छाई, हिंदी में कम। ड्रोन और हाथियों के विज़ुअल रील के लिए एकदम सही।',
+sig:['दक्षिण भारतीय मीडिया में रोज़ लाइव अपडेट','Al Jazeera, Fox जैसी अंतरराष्ट्रीय कवरेज'],e:80,m:85,f:80,q:85,
+kw:'वंडलूर बाघ T37',en:'Vandalur tiger escape T37',keys:['चेन्नई बाघ','आदमख़ोर बाघ','वंडलूर ज़ू'],
+hooks:['9 दिन से एक आदमख़ोर बाघ शहर के पास घूम रहा है!','ड्रोन, हाथी, 300 लोग — फिर भी बाघ पकड़ से बाहर','T37 कौन है और ज़ू से भागा कैसे?'],
+facts:['5 दिसंबर को वंडलूर ज़ू के रेस्क्यू सेंटर से भागा 12 साल का बाघ','नीलगिरि में दो लोगों की मौत के बाद सितंबर में पकड़ा गया था','7वें दिन डार्ट लगा पर बाघ झाड़ियों में ओझल; ज़ू बंद'],
+ask:'आपके हिसाब से बाघ कब पकड़ा जाएगा?',tags:['#VandalurTiger','#T37','#Chennai','#Tiger','#Wildlife'],
+thumb:['बाघ फ़रार!','9 दिन'],fmt:'वन विभाग/मंत्री द्वारा जारी CCTV-फ़ुटेज (स्रोत सहित) + नक्शा',
+risk:'डर न फैलाएँ; सिर्फ़ आधिकारिक अपडेट दें और फ़ुटेज का स्रोत लिखें।',
+src:[['news','Al Jazeera','https://www.aljazeera.com/news/2026/12/11/drones-and-elephants-join-indias-chaotic-hunt-for-escaped-wild-tiger','en'],['news','Free Press Journal (7वाँ दिन)','https://www.freepressjournal.in/india/chennai-zoo-tiger-struck-by-tranquliser-dart-but-remains-elusive-search-ops-enter-7th-day','en'],['news','The Week (PTI)','https://www.theweek.in/wire-updates/national/2026/12/05/tiger-escapes-from-vandalur-zoo-in-chennai-search-on-to-recapture.amp.html','en'],['news','Fox News','https://www.foxnews.com/travel/frantic-search-underway-after-tiger-killed-two-people-escapes-from-zoo','en']]},
+
+{id:'fog',c:'मौसम',ts:'2026-12-13T03:57:00Z',l:['pa'],t:'उत्तर भारत में बढ़ेगी ठंड, 18 दिसंबर तक घने कोहरे की चेतावनी',
+s:'पंजाबी पोर्टल देशक्लिक के मुताबिक मौसम विभाग ने 18 दिसंबर तक पंजाब, हरियाणा, उत्तर प्रदेश, बिहार और दिल्ली-NCR में घने से बहुत घने कोहरे की चेतावनी दी है; सुबह-रात दृश्यता घटने से सड़क, रेल और हवाई यातायात प्रभावित हो सकता है। पहाड़ी राज्यों में बारिश और बर्फ़बारी के आसार हैं।',
+w:'करोड़ों लोगों की रोज़मर्रा से जुड़ी उपयोगी ख़बर — “सुरक्षित ड्राइविंग टिप्स” जोड़ने पर शेयर बढ़ते हैं।',
+sig:['पंजाबी मीडिया, आज सुबह'],e:55,m:55,f:80,q:85,
+kw:'कोहरा अलर्ट 18 दिसंबर तक',en:'Dense fog warning North India IMD',keys:['मौसम विभाग','ठंड','कोहरे में ड्राइविंग'],
+hooks:['अलर्ट: 18 दिसंबर तक घना कोहरा — घर से निकलने से पहले देख लें','ट्रेन-फ़्लाइट लेट होंगी? मौसम विभाग की चेतावनी','कोहरे में गाड़ी चलाने के 5 ज़रूरी नियम'],
+facts:['पंजाब, हरियाणा, UP, बिहार, दिल्ली-NCR में घना कोहरा (18 दिसंबर तक)','सड़क, रेल और हवाई यातायात पर असर संभव','पहाड़ों में बारिश-बर्फ़बारी के आसार'],
+ask:'आपके शहर में आज कितना कोहरा है?',tags:['#FogAlert','#ColdWave','#IMD','#Weather','#मौसम'],
+thumb:['कोहरा अलर्ट','18 दिसंबर तक'],fmt:'मौसम-नक्शा + सुरक्षा टिप्स',
+risk:'IMD का ताज़ा बुलेटिन देखकर ही पोस्ट करें।',
+src:[['news','देशक्लिक (पंजाबी)','https://www.deshclick.com/2026/12/13/cold-to-intensify-in-north-india-including-punjab-warning-issued-for-dense-fog-until-december-18/','pa'],['news','रोज़ाना स्पोक्समैन (पंजाबी)','https://www.rozanaspokesman.in/news/punjab/121226/punjab-weather-update.html','pa']]},
+
+{id:'punjab',c:'राजनीति',ts:'2026-12-12T06:57:00Z',ev:'2026-12-16T04:30:00Z',l:['pa'],t:'पंजाब विधानसभा का 16 दिसंबर को विशेष सत्र: बेअदबी पर चर्चा, परिसीमन भी एजेंडे पर?',
+s:'PTC न्यूज़ (पंजाबी) के मुताबिक पंजाब की AAP सरकार ने 16 दिसंबर को एक दिन का विशेष विधानसभा सत्र बुलाया है, जो श्री गुरु ग्रंथ साहिब की बेअदबी के मुद्दे पर केंद्रित होगा; परिसीमन और महिला आरक्षण पर भी चर्चा हो सकती है। मामला गुजरात के विसनगर में गुरुद्वारा ढहाए जाने से जुड़ा है, जहाँ गुजरात के उपमुख्यमंत्री हर्ष संघवी ने सिख समुदाय से मुलाक़ात की।',
+w:'आने वाली तारीख़ + सिख भावनाएँ + परिसीमन — पंजाब और प्रवासी पंजाबी ऑडियंस में तेज़ी से फैलेगा।',
+sig:['पंजाबी मीडिया में प्रमुख','16 दिसंबर को फिर उछाल की संभावना'],e:60,m:85,f:80,q:65,
+kw:'पंजाब विशेष सत्र 16 दिसंबर',en:'Punjab special assembly session beadbi',keys:['बेअदबी','विसनगर गुरुद्वारा','परिसीमन पंजाब'],
+hooks:['16 दिसंबर को पंजाब विधानसभा का विशेष सत्र — क्यों?','गुजरात में गुरुद्वारा ढहा, पंजाब में उबाल','बेअदबी से परिसीमन तक: पंजाब सरकार का बड़ा दांव'],
+facts:['16 दिसंबर को एक दिन का विशेष सत्र','मुख्य मुद्दा: श्री गुरु ग्रंथ साहिब की बेअदबी','परिसीमन और महिला आरक्षण पर भी चर्चा संभव'],
+ask:'क्या विशेष सत्र से कोई ठोस हल निकलेगा?',tags:['#Punjab','#SpecialSession','#Beadbi','#Sikh','#Delimitation'],
+thumb:['16 दिसंबर','विशेष सत्र'],fmt:'टाइमलाइन: विसनगर घटना → प्रतिक्रिया → विशेष सत्र',
+risk:'धार्मिक भावनाओं वाला विषय — भड़काऊ भाषा और अपुष्ट वीडियो से बचें; गुजरात सरकार की कार्रवाई (अधिकारी निलंबित) भी बताएँ।',
+src:[['news','PTC न्यूज़ (पंजाबी)','https://www.ptcnews.tv/news-in-punjabi/punjab-government-has-called-a-special-session-on-december-16-4432764','pa']]},
+
+{id:'hooch',c:'स्वास्थ्य',ts:'2026-12-09T04:50:00Z',l:['en'],t:'ज़हरीली शराब: 2026 में 9 हादसों में 150+ मौतें, ओडिशा का बालासोर सबसे बुरा',
+s:'PTI के मुताबिक इस साल देश में 9 संदिग्ध ज़हरीली शराब हादसों में 150 से ज़्यादा लोगों की जान गई, जिनमें ओडिशा के बालासोर (सिमुलिया) में 42 मौतें सबसे ज़्यादा हैं। मुख्यमंत्री मोहन माझी ने न्यायिक जाँच का आदेश दिया है; विपक्षी BJD ने हाईकोर्ट जज से जाँच की माँग की।',
+w:'मेथनॉल क्या है और कैसे जानलेवा बनता है — विज्ञान और सामाजिक मुद्दा दोनों; एक्सप्लेनर के लिए आदर्श।',
+sig:['PTI डेटा स्टोरी (9 दिसंबर)'],e:60,m:85,f:85,q:70,
+kw:'ज़हरीली शराब ओडिशा',en:'Odisha hooch tragedy Balasore',keys:['मेथनॉल','बालासोर','सिमुलिया'],
+hooks:['एक साल, 9 हादसे, 150 मौतें — ज़हरीली शराब कौन बेच रहा है?','थोड़ी-सी मेथनॉल और आँखों की रोशनी चली जाती है — कैसे?','बालासोर में 42 मौतें: ज़िम्मेदार कौन?'],
+facts:['2026 में 9 संदिग्ध हादसों में 150+ मौतें (PTI)','बालासोर (सिमुलिया) में 42 मौतें — साल का सबसे बड़ा हादसा','मुख्यमंत्री ने न्यायिक जाँच के आदेश दिए; BJD ने हाईकोर्ट जज से जाँच माँगी'],
+ask:'क्या ऐसे हादसों में अफ़सरों की सीधी ज़िम्मेदारी तय होनी चाहिए?',tags:['#HoochTragedy','#Odisha','#Balasore','#Methanol','#HealthAlert'],
+thumb:['150 मौतें','ज़हरीली शराब'],fmt:'साइंस एक्सप्लेनर: मेथनॉल बनाम एथेनॉल + राज्यवार आँकड़े',
+risk:'मौतों के आँकड़े स्रोतों में अलग-अलग (36–42) हैं — आधिकारिक संख्या और तारीख़ लिखें।',
+src:[['news','OneIndia (PTI डेटा)','https://www.oneindia.com/india/150-killed-in-9-suspected-hooch-tragedies-across-india-in-2026-odishas-balasore-worst-hit-8283701.html','en'],['news','Daily Sun (न्यायिक जाँच)','https://www.daily-sun.com/world-print/913250','en'],['news','The News Mill (BJD की माँग)','https://thenewsmill.com/?p=630106','en']]},
+
+{id:'gukesh',c:'खेल',ts:'2026-12-11T02:47:00Z',l:['en'],t:'गुकेश से छिना विश्व शतरंज ख़िताब: 21 साल के सिंदारोव बने 19वें चैंपियन',
+s:'जिनेवा में 13वें गेम के ड्रॉ के साथ उज़्बेकिस्तान के जावोखिर सिंदारोव ने भारत के डी. गुकेश को 7.5–5.5 से हराकर ख़िताब जीता — एक गेम बाक़ी रहते। मैग्नस कार्लसन ने गुकेश के जुझारू खेल की तारीफ़ की।',
+w:'राष्ट्रीय भावना + “अगली बार” की उम्मीद — भावनात्मक रील के लिए अच्छा; ख़बर दो दिन पुरानी है।',
+sig:['राष्ट्रीय और दक्षिण भारतीय मीडिया में बड़ी कवरेज'],e:70,m:85,f:65,q:85,
+kw:'गुकेश विश्व शतरंज चैंपियनशिप',en:'Gukesh Sindarov World Chess Championship',keys:['सिंदारोव','शतरंज','जिनेवा'],
+hooks:['भारत से छिन गया शतरंज का ताज','ताज गया, पर कहानी ख़त्म नहीं — गुकेश का अगला क़दम','सिंदारोव कौन हैं जिन्होंने गुकेश को हराया?'],
+facts:['सिंदारोव ने मैच 7.5–5.5 से जीता, एक गेम बाक़ी रहते','13वाँ गेम 69 चालों में ड्रॉ','कार्लसन: गुकेश ने आख़िरी मिनट तक कड़ी टक्कर दी'],
+ask:'क्या गुकेश अगली बार ख़िताब वापस लाएँगे?',tags:['#Gukesh','#WorldChessChampionship','#Chess','#Sindarov','#शतरंज'],
+thumb:['ताज छिना','7.5–5.5'],fmt:'भावनात्मक मोंटाज (आधिकारिक तस्वीरें, स्रोत सहित)',
+risk:'FIDE/ब्रॉडकास्ट फ़ुटेज बिना अनुमति न लें।',
+src:[['news','Outlook India','https://www.outlookindia.com/sports/gukesh-misses-golden-chance-as-sindarov-is-crowned-world-champion','en'],['news','Chess.com','https://chess.com/news/view/2026-fide-world-chess-championship-game-13','en'],['news','Telangana Today (IANS)','https://telanganatoday.com/sindarov-wins-world-chess-title','en'],['news','Siasat (कार्लसन)','https://www.siasat.com/gukesh-misses-golden-chance-as-sindarov-is-crowned-world-champion-3598295/amp/','en']]},
+{id:'delim',c:'राजनीति',ts:'2026-12-12T12:01:00Z',t:'परिसीमन कानून बना: लोकसभा 543 से 850 सीटों की ओर',
+s:'14 राज्यों की मंज़ूरी के बाद Times Now ने 12 दिसंबर को राष्ट्रपति की स्वीकृति की ख़बर दी। 132वें संविधान संशोधन से हर राज्य की लोकसभा सीटें 50% बढ़ेंगी, महिलाओं को एक-तिहाई सीटें मिलेंगी और सीटों का अंतर-राज्य बँटवारा 2051 तक फ्रीज़ रहेगा।',
+w:'संसद का नक्शा बदलने वाला फ़ैसला — उत्तर बनाम दक्षिण, महिला आरक्षण और 2029 चुनाव, तीनों बहसें एक साथ। X पर इससे जुड़ी पोस्टों पर लाखों व्यूज़।',
+sig:['X: TimesNow पोस्ट 1.9 लाख व्यूज़','X: “14 राज्य” पोस्ट 2.7 लाख व्यूज़, 4% एंगेजमेंट'],e:95,m:80,f:95,q:95,
+kw:'परिसीमन कानून 2026',en:'Delimitation Act 2026',keys:['लोकसभा 850 सीटें','महिला आरक्षण','132वाँ संविधान संशोधन'],
+hooks:['ब्रेकिंग: अब लोकसभा में होंगी 850 सीटें — आपके राज्य को कितनी मिलेंगी?','2029 में आपका वोट किस नक्शे पर पड़ेगा? संसद का सबसे बड़ा बदलाव 60 सेकंड में','543 से 850 — दक्षिण भारत की आवाज़ घटेगी या बढ़ेगी?'],
+facts:['संविधान (132वाँ संशोधन) लोकसभा में 363–166 से पास','हर राज्य/केंद्रशासित प्रदेश की सीटें 50% बढ़ेंगी, अधिकतम 850','महिलाओं को एक-तिहाई सीटें; अंतर-राज्य बँटवारा 2051 तक फ्रीज़'],
+ask:'850 सांसद ज़रूरी थे या नहीं? कमेंट में अपनी राय लिखिए',tags:['#परिसीमन','#DelimitationAct','#WomenReservation','#LokSabha','#Parliament','#IndianPolitics','#HindiNews','#Explained'],
+thumb:['543 ➜ 850','संसद का नक्शा बदला'],fmt:'ग्रीन-स्क्रीन एक्सप्लेनर + राज्यवार सीटों का नक्शा ग्राफ़िक',
+risk:'विपक्ष और कुछ राज्यों की आपत्तियाँ भी दिखाएँ ताकि रिपोर्ट संतुलित रहे। राष्ट्रपति की स्वीकृति की ख़बर Times Now की पोस्ट पर आधारित है — अधिसूचना देखकर पुष्टि करें।',
+src:[['x','Times Now (X)','https://x.com/TimesNow/status/2131721035930382799'],['x','News Algebra (X)','https://x.com/NewsAlgebraIND/status/2131062301952504184'],['news','LiveLaw','https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828'],['news','Khaleej Times','https://www.khaleejtimes.com/asia/indias-lok-sabha-passes-delimitation-womens-reservation-bills-key-details-explained'],['news','Swarajya','https://swarajyamag.com/politics/14-states-ratify-constitutional-amendment-bill-enabling-delimitation-and-womens-quota-clearing-way-for-presidential-assent']]},
+
+{id:'kohli',c:'खेल',ts:'2026-12-13T11:45:00Z',t:'विराट का 56वाँ वनडे शतक, सचिन के 2 रिकॉर्ड टूटे; रोहित का भी शतक',
+s:'विशाखापत्तनम में श्रीलंका के ख़िलाफ़ पहले वनडे में कोहली ने 83 गेंदों में करियर का 56वाँ वनडे शतक पूरा किया और सचिन तेंदुलकर के दो विश्व रिकॉर्ड तोड़े, जिनमें भारत में सबसे ज़्यादा शतक का रिकॉर्ड भी है। विराट के बाद रोहित शर्मा ने भी शतक जड़ा।',
+w:'इस वक़्त की सबसे गर्म ख़बर। क्रिकेट + रिकॉर्ड + “किंग की वापसी” वाली भावना — शेयर और कमेंट दोनों तेज़ आते हैं। मैच ख़त्म होने से पहले पोस्ट करें।',
+sig:['लाइव: मैच जारी','हिंदी पोर्टलों पर टॉप हेडलाइन'],e:95,m:90,f:55,q:98,
+kw:'विराट कोहली 56वाँ शतक',en:'Virat Kohli 56th ODI century',keys:['IND vs SL','सचिन रिकॉर्ड टूटा','रोहित शर्मा शतक'],
+hooks:['ब्रेकिंग: विराट ने फिर तोड़ा सचिन का रिकॉर्ड — 83 गेंदों में 56वाँ शतक!','जिसे लोग “ख़त्म” कह रहे थे, उसी ने आज इतिहास लिख दिया','सचिन के कौन-से 2 रिकॉर्ड आज टूटे? ज़्यादातर लोग नहीं जानते'],
+facts:['श्रीलंका के ख़िलाफ़ पहला वनडे, विशाखापत्तनम','83 गेंदों में करियर का 56वाँ वनडे शतक','रोहित–विराट की शतकीय साझेदारी, रोहित का भी शतक'],
+ask:'वनडे का असली बादशाह — विराट या सचिन?',tags:['#ViratKohli','#RohitSharma','#INDvSL','#KingKohli','#Cricket','#ODI','#क्रिकेट'],
+thumb:['56 — KING IS BACK','सचिन का रिकॉर्ड टूटा'],fmt:'हाइलाइट-स्टाइल टेक्स्ट रील + आँकड़ों वाला ग्राफ़िक (मैच फ़ुटेज के कॉपीराइट से बचें)',
+risk:'BCCI/ब्रॉडकास्टर फ़ुटेज इस्तेमाल न करें — कॉपीराइट स्ट्राइक का ख़तरा। अपनी आवाज़ + ग्राफ़िक्स रखें।',
+src:[['news','पत्रिका','https://www.patrika.com/cricket-news/virat-kohli-breaks-sachin-tendulkar-world-record-in-india-vs-sri-lanka-1st-odi-21202713'],['news','Times Now हिंदी (लाइव)','https://www.timesnowhindi.com/india/aaj-ki-taza-khabar-13-december-2026-hindi-news-latest-breaking-news-india-canada-trade-deal-pm-modi-us-visit-g-20-up-election-2027-ind-vs-sri-lanka-today-weather-aaj-ka-mausam-liveblog-156662661'],['news','नवजीवन (लाइव)','https://www.navjivanindia.com/news/breaking-news-latest-news-update-todays-live-updates-13th-december-2026']]},
+
+{id:'gold',c:'अर्थव्यवस्था',ts:'2026-12-13T02:35:00Z',t:'सोना एक दिन में ₹3,980 सस्ता — अभी ख़रीदें या रुकें?',
+s:'11 दिसंबर को 24 कैरेट सोना ₹3,980 प्रति 10 ग्राम गिरकर ₹1,27,200 पर आया। अमेरिकी फ़ेड की दर बढ़ोतरी के बाद अंतरराष्ट्रीय बाज़ार में गिरावट का असर; ज्वेलरी कंपनियों के शेयर भी फिसले। NDTV इंडिया का “क्या ₹1 लाख तक गिरेगा सोना?” शॉर्ट तेज़ी से चल रहा है।',
+w:'शादी का सीज़न + हर घर का निवेश = बहुत चौड़ी ऑडियंस। “ख़रीदें या रुकें” वाला सवाल कमेंट खींचता है।',
+sig:['YouTube: NDTV इंडिया शॉर्ट ~8,200 व्यूज़/घंटा'],e:80,m:75,f:85,q:92,
+kw:'सोने का भाव आज',en:'Gold price today India',keys:['गोल्ड रेट','सोना सस्ता','24 कैरेट'],
+hooks:['ब्रेकिंग: सोना एक झटके में ₹3,980 सस्ता!','शादी के सीज़न में सोना गिरा — ख़ुश हों या डरें?','क्या सोना ₹1 लाख तक जाएगा? 3 संकेत समझिए'],
+facts:['24K सोना ₹1,27,200 प्रति 10 ग्राम (11 दिसंबर)','वजह: अमेरिकी फ़ेड की दर बढ़ोतरी के बाद अंतरराष्ट्रीय गिरावट','कल्याण ज्वेलर्स का शेयर करीब 4.5% टूटा'],
+ask:'आप अभी सोना ख़रीदेंगे या इंतज़ार करेंगे?',tags:['#GoldPrice','#GoldRateToday','#सोना','#Investment','#Economy','#HindiNews'],
+thumb:['सोना ₹3,980 सस्ता','अब ख़रीदें?'],fmt:'प्राइस-चार्ट ओवरले के साथ टॉकिंग-हेड',
+risk:'निवेश की सलाह न दें; कैप्शन में “यह वित्तीय सलाह नहीं है” लिखें। ताज़ा भाव पोस्ट से ठीक पहले जाँचें।',
+src:[['news','GoodReturns','https://www.goodreturns.in/news/gold-rates-today-december-11-gold-price-india-crashes-rs-39800-24k-22k-18k-rates-chennai-city-wise-1553043.html'],['news','HDFC Sky','https://hdfcsky.com/news/gold-rate-today-11-december-2026-check-gold-price-of-24k-22k-18k-in-mumbai-kolkata-delhi-other-indian-cities-as-24k-rate-falls-rs3980-per-10-gm'],['yt','NDTV इंडिया (YouTube शॉर्ट)','https://www.youtube.com/watch?v=yQPePoEQDkg']]},
+
+{id:'nipah',c:'स्वास्थ्य',ts:'2026-12-12T17:37:00Z',t:'तेलंगाना में निपाह: 6 पुष्ट मामले, 5 मौतें, ताड़ी पर अस्थायी रोक',
+s:'जगतियाल और करीमनगर में निपाह के 6 पुष्ट मामले, जिनमें 5 की मौत। करीब 699 लोग निगरानी में हैं; दूषित ताड़ी को संभावित स्रोत माना जा रहा है। 10 और 11 दिसंबर के सभी नए सैंपल निगेटिव आए और हैदराबाद में कोई केस नहीं।',
+w:'स्वास्थ्य अलर्ट पर लोग “मुझे क्या करना चाहिए” खोजते हैं — बचाव और सही जानकारी वाला वीडियो ख़ूब शेयर होता है।',
+sig:['YouTube: Times Now नवभारत शॉर्ट ट्रेंड में','सरकारी बुलेटिन रोज़ जारी'],e:72,m:88,f:90,q:88,
+kw:'निपाह वायरस तेलंगाना',en:'Nipah virus Telangana',keys:['निपाह के लक्षण','निपाह से बचाव','ताड़ी पर रोक'],
+hooks:['अलर्ट: निपाह लौटा — 6 केस, 5 मौतें','एक दावत, दूषित ताड़ी और जानलेवा वायरस?','निपाह कितना ख़तरनाक है और आपको क्या करना चाहिए?'],
+facts:['जगतियाल–करीमनगर में 6 पुष्ट केस, 5 मौतें','करीब 699 लोग क्वारंटीन या अस्पताल में निगरानी में','10–11 दिसंबर के सभी सैंपल निगेटिव; हैदराबाद में कोई केस नहीं'],
+ask:'क्या आपके इलाके में भी कोई हेल्थ अलर्ट है?',tags:['#NipahVirus','#Telangana','#HealthAlert','#निपाह','#HealthNews','#PublicHealth'],
+thumb:['निपाह अलर्ट','घबराएँ नहीं, जानें'],fmt:'डॉक्टर/सरकारी बुलेटिन के हवाले से 5 पॉइंट वाला एक्सप्लेनर',
+risk:'डर न फैलाएँ; सिर्फ़ सरकारी बुलेटिन के आँकड़े दें। हेल्पलाइन: जगतियाल 8500434042, करीमनगर 9849902501।',
+src:[['news','Telangana Today','https://telanganatoday.com/no-fresh-nipah-cases-in-telangana-all-78-samples-test-negative'],['news','Siasat','https://www.siasat.com/telangana-records-6-confirmed-nipah-cases-toddy-temporarily-banned-3597803/amp/'],['news','South First','https://thesouthfirst.com/telangana/telangana-reports-6-confirmed-nipah-cases-including-five-deaths-njort-says-situation-under-control/'],['yt','Times Now नवभारत (YouTube शॉर्ट)','https://www.youtube.com/watch?v=yPOjtyruFB4']]},
+
+{id:'ganga',c:'राष्ट्रीय',ts:'2026-12-12T06:00:00Z',ap:1,t:'30 साल पुरानी गंगा जल संधि ख़त्म — अब फरक्का का पानी किस नियम से?',
+s:'1996 की भारत–बांग्लादेश गंगा जल बँटवारा संधि 12 दिसंबर 2026 को बिना नए समझौते के समाप्त हो गई। फरक्का बैराज पर सूखे मौसम के पानी का फ़ॉर्मूला अब कानूनी बाध्यता नहीं रहा; दोनों देश बातचीत जारी रखने की बात कह रहे हैं, और बिहार नई व्यवस्था में अपनी ज़रूरतें जोड़ना चाहता है।',
+w:'पानी, पड़ोसी देश और राष्ट्रीय हित — “भारत अब क्या कर सकता है” वाला एंगल बहस छेड़ता है।',
+sig:['राष्ट्रीय और बांग्लादेशी मीडिया में बड़ी कवरेज'],e:65,m:70,f:90,q:75,
+kw:'गंगा जल संधि',en:'Ganga Water Treaty expiry',keys:['फरक्का बैराज','भारत बांग्लादेश','बिहार बाढ़'],
+hooks:['ब्रेकिंग: भारत–बांग्लादेश गंगा संधि ख़त्म!','करोड़ों की रोज़ी जिस पानी पर टिकी है, उसकी संधि ख़त्म हो गई','क्या भारत अब गंगा का पानी रोक सकता है? सच जानिए'],
+facts:['संधि 12 दिसंबर 1996 को देवेगौड़ा और शेख़ हसीना ने की थी','फरक्का पर सूखे मौसम (1 जनवरी से) के पानी का बँटवारा तय करती थी','बिहार सिंचाई और बाढ़-प्रबंधन की ज़रूरतें नई व्यवस्था में चाहता है'],
+ask:'नई संधि में भारत को कौन-सी शर्तें रखनी चाहिए?',tags:['#GangaWaterTreaty','#Farakka','#IndiaBangladesh','#गंगा','#ForeignPolicy','#Explained'],
+thumb:['गंगा संधि ख़त्म','अब आगे क्या?'],fmt:'नक्शे पर फरक्का–बांग्लादेश प्रवाह दिखाता एक्सप्लेनर',
+risk:'“भारत पानी रोक देगा” जैसे दावे न करें — संधि ख़त्म होने से बहाव अपने-आप नहीं रुकता।',
+src:[['news','Outlook India','https://www.outlookindia.com/international/india-bangladesh-ganga-water-treaty-expiry-2026-farakka-barrage-water-sharing-dispute-december-12'],['news','Deccan Chronicle','https://www.deccanchronicle.com/amp/nation/with-no-consensus-ganga-water-treaty-expires-on-dec-12-2012665'],['news','bdnews24','https://bdnews24.com/bangladesh/omm89snjp5'],['news','Outlook (बिहार एंगल)','https://www.outlookindia.com/international/farakka-floods-and-river-sharing-why-bihar-wants-a-new-ganga-water-deal']]},
+
+{id:'jinnah',c:'राजनीति',ts:'2026-12-12T10:10:00Z',t:'राहुल की मथुरा रैली में “जिन्ना जी को नमन” — राजेंद्र पाल गौतम ने माफ़ी माँगी',
+s:'UP कांग्रेस प्रभारी राजेंद्र पाल गौतम ने मथुरा रैली में नेताओं को नमन करते हुए जिन्ना का नाम लिया; BJP ने कांग्रेस से जवाब माँगा। गौतम ने X पर इसे ज़ुबान फिसलना बताकर माफ़ी माँगी और कांग्रेस ने बयान को “बेहद दुर्भाग्यपूर्ण” कहा।',
+w:'2027 UP चुनाव की शुरुआत ही विवाद से — दोनों पक्षों के समर्थक कमेंट में भिड़ते हैं, जिससे रीच बढ़ती है।',
+sig:['YouTube: शॉर्ट पर 2 लाख+ व्यूज़, ~8,300/घंटा'],e:85,m:80,f:80,q:80,
+kw:'राजेंद्र पाल गौतम जिन्ना बयान',en:'Rajendra Pal Gautam Jinnah remark',keys:['मथुरा रैली','राहुल गांधी','UP चुनाव 2027'],
+hooks:['राहुल गांधी के मंच से “जिन्ना जी को नमन” — फिर माफ़ी!','एक नाम ने UP चुनाव की शुरुआत ही विवाद से कर दी','ज़ुबान फिसली या कुछ और? पूरा मामला 60 सेकंड में'],
+facts:['मथुरा की “शंखनाद परिवर्तन रैली” में बयान','गौतम ने X पर माफ़ी माँगी, “स्लिप ऑफ़ टंग” बताया','कांग्रेस ने बयान को “बेहद दुर्भाग्यपूर्ण” कहा, BJP ने सफ़ाई माँगी'],
+ask:'आपकी राय — ग़लती या जानबूझकर?',tags:['#RajendraPalGautam','#Jinnah','#RahulGandhi','#UPElection2027','#Congress','#BJP'],
+thumb:['“जिन्ना जी को नमन”','फिर माफ़ी'],fmt:'मूल क्लिप (स्रोत सहित) + दोनों पक्षों की प्रतिक्रिया',
+risk:'दोनों पक्षों के बयान दिखाएँ; क्लिप का मूल स्रोत ही इस्तेमाल करें, एडिटेड वीडियो नहीं।',
+src:[['news','Outlook India','https://www.outlookindia.com/elections/highly-unfortunate-congress-distances-itself-from-rajendra-pal-gautams-jinnah-remark'],['news','ThePrint','https://theprint.in/india/after-jinnah-ko-naman-at-rahul-rally-congresss-rajendra-pal-gautam-says-sorry-slip-of-tongue/3124062/'],['news','आज तक','https://www.aajtak.in/elections/assembly-chunav/story/rahul-gandhi-mathura-rally-rajendra-pal-gautam-calls-muhammad-ali-jinnah-to-jinnah-ji-ntc-mnrd-2719639-2026-12-11'],['yt','Political Affairs Insights (YouTube)','https://www.youtube.com/watch?v=cSAz2v1bcMQ']]},
+
+{id:'canada',c:'विदेश नीति',ts:'2026-12-13T09:31:00Z',t:'भारत–कनाडा: हर साल शिखर बैठक और $50 अरब व्यापार का लक्ष्य',
+s:'प्रधानमंत्री मोदी की 2015 के बाद पहली द्विपक्षीय कनाडा यात्रा में दोनों देशों ने रणनीतिक साझेदारी के नए दौर, सालाना शिखर सम्मेलन और $50 अरब के व्यापार लक्ष्य पर सहमति जताई। 2023–24 के कूटनीतिक तनाव के बाद यह बड़ा मोड़ है।',
+w:'पंजाब, छात्र-वीज़ा और प्रवासी परिवार — बहुत बड़ी ऑडियंस सीधे जुड़ी है।',
+sig:['UNI: आज के टॉप स्टोरी डाइजेस्ट में'],e:62,m:55,f:85,q:70,
+kw:'भारत कनाडा समझौता',en:'India Canada trade deal',keys:['मोदी कनाडा दौरा','कनाडा छात्र वीज़ा','CEPA'],
+hooks:['ब्रेकिंग: भारत–कनाडा की दोस्ती फिर पटरी पर!','2 साल की तल्ख़ी के बाद साथ आए भारत–कनाडा — पंजाब के परिवारों के लिए क्या बदला?','कनाडा जाने वाले छात्रों के लिए यह डील क्या मायने रखती है?'],
+facts:['2015 के बाद किसी भारतीय PM की पहली द्विपक्षीय कनाडा यात्रा','सालाना शिखर बैठक और $50 अरब व्यापार लक्ष्य पर सहमति','कस्टम्स सहयोग समझौते (CMAA) पर भी दस्तख़त'],
+ask:'क्या इससे कनाडा जाने वाले छात्रों को राहत मिलेगी?',tags:['#IndiaCanada','#ModiInCanada','#Trade','#Students','#Canada'],
+thumb:['भारत 🤝 कनाडा','$50 अरब'],fmt:'टाइमलाइन ग्राफ़िक: 2023 का विवाद → 2026 की डील',
+risk:'छात्र-वीज़ा नियमों में बदलाव का दावा तभी करें जब आधिकारिक घोषणा हो।',
+src:[['news','UNI (13 दिसंबर डाइजेस्ट)','https://www.uniindia.com/national/uni-news-digest-at-1500-hrs-on-december-13-2026/275782'],['news','Deccan Herald','https://www.deccanherald.com/india/from-students-to-customs-what-india-and-canada-have-agreed-on-ahead-of-modi-visit-4250925'],['news','कनाडा PMO','https://www.pm.gc.ca/en/node/54738']]},
+
+{id:'jdu',c:'राजनीति',ts:'2026-12-13T10:22:00Z',t:'JDU की कमान अब संजय झा के हाथ, प्रस्ताव नीतीश कुमार ने रखा',
+s:'JDU सांसद संजय झा पार्टी के नए राष्ट्रीय अध्यक्ष चुने गए। पटना की बैठक में पूर्व मुख्यमंत्री नीतीश कुमार ने ख़ुद उनका नाम प्रस्तावित किया — बिहार की राजनीति में पीढ़ी-बदलाव का संकेत।',
+w:'आज की ताज़ा राजनीतिक ख़बर; बिहार–UP की हिंदी ऑडियंस में तेज़ दिलचस्पी।',
+sig:['आज दोपहर की ब्रेकिंग'],e:60,m:55,f:85,q:70,
+kw:'संजय झा JDU अध्यक्ष',en:'Sanjay Jha JDU president',keys:['नीतीश कुमार','बिहार राजनीति','JDU'],
+hooks:['ब्रेकिंग: नीतीश युग का अंत? JDU की कमान संजय झा को','जिस पार्टी को नीतीश ने खड़ा किया, उसकी चाबी अब किसके हाथ?','संजय झा कौन हैं और बिहार पर इसका क्या असर होगा?'],
+facts:['संजय झा JDU के नए राष्ट्रीय अध्यक्ष','प्रस्ताव पूर्व मुख्यमंत्री नीतीश कुमार ने रखा','पटना की बैठक में मुहर'],
+ask:'क्या यह नीतीश युग का अंत है?',tags:['#JDU','#SanjayJha','#NitishKumar','#BiharPolitics','#HindiNews'],
+thumb:['नीतीश के बाद कौन?','संजय झा'],fmt:'प्रोफ़ाइल-स्टाइल 3 तथ्य वाला रील',
+risk:'“नीतीश राजनीति छोड़ रहे हैं” जैसा दावा न करें — सिर्फ़ पार्टी पद का बदलाव है।',
+src:[['news','नवजीवन (लाइव)','https://www.navjivanindia.com/news/breaking-news-latest-news-update-todays-live-updates-13th-december-2026'],['news','देशज टाइम्स','https://deshajtimes.com/news/bihar/patna/jdu-national-president-sanjay-jha-nitish-kumar-resigns/342246/']]},
+
+{id:'rbi',c:'अर्थव्यवस्था',ts:'2026-12-04T05:00:00Z',t:'RBI ने रेपो 6% किया — आपकी EMI कितनी बढ़ेगी?',
+s:'RBI ने 4 दिसंबर को रेपो रेट 0.50% बढ़ाकर 6% किया — अक्टूबर के बाद लगातार दूसरी बढ़ोतरी, बढ़ती महँगाई रोकने के लिए। इसी बीच दूसरी तिमाही में GDP 7.9% बढ़ी।',
+w:'हर लोन लेने वाले की जेब से जुड़ा — “आपकी EMI” वाला कैलकुलेशन सबसे ज़्यादा सेव होता है।',
+sig:['पुरानी पर सदाबहार ख़बर'],e:60,m:70,f:85,q:85,
+kw:'RBI रेपो रेट 6%',en:'RBI repo rate hike EMI',keys:['होम लोन EMI','महँगाई','GDP 7.9%'],
+hooks:['आपकी EMI फिर बढ़ने वाली है — RBI ने रेपो 6% किया','₹30 लाख के होम लोन पर अब कितना ज़्यादा देना होगा?','GDP 7.9%, फिर भी ब्याज़ दर क्यों बढ़ी?'],
+facts:['रेपो 5.5% से 6% (4 दिसंबर), अक्टूबर के बाद दूसरी बढ़ोतरी','उदाहरण: ₹30 लाख, 20 साल, 8.5%→9% पर EMI करीब ₹950/माह बढ़ सकती है','दूसरी तिमाही में GDP ग्रोथ 7.9%'],
+ask:'आपकी EMI कितनी बढ़ी? कमेंट में बताइए',tags:['#RBI','#RepoRate','#EMI','#HomeLoan','#Economy','#PersonalFinance'],
+thumb:['EMI ↑','रेपो 6%'],fmt:'स्क्रीन पर EMI कैलकुलेटर डेमो',
+risk:'EMI का असर बैंक और लोन के प्रकार पर निर्भर है — उदाहरण को उदाहरण ही बताएँ।',
+src:[['news','RBI प्रेस विज्ञप्ति','https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116'],['news','Business Standard','https://www.business-standard.com/s/2gBUiTS'],['news','Moneylife','https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html']]},
+
+{id:'reliance',c:'अर्थव्यवस्था',ts:'2026-12-11T07:30:00Z',t:'रिलायंस सरकार को देगी ₹16,371 करोड़ — KG-D6 गैस विवाद में समझौता',
+s:'सुप्रीम कोर्ट की मध्यस्थता से रिलायंस ने करीब दशक पुराने KG-D6 “गैस माइग्रेशन” विवाद में ₹16,371 करोड़ देने पर सहमति दी — दिसंबर 2026 और अप्रैल 2027 में दो बराबर किस्तें, बिना दोष स्वीकार किए।',
+w:'बड़ी कंपनी, बड़ी रकम और ONGC का गैस — “किसका पैसा, किसकी गैस” वाला एंगल जिज्ञासा जगाता है।',
+sig:['बिज़नेस मीडिया में व्यापक कवरेज'],e:55,m:55,f:80,q:70,
+kw:'रिलायंस KG-D6 समझौता',en:'Reliance KG-D6 settlement',keys:['ONGC गैस विवाद','₹16,371 करोड़','सुप्रीम कोर्ट मध्यस्थता'],
+hooks:['रिलायंस देगी सरकार को ₹16,371 करोड़ — मामला क्या है?','ज़मीन के नीचे “बह गई” गैस और 10 साल की लड़ाई','ONGC की गैस, रिलायंस का कुआँ — आख़िर किसका हक़?'],
+facts:['रकम दो बराबर किस्तों में: दिसंबर 2026 और अप्रैल 2027','समझौता सुप्रीम कोर्ट की मध्यस्थता से, दोष स्वीकार किए बिना','विवाद 2016 के सरकारी नोटिस से शुरू हुआ'],
+ask:'क्या ऐसे विवाद अदालत के बाहर सुलझने चाहिए?',tags:['#Reliance','#ONGC','#KGD6','#Business','#Economy'],
+thumb:['₹16,371 करोड़','गैस का हिसाब'],fmt:'एनिमेटेड डायग्राम: दो ब्लॉक और गैस का बहाव',
+risk:'“रिलायंस दोषी” न लिखें — समझौता दोष स्वीकार किए बिना हुआ है।',
+src:[['news','Business Today','https://www.businesstoday.in/latest/corporate/story/reliance-and-centre-settle-kg-basin-gas-migration-case-for-rs16371-crore-572550-2026-12-11'],['news','Free Press Journal','https://freepressjournal.in/business/reliance-settles-kg-d6-gas-migration-dispute-to-pay-centre-16371-crore'],['news','Outlook Business','https://www.outlookbusiness.com/corporate/reliance-to-pay-16371-cr-to-settle-decade-long-kg-d6-gas-migration-dispute']]},
+
+{id:'ai',c:'टेक्नोलॉजी',ts:'2026-12-12T12:00:00Z',ap:1,t:'AI नौकरियाँ 20% बढ़ीं; SaaS की हर 4 में से 1 वैकेंसी को AI स्किल चाहिए',
+s:'नई रिपोर्टों के मुताबिक भारत में AI से जुड़ी नौकरियाँ 20% बढ़ीं। SaaS सेक्टर में कुल भर्ती 7% घटी, फिर भी हर चार में से एक वैकेंसी AI स्किल माँग रही है। करियर-गाइड वाले रील के लिए अच्छा विषय।',
+w:'युवाओं का सबसे बड़ा डर और सवाल — “AI नौकरी खाएगा या देगा” — सेव और शेयर दोनों लाता है।',
+sig:['टेक मीडिया में ताज़ा रिपोर्टें'],e:55,m:65,f:85,q:80,
+kw:'AI नौकरियाँ भारत',en:'AI jobs India 2026',keys:['AI स्किल','SaaS नौकरियाँ','करियर'],
+hooks:['AI नौकरी खा रहा है या दे रहा है? नए आँकड़े चौंकाएँगे','SaaS में भर्ती घटी, AI वालों की माँग बढ़ी — आप किस तरफ़ हैं?','2027 में नौकरी चाहिए? ये 3 AI स्किल अभी सीखिए'],
+facts:['AI नौकरियों में 20% बढ़ोतरी (India Today रिपोर्ट)','SaaS भर्ती 7% घटी, फिर भी हर 4 में 1 वैकेंसी AI स्किल माँगती है (foundit)','जयशंकर: AI सबके लिए सुलभ हो, असमानता न बढ़ाए'],
+ask:'आप कौन-सी AI स्किल सीख रहे हैं?',tags:['#AI','#AIJobs','#Career','#Tech','#ArtificialIntelligence','#Jobs'],
+thumb:['AI = नौकरी?','+20%'],fmt:'लिस्ट-स्टाइल रील: 3 स्किल + मुफ़्त सीखने के स्रोत',
+risk:'किसी कोर्स का प्रचार न करें जब तक साझेदारी साफ़ न बताएँ।',
+src:[['news','AI Universe Journal (12 दिसंबर)','https://aiuniversejournal.org/issues/2026-12-12/'],['news','AI Universe Journal (13 दिसंबर)','https://aiuniversejournal.org/issues/2026-12-13/'],['news','Business News This Week','https://businessnewsthisweek.com/technology/chatgpt-usage-in-india-surges-in-2026-as-ai-becomes-part-of-everyday-life']]},
+
+{id:'session',c:'संसद',ts:'2026-12-06T05:48:00Z',t:'2004 के बाद सबसे छोटा शीतकालीन सत्र: सिर्फ़ 7 बैठकें',
+s:'संसद का शीतकालीन सत्र 21 से 30 दिसंबर तक होगा; क्रिसमस की छुट्टियाँ हटाकर केवल 7 बैठकें। विपक्ष ने संसद को अप्रासंगिक बनाने का आरोप लगाया, जबकि मानसून सत्र रिकॉर्ड चार महीने से ज़्यादा चला था।',
+w:'21 दिसंबर से सत्र शुरू होने पर यह फिर ट्रेंड करेगा — पहले से तैयार रखें।',
+sig:['21 दिसंबर को फिर उछाल की संभावना'],e:50,m:55,f:85,q:60,ev:'2026-12-21T05:30:00Z',
+kw:'संसद शीतकालीन सत्र 2026',en:'Parliament winter session 2026',keys:['7 बैठकें','विपक्ष','संसद'],
+hooks:['सिर्फ़ 7 दिन की संसद — 22 साल में सबसे छोटा सत्र!','जनता के सवाल, और संसद के पास सिर्फ़ 7 दिन?','शीतकालीन सत्र इतना छोटा क्यों? पूरा हिसाब'],
+facts:['सत्र 21–30 दिसंबर 2026','केवल 7 बैठकें — 2004 के बाद सबसे कम','मानसून सत्र 4 महीने से ज़्यादा चला'],
+ask:'संसद साल में कितने दिन चलनी चाहिए?',tags:['#Parliament','#WinterSession','#संसद','#Democracy'],
+thumb:['सिर्फ़ 7 दिन','संसद'],fmt:'बार-चार्ट: हर साल के शीतकालीन सत्र की बैठकें',
+risk:'सरकार का पक्ष (क्रिसमस अवकाश का ध्यान) भी दें।',
+src:[['news','Deccan Herald','https://www.deccanherald.com/india/2026-will-see-the-shortest-winter-session-of-parliament-since-2004-4243884'],['news','Deccan Herald (विपक्ष)','https://deccanherald.com/india/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant-4243101']]},
+
+{id:'isro',c:'विज्ञान',ts:'2026-12-01T07:38:00Z',t:'दो नाकामियों के बाद PSLV की वापसी 2027 में; ISRO लक्ष्य से पीछे',
+s:'PSLV-C61 (मई 2025) और C62 (जनवरी 2026) की विफलता के बाद ISRO 2027 की शुरुआत में PSLV फिर उड़ाने की तैयारी में है। वित्त वर्ष के 17 लॉन्च के लक्ष्य से एजेंसी काफ़ी पीछे है; दिसंबर में छोटा रॉकेट भेजने की योजना है।',
+w:'“ISRO को क्या हुआ?” — गर्व और चिंता दोनों भावनाएँ; विज्ञान-प्रेमी ऑडियंस गहराई से देखती है।',
+sig:['विज्ञान मीडिया में चर्चा'],e:45,m:65,f:80,q:65,
+kw:'ISRO PSLV वापसी',en:'ISRO PSLV return 2027',keys:['PSLV विफलता','SSLV','गगनयान'],
+hooks:['ISRO का सबसे भरोसेमंद रॉकेट दो बार क्यों फ़ेल हुआ?','17 लॉन्च का लक्ष्य, पर ISRO पीछे — क्या हुआ?','PSLV की वापसी कब और कैसे होगी?'],
+facts:['PSLV-C61 (मई 2025) और C62 (जनवरी 2026) विफल रहे','PSLV की अगली उड़ान 2027 की शुरुआत में','दिसंबर में छोटा रॉकेट (SSLV) भेजने की योजना'],
+ask:'क्या ISRO को निजी कंपनियों की ज़्यादा मदद लेनी चाहिए?',tags:['#ISRO','#PSLV','#Space','#Science','#India'],
+thumb:['PSLV कब लौटेगा?','ISRO'],fmt:'टाइमलाइन ग्राफ़िक + लॉन्च विज़ुअल (ISRO के सार्वजनिक फ़ुटेज)',
+risk:'विफलता के कारणों पर अटकल न लगाएँ जब तक आधिकारिक रिपोर्ट न हो।',
+src:[['news','Business Today','https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01'],['news','NewsBytes','https://www.newsbytesapp.com/news/science/isro-to-resume-pslv-flights-next-year-after-2-failures/story'],['news','WION','https://www.wionews.com/india-news/isro-successfully-launches-earth-observation-satellite-eos-05-from-sriharikota-1788485713930']]},
+
+{id:'parl25',c:'राष्ट्रीय',ts:'2026-12-13T09:31:00Z',t:'संसद हमले के 25 साल: शहीदों को देश की श्रद्धांजलि',
+s:'13 दिसंबर 2001 को संसद पर हुए आतंकी हमले की आज 25वीं बरसी है। नेताओं ने हमले में जान गँवाने वाले सुरक्षाकर्मियों को श्रद्धांजलि दी।',
+w:'बरसी वाले दिन श्रद्धांजलि और “उस दिन क्या हुआ था” वाले रील अच्छी पहुँच पाते हैं।',
+sig:['आज की बरसी'],e:45,m:80,f:75,q:60,
+kw:'संसद हमला 25 साल',en:'Parliament attack 25 years',keys:['13 दिसंबर 2001','शहीद','आतंकी हमला'],
+hooks:['25 साल पहले आज लोकतंत्र के मंदिर पर हमला हुआ था','उस दिन जवानों ने जान देकर संसद बचाई','13 दिसंबर 2001: 30 मिनट जिन्होंने देश हिला दिया'],
+facts:['13 दिसंबर 2001 को संसद परिसर पर आतंकी हमला','सुरक्षाकर्मियों ने हमलावरों को भीतर पहुँचने से रोका','आज 25वीं बरसी पर श्रद्धांजलि'],
+ask:'शहीदों को श्रद्धांजलि — कमेंट में “नमन” लिखें',tags:['#ParliamentAttack','#13December','#Shaheed','#संसद','#Tribute'],
+thumb:['25 साल','संसद हमला'],fmt:'पुरानी तस्वीरों के साथ टाइमलाइन श्रद्धांजलि',
+risk:'हिंसक दृश्य न दिखाएँ।',
+src:[['news','UNI (13 दिसंबर डाइजेस्ट)','https://www.uniindia.com/national/uni-news-digest-at-1500-hrs-on-december-13-2026/275782'],['news','Times Now हिंदी (लाइव)','https://www.timesnowhindi.com/india/aaj-ki-taza-khabar-13-december-2026-hindi-news-latest-breaking-news-india-canada-trade-deal-pm-modi-us-visit-g-20-up-election-2027-ind-vs-sri-lanka-today-weather-aaj-ka-mausam-liveblog-156662661']]}
+],
+m:[
+{id:'gadag',c:'जातीय हिंसा',ts:'2026-12-13T11:21:00Z',l:['kn'],t:'कर्नाटक के गदग में सवर्ण युवती से प्रेम पर दलित युवक की बेरहमी से पिटाई — FIR 26 घंटे बाद',
+s:'TV9 कन्नड़ की आज की रिपोर्ट के मुताबिक गदग में सवर्ण युवती से रिश्ते के चलते एक दलित युवक पर शनिवार को भीषण हमला हुआ और उसे अस्पताल में भर्ती कराना पड़ा। FIR 26 घंटे बाद गदग ग्रामीण थाने में दर्ज हुई; परिवार का आरोप है कि पुलिस ने मामला दबाने की कोशिश की। मुख्य आरोपी शिवराज करेकल गिरफ़्तार है, परिवार बाक़ी आरोपियों की गिरफ़्तारी माँग रहा है।',
+w:'अभी-अभी की ख़बर जो अब तक सिर्फ़ कन्नड़ मीडिया में है — हिंदी में सबसे पहले पहुँचाने का मौका। अंतरजातीय प्रेम + पुलिस की देरी = तीखी प्रतिक्रिया।',
+sig:['TV9 कन्नड़: आज शाम 4:51 बजे अपडेट','हिंदी मीडिया में अभी नहीं दिखी'],e:70,m:95,f:98,q:60,
+kw:'गदग दलित युवक हमला',en:'Gadag Dalit youth assault Karnataka',keys:['अंतरजातीय प्रेम','FIR में देरी','SC/ST एक्ट'],
+hooks:['ब्रेकिंग: प्यार की सज़ा — कर्नाटक में दलित युवक पर बर्बर हमला','सवर्ण लड़की से प्रेम किया, तो पीटा गया — और FIR में लगे 26 घंटे','SC/ST एक्ट में 24 घंटे में क्या होना चाहिए था? पुलिस ने क्या किया?'],
+facts:['घटना शनिवार को गदग (कर्नाटक) में; पीड़ित अस्पताल में','FIR 26 घंटे बाद; परिवार का आरोप — पुलिस ने मामला दबाने की कोशिश की','मुख्य आरोपी शिवराज करेकल गिरफ़्तार; परिवार बाक़ी आरोपियों की गिरफ़्तारी माँग रहा है'],
+ask:'अंतरजातीय प्रेम पर हिंसा कब रुकेगी?',tags:['#Gadag','#Karnataka','#DalitLivesMatter','#CasteViolence','#JusticeForDalits','#TheMooknayak'],
+thumb:['प्यार की सज़ा?','FIR में 26 घंटे'],fmt:'ब्रेकिंग टेक्स्ट-रील + SC/ST एक्ट की समय-सीमा का ग्राफ़िक',
+risk:'पीड़ित का नाम/चेहरा न दिखाएँ और युवती की पहचान पूरी तरह छिपाएँ। स्रोत कन्नड़ में है — अनुवाद की पुष्टि कर लें; युवती के परिवार की जवाबी शिकायत भी दर्ज है, उसका ज़िक्र करें।',
+src:[['news','TV9 कन्नड़','https://tv9kannada.com/karnataka/gadag/gadag-dalit-youth-assault-fir-filed-after-26-hours-key-accused-arrested-1272812.html','kn']]},
+
+{id:'balaghat',c:'आदिवासी',ts:'2026-12-12T10:10:00Z',l:['bn'],t:'MP के बालाघाट में 6 महीने में 37 आदिवासी बच्चों की मौत, 30 ने घर पर ही दम तोड़ा',
+s:'कोलकाता के बांग्ला पोर्टल पूबेर कलम ने मध्यप्रदेश स्वास्थ्य विभाग की पहली आधिकारिक सूची के हवाले से बताया कि बालाघाट के आदिवासी गाँवों में 18 मई से 16 नवंबर के बीच 37 बच्चों की मौत हुई — 30 घर पर और 2 अस्पताल ले जाते वक़्त। दर्ज कारणों में मलेरिया (10), निमोनिया (8) और खसरा (4) प्रमुख हैं; केंद्र की जाँच टीम ने निगरानी, टीकाकरण रिकॉर्ड और पोषण में गंभीर कमियाँ पाईं।',
+w:'हिंदी पट्टी की ख़बर जिसे बांग्ला मीडिया ने उठाया — हिंदी में इस पर बड़ा वीडियो नहीं दिखा। आँकड़े सरकारी हैं, इसलिए भरोसेमंद।',
+sig:['बांग्ला मीडिया रिपोर्ट (12 दिसंबर)','सरकारी आँकड़ों पर आधारित'],e:60,m:95,f:95,q:60,
+kw:'बालाघाट आदिवासी बच्चों की मौत',en:'Balaghat tribal child deaths',keys:['बिरसा ब्लॉक','मलेरिया','आदिवासी स्वास्थ्य'],
+hooks:['37 बच्चे — और 30 को अस्पताल तक नसीब नहीं हुआ','मलेरिया, निमोनिया, खसरा: 2026 में भी आदिवासी बच्चे क्यों मर रहे हैं?','बालाघाट की वो सूची जो सरकार ने ख़ुद जारी की'],
+facts:['18 मई–16 नवंबर: बालाघाट के आदिवासी गाँवों में 37 बच्चों की मौत','30 की मौत घर पर, 2 की अस्पताल ले जाते वक़्त, 5 की अस्पताल में','केंद्र की टीम ने निगरानी, लैब, टीकाकरण और पोषण में गंभीर कमियाँ पाईं'],
+ask:'आदिवासी इलाकों में स्वास्थ्य सेवा कैसे सुधरे?',tags:['#Balaghat','#Adivasi','#ChildHealth','#MadhyaPradesh','#आदिवासी','#TheMooknayak'],
+thumb:['37 बच्चे','अस्पताल दूर'],fmt:'नक्शा + कारणवार बार-चार्ट',
+risk:'बच्चों के नाम/तस्वीरें न दिखाएँ। स्वास्थ्य विभाग के उठाए क़दम (निगरानी, आंगनबाड़ी समन्वय) भी बताएँ।',
+src:[['news','पूबेर कलम (बांग्ला)','https://puberkalom.com/32-children-die-before-reaching-hospital-balaghat','bn']]},
+
+{id:'tnrti',c:'जातीय अत्याचार',ts:'2026-11-22T06:00:00Z',ap:1,ever:1,l:['ta'],t:'तमिलनाडु: 11 साल में अत्याचार के 11,117 मामले, सज़ा सिर्फ़ 406 में — RTI का ख़ुलासा',
+s:'तमिल पत्रिका विकटन के अनुसार “एविडेंस” संस्था के कथिर की RTI से पता चला कि 2015–2025 में 32 ज़िलों में SC/ST अत्याचार निवारण क़ानून के 11,117 मामले दर्ज हुए, पर सिर्फ़ 406 (करीब 3.6%) में सज़ा हुई; 3,611 आरोपी बरी हुए और सरकार ने केवल 13 बरी होने के फ़ैसलों पर अपील की। मदुरै की 1,322 घटनाओं में सिर्फ़ 44 सज़ाएँ हुईं।',
+w:'“क़ानून है, पर सज़ा नहीं” — यह आँकड़ा पूरे देश की बहस को धार देता है और अभी तक मुख्यतः तमिल मीडिया में है।',
+sig:['तमिल मीडिया की RTI रिपोर्ट','मद्रास HC (मदुरै पीठ) ने ज़िलों से रिपोर्ट माँगी'],e:55,m:90,f:98,q:65,
+kw:'SC ST एक्ट सज़ा दर',en:'SC/ST Act conviction rate Tamil Nadu',keys:['RTI','अत्याचार मामले','मदुरै'],
+hooks:['11,117 मामले, सज़ा सिर्फ़ 406 में — क़ानून है तो इंसाफ़ कहाँ?','100 में से 96 मामलों में सज़ा क्यों नहीं होती?','RTI ने खोली पोल: अत्याचार क़ानून काग़ज़ पर क्यों रह गया?'],
+facts:['2015–2025, 32 ज़िले: 11,117 मामले, 406 में सज़ा (~3.6%)','3,611 आरोपी बरी; सरकार ने सिर्फ़ 13 मामलों में अपील की','मदुरै: 1,322 घटनाएँ, 44 सज़ाएँ; मयिलादुतुरै में 11 साल में एक भी सज़ा नहीं'],
+ask:'सज़ा दर बढ़ाने के लिए सबसे ज़रूरी क़दम क्या है?',tags:['#SCSTAct','#TamilNadu','#Conviction','#RTI','#CasteViolence','#TheMooknayak'],
+thumb:['3.6%','इंसाफ़ कहाँ?'],fmt:'डेटा-रील: फ़नल ग्राफ़िक (मामले → चार्जशीट → सज़ा)',
+risk:'आँकड़े 32 दक्षिणी-मध्य ज़िलों के हैं, पूरे राज्य के नहीं — यह साफ़ बताएँ।',
+src:[['news','विकटन (तमिल)','https://www.vikatan.com/government-and-politics/caste-violence-cases-in-tamil-nadu','ta']]},
+
+{id:'maratha',c:'OBC',ts:'2026-12-09T08:00:00Z',ap:1,l:['mr'],t:'EWS फ़ैसले का महाराष्ट्र असर: OBC (कुणबी) प्रमाणपत्र वाले मराठा EWS के हक़दार नहीं',
+s:'मराठी मीडिया के मुताबिक सुप्रीम कोर्ट के EWS फ़ैसले के बाद जिन मराठा परिवारों के पास OBC (कुणबी) प्रमाणपत्र है, उन्हें अब OBC कोटे से ही आरक्षण लेना होगा, EWS से नहीं। OBC संगठन लंबे समय से कहते आए हैं कि नए कुणबी प्रमाणपत्रों से उनके कोटे में प्रतिस्पर्धा बढ़ रही है।',
+w:'महाराष्ट्र की सबसे गरम आरक्षण बहस को राष्ट्रीय फ़ैसले से जोड़ने वाली ख़बर — मराठी से बाहर अभी कम पहुँची।',
+sig:['TV9 मराठी, सरकारनामा पर प्रमुखता'],e:65,m:80,f:95,q:80,
+kw:'मराठा कुणबी EWS आरक्षण',en:'Maratha Kunbi EWS reservation',keys:['मनोज जरांगे','OBC कोटा','सुप्रीम कोर्ट EWS'],
+hooks:['सुप्रीम कोर्ट के एक फ़ैसले ने मराठा आरक्षण का गणित बदल दिया','कुणबी प्रमाणपत्र है? तो EWS भूल जाइए','मराठा बनाम OBC: EWS फ़ैसले से किसे फ़ायदा, किसे नुक़सान?'],
+facts:['EWS का 10% सिर्फ़ अनारक्षित वर्ग से — SC/ST/OBC लाभार्थी पात्र नहीं','इसलिए OBC (कुणबी) प्रमाणपत्र वाले मराठा अब OBC कोटे में ही','OBC संगठन नए कुणबी प्रमाणपत्रों से बढ़ी प्रतिस्पर्धा का मुद्दा उठाते रहे हैं'],
+ask:'मराठा आरक्षण का सही रास्ता क्या है?',tags:['#MarathaReservation','#OBC','#EWS','#Maharashtra','#आरक्षण','#TheMooknayak'],
+thumb:['कुणबी ≠ EWS','मराठा आरक्षण'],fmt:'फ़्लोचार्ट: किस प्रमाणपत्र पर कौन-सा कोटा',
+risk:'यह मराठी मीडिया की व्याख्या है — आदेश के पाठ से मिलान करें; मराठा और OBC दोनों पक्ष रखें।',
+src:[['news','TV9 मराठी','https://www.tv9marathi.com/national/supreme-court-marathas-with-obc-certificates-cant-get-ews-reservation-1824976.html','mr'],['news','सरकारनामा (मराठी)','https://sarkarnama.esakal.com/maharashtra/maratha-community-10-percent-ews-reservation-benefits-supreme-court-verdict-new-condition-dk88','mr'],['news','सरकारनामा: कुणबी प्रमाणपत्र विश्लेषण','https://sarkarnama.esakal.com/vishleshan/obc-reservation-maratha-kunbi-certificates-obc-quota-controversy-nitin-chaudhary-sandip-shinde-committee-report-hyderabad-gazette-mm76','mr']]},
+
+{id:'mpobc',c:'OBC',ts:'2026-12-13T05:00:00Z',ap:1,l:['hi'],t:'MP में 27% OBC आरक्षण: सुप्रीम कोर्ट याचिका पर कांग्रेस का प्लान बदला',
+s:'मध्यप्रदेश कांग्रेस अध्यक्ष जीतू पटवारी ने 7 दिसंबर को ख़ुद सुप्रीम कोर्ट में याचिकाकर्ता बनने का एलान किया था; पाँच दिन बाद उन्होंने यह ज़िम्मेदारी बैजनाथ कुशवाह को सौंप दी। 27% OBC आरक्षण की क़ानूनी लड़ाई फिर सुर्ख़ियों में है।',
+w:'OBC आरक्षण + राजनीतिक रणनीति = बहस। MP की OBC ऑडियंस बहुत बड़ी है।',
+sig:['आज की ख़बर (हिंदी)'],e:55,m:70,f:92,q:70,
+kw:'MP OBC आरक्षण 27%',en:'MP OBC reservation 27 percent',keys:['जीतू पटवारी','सुप्रीम कोर्ट याचिका','बैजनाथ कुशवाह'],
+hooks:['27% OBC आरक्षण: 5 दिन में बदला कांग्रेस का प्लान','ख़ुद लड़ेंगे कहा था — अब याचिका किसी और के हाथ','MP में OBC को 27% कब मिलेगा? पूरा मामला'],
+facts:['7 दिसंबर: पटवारी ने ख़ुद याचिकाकर्ता बनने का एलान किया','पाँच दिन बाद ज़िम्मेदारी बैजनाथ कुशवाह को सौंपी','मामला MP में 27% OBC आरक्षण की क़ानूनी लड़ाई का'],
+ask:'MP में OBC को 27% आरक्षण कब तक मिलना चाहिए?',tags:['#OBCReservation','#MadhyaPradesh','#27Percent','#OBC','#TheMooknayak'],
+thumb:['27% OBC','प्लान बदला'],fmt:'टाइमलाइन रील',
+risk:'“यू-टर्न” रिपोर्ट का शब्द है — कांग्रेस का पक्ष भी लें।',
+src:[['news','नवभारत लाइव','https://navbharatlive.com/madhya-pradesh/bhopal/jitu-patwari-obc-reservation-petition-baijnath-kushwah-supreme-court-pjn28','hi']]},
+
+{id:'mathura',c:'महिलाएँ',ts:'2026-12-11T09:00:00Z',ap:1,l:['hi'],t:'मथुरा: दलित महिला से रेप के दोषी धर्म-प्रचारक को उम्रक़ैद',
+s:'मथुरा की अदालत ने जून में दलित महिला से दुष्कर्म के मामले में एक धर्म-प्रचारक को उम्रक़ैद और ₹1.14 लाख जुर्माने की सज़ा सुनाई। आरोपी ने लिफ़्ट देने के बहाने वारदात की थी; अदालत ने कहा कि उसने सम्मानित पेशे की आड़ में जनता का भरोसा तोड़ा।',
+w:'छह महीने में सज़ा — “इंसाफ़ मिला” वाली ख़बरें भी भरोसा और शेयर दोनों लाती हैं।',
+sig:['आज तक की रिपोर्ट (11 दिसंबर)'],e:50,m:85,f:90,q:55,
+kw:'मथुरा दलित महिला रेप उम्रक़ैद',en:'Mathura Dalit woman rape life imprisonment',keys:['तेज़ सुनवाई','SC/ST एक्ट','महिला सुरक्षा'],
+hooks:['6 महीने में फ़ैसला: दलित महिला के दोषी को उम्रक़ैद','धर्म-प्रचारक बनकर भरोसा जीता, फिर अपराध — अदालत ने क्या कहा?','जब इंसाफ़ जल्दी मिलता है: मथुरा का फ़ैसला'],
+facts:['घटना जून 2026 की; अदालत ने उम्रक़ैद सुनाई','₹1.14 लाख जुर्माना','अदालत: सम्मानित पेशे की आड़ में भरोसा तोड़ा'],
+ask:'ऐसे मामलों में तेज़ सुनवाई हर जगह क्यों नहीं होती?',tags:['#Mathura','#JusticeForDalitWomen','#WomenSafety','#Verdict','#TheMooknayak'],
+thumb:['उम्रक़ैद','इंसाफ़'],fmt:'फ़ैसले का टाइमलाइन ग्राफ़िक',
+risk:'पीड़िता की पहचान किसी भी रूप में उजागर न करें — यह क़ानूनन अपराध है।',
+src:[['news','आज तक','https://www.aajtak.in/uttar-pradesh/story/mathura-dalit-woman-rape-case-religious-preacher-life-imprisonment-court-verdict-lclcn-dskc-2719850-2026-12-11','hi']]},
+
+{id:'assam',c:'अल्पसंख्यक',ts:'2026-12-01T06:00:00Z',ap:1,ever:1,l:['en','ur'],t:'असम में बेदख़ली अभियान: 2021 से 20 हज़ार+ परिवार बेघर, सबसे ज़्यादा बांग्लाभाषी मुसलमान',
+s:'एक जाँच रिपोर्ट के मुताबिक मई 2021 से 2026 तक असम में कम-से-कम 33 बेदख़ली अभियानों में 20,387 परिवार और एक लाख से ज़्यादा लोग विस्थापित हुए। 1 नवंबर को धुबरी में 620 से ज़्यादा परिवारों (4,000+ लोग) के घर गिराए गए, जिसके ख़िलाफ़ AAMSU ने 27 नवंबर को मार्च निकाला। सरकार इसे अतिक्रमण हटाने की वैध कार्रवाई बताती है; उर्दू मीडिया में यह मुद्दा आज भी प्रमुखता से है।',
+w:'सर्दी में बेघर परिवार — मानवीय कहानी जो हिंदी मीडिया में कम दिखती है।',
+sig:['उर्दू मीडिया में आज (13 दिसंबर) भी कवरेज'],e:55,m:90,f:90,q:60,
+kw:'असम बेदख़ली अभियान',en:'Assam eviction drive',keys:['धुबरी','बांग्लाभाषी मुसलमान','अतिक्रमण'],
+hooks:['20 हज़ार परिवार, 5 साल, एक राज्य — असम में क्या हो रहा है?','कड़ाके की सर्दी और सिर पर छत नहीं','अतिक्रमण हटाना या समुदाय को उजाड़ना? दोनों पक्ष'],
+facts:['2021–2026: 33+ अभियान, 20,387 परिवार विस्थापित (जाँच रिपोर्ट)','1 नवंबर: धुबरी में 620+ परिवारों के घर गिरे; 27 नवंबर को AAMSU का विरोध मार्च','मुख्यमंत्री: “वैध बेदख़ली”, उद्देश्य पारिस्थितिकी की रक्षा'],
+ask:'बेदख़ली से पहले पुनर्वास अनिवार्य होना चाहिए या नहीं?',tags:['#Assam','#Eviction','#HumanRights','#Minorities','#TheMooknayak'],
+thumb:['20,387 परिवार','बेघर'],fmt:'ग्राउंड विज़ुअल + आँकड़ों की टाइमलाइन',
+risk:'सरकार का पक्ष और अदालती आदेश ज़रूर बताएँ। उर्दू स्रोत (UrduPoint) कश्मीर मीडिया सर्विस के हवाले से लिखता है, जो पक्षपाती हो सकता है — तथ्य भारतीय/स्वतंत्र स्रोतों से लें।',
+src:[['news','Siasat (विश्लेषण)','https://www.siasat.com/bulldozers-and-burden-of-proof-assams-2021-26-eviction-drives-3567324/','en'],['news','CJP','https://cjp.org.in/from-citizenship-to-bulldozers-bengali-speaking-muslims-face-a-relentless-cycle-of-displacement-in-assam/','en'],['news','Outlook (सरकार का पक्ष)','https://www.outlookindia.com/national/from-home-to-tin-shelters-assams-evictions-leave-hundreds-struggling-to-survive','en'],['news','UrduPoint (उर्दू)','https://urdupoint.com/n/5043298','ur']]},
+
+{id:'uscirf',c:'अल्पसंख्यक',ts:'2026-12-12T06:00:00Z',ap:1,l:['ur','en'],t:'अमेरिकी आयोग USCIRF फिर भारत पर सख़्त; भारत ने रिपोर्ट को “पक्षपाती” बताया था',
+s:'उर्दू अख़बार डेली पाकिस्तान के मुताबिक अमेरिकी अंतरराष्ट्रीय धार्मिक स्वतंत्रता आयोग (USCIRF) ने अमेरिकी सरकार से भारत पर धार्मिक स्वतंत्रता को लेकर सख़्त क़दम उठाने की सिफ़ारिश दोहराई। USCIRF की अगस्त 2026 की रिपोर्ट में ईसाइयों, दलितों और मुसलमानों पर हमलों का ज़िक्र है; भारत सरकार 2026 की वार्षिक रिपोर्ट को “प्रेरित और पक्षपाती” कहकर ख़ारिज कर चुकी है।',
+w:'अंतरराष्ट्रीय नज़र + दलित-अल्पसंख्यक मुद्दा। दोनों पक्ष दिखाने वाला वीडियो विश्वसनीयता बढ़ाता है।',
+sig:['उर्दू/पाकिस्तानी मीडिया में 12 दिसंबर को प्रमुखता'],e:50,m:70,f:85,q:55,
+kw:'USCIRF भारत रिपोर्ट',en:'USCIRF India religious freedom',keys:['धार्मिक स्वतंत्रता','अल्पसंख्यक','MEA जवाब'],
+hooks:['अमेरिका का आयोग फिर भारत पर सवाल उठा रहा है — सच क्या है?','USCIRF बनाम भारत सरकार: किसकी बात में कितना दम?','“Country of Particular Concern” का मतलब क्या है?'],
+facts:['USCIRF ने 2026 रिपोर्ट में भारत को “Country of Particular Concern” घोषित करने की सिफ़ारिश की','अगस्त 2026 ब्रीफ़ में ईसाइयों, दलितों, मुसलमानों पर हमलों का ज़िक्र','भारत ने रिपोर्ट को “प्रेरित और पक्षपाती” बताकर ख़ारिज किया'],
+ask:'क्या विदेशी संस्थाओं की ऐसी रिपोर्टों का कोई असर होता है?',tags:['#USCIRF','#ReligiousFreedom','#Minorities','#India','#TheMooknayak'],
+thumb:['USCIRF बनाम भारत','दोनों पक्ष'],fmt:'दो कॉलम: रिपोर्ट क्या कहती है / भारत का जवाब',
+risk:'दिसंबर वाली सिफ़ारिश की ख़बर पाकिस्तानी उर्दू मीडिया से है — USCIRF की आधिकारिक साइट से पुष्टि करें; भारत सरकार का पक्ष ज़रूर दें।',
+src:[['news','डेली पाकिस्तान (उर्दू)','https://dailypakistan.com.pk/12-Dec-2026/1979038','ur'],['news','USCIRF अगस्त 2026 ब्रीफ़','https://www.uscirf.gov/sites/default/files/2026-08/2026%20India%20Country%20Brief.pdf','en'],['news','Deccan Chronicle (MEA का जवाब)','https://www.deccanchronicle.com/nation/uscirf-reports-decline-in-religious-freedom-in-india-mea-calls-it-biased-1944282','en']]},
+
+{id:'ews',c:'आरक्षण',ts:'2026-12-12T12:00:00Z',t:'सुप्रीम कोर्ट: EWS का 10% सिर्फ़ सामान्य वर्ग के हिस्से से, SC/ST/OBC कोटा सुरक्षित',
+s:'जस्टिस मनमोहन और जस्टिस विजय बिश्नोई की पीठ ने दोहराया कि EWS आरक्षण 50% अनारक्षित हिस्से से ही आएगा; SC, ST और OBC का मौजूदा कोटा किसी हाल में कम नहीं होगा और इन वर्गों का लाभ लेने वाले EWS के पात्र नहीं। पटना हाईकोर्ट का आदेश रद्द कर मामला दोबारा विचार को भेजा गया।',
+w:'बहुजन ऑडियंस के लिए सीधी राहत वाली ख़बर; YouTube पर इसी विषय का शॉर्ट अभी 7,000 व्यूज़/घंटा की रफ़्तार से चल रहा है।',
+sig:['YouTube: “the Activist” शॉर्ट 1.58 लाख व्यूज़, ~7,000/घंटा','YouTube: Indian Express हिंदी एक्सप्लेनर 57 हज़ार व्यूज़'],e:90,m:80,f:98,q:85,
+kw:'EWS आरक्षण सुप्रीम कोर्ट फ़ैसला',en:'EWS reservation Supreme Court',keys:['SC ST OBC आरक्षण','EWS 10%','बहुजन'],
+hooks:['ब्रेकिंग: EWS पर सुप्रीम कोर्ट का बड़ा फ़ैसला — बहुजनों का कोटा सुरक्षित!','जिस डर से बहुजन परेशान थे, सुप्रीम कोर्ट ने उस पर साफ़ लकीर खींच दी','EWS का 10% किसके हिस्से से आता है? ज़्यादातर लोग ग़लत समझते हैं'],
+facts:['EWS का 10% सिर्फ़ 50% अनारक्षित (सामान्य) हिस्से से','SC/ST/OBC का मौजूदा आरक्षण किसी तरह कम नहीं किया जा सकता','SC/ST/OBC आरक्षण का लाभ लेने वाले EWS के पात्र नहीं; पटना HC का आदेश रद्द'],
+ask:'क्या EWS की आय-सीमा पर भी दोबारा बहस होनी चाहिए?',tags:['#EWS','#Reservation','#SupremeCourt','#आरक्षण','#SCSTOBC','#Bahujan','#SocialJustice','#TheMooknayak'],
+thumb:['EWS पर बड़ा फ़ैसला','बहुजन कोटा सुरक्षित'],fmt:'पाई-चार्ट: 50% अनारक्षित के भीतर EWS 10% — एक नज़र में',
+risk:'आदेश की तारीख़ पर रिपोर्टों में अंतर है (3 बनाम 9 दिसंबर) — आदेश की प्रति देखकर लिखें।',
+src:[['news','The Logical Indian','https://thelogicalindian.com/supreme-court-says-ews-quota-136744/'],['news','RTV English','https://english.rtvlive.com/supreme-court-draws-the-line-on-ews-quota-shields-existing-reservations/'],['news','NationPress','https://www.nationpress.com/national/sc-ews-quota-only-from-general-category-pool'],['yt','the Activist (YouTube शॉर्ट)','https://www.youtube.com/watch?v=Qmkw1N-CQKk'],['yt','Indian Express हिंदी (YouTube)','https://www.youtube.com/watch?v=Gng6c8RKyYw']]},
+
+{id:'delsc',c:'संविधान',ts:'2026-12-12T12:01:00Z',t:'850 सीटों वाली संसद: SC/ST सीटें कितनी, और आधार कौन-सी जनगणना?',
+s:'नए परिसीमन कानून से लोकसभा 850 तक जा सकती है और SC/ST आरक्षित क्षेत्र नया परिसीमन आयोग तय करेगा। अमित शाह का कहना है कि SC/ST सीटें 50% बढ़ेंगी; खड़गे की माँग है कि आरक्षित सीटें ताज़ा जनगणना से तय हों। अभी 543 में से 84 लोकसभा सीटें SC के लिए आरक्षित हैं।',
+w:'प्रतिनिधित्व का सवाल सीधे बहुजन राजनीति के दिल पर है; X पर परिसीमन से जुड़ी पोस्टों पर लाखों व्यूज़।',
+sig:['X: परिसीमन पोस्टें 1–2.7 लाख व्यूज़','X: पवन खेड़ा की सीटों पर सवाल वाली पोस्ट 92 हज़ार व्यूज़'],e:85,m:80,f:98,q:85,
+kw:'परिसीमन SC ST सीटें',en:'Delimitation SC ST seats',keys:['आरक्षित सीटें','2011 जनगणना','दलित प्रतिनिधित्व'],
+hooks:['850 सांसद — पर दलितों-आदिवासियों के हिस्से कितनी सीटें?','2011 की गिनती से 2051 तक का फ़ैसला — बहुजनों का हिस्सा क्या होगा?','SC/ST सीटें 50% बढ़ेंगी या आबादी के हिसाब से? सच क्या है?'],
+facts:['अभी लोकसभा की 543 में से 84 सीटें SC के लिए आरक्षित','SC/ST आरक्षित क्षेत्र नया परिसीमन आयोग तय करेगा','अमित शाह: SC/ST सीटें 50% बढ़ेंगी; खड़गे: ताज़ा जनगणना से तय हों'],
+ask:'आरक्षित सीटें 2011 की जनगणना से तय हों या 2027 की जाति गणना से?',tags:['#Delimitation','#SCST','#परिसीमन','#DalitRepresentation','#Constitution','#Ambedkar','#TheMooknayak'],
+thumb:['850 में हमारा हिस्सा?','SC/ST सीटें'],fmt:'ग्राफ़िक: आज की 84 SC सीटें बनाम संभावित संख्या — दोनों दावों के साथ',
+risk:'सीटों की अंतिम संख्या आयोग तय करेगा — अनुमान को अनुमान ही बताएँ।',
+src:[['news','The Dalit Project','https://dalitproject.org/delimitation-bill-rotates-womens-seats-fixes-dalit-seats/'],['news','Siasat (अमित शाह का बयान)','https://www.siasat.com/day-to-remember-forever-pm-hails-passage-of-delimitation-linked-bill-3592832/'],['news','LiveLaw','https://www.livelaw.in/top-stories/delimitation-lok-sabha-passes-constitution-132nd-amendment-bill-by-363-166-560828'],['news','Daily Jagran (2011 जनगणना आधार)','https://www.thedailyjagran.com/india/news/what-is-delimitation-bill-passed-in-lok-sabha-how-will-it-redraw-indias-parliamentary-constituencies-explained-10338348'],['x','Pawan Khera (X)','https://x.com/Pawankhera/status/2129599705659343172']]},
+
+{id:'obcw',c:'महिलाएँ',ts:'2026-12-12T12:01:00Z',ap:1,t:'महिला आरक्षण में SC/ST महिलाओं का कोटा, पर OBC महिलाओं का नहीं',
+s:'महिला आरक्षण (106वाँ संशोधन) अब परिसीमन के रास्ते लागू होगा — लोकसभा और विधानसभाओं की एक-तिहाई सीटें महिलाओं की, जिसमें SC/ST आरक्षित सीटों के भीतर भी एक-तिहाई महिलाओं के लिए है। लेकिन OBC महिलाओं के लिए अलग कोटा नहीं है और राज्यसभा दायरे से बाहर है।',
+w:'“कोटा के भीतर कोटा” का सवाल OBC और महिला दोनों ऑडियंस को जोड़ता है — बहस और शेयर दोनों।',
+sig:['परिसीमन कानून के साथ फिर चर्चा में'],e:75,m:85,f:98,q:80,
+kw:'महिला आरक्षण OBC महिलाएँ',en:'Women reservation OBC quota',keys:['नारी शक्ति वंदन','OBC कोटा','SC ST महिला'],
+hooks:['महिला आरक्षण लागू — पर OBC बेटियाँ फिर इंतज़ार में?','SC/ST महिलाओं को कोटा मिला, OBC महिलाओं को क्यों नहीं?','महिला आरक्षण में “कोटा के अंदर कोटा” किसे मिला, किसे नहीं?'],
+facts:['लोकसभा और विधानसभाओं में एक-तिहाई सीटें महिलाओं के लिए','SC/ST आरक्षित सीटों के भीतर भी एक-तिहाई महिलाओं को','OBC महिलाओं का अलग कोटा नहीं; राज्यसभा शामिल नहीं'],
+ask:'क्या OBC महिलाओं के लिए अलग कोटा होना चाहिए?',tags:['#WomenReservation','#OBC','#महिलाआरक्षण','#OBCWomen','#SocialJustice','#TheMooknayak'],
+thumb:['OBC महिलाएँ कहाँ?','कोटा में कोटा'],fmt:'तीन कॉलम का ग्राफ़िक: सामान्य / SC-ST / OBC महिलाएँ',
+risk:'विभिन्न दलों के रुख़ तथ्य के साथ रखें।',
+src:[['news','Daily Jagran (एक्सप्लेनर)','https://www.thedailyjagran.com/india/news/what-is-delimitation-bill-passed-in-lok-sabha-how-will-it-redraw-indias-parliamentary-constituencies-explained-10338348'],['news','Moneylife','https://www.moneylife.in/article/lok-sabha-passes-delimitation-bills-with-363-votes/82330.html'],['news','Outlook India','https://www.outlookindia.com/national/delimitation-bill-passed-latest-update-50-percent-lok-sabha-seat-increase-womens-reservation-2026']]},
+
+{id:'sewer',c:'सफ़ाईकर्मी',ts:'2026-12-09T03:00:00Z',ap:1,ever:1,t:'सीवर में 498 मौतें — और सरकारी रिकॉर्ड में “मैनुअल स्कैवेंजिंग से एक भी नहीं”',
+s:'सरकारी आँकड़ों के मुताबिक 2019 से जून 2026 तक सीवर-सेप्टिक टैंक की सफ़ाई में 498 मज़दूरों की मौत हुई, फिर भी किसी को मैनुअल स्कैवेंजिंग की मौत नहीं माना गया। एक अध्ययन के अनुसार सफ़ाईकर्मी औसतन 11.4 साल कम जीते हैं; NAMASTE योजना में सत्यापित 92% सीवर कर्मी SC, ST या OBC हैं। AFP की ताज़ा ग्राउंड रिपोर्ट ने मुद्दे को फिर उठाया।',
+w:'आँकड़े और इंसानी कहानी साथ — यह विषय गुस्सा और सहानुभूति दोनों जगाता है, जो शेयर की सबसे बड़ी वजह है।',
+sig:['AFP ग्राउंड रिपोर्ट (9 दिसंबर) कई देशों के मीडिया में'],e:70,m:95,f:98,q:65,
+kw:'सीवर मौतें मैनुअल स्कैवेंजिंग',en:'Sewer deaths manual scavenging India',keys:['सफ़ाईकर्मी','NAMASTE योजना','जाति और काम'],
+hooks:['498 मौतें — और सरकारी रिकॉर्ड में “शून्य”','जो शहर साफ़ रखते हैं, वो 11 साल कम क्यों जीते हैं?','सीवर में उतरने वाले 92% लोग किन समुदायों से हैं?'],
+facts:['2019–जून 2026: सीवर/सेप्टिक टैंक में 498 मौतें (सरकारी आँकड़ा)','सरकार के अनुसार “मैनुअल स्कैवेंजिंग” से कोई मौत दर्ज नहीं','सफ़ाईकर्मियों की औसत आयु 63.8 साल — 11.4 साल कम; 92% SC/ST/OBC'],
+ask:'आपके शहर में सीवर की सफ़ाई मशीन से होती है या इंसान से?',tags:['#ManualScavenging','#SewerDeaths','#सफ़ाईकर्मी','#CasteInIndia','#DignityOfLabour','#TheMooknayak'],
+thumb:['498 मौतें','रिकॉर्ड में 0'],fmt:'ग्राउंड-रिपोर्ट स्टाइल: सफ़ाईकर्मी की आवाज़ + आँकड़ों का ओवरले',
+risk:'मृतकों के परिवारों की सहमति से ही तस्वीरें/नाम। सरकारी परिभाषा (“मैनुअल स्कैवेंजिंग” बनाम “ख़तरनाक सफ़ाई”) साफ़ समझाएँ।',
+src:[['news','Outlook India','https://www.outlookindia.com/national/indias-sewer-death-crisis-why-fatalities-dont-count-as-manual-scavenging'],['news','Malay Mail (AFP)','https://www.malaymail.com/news/world/2026/12/09/working-in-hell-indias-sewer-cleaners-risk-their-lives-in-banned-practice/246548'],['news','The Dalit Project','https://dalitproject.org/sanitation-workers-life-expectancy-reckitt-iips-caste/'],['news','The Wire (SKA)','https://thewire.in/rights/one-sewer-death-every-45-hours-safai-karamchari-abhiyan-asks-prime-minister-to-save-dalit-lives']]},
+
+{id:'adivasi',c:'आदिवासी',ts:'2026-12-12T07:38:00Z',ev:'2026-12-15T04:30:00Z',t:'नासिक से दिल्ली: “आदिवासी संघर्ष न्याय यात्रा” 15 दिसंबर को रामलीला मैदान',
+s:'सात संगठनों की यह यात्रा 1 दिसंबर को नासिक से चली और 26 माँगों के साथ 15 दिसंबर को दिल्ली पहुँचेगी। उसी दिन छत्तीसगढ़ में आदिवासी समाज ने विधानसभा घेराव का एलान किया है; ओडिशा के सिजिमाली में वेदांता के बॉक्साइट खनन के ख़िलाफ़ संघर्ष भी सुर्ख़ियों में है।',
+w:'आने वाली तारीख़ (15 दिसंबर) — पहले से बनाया गया वीडियो उसी दिन की सर्च में ऊपर आता है।',
+sig:['15 दिसंबर को दो बड़े आयोजन','बस्तर में 9 दिसंबर को पुतला दहन'],e:60,m:85,f:98,q:60,
+kw:'आदिवासी संघर्ष न्याय यात्रा',en:'Adivasi Sangharsh Nyay Yatra Delhi',keys:['आदिवासी आंदोलन','PESA कानून','सिजिमाली वेदांता'],
+hooks:['15 दिसंबर: हज़ारों आदिवासी दिल्ली कूच पर!','“माँ, माटी, माली नहीं बेचेंगे” — जंगल से दिल्ली तक एक आवाज़','आदिवासियों की 26 माँगें क्या हैं? 60 सेकंड में समझिए'],
+facts:['यात्रा 1 दिसंबर को नासिक से शुरू, 15 दिसंबर को रामलीला मैदान','माँगों में आदिवासी छात्रों के लिए दिल्ली में मुफ़्त UPSC कोचिंग केंद्र भी','छत्तीसगढ़ में 15 दिसंबर को विधानसभा घेराव का एलान'],
+ask:'आदिवासियों की कौन-सी माँग सबसे ज़रूरी है?',tags:['#Adivasi','#AdivasiSangharshNyayYatra','#आदिवासी','#PESA','#JalJangalZameen','#TheMooknayak'],
+thumb:['दिल्ली कूच','15 दिसंबर'],fmt:'मार्च के रूट का नक्शा + प्रमुख माँगों की सूची; 15 को लाइव कवरेज',
+risk:'भीड़ की संख्या का अनुमान आयोजकों और पुलिस — दोनों का बताएँ।',
+src:[['news','Free Press Journal','https://www.freepressjournal.in/pune/adivasi-sangharsh-nyay-yatra-thousands-to-march-from-nashik-to-delhi-over-26-tribal-demands'],['news','आज की जनधारा','https://aajkijandhara.com/adivasi-protest-chhattisgarh/'],['news','National Herald (सिजिमाली)','https://www.nationalheraldindia.com/environment/vedanta-odisha-bauxite-mining-adivasi-protest-randall-sequeira'],['news','Social News XYZ (IANS फ़ोटो)','https://www.socialnews.xyz/2026/12/09/jagdalpur-adivasi-samaj-protest-against-bjp-led-chhattisgarh-government-gallery/']]},
+
+{id:'merit',c:'आरक्षण',ts:'2026-12-12T13:51:00Z',t:'“मेरिट बनाम आरक्षण” बहस फिर गर्म — तथ्यों से जवाब देने का मौका',
+s:'X पर एक डॉक्टर की “दाख़िले से पहले जाति पूछी गई” वाली पोस्ट 7% से ज़्यादा एंगेजमेंट के साथ फैल रही है, जबकि “हर OBC, SC, ST बच्चे से ब्राह्मण बच्चे जैसा बर्ताव हो” जैसी पोस्ट को भी 50 हज़ार+ व्यूज़ मिले। संवैधानिक प्रावधानों के साथ “मिथक बनाम सच” रील के लिए सही समय।',
+w:'जब बहस गर्म हो, तथ्य-आधारित जवाब सबसे ज़्यादा शेयर होता है — दोनों तरफ़ के लोग उसे देखते हैं।',
+sig:['X: एंटी-रिज़र्वेशन पोस्ट 7.4% एंगेजमेंट','X: “हर बच्चे से बराबर बर्ताव” पोस्ट 51 हज़ार व्यूज़'],e:80,m:90,f:95,q:80,
+kw:'आरक्षण मिथक और सच',en:'Reservation myths vs facts',keys:['मेरिट बनाम आरक्षण','अनुच्छेद 15(4) 16(4)','इंद्रा साहनी'],
+hooks:['“मेरिट मर गई” — सच में? आरक्षण के 5 मिथक, 5 सच','डॉक्टर बोले जाति ने सीट छीनी — पूरी तस्वीर क्या है?','आरक्षण ग़रीबी हटाने की योजना है या प्रतिनिधित्व का हक़?'],
+facts:['अनुच्छेद 15(4) और 16(4): प्रतिनिधित्व के लिए संवैधानिक प्रावधान','केंद्र में SC 15%, ST 7.5%, OBC 27%; EWS 10% अलग','इंद्रा साहनी (1992) फ़ैसले से 50% की सामान्य सीमा'],
+ask:'आरक्षण पर आपका सबसे बड़ा सवाल क्या है? कमेंट करें, अगला वीडियो उसी पर',tags:['#Reservation','#आरक्षण','#Merit','#SocialJustice','#Constitution','#Ambedkar','#TheMooknayak'],
+thumb:['5 मिथक, 5 सच','आरक्षण'],fmt:'स्प्लिट-स्क्रीन: मिथक (बायाँ) बनाम सच (दायाँ)',
+risk:'किसी व्यक्ति को निशाना न बनाएँ; पोस्ट का स्क्रीनशॉट दिखाएँ तो नाम छिपाएँ।',
+src:[['x','Dr. Dhananjay Singh Tomar (X)','https://x.com/DrDhananjayDST/status/2131748865963610486'],['x','The Alchemist (X)','https://x.com/ponananthvs/status/2130749968692789643'],['yt','Indian Express हिंदी: EWS का इतिहास','https://www.youtube.com/watch?v=Gng6c8RKyYw']]},
+
+{id:'ambedkar',c:'अंबेडकर',ts:'2026-12-12T05:17:00Z',t:'अंबेडकर पर कंटेंट की माँग चरम पर: अदालत वाले किस्से से 1951 के कथन तक',
+s:'महापरिनिर्वाण दिवस (6 दिसंबर) के बाद अंबेडकर से जुड़े वीडियो और पोस्ट तेज़ी से चल रहे हैं। X पर 1951 के एक कथित उद्धरण वाली पोस्ट को 3.4 लाख व्यूज़ मिले, और “जब अंबेडकर ने अदालत हिला दी” जैसे कहानी-शॉर्ट्स पर 55 हज़ार+ व्यूज़ और 5% से ज़्यादा एंगेजमेंट। चैत्यभूमि पर हज़ारों अनुयायी पहुँचे।',
+w:'कहानी सुनाने वाले अंबेडकर रील पर एंगेजमेंट औसत से ऊपर है — ऑडियंस इस फ़ॉर्मेट को पसंद कर रही है।',
+sig:['X: 3.4 लाख व्यूज़, 1,000+ जवाब','YouTube: कहानी-शॉर्ट 55 हज़ार व्यूज़, 5.6% एंगेजमेंट'],e:85,m:85,f:98,q:75,
+kw:'डॉ. अंबेडकर की कहानी',en:'Dr Ambedkar story',keys:['बाबासाहेब','महापरिनिर्वाण दिवस','जय भीम'],
+hooks:['एक “अछूत” वकील ने अंग्रेज़ जज को कैसे निरुत्तर किया?','बाबासाहेब की वो बात जो आज भी सबसे ज़्यादा चुभती है','अंबेडकर ने 1951 में क्या कहा था? वायरल दावे की जाँच'],
+facts:['6 दिसंबर को चैत्यभूमि, मुंबई में हज़ारों अनुयायी पहुँचे','X पर 1951 के कथित कथन वाली पोस्ट: 3.4 लाख व्यूज़','कहानी-शैली के अंबेडकर शॉर्ट्स पर 5%+ एंगेजमेंट'],
+ask:'बाबासाहेब का कौन-सा किस्सा अगले वीडियो में चाहिए?',tags:['#Ambedkar','#JaiBhim','#BabasahebAmbedkar','#अंबेडकर','#Constitution','#TheMooknayak'],
+thumb:['जब अंबेडकर ने अदालत हिला दी','जय भीम'],fmt:'स्टोरीटेलिंग रील: वॉइसओवर + पुरानी तस्वीरें + कोर्टरूम ग्राफ़िक',
+risk:'कोई भी उद्धरण इस्तेमाल करने से पहले Dr. Babasaheb Ambedkar: Writings and Speeches के मूल खंड से मिलान करें।',
+src:[['x','Abhijeet Dipke (X)','https://x.com/abhijeet_dipke/status/2129603141536772337'],['yt','Shivam Aryann (YouTube शॉर्ट)','https://www.youtube.com/watch?v=VIyF4_tnO2M'],['news','Outlook India (चैत्यभूमि)','https://www.outlookindia.com/national/thousands-throng-chaityabhoomi-in-mumbai-to-pay-tribute-to-ambedkar-on-death-anniversary']]},
+
+{id:'minor',c:'अल्पसंख्यक',ts:'2026-12-07T06:00:00Z',ap:1,t:'850 सीटों की संसद में अल्पसंख्यकों की आवाज़ कितनी?',
+s:'अल जज़ीरा की रिपोर्ट के मुताबिक मौजूदा लोकसभा में सिर्फ़ 24 मुस्लिम सांसद हैं, और आलोचकों को आशंका है कि नया परिसीमन मुसलमानों व अन्य हाशिए के समूहों का प्रतिनिधित्व और घटा सकता है। बाबरी बरसी पर भारत–पाकिस्तान के बीच अल्पसंख्यक अधिकारों पर बयानबाज़ी भी हुई।',
+w:'प्रतिनिधित्व पर आँकड़ों वाला वीडियो अल्पसंख्यक और बहुजन दोनों ऑडियंस में चलता है।',
+sig:['अंतरराष्ट्रीय मीडिया में चर्चा'],e:60,m:80,f:90,q:65,
+kw:'मुस्लिम प्रतिनिधित्व संसद',en:'Muslim representation Parliament delimitation',keys:['परिसीमन अल्पसंख्यक','24 मुस्लिम सांसद','प्रतिनिधित्व'],
+hooks:['20 करोड़ की आबादी, संसद में सिर्फ़ 24 सांसद?','850 सीटें बढ़ेंगी — क्या अल्पसंख्यकों की आवाज़ भी बढ़ेगी?','परिसीमन से किसका प्रतिनिधित्व घट सकता है? आँकड़े देखिए'],
+facts:['मौजूदा लोकसभा में 24 मुस्लिम सांसद (अल जज़ीरा)','आलोचकों की आशंका: नया परिसीमन प्रतिनिधित्व और घटा सकता है','भारत ने पाकिस्तान की अल्पसंख्यक संबंधी टिप्पणी को ख़ारिज किया'],
+ask:'संसद में प्रतिनिधित्व कैसे बढ़े — आपकी राय?',tags:['#Representation','#Minorities','#Delimitation','#Democracy','#TheMooknayak'],
+thumb:['सिर्फ़ 24?','प्रतिनिधित्व'],fmt:'डेटा-रील: लोकसभा में समुदायवार प्रतिनिधित्व का बार-चार्ट',
+risk:'सांप्रदायिक भाषा से बचें; आँकड़ों और स्रोतों पर टिकें। सरकार का पक्ष भी दें।',
+src:[['news','Al Jazeera','https://www.aljazeera.com/features/2026/12/3/indias-electoral-overhaul-will-muslims-marginalised-groups-lose-out'],['news','KhanList (भारत का जवाब)','https://khanlist.com/story/india-rejects-pakistans-remarks-on-minorities-cites-9c40c2d4'],['news','Muslim Mirror','https://muslimmirror.com/']]},
+
+{id:'bhagwat',c:'संविधान',ts:'2026-12-13T07:00:00Z',ap:1,t:'भागवत बोले “भारत हिंदू राष्ट्र है” — संविधान की प्रस्तावना क्या कहती है?',
+s:'मुज़फ़्फ़रपुर के एक कार्यक्रम में RSS प्रमुख मोहन भागवत ने कहा कि भारत हिंदू राष्ट्र है और दुनिया को नई राह देगा। संविधान की प्रस्तावना भारत को “संप्रभु, समाजवादी, पंथनिरपेक्ष, लोकतांत्रिक गणराज्य” कहती है — इस अंतर पर संविधान-आधारित एक्सप्लेनर का मौका।',
+w:'आज का बयान + संविधान की प्रस्तावना = तेज़ बहस। संविधान पढ़कर सुनाने वाला फ़ॉर्मेट भरोसा बनाता है।',
+sig:['आज की ख़बर (बिहार मीडिया)'],e:60,m:80,f:92,q:70,
+kw:'हिंदू राष्ट्र संविधान प्रस्तावना',en:'Hindu Rashtra Constitution Preamble',keys:['मोहन भागवत','पंथनिरपेक्ष','प्रस्तावना'],
+hooks:['“भारत हिंदू राष्ट्र है” — पर संविधान क्या कहता है?','बाबासाहेब के संविधान की पहली पंक्ति पढ़िए','हिंदू राष्ट्र बनाम पंथनिरपेक्ष गणराज्य: 60 सेकंड में फ़र्क़'],
+facts:['मुज़फ़्फ़रपुर कार्यक्रम में भागवत का बयान (13 दिसंबर)','प्रस्तावना: संप्रभु, समाजवादी, पंथनिरपेक्ष, लोकतांत्रिक गणराज्य','अनुच्छेद 25–28 में धार्मिक स्वतंत्रता के अधिकार'],
+ask:'आपके लिए संविधान की सबसे ज़रूरी पंक्ति कौन-सी है?',tags:['#Constitution','#Preamble','#संविधान','#Secularism','#Ambedkar','#TheMooknayak'],
+thumb:['संविधान क्या कहता है?','प्रस्तावना'],fmt:'हाथ में संविधान की प्रति + प्रस्तावना पढ़ना',
+risk:'भाषण का पूरा संदर्भ देखकर ही उद्धरण दें — अभी केवल बिहार मीडिया की हेडलाइन मिली है; व्यक्तिगत हमला नहीं, संवैधानिक तुलना करें।',
+src:[['news','देशज टाइम्स (13 दिसंबर हेडलाइन)','https://deshajtimes.com/news/bihar/patna/jdu-national-president-sanjay-jha-nitish-kumar-resigns/342246/']]},
+
+{id:'trans',c:'ट्रांसजेंडर',ts:'2026-12-07T06:00:00Z',ap:1,t:'हर जाति कोटे में ट्रांस कोटा: ग्रेस बानू की माँग, TIME की सूची में नाम',
+s:'TIME की पहली भारत सूची में तमिलनाडु की दलित ट्रांसजेंडर कार्यकर्ता ग्रेस बानू का नाम आया; उनकी माँग है कि हर जाति श्रेणी के भीतर ट्रांस लोगों को क्षैतिज आरक्षण मिले — कर्नाटक 2021 से सिविल सेवाओं में ऐसा देता है। इसी महीने डॉ. कोय्याला रूथ जॉन पॉल पोस्टग्रेजुएट मेडिकल कोर्स पूरा करने वाली पहली ट्रांस व्यक्ति बनीं।',
+w:'प्रेरक कहानी + नीति की माँग — दोनों मिलकर शेयर होने लायक बनाते हैं।',
+sig:['TIME सूची की चर्चा','पहली ट्रांस PG डॉक्टर की ख़बर'],e:55,m:85,f:92,q:60,
+kw:'ट्रांसजेंडर आरक्षण ग्रेस बानू',en:'Grace Banu transgender reservation',keys:['क्षैतिज आरक्षण','ट्रांस अधिकार','पहली ट्रांस डॉक्टर'],
+hooks:['दलित, ट्रांस और TIME की सूची में — ग्रेस बानू कौन हैं?','“हर जाति कोटे में ट्रांस कोटा” — यह माँग क्या है?','भारत की पहली ट्रांस पोस्टग्रेजुएट डॉक्टर की कहानी'],
+facts:['ग्रेस बानू TIME की पहली भारत सूची में','माँग: हर जाति श्रेणी के भीतर ट्रांस लोगों को क्षैतिज आरक्षण','कर्नाटक 2021 से सिविल सेवाओं में ऐसा आरक्षण देता है'],
+ask:'क्या पूरे देश में ट्रांस लोगों को क्षैतिज आरक्षण मिलना चाहिए?',tags:['#Transgender','#GraceBanu','#TransRights','#HorizontalReservation','#TheMooknayak'],
+thumb:['TIME में ग्रेस बानू','ट्रांस कोटा'],fmt:'प्रोफ़ाइल-रील: कहानी + माँग + कर्नाटक मॉडल',
+risk:'व्यक्ति के पसंदीदा सर्वनाम और नाम का ही इस्तेमाल करें।',
+src:[['news','The Dalit Project','https://dalitproject.org/grace-banu-time100-next-india-horizontal-reservation/'],['news','Justice News','https://www.justicenews.co.in/transgender/'],['news','Drishti IAS (2026 संशोधन)','https://www.drishtiias.com/daily-updates/daily-news-analysis/transgender-persons-amendment-act-2026']]},
+
+{id:'gavai',c:'न्यायपालिका',ts:'2026-11-29T06:00:00Z',ap:1,t:'पूर्व CJI गवई का राष्ट्रपति को पत्र: सुप्रीम कोर्ट में विविधता पर सवाल',
+s:'Bar and Bench की रिपोर्ट के हवाले से द दलित प्रोजेक्ट लिखता है कि पूर्व मुख्य न्यायाधीश बी.आर. गवई ने राष्ट्रपति को पत्र में कहा कि 75 सालों में अदालत की बनावट मुश्किल से बदली है, और वे ख़ुद भी इस विफलता में भागीदार हैं।',
+w:'शीर्ष न्यायपालिका से आई आत्म-आलोचना दुर्लभ है — “जजों में बहुजन कितने” वाला डेटा-रील मज़बूत रहेगा।',
+sig:['न्यायपालिका-विविधता पर बहस'],e:60,m:75,f:95,q:65,
+kw:'न्यायपालिका में विविधता',en:'Judiciary diversity India',keys:['पूर्व CJI गवई','सुप्रीम कोर्ट जज','प्रतिनिधित्व'],
+hooks:['पूर्व चीफ़ जस्टिस ने ख़ुद मानी सुप्रीम कोर्ट की कमी','75 साल में सुप्रीम कोर्ट कितना बदला?','जजों की कुर्सी तक बहुजन कितने पहुँचे?'],
+facts:['पूर्व CJI बी.आर. गवई ने राष्ट्रपति को पत्र लिखा','पत्र में अदालत की संरचना 75 साल में मुश्किल से बदलने की बात','उन्होंने ख़ुद को भी इस विफलता में भागीदार बताया'],
+ask:'जजों की नियुक्ति में प्रतिनिधित्व कैसे बढ़े?',tags:['#Judiciary','#SupremeCourt','#Diversity','#Representation','#TheMooknayak'],
+thumb:['पूर्व CJI का पत्र','75 साल'],fmt:'डेटा-ग्राफ़िक के साथ एक्सप्लेनर',
+risk:'मूल पत्र/Bar and Bench रिपोर्ट से शब्दशः मिलान करें।',
+src:[['news','The Dalit Project','https://dalitproject.org/former-chief-justice-tells-president-one-community-favoured/']]},
+
+{id:'census',c:'जाति जनगणना',ts:'2026-08-14T13:38:00Z',ever:1,t:'जाति जनगणना: 1931 के बाद पहली बार, पर “खुले कॉलम” पर सवाल',
+s:'जनगणना 2027 में जाति पूछी जाएगी — 1931 के बाद पहली बार। ज़्यादातर देश में गणना फ़रवरी 2027 में होगी। जाति “खुले कॉलम” में लिखी जाएगी; 2011 के SECC में 46 लाख अलग जाति-नाम दर्ज हुए थे, इसलिए आँकड़ों के उपयोग पर विशेषज्ञ सवाल उठा रहे हैं।',
+w:'परिसीमन बहस के बीच “किस जनगणना से सीटें तय हों” वाला सवाल इसे फिर ताज़ा बनाता है।',
+sig:['सदाबहार; परिसीमन बहस से जुड़ा'],e:55,m:65,f:98,q:85,
+kw:'जाति जनगणना 2027',en:'Caste census 2027',keys:['जनगणना 2027','SECC 2011','OBC गिनती'],
+hooks:['93 साल बाद जाति गिनी जाएगी — पर क्या गिनती काम आएगी?','46 लाख जातियाँ? 2011 की गिनती का अनसुना सच','फ़रवरी 2027 में आपसे क्या पूछा जाएगा?'],
+facts:['1931 के बाद पहली बार राष्ट्रीय जनगणना में जाति','ज़्यादातर देश में जनसंख्या गणना फ़रवरी 2027 में','2011 के SECC में 46 लाख अलग जाति-नाम दर्ज हुए थे'],
+ask:'जाति का कॉलम खुला हो या तय सूची से?',tags:['#CasteCensus','#Census2027','#जातिजनगणना','#OBC','#SocialJustice','#TheMooknayak'],
+thumb:['93 साल बाद','जाति जनगणना'],fmt:'टाइमलाइन: 1931 → 2011 SECC → 2027',
+risk:'सरकारी अधिसूचना की तारीख़ें स्क्रीन पर दिखाएँ।',
+src:[['news','Business Standard','https://www.business-standard.com/india-news/caste-count-returns-to-census-after-1931-as-centre-notifies-40-questions-126081401765_1.html'],['news','Open Magazine','https://openthemagazine.com/india/census-2027-india-is-finally-counting-caste-ladakh-will-go-first'],['news','CivilsDaily','https://www.civilsdaily.com/news/on-the-method-of-caste-enumeration/']]},
+
+{id:'raebareli',c:'जातीय हिंसा',ts:'2026-12-07T06:00:00Z',ap:1,t:'रायबरेली: गिरफ़्तारी की माँग में दलित परिवार ने 60 घंटे तक शव नहीं उठाया',
+s:'द दलित प्रोजेक्ट के विश्लेषण के मुताबिक रायबरेली में रामगोपाल के परिवार ने आरोपियों की गिरफ़्तारी के लिए 60 घंटे तक शव रखकर विरोध किया। SC/ST अत्याचार निवारण क़ानून के तहत पीड़ित परिवार के अधिकारों पर कंटेंट का मौका।',
+w:'न्याय के लिए परिवार का संघर्ष — भावनात्मक और ज़रूरी; क़ानूनी अधिकार बताने से वीडियो उपयोगी भी बनता है।',
+sig:['ज़मीनी रिपोर्टिंग का अवसर'],e:50,m:95,f:95,q:50,
+kw:'रायबरेली दलित परिवार',en:'Raebareli Dalit family protest',keys:['SC ST एक्ट','पीड़ित के अधिकार','जातीय हिंसा'],
+hooks:['न्याय के लिए 60 घंटे — एक परिवार ने शव नहीं उठाया','जब गिरफ़्तारी के लिए शव रखना पड़े, तो सिस्टम कहाँ है?','SC/ST एक्ट में पीड़ित परिवार के क्या अधिकार हैं?'],
+facts:['परिवार ने 60 घंटे तक शव रखकर गिरफ़्तारी की माँग की','SC/ST एक्ट पीड़ित को सुनवाई की सूचना और पक्ष रखने का अधिकार देता है','मामले की ताज़ा स्थिति स्थानीय रिपोर्ट से जाँचें'],
+ask:'ऐसे मामलों में न्याय तेज़ कैसे हो?',tags:['#Raebareli','#DalitLivesMatter','#SCSTAct','#Justice','#TheMooknayak'],
+thumb:['60 घंटे','न्याय कब?'],fmt:'ग्राउंड रिपोर्ट + क़ानूनी अधिकारों का ग्राफ़िक',
+risk:'पीड़ित परिवार की सहमति के बिना तस्वीरें/नाम न दिखाएँ; स्रोत में केवल हेडलाइन उपलब्ध — ज़मीनी पुष्टि ज़रूरी।',
+src:[['news','The Dalit Project','https://dalitproject.org/raebareli-dalit-family-kept-ramgopals-body-60-hours/']]},
+
+{id:'ap',c:'जातीय अत्याचार',ts:'2026-12-10T13:40:00Z',t:'आंध्र: YSRCP का आरोप — दलितों पर अत्याचार और PD एक्ट का दुरुपयोग',
+s:'YSRCP ने चंद्रबाबू नायडू सरकार पर दलित युवाओं के ख़िलाफ़ प्रिवेंटिव डिटेंशन एक्ट के दुरुपयोग, बढ़ते अत्याचार और SC कॉर्पोरेशनों के फ़ंड रोकने का आरोप लगाया। यह विपक्ष का आरोप है — सरकार का पक्ष भी लें।',
+w:'दक्षिण भारत की बहुजन ऑडियंस के लिए; पर अकेले आरोप पर वीडियो कमज़ोर — डेटा जोड़ें।',
+sig:['ANI रिपोर्ट'],e:45,m:75,f:85,q:45,
+kw:'आंध्र दलित अत्याचार आरोप',en:'Andhra Dalit atrocities YSRCP',keys:['PD एक्ट','SC कॉर्पोरेशन','आंध्र प्रदेश'],
+hooks:['आंध्र में दलित युवाओं पर PD एक्ट?','SC कॉर्पोरेशन का फ़ंड कहाँ गया? विपक्ष के सवाल','आरोप बनाम जवाब: आंध्र में दलितों की स्थिति'],
+facts:['YSRCP ने PD एक्ट के दुरुपयोग का आरोप लगाया','अमरावती भूमि अधिग्रहण के विरोधी कार्यकर्ता पर भी कार्रवाई का दावा','SC कॉर्पोरेशनों के फ़ंड रोकने का आरोप'],
+ask:'क्या राज्यों में SC फ़ंड का ऑडिट सार्वजनिक होना चाहिए?',tags:['#AndhraPradesh','#Dalit','#YSRCP','#TheMooknayak'],
+thumb:['PD एक्ट का डर?','आंध्र'],fmt:'आरोप बनाम सरकार का जवाब — दो कॉलम',
+risk:'केवल आरोप हैं; सरकार की प्रतिक्रिया शामिल किए बिना न चलाएँ।',
+src:[['news','ANI','https://www.aninews.in/news/national/general-news/tdp-coalition-targeting-dalits-through-atrocities-and-illegal-cases-ysrcp20261210191042/']]},
+
+{id:'odisha',c:'जातीय अत्याचार',ts:'2026-11-29T16:43:00Z',t:'ओडिशा में 4 साल में दलित अत्याचार के 12,000+ मामले: CPI(M) का दावा',
+s:'CPI(M) की ओडिशा राज्य समिति की कार्यशाला में दावा किया गया कि 2022 से 2026 के बीच राज्य में दलितों पर अत्याचार के 12,000 से ज़्यादा मामले दर्ज हुए; पूर्व सांसद रामचंद्र डोम ने UP, MP, राजस्थान और बिहार में भी बढ़ोतरी की बात कही।',
+w:'बड़ा आँकड़ा, पर NCRB से मिलान करके ही दमदार बनेगा।',
+sig:['राज्य-स्तरीय कवरेज'],e:45,m:80,f:90,q:50,
+kw:'ओडिशा दलित अत्याचार मामले',en:'Odisha Dalit atrocity cases',keys:['NCRB','SC ST एक्ट मामले','ओडिशा'],
+hooks:['4 साल, 12,000 मामले — ओडिशा में दलितों के साथ क्या हो रहा है?','हर दिन कितने मामले? आँकड़ों में जाति हिंसा','कौन-से राज्य सबसे आगे? दावे और आँकड़े'],
+facts:['2022–2026 में 12,000+ मामले (CPI(M) का दावा)','UP, MP, राजस्थान, बिहार में भी बढ़ोतरी का दावा','NCRB आँकड़ों से मिलान ज़रूरी'],
+ask:'आपके राज्य में स्थिति कैसी है?',tags:['#Odisha','#DalitRights','#CasteViolence','#TheMooknayak'],
+thumb:['12,000 मामले','4 साल'],fmt:'डेटा-रील: राज्यवार बार-चार्ट (NCRB)',
+risk:'यह राजनीतिक दल का दावा है — आधिकारिक आँकड़ों के साथ ही रखें।',
+src:[['news','The Statesman','https://www.thestatesman.com/bhubaneswar/over-12000-dalit-atrocity-cases-registered-in-odisha-in-four-years-cpi-m-1503668601.html']]}
+]};
+
+const LN={hi:'हिंदी',en:'अंग्रेज़ी',mr:'मराठी',ta:'तमिल',te:'तेलुगु',kn:'कन्नड़',ml:'मलयालम',bn:'बांग्ला',pa:'पंजाबी',ur:'उर्दू',gu:'गुजराती',or:'ओड़िया'};
+const LM={kohli:['hi'],gold:['en','hi'],nipah:['en','hi'],jinnah:['en','hi'],jdu:['hi'],parl25:['en','hi','te'],ews:['en','hi'],delsc:['en','ml'],adivasi:['en','hi','te'],merit:['en','hi'],ambedkar:['en','hi'],bhagwat:['hi']};
+const EX={parl25:[['news','NTV तेलुगु','https://ntvtelugu.com/trending-news/parliament-attack-25th-anniversary-remembering-brave-martyrs-1044450.html','te']],
+delsc:[['news','माध्यमम (मलयालम)','https://www.madhyamam.com/india/rahul-slams-delimitation-bill-1579352','ml']],
+adivasi:[['news','आंध्र प्रभा (तेलुगु)','https://prabhanews.com/chalo-hyderabad-for-the-realization-of-adivasi-rights/','te'],['news','द मूकनायक (छत्तीसगढ़ आंदोलन)','https://www.mooknayaknews.com/2026/11/%E0%A4%86%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%AF%E0%A5%8B%E0%A4%82-%E0%A4%95%E0%A4%BE-%E0%A4%90%E0%A4%B2%E0%A4%BE%E0%A4%A8-1-%E0%A4%A6%E0%A4%BF%E0%A4%B8%E0%A4%82%E0%A4%AC/','hi']]};
+const AS={delsc:' मलयालम अख़बार माध्यमम के मुताबिक राहुल गांधी ने कहा कि यह परिसीमन दलित-आदिवासी प्रतिनिधित्व को लंबे समय तक प्रभावित करेगा।',
+adivasi:' तेलंगाना में तुडुम देब्बा संगठन का “चलो हैदराबाद” (तेलुगु मीडिया) और छत्तीसगढ़ में 32% आरक्षण बहाली समेत छह माँगों वाला आंदोलन भी इसी लहर का हिस्सा है।'};
+const KT={x:1,yt:1,news:1};
+function norm(local){
+ for(const k of ['p','m']){
+  D[k]=(Array.isArray(D[k])?D[k]:[]).filter(it=>it&&it.id&&it.t&&Array.isArray(it.src)).map(it=>{
+   it.id=String(it.id).replace(/[^a-z0-9-]/gi,'').slice(0,40)||('x'+Math.random().toString(36).slice(2,8));
+   if(local){if(EX[it.id])it.src=it.src.concat(EX[it.id]);if(AS[it.id])it.s+=AS[it.id]}
+   it.l=(Array.isArray(it.l)?it.l:(LM[it.id]||['en'])).filter(x=>LN[x]);if(!it.l.length)it.l=['en'];
+   it.src=it.src.filter(x=>Array.isArray(x)&&/^https:\/\//.test(String(x[2]||''))).map(x=>[KT[x[0]]?x[0]:'news',String(x[1]||'स्रोत'),String(x[2]),LN[x[3]]?x[3]:undefined]);
+   for(const f of ['e','m','f','q'])it[f]=Math.max(0,Math.min(100,+it[f]||50));
+   for(const f of ['hooks','facts','tags','thumb','sig','keys'])it[f]=Array.isArray(it[f])?it[f].map(String):[];
+   for(const f of ['t','s','w','kw','en','ask','fmt','risk','c'])it[f]=String(it[f]||'');
+   while(it.hooks.length<3)it.hooks.push(it.t);while(it.facts.length<3)it.facts.push(it.s.slice(0,120));
+   if(!it.tags.length)it.tags=['#News'];if(!it.thumb.length)it.thumb=[it.t.slice(0,24)];if(!it.kw)it.kw=it.t.slice(0,40);
+   if(isNaN(Date.parse(it.ts)))it.ts=new Date().toISOString();if(it.ev&&isNaN(Date.parse(it.ev)))delete it.ev;
+   return it}).filter(it=>it.src.length)}
+}
+norm(true);
+window.__TR={dump:()=>JSON.stringify({scan:SCAN,p:D.p,m:D.m})};
+const reg=it=>it.l.filter(x=>x!=='hi'&&x!=='en');
+const W=[['20m','20 मिनट',1/3],['30m','30 मिनट',.5],['1h','1 घंटा',1],['2h','2 घंटे',2],['6h','6 घंटे',6],['12h','12 घंटे',12],['24h','24 घंटे',24],['all','सभी',1e6]];
+const K={x:'X',yt:'YouTube',news:'समाचार'};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let mode=(location.hash==='#mooknayak')?'m':(location.hash==='#personal'?'p':ls.get('tr-mode','p'));
+let live=false,booted=false,nextAt=Date.now()+120000;
+let lng='',win=ls.get('tr-win','all'),cat='',qq='',cur=null,tab='cap',plat='ig',tone='brk',queue=ls.get('tr-queue-v1',[]),sample=null;
+
+const hrs=it=>(Date.now()-Date.parse(it.ts))/36e5;
+function fresh(it){let h=Math.max(0,hrs(it)),f=100*Math.exp(-h/36);if(it.ever)f=Math.max(f,45);if(it.ev){const u=(Date.parse(it.ev)-Date.now())/36e5;if(u>-12&&u<84)f=Math.max(f,90)}return f}
+const score=it=>Math.round(.3*fresh(it)+.3*it.e+.15*it.m+.15*it.f+.1*it.q);
+const lab=s=>s>=85?'विस्फोटक':s>=72?'बहुत ऊँची':s>=58?'ऊँची':'मध्यम';
+function age(it){const h=hrs(it),p=it.ap?'लगभग ':'';if(h<0)return 'अभी';if(h<1)return p+Math.max(1,Math.round(h*60))+' मिनट पहले';if(h<48)return p+Math.round(h)+' घंटे पहले';return p+Math.round(h/24)+' दिन पहले'}
+const fmtT=d=>new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}).format(d);
+const all=()=>D[mode];
+const inWin=(it,k)=>{const w=W.find(x=>x[0]===k);return hrs(it)<=w[2]};
+function pool(){return all().filter(it=>(!cat||it.c===cat)&&(!lng||(lng==='rg'?reg(it).length>0:it.l.includes(lng)))&&(!qq||(it.t+it.s+it.c+it.kw+it.en).toLowerCase().includes(qq)))}
+
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('on'),1800)}
+async function copy(txt){try{await navigator.clipboard.writeText(txt);toast('कॉपी हो गया')}catch(e){toast('कॉपी नहीं हो सका — टेक्स्ट चुनकर कॉपी करें')}}
+
+function head(){
+ document.body.dataset.mode=mode;
+ $('#ttl').textContent=H[mode].ttl;$('#sub').textContent=H[mode].sub;
+ $('#mP').setAttribute('aria-pressed',mode==='p');$('#mM').setAttribute('aria-pressed',mode==='m');
+ const cats=[...new Set(all().map(i=>i.c))];
+ $('#cat').innerHTML='<option value="">सभी श्रेणियाँ</option>'+cats.map(c=>`<option ${c===cat?'selected':''}>${esc(c)}</option>`).join('');
+ if(cat&&!cats.includes(cat))cat='';
+ const ls2=[...new Set(all().flatMap(i=>i.l))];
+ $('#lng').innerHTML='<option value="">सभी भाषाओं के स्रोत</option><option value="rg"'+(lng==='rg'?' selected':'')+'>सिर्फ़ क्षेत्रीय भाषाएँ</option>'+Object.keys(LN).filter(k=>ls2.includes(k)).map(k=>`<option value="${k}" ${k===lng?'selected':''}>${LN[k]} (${all().filter(i=>i.l.includes(k)).length})</option>`).join('');
+ const nl=new Set(D.p.concat(D.m).flatMap(i=>i.l)).size;
+ $('#lcount').textContent=nl+' भाषाओं के स्रोत';
+}
+function tick(){
+ const now=new Date();
+ $('#clock').textContent='लाइव · '+new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',second:'2-digit'}).format(now)+' IST';
+ const m=Math.max(0,Math.round((now-Date.parse(SCAN))/6e4));
+ $('#scan').textContent='आख़िरी स्कैन: '+fmtT(new Date(SCAN))+' · '+(m<60?m+' मिनट पहले':Math.round(m/60)+' घंटे पहले');
+ const st=$('#stale');
+ if(live&&m>360){st.style.display='block';st.textContent='पिछले '+Math.round(m/60)+' घंटे से कोई नया ट्रेंड नहीं जुड़ा — अगर यह लंबे समय तक रहे तो GitHub के Actions टैब में अपडेट-जॉब देखें।'}
+ else if(!live&&m>180){st.style.display='block';st.textContent='डेटा '+Math.round(m/60)+' घंटे पुराना है — नए ट्रेंड के लिए Claude से कहें: “ट्रेंड रडार रिफ्रेश करो”।'}else st.style.display='none';
+ const nx=Math.max(0,Math.round((nextAt-Date.now())/1000));
+ $('#arS').textContent=live?`ऑटो-रिफ्रेश चालू · हर 2 मिनट नई जानकारी की जाँच · अगली जाँच ${nx} सेकंड में`:'ऑटो-रिफ्रेश: इस जगह पर लाइव डेटा-फ़ाइल नहीं मिली — दिखाया गया डेटा आख़िरी स्कैन का है';
+}
+function wins(){
+ const p=pool();
+ $('#wins').innerHTML=W.map(w=>`<button class="chip" data-w="${w[0]}" aria-pressed="${w[0]===win}">${w[1]}<em>${p.filter(i=>inWin(i,w[0])).length}</em></button>`).join('');
+}
+function card(it,i,out){
+ const s=score(it);
+ return `<article class="card${i===0?' big':''}">
+ <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div class="rk">${i+1}</div><div class="meta" style="justify-content:flex-end">${it.nu?'<span class="tag lg">नया</span>':''}${it.auto?'<span class="tag">स्वचालित</span>':''}<span class="tag">${esc(it.c)}</span>${reg(it).map(x=>`<span class="tag lg">${LN[x]} से</span>`).join('')}<span>${esc(age(it))}</span></div></div>
+ <h3>${esc(it.t)}</h3><p>${esc(it.s)}</p>
+ <div class="vir"><div class="l"><span>वायरल-संभावना: ${lab(s)}</span><b>${s}%</b></div><div class="track"><i style="width:${s}%"></i></div></div>
+ <div class="sig">${it.sig.map(x=>`<span>${esc(x)}</span>`).join('')}<span>${it.src.length} स्रोत</span></div>
+ ${out?`<div class="out">चुनी गई समय-सीमा से बाहर — ${esc(age(it))}</div>`:''}
+ <div class="acts"><button class="btn" data-open="${it.id}">कैप्शन + स्क्रिप्ट</button><button class="btn ghost" data-add="${it.id}">${queue.some(q=>q.id===it.id)?'कतार में है':'कतार में जोड़ें'}</button></div>
+ </article>`;
+}
+function render(){
+ head();wins();
+ const p=pool(),inw=p.filter(i=>inWin(i,win)).sort((a,b)=>score(b)-score(a));
+ let top=inw.slice(0,5).map(i=>[i,0]);
+ if(top.length<5){const rest=p.filter(i=>!inw.includes(i)).sort((a,b)=>score(b)-score(a));top=top.concat(rest.slice(0,5-top.length).map(i=>[i,1]))}
+ const wl=W.find(w=>w[0]===win)[1];
+ $('#bestH').textContent=(win==='all'?'अभी के टॉप 5 विषय':'पिछले '+wl+' के टॉप 5')+' · '+H[mode].name;
+ $('#bestL').textContent=inw.length<5&&win!=='all'?`इस समय-सीमा में ${inw.length} सत्यापित अपडेट मिले; बाक़ी जगहें सबसे क़रीबी ट्रेंड से भरी हैं।`:'किसी भी विषय पर क्लिक करें — कैप्शन, हुक, स्क्रिप्ट और स्रोत खुल जाएँगे।';
+ $('#top5').innerHTML=top.length?top.map(([it,o],i)=>card(it,i,o)).join(''):'<div class="empty">इस खोज/श्रेणी में कोई विषय नहीं मिला।</div>';
+ $('#feedH').textContent='लाइव फ़ीड · '+wl;
+ $('#feedL').textContent=`${inw.length} विषय · ताज़ा पहले · स्कोर हर मिनट अपडेट होता है`;
+ const byT=[...inw].sort((a,b)=>Date.parse(b.ts)-Date.parse(a.ts));
+ $('#list').innerHTML=byT.length?byT.map(it=>{const s=score(it);return `<button class="it" data-open="${it.id}"><span class="t">${it.nu?'<b style="color:var(--acc)">नया · </b>':''}${esc(age(it))}<br>${esc(it.c)}</span><span><h3>${esc(it.t)}</h3><span class="c">${it.l.map(x=>LN[x]).join(', ')} · ${it.src.map(x=>K[x[0]]).filter((v,i,a)=>a.indexOf(v)===i).join(' · ')} · ${it.src.length} स्रोत</span></span><span class="pill">${s}%<small>${lab(s)}</small></span></button>`}).join(''):`<div class="empty">पिछले ${wl} में इस श्रेणी का कोई नया सत्यापित अपडेट नहीं मिला। बड़ी समय-सीमा चुनें, या ताज़ा स्कैन के लिए Claude से “ट्रेंड रडार रिफ्रेश करो” कहें।</div>`;
+ renderQ();
+}
+
+function find(id){return D.p.find(i=>i.id===id)||D.m.find(i=>i.id===id)}
+const md=it=>D.m.includes(it)?'m':'p';
+function opening(it){return tone==='fact'?it.t:tone==='emo'?it.hooks[1]:tone==='q'?it.hooks[2]:it.hooks[0]}
+function caption(it){
+ const h=H[md(it)],o=opening(it),f=it.facts.map(x=>'▪ '+x).join('\n'),src='स्रोत: '+it.src.filter(x=>x[0]==='news').slice(0,2).map(x=>x[1]).join(', ');
+ const fin=it.c==='अर्थव्यवस्था'&&it.id==='gold'?'\n(यह वित्तीय सलाह नहीं है)':'';
+ if(plat==='ig')return `${o}\n\n${it.kw}${it.en?' | '+it.en:''}\n\n${f}\n\n${it.ask} 👇${fin}\n\n${h.cta} ${h.ig}\nसेव करें और उस दोस्त को भेजें जिसे यह जानना चाहिए।\n\n${src}\n\n${it.tags.slice(0,8).join(' ')}`;
+ if(plat==='fb')return `${o}\n\n${it.s}\n\nमुख्य बातें:\n${f}\n\n${it.ask}${fin}\nशेयर करें, ताकि सही जानकारी ज़्यादा लोगों तक पहुँचे।\n\n${src}\n${it.tags.slice(0,3).join(' ')}`;
+ if(plat==='yt'){const tt=(it.t.length>70?it.kw+' | '+it.en:it.t)+' #Shorts';return `शीर्षक:\n${tt}\n\nविवरण:\n${o} ${it.s}\n\n${f}\n\n${it.ask}${fin}\nरोज़ की ज़रूरी ख़बरें आसान हिंदी में — सब्सक्राइब करें।\n\n${src}\n\nकीवर्ड: ${[it.kw,it.en].concat(it.keys).join(', ')}\n\n${it.tags.slice(0,4).join(' ')} #Shorts\n\nटैग: ${[it.kw,it.en].concat(it.keys).join(', ')}`}
+ let x=`${o}\n\n${it.facts[0]}\n${it.facts[1]}\n\n${it.tags.slice(0,2).join(' ')}`;return x.length>280?x.slice(0,277)+'…':x;
+}
+function script(it){const o=opening(it);return [['0–3 सेकंड',o],['3–10 सेकंड',it.s.split('।')[0]+'।'],['10–16 सेकंड',it.facts[0]],['16–21 सेकंड',it.facts[1]],['21–26 सेकंड',it.facts[2]],['26–30 सेकंड',it.ask+' — '+H[md(it)].cta.replace(' — फ़ॉलो करें','')+', फ़ॉलो करें।']]}
+function links(it){const q=encodeURIComponent(it.kw),qe=encodeURIComponent(it.en),tg=encodeURIComponent(it.tags[0].replace('#',''));
+ const rl=reg(it).map(x=>['Google News '+LN[x],'https://news.google.com/search?q='+qe+'&hl='+x+'&gl=IN&ceid=IN:'+x]);
+ return rl.concat([['Facebook पोस्ट','https://www.facebook.com/search/posts/?q='+q],['X लाइव','https://x.com/search?q='+qe+'&f=live'],['YouTube (नए)','https://www.youtube.com/results?search_query='+q+'&sp=CAI%253D'],['Google News हिंदी','https://news.google.com/search?q='+q+'&hl=hi&gl=IN&ceid=IN:hi'],['Instagram टैग','https://www.instagram.com/explore/tags/'+tg+'/']])}
+
+function body(){
+ const it=cur,s=score(it);
+ document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===tab));
+ if(tab==='cap'){
+  const txt=caption(it);
+  $('#dB').innerHTML=`<div class="lab">प्लेटफ़ॉर्म</div><div class="seg" id="pl">${[['ig','Instagram रील'],['fb','Facebook'],['yt','YouTube शॉर्ट्स'],['x','X']].map(p=>`<button data-p="${p[0]}" aria-pressed="${p[0]===plat}">${p[1]}</button>`).join('')}</div>
+  <div class="lab">टोन</div><div class="seg" id="tn">${[['brk','ब्रेकिंग'],['emo','भावनात्मक'],['q','सवाल वाला'],['fact','तथ्यात्मक']].map(p=>`<button data-n="${p[0]}" aria-pressed="${p[0]===tone}">${p[1]}</button>`).join('')}</div>
+  <textarea id="capT" aria-label="कैप्शन">${esc(txt)}</textarea>
+  <div class="tools"><button class="btn" id="cpy">कैप्शन कॉपी करें</button><button class="btn ghost" id="ai" style="display:${sample?'inline-block':'none'}">Claude से नया कैप्शन लिखवाएँ</button><small id="cnt">${txt.length} अक्षर</small></div>
+  <p class="lab" id="aiS"></p>
+  <div class="note" style="margin-top:10px">${esc(it.risk)}</div>`;
+ }else if(tab==='scr'){
+  $('#dB').innerHTML=`<div class="blk"><h3>3 हुक (पहले 3 सेकंड)</h3>${it.hooks.map(h=>`<div class="hk"><span>${esc(h)}</span><button class="mini" data-c="${esc(h)}">कॉपी</button></div>`).join('')}</div>
+  <div class="blk"><h3>30 सेकंड की स्क्रिप्ट</h3>${script(it).map(r=>`<div class="tl"><b>${r[0]}</b><span>${esc(r[1])}</span></div>`).join('')}<div class="tools"><button class="mini" id="cpS">पूरी स्क्रिप्ट कॉपी करें</button></div></div>
+  <div class="blk"><h3>थंबनेल / ऑन-स्क्रीन टेक्स्ट</h3>${it.thumb.map(h=>`<div class="hk"><b style="font-size:20px">${esc(h)}</b><button class="mini" data-c="${esc(h)}">कॉपी</button></div>`).join('')}</div>
+  <div class="blk"><h3>फ़ॉर्मेट सुझाव</h3><p>${esc(it.fmt)}</p></div>
+  <div class="blk"><h3>हैशटैग और SEO कीवर्ड</h3><p>${esc(it.tags.join(' '))}</p><p class="lab">${esc([it.kw,it.en].concat(it.keys).join(' · '))}</p><div class="tools"><button class="mini" data-c="${esc(it.tags.join(' '))}">हैशटैग कॉपी करें</button></div></div>`;
+ }else if(tab==='src'){
+  $('#dB').innerHTML=`<div class="blk"><h3>मूल स्रोत — वीडियो बनाने से पहले पढ़ें</h3>${it.src.map(x=>`<div class="src"><span class="k">${K[x[0]]}</span><span><a href="${esc(x[2])}" target="_blank" rel="noopener">${esc(x[1])}</a>${x[3]?`<br><small class="lab">भाषा: ${LN[x[3]]}${x[3]!=='hi'?' — ब्राउज़र के अनुवाद से पढ़ें':''}</small>`:''}</span></div>`).join('')}</div>
+  <div class="blk"><h3>हर प्लेटफ़ॉर्म पर ताज़ा चर्चा खोजें</h3><div class="links">${links(it).map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener">${l[0]}</a>`).join('')}</div><p class="lab">Facebook की सार्वजनिक पोस्टें इस स्कैन में सीधे नहीं निकाली जा सकीं — ऊपर का लिंक Facebook पर यही विषय खोलता है।</p></div>`;
+ }else{
+  const bars=[['ताज़गी (लाइव)',Math.round(fresh(it))],['जुड़ाव संकेत',it.e],['भावनात्मक असर',it.m],['दर्शक-मेल',it.f],['सर्च रुचि',it.q]];
+  const h=hrs(it),when=h<6?'अभी — अगले 1–2 घंटे में पोस्ट करें':it.ev?'घटना से एक दिन पहले और उसी दिन सुबह':'आज शाम 7–10 बजे (IST) — सामान्य अनुमान, अपने Insights से मिलाएँ';
+  $('#dB').innerHTML=`<div class="blk"><h3>वायरल-संभावना ${s}% · ${lab(s)}</h3>${bars.map(b=>`<div class="w" style="grid-template-columns:130px minmax(0,1fr) 40px"><span>${b[0]}</span><div class="track"><i style="width:${b[1]}%"></i></div><b>${b[1]}</b></div>`).join('')}</div>
+  <div class="blk"><h3>क्यों चलेगा</h3><p>${esc(it.w)}</p></div>
+  <div class="blk"><h3>पोस्ट करने का सही समय</h3><p>${esc(when)}</p></div>
+  <div class="blk"><h3>तथ्य-जाँच और जोखिम</h3><p>${esc(it.risk)}</p></div>
+  <div class="blk"><h3>प्लेटफ़ॉर्म संकेत</h3><p>${esc(it.sig.join(' · '))}</p><p class="lab">अपडेट: ${esc(age(it))}${it.ap?' (केवल तारीख़ ज्ञात, समय अनुमानित)':''}</p></div>`;
+ }
+}
+function open(id){
+ cur=find(id);tab='cap';
+ $('#dM').innerHTML=`<span class="tag" style="background:rgba(255,255,255,.18);color:#fff;border-color:transparent">${esc(cur.c)}</span><span>${esc(age(cur))}</span><span>वायरल-संभावना ${score(cur)}%</span>`;
+ $('#dT').textContent=cur.t;body();
+ const d=$('#dr');d.classList.add('on');d.setAttribute('aria-hidden','false');$('#close').focus();
+}
+function close(){const d=$('#dr');d.classList.remove('on');d.setAttribute('aria-hidden','true')}
+
+const ST=['आइडिया','स्क्रिप्ट','शूट','एडिट','पोस्ट हो गया'];
+function renderQ(){
+ $('#qstat').innerHTML=ST.map(s=>`<span>${s}: ${queue.filter(q=>q.s===s).length}</span>`).join('');
+ $('#queue').innerHTML=queue.length?queue.map((q,i)=>{const it=find(q.id);if(!it)return'';return `<div class="qrow"><button class="l" data-open="${it.id}">${esc(it.t)}<br><small style="color:var(--mute);font-weight:400">${md(it)==='m'?'द मूकनायक':'मेरे अकाउंट'} · ${esc(it.c)}</small></button><select data-qi="${i}" aria-label="स्थिति">${ST.map(s=>`<option ${s===q.s?'selected':''}>${s}</option>`).join('')}</select><button class="x" data-rm="${i}" aria-label="हटाएँ">✕</button></div>`}).join(''):'<div class="empty" style="margin-top:12px">अभी कतार ख़ाली है। किसी विषय पर “कतार में जोड़ें” दबाएँ।</div>';
+}
+function add(id){if(!queue.some(q=>q.id===id)){queue.push({id,s:'आइडिया',at:Date.now()});ls.set('tr-queue-v1',queue);toast('कतार में जोड़ा गया')}render()}
+
+async function aiCap(){
+ const it=cur,ta=$('#capT'),st=$('#aiS');
+ const pn={ig:'Instagram रील',fb:'Facebook वीडियो पोस्ट',yt:'YouTube शॉर्ट्स (शीर्षक + विवरण + टैग)',x:'X पोस्ट (280 अक्षर से कम)'}[plat];
+ const h=H[md(it)];
+ const prompt=`तुम हिंदी के अनुभवी सोशल-मीडिया न्यूज़ एडिटर हो। नीचे दिए विषय पर ${pn} के लिए एक नया, SEO-अनुकूल कैप्शन लिखो।
+नियम: सिर्फ़ दिए गए तथ्यों का इस्तेमाल करो, कोई नया आँकड़ा या दावा मत जोड़ो। पहली पंक्ति में दमदार हुक और मुख्य कीवर्ड। आसान हिंदी। अंत में सवाल, फ़ॉलो CTA (${h.ig}) और हैशटैग। केवल कैप्शन लौटाओ, कोई भूमिका या व्याख्या नहीं।
+टोन: ${{brk:'ब्रेकिंग',emo:'भावनात्मक',q:'सवाल वाला',fact:'तथ्यात्मक'}[tone]}
+विषय: ${it.t}
+सार: ${it.s}
+तथ्य: ${it.facts.join(' | ')}
+कीवर्ड: ${[it.kw,it.en].concat(it.keys).join(', ')}
+हैशटैग: ${it.tags.join(' ')}
+सावधानी: ${it.risk}`;
+ st.textContent='Claude लिख रहा है…';$('#ai').disabled=true;
+ try{const r=await sample(prompt,{modelTier:'default',onText:({text})=>{ta.value=text;$('#cnt').textContent=text.length+' अक्षर'}});ta.value=r.text;st.textContent='नया कैप्शन तैयार — पोस्ट से पहले तथ्य एक बार जाँच लें।'}
+ catch(e){st.textContent=e&&e.code==='rate_limited'?'अभी बहुत अनुरोध हो गए — थोड़ी देर बाद आज़माएँ।':'Claude से कैप्शन नहीं मिल सका; ऊपर का तैयार कैप्शन इस्तेमाल करें।';if(e&&e.code==='not_granted'){sample=null;$('#ai').style.display='none'}}
+ $('#ai').disabled=false;
+}
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('button,a');if(!t)return;
+ if(t.id==='mP'||t.id==='mM'){mode=t.id==='mP'?'p':'m';ls.set('tr-mode',mode);try{history.replaceState(null,'',mode==='m'?'#mooknayak':'#personal')}catch(_){}cat='';render();return}
+ if(t.dataset.w){win=t.dataset.w;ls.set('tr-win',win);render();return}
+ if(t.dataset.open){open(t.dataset.open);return}
+ if(t.dataset.add){add(t.dataset.add);return}
+ if(t.dataset.rm!==undefined){queue.splice(+t.dataset.rm,1);ls.set('tr-queue-v1',queue);render();return}
+ if(t.id==='close'){close();return}
+ if(t.classList.contains('tab')){tab=t.dataset.t;body();return}
+ if(t.dataset.p){plat=t.dataset.p;body();return}
+ if(t.dataset.n){tone=t.dataset.n;body();return}
+ if(t.id==='cpy'){copy($('#capT').value);return}
+ if(t.id==='cpS'){copy(script(cur).map(r=>r[0]+': '+r[1]).join('\n'));return}
+ if(t.dataset.c){copy(t.dataset.c);return}
+ if(t.id==='ai'){aiCap();return}
+});
+$('#shade').addEventListener('click',close);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+document.addEventListener('input',e=>{if(e.target.id==='q'){qq=e.target.value.trim().toLowerCase();render()}if(e.target.id==='capT')$('#cnt').textContent=e.target.value.length+' अक्षर'});
+document.addEventListener('change',e=>{if(e.target.id==='cat'){cat=e.target.value;render()}if(e.target.id==='lng'){lng=e.target.value;render()}if(e.target.dataset.qi!==undefined){queue[+e.target.dataset.qi].s=e.target.value;ls.set('tr-queue-v1',queue);renderQ()}});
+window.addEventListener('hashchange',()=>{const m=location.hash==='#mooknayak'?'m':location.hash==='#personal'?'p':null;if(m&&m!==mode){mode=m;render()}});
+
+const POLL=120000;
+const keyOf=it=>it.id+'|'+it.ts;
+async function pull(manual){
+ nextAt=Date.now()+POLL;
+ try{
+  const r=await fetch('data.json?t='+Date.now(),{cache:'no-store'});
+  if(!r.ok)throw new Error('http');
+  const j=await r.json();
+  if(!j||!Array.isArray(j.p)||!Array.isArray(j.m)||isNaN(Date.parse(j.scan)))throw new Error('bad');
+  live=true;
+  if(j.scan===SCAN&&booted){if(manual)toast('अभी कोई नया अपडेट नहीं');tick();return}
+  const seen=booted?new Set(D.p.concat(D.m).map(keyOf)):new Set(ls.get('tr-seen',[]));
+  D={p:j.p,m:j.m};SCAN=j.scan;norm(false);
+  let n=0;const nm={p:0,m:0};
+  for(const k of ['p','m'])for(const it of D[k]){it.nu=seen.size>0&&!seen.has(keyOf(it));if(it.nu){n++;nm[k]++}}
+  ls.set('tr-seen',D.p.concat(D.m).map(keyOf));
+  if(n)alertNew(n,nm);
+  if(!$('#dr').classList.contains('on'))render();
+ }catch(e){if(!booted)live=false;if(manual)toast(live?'जाँच नहीं हो सकी — थोड़ी देर बाद फिर कोशिश होगी':'यहाँ लाइव डेटा-फ़ाइल उपलब्ध नहीं है')}
+ booted=true;tick();
+}
+function alertNew(n,nm){
+ const b=$('#nb');b.textContent=`${n} नए ट्रेंड आए — देखें (मेरे अकाउंट: ${nm.p}, द मूकनायक: ${nm.m})`;b.hidden=false;
+ try{if(window.Notification&&Notification.permission==='granted')new Notification('ट्रेंड रडार: '+n+' नए ट्रेंड',{body:'मेरे अकाउंट: '+nm.p+' · द मूकनायक: '+nm.m})}catch(e){}
+ try{document.title='('+n+') ट्रेंड रडार'}catch(e){}
+}
+$('#nb').addEventListener('click',()=>{const b=$('#nb');b.hidden=true;document.title='ट्रेंड रडार';const nm=D.m.some(i=>i.nu)&&!D[mode].some(i=>i.nu);if(nm){mode='m';render()}window.scrollTo({top:document.getElementById('best').offsetTop-70,behavior:'smooth'})});
+$('#chk').addEventListener('click',()=>pull(true));
+try{if(window.Notification&&Notification.permission==='default')$('#ntf').hidden=false}catch(e){}
+$('#ntf').addEventListener('click',async()=>{try{const p=await Notification.requestPermission();toast(p==='granted'?'डेस्कटॉप सूचना चालू':'सूचना की अनुमति नहीं मिली');$('#ntf').hidden=true}catch(e){toast('यह ब्राउज़र/पेज सूचना की अनुमति नहीं देता');$('#ntf').hidden=true}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()>nextAt-POLL+30000)pull(false)});
+tick();render();
+pull(false);
+setInterval(tick,1000);
+setInterval(()=>pull(false),POLL);
+setInterval(()=>{if(!$('#dr').classList.contains('on'))render()},60000);
+if(!(window.claude&&window.claude.use)){try{$('#cl').hidden=false}catch(e){}}
+if(window.claude&&window.claude.use){window.claude.use('sample').then(s=>{sample=s;if(cur&&tab==='cap'&&$('#ai'))$('#ai').style.display=s?'inline-block':'none'}).catch(()=>{})}
+}
+</script>
+</body>
+</html>
