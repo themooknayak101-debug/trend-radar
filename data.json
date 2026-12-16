@@ -1,5 +1,5 @@
 {
- "scan": "2026-12-16T04:10:59Z",
+ "scan": "2026-12-16T05:06:24Z",
  "p": [
   {
    "id": "kohli",
@@ -1079,71 +1079,730 @@
    ]
   },
   {
-   "id": "hooch",
-   "c": "स्वास्थ्य",
-   "ts": "2026-12-09T04:50:00Z",
+   "id": "ae8617da55b",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T04:53:49Z",
    "l": [
-    "en"
+    "gu"
    ],
-   "t": "ज़हरीली शराब: 2026 में 9 हादसों में 150+ मौतें, ओडिशा का बालासोर सबसे बुरा",
-   "s": "PTI के मुताबिक इस साल देश में 9 संदिग्ध ज़हरीली शराब हादसों में 150 से ज़्यादा लोगों की जान गई, जिनमें ओडिशा के बालासोर (सिमुलिया) में 42 मौतें सबसे ज़्यादा हैं। मुख्यमंत्री मोहन माझी ने न्यायिक जाँच का आदेश दिया है; विपक्षी BJD ने हाईकोर्ट जज से जाँच की माँग की।",
-   "w": "मेथनॉल क्या है और कैसे जानलेवा बनता है — विज्ञान और सामाजिक मुद्दा दोनों; एक्सप्लेनर के लिए आदर्श।",
+   "t": "विदेशी खिलाड़ियों के PSL की ओर रुख करने पर BCCI का चौंकाने वाला फैसला, IP…",
+   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: विदेशी खिलाड़ियों के PSL की ओर रुख करने पर BCCI का चौंकाने वाला फैसला, IP…। मूल शीर्षक: “વિદેશી ખેલાડીઓ PSL તરફ દોડતાં BCCI નો ચોંકાવનારો નિર્ણય, IP…”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
    "sig": [
-    "PTI डेटा स्टोरी (9 दिसंबर)"
+    "1 रिपोर्टें, 1 भाषाओं में"
    ],
-   "e": 60,
+   "e": 49,
    "m": 85,
-   "f": 85,
-   "q": 70,
-   "kw": "ज़हरीली शराब ओडिशा",
-   "en": "Odisha hooch tragedy Balasore",
+   "f": 80,
+   "q": 75,
+   "kw": "विदेशी खिलाड़ियों के PSL की ओर रुख…",
+   "en": "",
    "keys": [
-    "मेथनॉल",
-    "बालासोर",
-    "सिमुलिया"
+    "राष्ट्रीय",
+    "गुजराती"
    ],
    "hooks": [
-    "एक साल, 9 हादसे, 150 मौतें — ज़हरीली शराब कौन बेच रहा है?",
-    "थोड़ी-सी मेथनॉल और आँखों की रोशनी चली जाती है — कैसे?",
-    "बालासोर में 42 मौतें: ज़िम्मेदार कौन?"
+    "ब्रेकिंग: विदेशी खिलाड़ियों के PSL की ओर रुख करने पर BCCI का चौंकाने…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — विदेशी खिलाड़ियों के PSL की ओर रुख करने पर BCCI का चौंकाने…",
+    "विदेशी खिलाड़ियों के PSL की ओर रुख करने पर BCCI का चौंकाने… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "2026 में 9 संदिग्ध हादसों में 150+ मौतें (PTI)",
-    "बालासोर (सिमुलिया) में 42 मौतें — साल का सबसे बड़ा हादसा",
-    "मुख्यमंत्री ने न्यायिक जाँच के आदेश दिए; BJD ने हाईकोर्ट जज से जाँच माँगी"
+    "Gujarat Samachar: विदेशी खिलाड़ियों के PSL की ओर रुख करने पर BCCI का चौंकाने वाला फैसला, IP…",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: गुजराती मीडिया"
    ],
-   "ask": "क्या ऐसे हादसों में अफ़सरों की सीधी ज़िम्मेदारी तय होनी चाहिए?",
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
-    "#HoochTragedy",
-    "#Odisha",
-    "#Balasore",
-    "#Methanol",
-    "#HealthAlert"
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
    ],
    "thumb": [
-    "150 मौतें",
-    "ज़हरीली शराब"
+    "विदेशी खिलाड़ियों के…",
+    "राष्ट्रीय"
    ],
-   "fmt": "साइंस एक्सप्लेनर: मेथनॉल बनाम एथेनॉल + राज्यवार आँकड़े",
-   "risk": "मौतों के आँकड़े स्रोतों में अलग-अलग (36–42) हैं — आधिकारिक संख्या और तारीख़ लिखें।",
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
    "src": [
     [
      "news",
-     "OneIndia (PTI डेटा)",
-     "https://www.oneindia.com/india/150-killed-in-9-suspected-hooch-tragedies-across-india-in-2026-odishas-balasore-worst-hit-8283701.html",
-     "en"
-    ],
+     "Gujarat Samachar",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOTFXYjZyWXo1Ml9sc0c2VTlrSHJKR0FrTXhHQWtmb2dlTDVSYktJTlRvWEd6QVhEX1BVZXhKZGNZcmRjelNpdmZLczlwRjc1eWxQQVppR0REWkQ5R0g2V1dHMWx1Nml6NmJmckRTQlhQNlpsWWZXSTY4STRqZ0VYME4tYU5yUnhvTXUtNV9FbDFkdWQ5YlJNWFBFR0h5NzBlU1NXdlVGQjM4WHk3TlQ4RVRTbnY2VHQyakhTdEpRaFdSZmpoRkV4RVZSZE8wY2xvcEZ5VHZ2cDM5YzBiVTlHaGE5aGxLbmxkeXg0?oc=5",
+     "gu"
+    ]
+   ]
+  },
+  {
+   "id": "a3ffc75bb50",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T04:53:49Z",
+   "l": [
+    "gu"
+   ],
+   "t": "'जिन्ना मुसलमान नहीं थे, बल्कि श्रीवास्तव थे...', समाजवादी पार्टी के सांसद का विवादित बयान",
+   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: 'जिन्ना मुसलमान नहीं थे, बल्कि श्रीवास्तव थे...', समाजवादी पार्टी के सांसद का विवादित बयान। मूल शीर्षक: “'ઝીણા મુસ્લિમ નહોતા, એ તો શ્રીવાસ્તવ હતા...', સમાજવાદી પાર્ટીના સાંસદનું વિવાદિત નિવેદન”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "'जिन्ना मुसलमान नहीं थे, बल्कि…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "गुजराती"
+   ],
+   "hooks": [
+    "ब्रेकिंग: 'जिन्ना मुसलमान नहीं थे, बल्कि श्रीवास्तव थे...', समाजवादी…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 'जिन्ना मुसलमान नहीं थे, बल्कि श्रीवास्तव थे...', समाजवादी…",
+    "'जिन्ना मुसलमान नहीं थे, बल्कि श्रीवास्तव थे...', समाजवादी… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Gujarat Samachar: 'जिन्ना मुसलमान नहीं थे, बल्कि श्रीवास्तव थे...', समाजवादी पार्टी के सांसद का विवादित बयान",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: गुजराती मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "'जिन्ना मुसलमान नहीं…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
     [
      "news",
-     "Daily Sun (न्यायिक जाँच)",
-     "https://www.daily-sun.com/world-print/913250",
-     "en"
-    ],
+     "Gujarat Samachar",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMGJnV0s1ejZuR3dka0Y4cVg2R0s1SWxFb3BMSEc3eUJNek9PX25hUmdGSVJYaFB3b2xnNmVZbllUSkVHdElfXzhPc0ItMHFPT0FSajg1NEdQUDJBeTNCLXE5b0xHTnF5QVFTUkRVVTRFbzhDQ3FjWHlZcUIxdTlWcXR4Q2xZQ0tjLWxKcVdKUTJXdmQ2VHM4U2lfc1lkc1dpcHNETHZXUDR6VWxhcW5lSWV5aDUzVURIY2dpX0pXbGxVdXJKcUFqcTJEcndoLUxDN3ZzaXROTTB5YXk5bGlLWWR3?oc=5",
+     "gu"
+    ]
+   ]
+  },
+  {
+   "id": "a07e7ca5a7f",
+   "auto": 1,
+   "c": "अर्थव्यवस्था",
+   "ts": "2026-12-16T04:53:40Z",
+   "l": [
+    "en"
+   ],
+   "t": "डेटा फ़ॉर इंडिया एक शब्दावली लॉन्च कर रहा है",
+   "s": "Data For India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: डेटा फ़ॉर इंडिया एक शब्दावली लॉन्च कर रहा है। मूल शीर्षक: “Data For India is launching a Glossary”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "डेटा फ़ॉर इंडिया एक शब्दावली लॉन्च कर…",
+   "en": "Data For India is launching a Glossary",
+   "keys": [
+    "अर्थव्यवस्था",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: डेटा फ़ॉर इंडिया एक शब्दावली लॉन्च कर रहा है",
+    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — डेटा फ़ॉर इंडिया एक शब्दावली लॉन्च कर रहा है",
+    "डेटा फ़ॉर इंडिया एक शब्दावली लॉन्च कर रहा है — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Data For India: डेटा फ़ॉर इंडिया एक शब्दावली लॉन्च कर रहा है",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Economy",
+    "#Business",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "डेटा फ़ॉर इंडिया एक…",
+    "अर्थव्यवस्था"
+   ],
+   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
     [
      "news",
-     "The News Mill (BJD की माँग)",
-     "https://thenewsmill.com/?p=630106",
+     "Data For India",
+     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWQU54WVhENDBDWHJwdHVMSTkwWmR0aUdCT01rQ29FZVpXZk1lOVlDWldtdVlSQTdfMTlIcnB3ODZjTllYSWszQXhNaFZJZDJqUGg4WVpnbjZnTkpCSWRfRg?oc=5",
      "en"
+    ]
+   ]
+  },
+  {
+   "id": "a12dbacf087",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T04:52:24Z",
+   "l": [
+    "mr"
+   ],
+   "t": "Latest Marathi News Live Updates: पिटाई किए गए संजू परब को एकनाथ शिंदे का फोन; ताज़ा घटनाक्रम पढ़ें",
+   "s": "Loksatta (मराठी) की रिपोर्ट के मुताबिक: Latest Marathi News Live Updates: पिटाई किए गए संजू परब को एकनाथ शिंदे का फोन; ताज़ा घटनाक्रम पढ़ें। मूल शीर्षक: “Latest Marathi News Live Updates: मारहाण झालेल्या संजू परबांना एकनाथ शिंदे यांचा फोन; ताज्या घडामोडी वाचा”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "Latest Marathi News Live Updates:…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "मराठी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Latest Marathi News Live Updates: पिटाई किए गए संजू परब को…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — Latest Marathi News Live Updates: पिटाई किए गए संजू परब को…",
+    "Latest Marathi News Live Updates: पिटाई किए गए संजू परब को… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Loksatta: Latest Marathi News Live Updates: पिटाई किए गए संजू परब को एकनाथ शिंदे का फोन; ताज़ा घटनाक्रम पढ़ें",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मराठी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Latest Marathi News…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Loksatta",
+     "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZXdnVllReHFhMEpHLW82N3d3dGZISXphVHBxZlZESU1VYVoxXzZqZFoxelZCeElrbGo4cVY1Uld6S2preFRUNHFtTTBaM0FMazA5cExtM2RHRXJpUk1Wck9UVG9VMlNkcXRsaXQ1RUM0MHBQemVaNGFrRGFuejBtZ3pfd0t3em9ia19lZWRkUXc1QWtPbk5aSTR1T0U1TzNENVFKZXFkVWwwOEZxM0VxNl96T2I2ZW1nYlJMYVZxaURlZkJGXzVUZkVYcm5FdjhUSDN4Q1ZEcVhLMWtlYnI0bm8tMnBQclk4YlY5TmpjT1BJMXhSWFA4NnZzQUo0QVBfQXRvaFdGczVFbWdXV1N2US1VbGFhVGtZaHQ2OExyLU5TTFNJZ0ZuclJWNUVCb1dnN1lFY2FCR1ZOSWJGTU51Y9IBxwJBVV95cUxOajloNTNfTEhlNl9MOGhMOHJlMW9IY3d6VVh2eUlYcWV1eUFpQUt3RDBsT1ZCNENncG1YUWMwRnBCN1ZPMlNBbWZZcW5qNUJlRkJaNFdWLVRzQjQtM0pUNExKVUZsTEdyQlNZRnE5S3NrUDV2UlFCNXJUTVNvUjdJb3NiLVVncUgzSVlfRXNOd2xBbkJqcVFVYzlNM0xacWZ0bVYta3libHZHcEZTQWoyUG1WczNFZEJxTm42NXQ3VTNXUC1DY3A5VjFuNTUzR0V4b0N1elZSSG9LeUZuNXVDUnFEdnhUaWdJNDZxQjFrLWhhZFNlRDdUY054NDdHUlN1elNTem95R3VqSThKZ2EyS0pYYTZkN2Fzd1dIRXluYWt4bk1HYkhnbFpoQnE2T2JqUVBCeW5rNm0tLUU0N1VpMUJjQW9vUmc?oc=5",
+     "mr"
+    ]
+   ]
+  },
+  {
+   "id": "a36af223cf7",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T04:47:00Z",
+   "l": [
+    "te"
+   ],
+   "t": "OTT: ओटीटी पर धूम मचा रही तेलुगु थ्रिलर फिल्म... क्या पीकर बनाई है यार.. ट्विस्ट्स के कारण दो दिन से नींद नहीं आई..!",
+   "s": "News18 Telugu (तेलुगु) की रिपोर्ट के मुताबिक: OTT: ओटीटी पर धूम मचा रही तेलुगु थ्रिलर फिल्म... क्या पीकर बनाई है यार.. ट्विस्ट्स के कारण दो दिन से नींद नहीं आई..!। मूल शीर्षक: “OTT: ఓటీటీలో గత్తరలేపుతున్న తెలుగు థ్రిల్లర్ సినిమా... ఏం తాగి తీశావ్‌రా అయ్యా.. ట్విస్ట్‌లకు రెండు రోజులు నిద్రపట్టలేదు..!”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "OTT: ओटीटी पर धूम मचा रही तेलुगु…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "ब्रेकिंग: OTT: ओटीटी पर धूम मचा रही तेलुगु थ्रिलर फिल्म... क्या पीकर…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — OTT: ओटीटी पर धूम मचा रही तेलुगु थ्रिलर फिल्म... क्या पीकर…",
+    "OTT: ओटीटी पर धूम मचा रही तेलुगु थ्रिलर फिल्म... क्या पीकर… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "News18 Telugu: OTT: ओटीटी पर धूम मचा रही तेलुगु थ्रिलर फिल्म... क्या पीकर बनाई है यार.. ट्विस्ट्स के कारण दो दिन से नींद नहीं आई..!",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "OTT: ओटीटी पर धूम मचा…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "News18 Telugu",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxORjQzc3BjRUZBdXBFb0RMSUgyX21ydi1yM1JCc0VrTnRsOEhkeUZxcmd3czd6QnNCSGdBSlhzd2l2QjZYZncwMDVGQ3ZlM2ZEdFNCU0pDZFZjZENFT3Rwb2lnM3RmNjF5bWt0cFJmTWZDdU1uQnZyYWx4bUdseGhhYTh2bDNvUVpnRERjbGliYTRReFNkMVFoLUtzQXdtaktuZTQ0SVJISDdObEE3LVA1TlZiVU9KREJVa3JKQ2hYZVBOQ043YW96ZVRqMUQ?oc=5",
+     "te"
+    ]
+   ]
+  },
+  {
+   "id": "a7e280bc6ab",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-16T04:46:13Z",
+   "l": [
+    "en"
+   ],
+   "t": "Meta भारत में अपना निजी AI एजेंट Muse ला रहा है: आइए जानें कि यह किस तरह से अलग है",
+   "s": "The Indian Express (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Meta भारत में अपना निजी AI एजेंट Muse ला रहा है: आइए जानें कि यह किस तरह से अलग है। मूल शीर्षक: “Meta brings personal AI agent Muse to India: Here’s what makes it different”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Meta भारत में अपना निजी AI एजेंट Muse…",
+   "en": "Meta brings personal AI agent Muse to India: Here’s what makes it different",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Meta भारत में अपना निजी AI एजेंट Muse ला रहा है: आइए जानें…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Meta भारत में अपना निजी AI एजेंट Muse ला रहा है: आइए जानें…",
+    "Meta भारत में अपना निजी AI एजेंट Muse ला रहा है: आइए जानें… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "The Indian Express: Meta भारत में अपना निजी AI एजेंट Muse ला रहा है: आइए जानें कि यह किस तरह से अलग है",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Meta भारत में अपना…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "The Indian Express",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3RpMzlzSUhweHZvSWx5U2phc1NNelBVUlBhRUpNMXpZWEFOeTREMDY0QnB2WXpxWkNLVm9haHdzd0VfVmFNRnp2a01nR0UwSVNGU2Y3VFZXaklPTkV1NHA2eEdJaWxiV3lZSU14MEVjVEhNMzltUzE3Q1pDbDUtSDA2c2JDT3NOQnA2a0xPYVhjRWg1QTA3TmJveW8xZnZseVZtRkFYbVh4UjNiaEQ4ZTVHeWxsUdIBvAFBVV95cUxNRGpIYk9LUU9zTG92eWtVaVdsaW11ODFuSGllc3FDLXEyTThncGdpbTJjdVFMa2FaRXF5LXlsOWlSSS1zV2FrV2dkc09PWnRVY0l2cUR5cGdjM3p0X0lONWN5TDA2V1ozTXV3QmdlSUVlb2oxVzRuTHRnQ1JBNGRPR2oxeVg2R05wV1o3Yzl6T1ZJNE02d2NIVUdlYkFzZVhfakJLZFVnRnRPcjZzdHBVbm5kd3d3NEVUNDRkNw?oc=5",
+     "en"
+    ]
+   ]
+  },
+  {
+   "id": "aa455c6639f",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T04:43:49Z",
+   "l": [
+    "gu"
+   ],
+   "t": "IPL को अलविदा कहकर PSL की ओर रुख किया लियाम लिविंगस्टोन ने, मिशेल मार्श के बाद कॉन्ट्रैक्ट तोड़ने वाले दूसरे खिलाड़ी",
+   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: IPL को अलविदा कहकर PSL की ओर रुख किया लियाम लिविंगस्टोन ने, मिशेल मार्श के बाद कॉन्ट्रैक्ट तोड़ने वाले दूसरे खिलाड़ी। मूल शीर्षक: “IPL ને અલવિદા કહી PSL તરફ વળ્યા લિયામ લિવિંગસ્ટોન, મિચેલ માર્શ બાદ કરાર તોડનાર બીજા ખેલાડી”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "IPL को अलविदा कहकर PSL की ओर रुख किया…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "गुजराती"
+   ],
+   "hooks": [
+    "ब्रेकिंग: IPL को अलविदा कहकर PSL की ओर रुख किया लियाम लिविंगस्टोन…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — IPL को अलविदा कहकर PSL की ओर रुख किया लियाम लिविंगस्टोन…",
+    "IPL को अलविदा कहकर PSL की ओर रुख किया लियाम लिविंगस्टोन… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Gujarat Samachar: IPL को अलविदा कहकर PSL की ओर रुख किया लियाम लिविंगस्टोन ने, मिशेल मार्श के बाद कॉन्ट्रैक्ट तोड़ने वाले दूसरे खिलाड़ी",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: गुजराती मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "IPL को अलविदा कहकर PSL…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Gujarat Samachar",
+     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaEJrdHpjd3dJbFFJbDBNV296SGh3THh0TXFtN2huT1prOWdUai1FeURfQnJCR0RkLTllMlZmSjBFTGcwbHhxWDBMVkE0Q1c2RTFIVGFWUm1hY1FjQ0tmOFBsZllwZFd0Z0R2SFp0bE9VWUo1dGx4NW1hSjdybFQwRzJDWTY4alVOaVRMTUtFdm5tbi0wTFNqZi1HOVVnLTdKZXl3TGJvWUsyRnJTRk85UTFMMFQzZVVNTnJiN2dXQjNET0F6NkVHeTljdUFiSHpOZ0JjYjVHeDlldk9JcEV5bF9LbUVaRlp6NFYxUHlpazQ5cnNmaUE?oc=5",
+     "gu"
+    ]
+   ]
+  },
+  {
+   "id": "afd8c962b1b",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T04:42:49Z",
+   "l": [
+    "ml"
+   ],
+   "t": "तिरुवनंतपुरम मेडिकल कॉलेज में कई रिक्तियां;\nवेतन 67,000 रुपये तक",
+   "s": "Samakalika Malayalam (मलयालम) की रिपोर्ट के मुताबिक: तिरुवनंतपुरम मेडिकल कॉलेज में कई रिक्तियां;\nवेतन 67,000 रुपये तक। मूल शीर्षक: “തിരുവനന്തപുരം മെഡിക്കൽ കോളജിൽ നിരവധി ഒഴിവുകൾ;\nശമ്പളം 67,000 രൂപ വരെ”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "तिरुवनंतपुरम मेडिकल कॉलेज में कई…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "मलयालम"
+   ],
+   "hooks": [
+    "ब्रेकिंग: तिरुवनंतपुरम मेडिकल कॉलेज में कई रिक्तियां;\nवेतन 67,000…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — तिरुवनंतपुरम मेडिकल कॉलेज में कई रिक्तियां;\nवेतन 67,000…",
+    "तिरुवनंतपुरम मेडिकल कॉलेज में कई रिक्तियां;\nवेतन 67,000… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Samakalika Malayalam: तिरुवनंतपुरम मेडिकल कॉलेज में कई रिक्तियां;\nवेतन 67,000 रुपये तक",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मलयालम मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "तिरुवनंतपुरम मेडिकल…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Samakalika Malayalam",
+     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbFAybEdPRHBUdU84bHJBdlRGdGt6Y1A0T2NTTDl0MFUta0toV3hvWENyREdqSWtwMzh3RXZ4RWh3bW92ay1CSkxOYXFWaE1mcWF5a0ZOb2xDTnFXLVpKMVBwYTFWQVplRWFSQ0NVMVEwMGljUzRQZXloWWUwN2RCVjZjdmVzcThMQ1JuUmlOMTZvZVY0ZXo3UjVFaXRMX2xkVlhUaVRMRmVVd3h6cVZYQS1ObjNTcE9VSnpvTFdFNV9RcFdhbDNJWFF2LWh2Mmk1NUFNY3NzWi1RRW5tVk0xYXBtbWoxaHZYcnBkb3pNZzE3Z9IB_wFBVV95cUxQa3BtUzZkbGJLOFF0NG96MzJEVWZyeVhwclpaOTE3Wm92aEstSUJobzFSVWlMYkFDS2RZLU9aRXZCNWJTYWRvLWM4c2tGVWFUR2tsVnp3S1ZKN0dRelNOMlRtbDVUWmR3SDJrWGN0N2ZQT0Zwa1liRGl5Tm9LamxsTEtpSEU2V1VRd3ZaQkhxUk8zSkNsNDR5Nlh2MnpPak1jTlpHdEVEVmRIVmNGWVMzWWhjLWV0Q0E0SzREUGkwVV9KOURPMWFwSEhQMHd0RnVnNHRoellxQTl3MTZxVkN5WDIwRHNEbFgzSFBXWVg4RFg0UWVFVmdBcFpIZHlsNEE?oc=5",
+     "ml"
+    ]
+   ]
+  },
+  {
+   "id": "adf51d7141c",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T04:37:00Z",
+   "l": [
+    "pa"
+   ],
+   "t": "उत्तर भारत में कड़ाके की ठंड, दिल्ली-यूपी सहित इन राज्यों में अगले 5 दिनों तक घने कोहरे और शीत लहर का अलर्ट - Bitter cold in North India alert issued for dense ",
+   "s": "Punjabi Jagran (पंजाबी) की रिपोर्ट के मुताबिक: उत्तर भारत में कड़ाके की ठंड, दिल्ली-यूपी सहित इन राज्यों में अगले 5 दिनों तक घने कोहरे और शीत लहर का अलर्ट - Bitter cold in North India alert issued for dense fog and cold wave over the next 5 days in several states including। मूल शीर्षक: “ਉੱਤਰੀ ਭਾਰਤ 'ਚ ਕੜਾਕੇ ਦੀ ਠੰਢ, ਦਿੱਲੀ-UP ਸਮੇਤ ਇਨ੍ਹਾਂ ਸੂਬਿਆਂ 'ਚ ਅਗਲੇ 5 ਦਿਨ ਸੰਘਣੀ ਧੁੰਦ ਤੇ ਸੀਤ ਲਹਿਰ ਦਾ ਅਲਰਟ - Bitter cold in North India alert issued for dense fog and cold wave over the next 5 days in several states including ”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "उत्तर भारत में कड़ाके की ठंड,…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "पंजाबी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: उत्तर भारत में कड़ाके की ठंड, दिल्ली-यूपी सहित इन राज्यों…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — उत्तर भारत में कड़ाके की ठंड, दिल्ली-यूपी सहित इन राज्यों…",
+    "उत्तर भारत में कड़ाके की ठंड, दिल्ली-यूपी सहित इन राज्यों… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Punjabi Jagran: उत्तर भारत में कड़ाके की ठंड, दिल्ली-यूपी सहित इन राज्यों में अगले 5 दिनों तक घने कोहरे और शीत लहर का अलर्ट - Bitter cold…",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: पंजाबी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "उत्तर भारत में कड़ाके…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Punjabi Jagran",
+     "https://news.google.com/rss/articles/CBMimAJBVV95cUxOXzBOcGs2dWdvVFpCSE91Qzh1M1o2dTM4X054VXNKbHNxMnhoY0NfU09EQUZLOUhTdW9UeVYxOFZKUUNtUVowcjQtX29hZjJVVHo4VF9xT2dUTDNhLWIzSmRkTmc0UW5tRi1oQy1PdHJpUUhzU2ZnX1VDc1ljR1A1Y242UEdwSmdqZjlkcXFkNmZkZWZiQmc3eUR0cFFxVkpOcUl2bnNpakdvOGppVFRYbVlyYTdHb1VHeFVWNWtfNVU3ZnFfX2dzbmtuOXc2bDlyRmVZZ3VPeHA2c2hHMTRLZzZHcW5hWkpZNW1NeS1wVnBCelZVNklzWllGV3lZTUw3MGllUU03TW5kTlpQVzNhRlN1TlNWYzU0?oc=5",
+     "pa"
+    ]
+   ]
+  },
+  {
+   "id": "a1bf36237d5",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T04:37:00Z",
+   "l": [
+    "ml"
+   ],
+   "t": "केरल मुस्लिम जमात फेडरेशन के प्रदेश अध्यक्ष कडाक्कल अब्दुल अजीज मौलवी का निधन हो गया है।",
+   "s": "Jaihind News (मलयालम) की रिपोर्ट के मुताबिक: केरल मुस्लिम जमात फेडरेशन के प्रदेश अध्यक्ष कडाक्कल अब्दुल अजीज मौलवी का निधन हो गया है।। मूल शीर्षक: “കേരള മുസ്ലിം ജമാഅത്ത് ഫെഡറേഷന്‍ സംസ്ഥാന പ്രസിഡന്റ് കടയ്ക്കല്‍ അബ്ദുല്‍ അസീസ് മൗലവി അന്തരിച്ചു”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "केरल मुस्लिम जमात फेडरेशन के प्रदेश…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "मलयालम"
+   ],
+   "hooks": [
+    "ब्रेकिंग: केरल मुस्लिम जमात फेडरेशन के प्रदेश अध्यक्ष कडाक्कल अब्दुल…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — केरल मुस्लिम जमात फेडरेशन के प्रदेश अध्यक्ष कडाक्कल अब्दुल…",
+    "केरल मुस्लिम जमात फेडरेशन के प्रदेश अध्यक्ष कडाक्कल अब्दुल… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Jaihind News: केरल मुस्लिम जमात फेडरेशन के प्रदेश अध्यक्ष कडाक्कल अब्दुल अजीज मौलवी का निधन हो गया है।",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मलयालम मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "केरल मुस्लिम जमात…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Jaihind News",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc29Uajg4Y1pqcEFQNDhBLUNFMTlsc2FTV01OQ1dqVnJlcFVER0E5TVlCS2JaeC1RbEwxR21LV2pCbG9OUUJZM2lQSFFqb0drSDBMTGt2VFIzMDY4dUU1aFdVcExEcVhqSEpqcGRTLVo0ZEVnQnE2LUV2dGtTQ2stZTNRME9YRmE3d2w0eWwyWVpHQQ?oc=5",
+     "ml"
+    ]
+   ]
+  },
+  {
+   "id": "a7998e473ff",
+   "auto": 1,
+   "c": "राजनीति",
+   "ts": "2026-12-16T04:35:32Z",
+   "l": [
+    "hi"
+   ],
+   "t": "'याचिका सुनेंगे, लेकिन संसद का तीसरा सदन नहीं हैं हम', परिसीमन याचिका पर सुप्रीम कोर्ट की दो टूक",
+   "s": "AajTak (हिंदी) की रिपोर्ट के मुताबिक: 'याचिका सुनेंगे, लेकिन संसद का तीसरा सदन नहीं हैं हम', परिसीमन याचिका पर सुप्रीम कोर्ट की दो टूक। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "'याचिका सुनेंगे, लेकिन संसद का तीसरा…",
+   "en": "",
+   "keys": [
+    "राजनीति",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: 'याचिका सुनेंगे, लेकिन संसद का तीसरा सदन नहीं हैं हम',…",
+    "राजनीति से जुड़ी बड़ी ख़बर — 'याचिका सुनेंगे, लेकिन संसद का तीसरा सदन नहीं हैं हम',…",
+    "'याचिका सुनेंगे, लेकिन संसद का तीसरा सदन नहीं हैं हम',… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "AajTak: 'याचिका सुनेंगे, लेकिन संसद का तीसरा सदन नहीं हैं हम', परिसीमन याचिका पर सुप्रीम कोर्ट की दो टूक",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#IndianPolitics",
+    "#Politics",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "'याचिका सुनेंगे, लेकिन…",
+    "राजनीति"
+   ],
+   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSnNDMkJKNkxVcHdwai1QNG9xRTVqX3plSkhyV2NZbjRHd0JwOFdjcHlhdGVJTDBtZ1lFRHRaMDVkZGVLV3lGUnVia2NNY1k2dDRfRUN0UTJxLVhWMUVDYzhnbFlld0twZEZTQnlwZnV4bGVXVkpBT05tMERZRFNvNl9VcmRMZjIzNTdaZXVLT3hBZm9HaXNUT1pnaFM4RWVEQUxUZHBnT2RnbFEyMXFBTUI5QkQ2M2otT0dyUnBMSF9UUUx4VU1UamdXZUs3VWwtTFhueVB30gHbAUFVX3lxTE5OdW9JYUdNNXNzbENnTUtyU2dfLVZjMWJjZHhkR29jTkZlMndGYTJyUEI1aXdZVnRvVU1YTVFqSGdub08yYW00ZUZ4MnF4NlA1WWV0aUs0TVgzUS1xYWR3WGlnZ19rMEV2Vm1Gd3JuUnFRdV9tRjA5QkR2dmRmYUZHZ0t4Y0EzRjBHcmhBODgzSFZISGtpNGJQLWQ2SmQ5bkJELURzRFFVYnhjc0VpTGgwWW9vOWZkaGRLT20xTXNUVGlTQThLY0ZLVWJtMkJJQU1nM2o2ZTk4U1Fscw?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a1d7afc9b3b",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-16T04:34:18Z",
+   "l": [
+    "en"
+   ],
+   "t": "कम्प्यूट, ग्राहक और नीति: भारत के AI स्टार्टअप्स को विकास के लिए किन चीज़ों की ज़रूरत है",
+   "s": "YourStory.com (अंग्रेज़ी) की रिपोर्ट के मुताबिक: कम्प्यूट, ग्राहक और नीति: भारत के AI स्टार्टअप्स को विकास के लिए किन चीज़ों की ज़रूरत है। मूल शीर्षक: “Compute, customers, and policy: What India’s AI startups need to grow”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "कम्प्यूट, ग्राहक और नीति: भारत के AI…",
+   "en": "Compute, customers, and policy: What India’s AI startups need to grow",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: कम्प्यूट, ग्राहक और नीति: भारत के AI स्टार्टअप्स को विकास…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — कम्प्यूट, ग्राहक और नीति: भारत के AI स्टार्टअप्स को विकास…",
+    "कम्प्यूट, ग्राहक और नीति: भारत के AI स्टार्टअप्स को विकास… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "YourStory.com: कम्प्यूट, ग्राहक और नीति: भारत के AI स्टार्टअप्स को विकास के लिए किन चीज़ों की ज़रूरत है",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "कम्प्यूट, ग्राहक और…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "YourStory.com",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV1M5VzVhQlVUTzZvM3kyRG5NR2lORklHZjNJTWtqdkUxcXZMdlFJQmNUck5TbXBKYldJMjJkWGxxelFiMEpnaUZnNEFjYmtDTjNac2F3WHBGdXRzVUF4R3FxZTBpZjdJVnFicEQ3TXBONW56WEhxQVJPS3ZzUGRWeGlmLWdfbExjUndN?oc=5",
+     "en"
+    ]
+   ]
+  },
+  {
+   "id": "a7867bb754a",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T04:26:00Z",
+   "l": [
+    "bn"
+   ],
+   "t": "चिनारकुड़ी दुर्घटना अपडेट: 27 नंबर पिलर के पास 10 और शव बरामद, चिनारकुड़ी की खदान में मरने वालों की संख्या बढ़कर 18 हुई | पश्चिम बर्धमान",
+   "s": "News18 Bengali (बांग्ला) की रिपोर्ट के मुताबिक: चिनारकुड़ी दुर्घटना अपडेट: 27 नंबर पिलर के पास 10 और शव बरामद, चिनारकुड़ी की खदान में मरने वालों की संख्या बढ़कर 18 हुई | पश्चिम बर्धमान। मूल शीर्षक: “Chinarkuri Accident Update: ২৭ নম্বর পিলারের কাছে উদ্ধার আরও ১০ দেহ, চিনারকুড়ির খনিতে মৃত বেড়ে ১৮ | পশ্চিম বর্ধমান”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "चिनारकुड़ी दुर्घटना अपडेट: 27 नंबर…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "ब्रेकिंग: चिनारकुड़ी दुर्घटना अपडेट: 27 नंबर पिलर के पास 10 और शव…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — चिनारकुड़ी दुर्घटना अपडेट: 27 नंबर पिलर के पास 10 और शव…",
+    "चिनारकुड़ी दुर्घटना अपडेट: 27 नंबर पिलर के पास 10 और शव… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "News18 Bengali: चिनारकुड़ी दुर्घटना अपडेट: 27 नंबर पिलर के पास 10 और शव बरामद, चिनारकुड़ी की खदान में मरने वालों की संख्या बढ़कर 18 हुई |…",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "चिनारकुड़ी दुर्घटना…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "News18 Bengali",
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ1MzWW1rNi1oRzdyRFlsTjlJTjBCTm00QUZhM3k5cHFNdmwxOGpXUzRPeUtBT1JGdjNvWUNfam12QmQ4bGlRUzRwZTg4S0RxYkpCRDRDWXo3MVFqRzJhSGZlLWNQSEFNbVFiS2l0NHdJSzhmbk5mSkpVb0hIUDRFWU1kbDdkSGhzdWYzSEktMS1FTFRCdE54anJmY0JzOEdabkJCVFZIbldHbng4eV9LdkZ5SUJmYlhGbi0wTFNVakd6d0tOWXViaUlLNnc5VkoyVnZIblU3NzY0ZVds?oc=5",
+     "bn"
     ]
    ]
   },
@@ -1368,6 +2027,124 @@
      "Punjabi Jagran",
      "https://news.google.com/rss/articles/CBMiigJBVV95cUxQd0RESFhrX1V1NndTMlhIUjhacHpWNVd0M3gzajFRNXU5U2dlNVJLelQxUEpyZUJ0UDFXdTV2b0lrcjAwbFRhZDhaS3ptZlRPMS05OXY4ZVVHNlphelB6OVU2WUloLUR4X2FNa0NoeFFMOFpMVFVWWWEzNU9HaWg1c2hOczB3eEFPTnVBSVNHeGNISHRJY2xINm1xcGh1M1VDTnRnaU0wejVITWw5Zl9YeWM0MDJJMWEzbVhZTmFkcVZlc1Ftalk0WWxlRFdrUnlKOWZ1XzQxR2VaZWZ0RXFrV3V0cjUxNGlucGhYQmRpN2RMYzJyWU9Pbms4VEdCb1g2NDJrS0lNMUJxQQ?oc=5",
      "pa"
+    ]
+   ]
+  },
+  {
+   "id": "a062717f5e4",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-16T03:29:59Z",
+   "l": [
+    "ta"
+   ],
+   "t": "उझलाव एक्सप्रेस ट्रेन को बम से उड़ाने की धमकी",
+   "s": "Erithazhal News (तमिल) की रिपोर्ट के मुताबिक: उझलाव एक्सप्रेस ट्रेन को बम से उड़ाने की धमकी। मूल शीर्षक: “உழவன் எக்ஸ்பிரஸ் ரயிலுக்கு வெடிகுண்டு மிரட்டல்”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "उझलाव एक्सप्रेस ट्रेन को बम से उड़ाने…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "तमिल"
+   ],
+   "hooks": [
+    "ब्रेकिंग: उझलाव एक्सप्रेस ट्रेन को बम से उड़ाने की धमकी",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — उझलाव एक्सप्रेस ट्रेन को बम से उड़ाने की धमकी",
+    "उझलाव एक्सप्रेस ट्रेन को बम से उड़ाने की धमकी — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Erithazhal News: उझलाव एक्सप्रेस ट्रेन को बम से उड़ाने की धमकी",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: तमिल मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "उझलाव एक्सप्रेस ट्रेन…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Erithazhal News",
+     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TWkJJZDJlb29OcWw1VC1jRC1Sa1d1NVBEa3ZhcEc0TGRuVk9pbzZrTmhBYUpSREU2elRKSHp3aUQwRGE4WDU3R3lhNUt3WU9HN1pR?oc=5",
+     "ta"
+    ]
+   ]
+  },
+  {
+   "id": "a2ffe449f9a",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-16T03:25:24Z",
+   "l": [
+    "en"
+   ],
+   "t": "भारत, ऑस्ट्रेलिया और कनाडा ने AI के क्षेत्र में घनिष्ठ सहयोग के लिए कार्य योजना पर सहमति जताई",
+   "s": "Business Standard (अंग्रेज़ी) की रिपोर्ट के मुताबिक: भारत, ऑस्ट्रेलिया और कनाडा ने AI के क्षेत्र में घनिष्ठ सहयोग के लिए कार्य योजना पर सहमति जताई। मूल शीर्षक: “India, Australia, Canada agree on action plan for closer cooperation on AI”। 2 स्रोतों ने यह ख़बर दी।",
+   "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "2 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 57,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "भारत, ऑस्ट्रेलिया और कनाडा ने AI के…",
+   "en": "India, Australia, Canada agree on action plan for closer cooperation on AI",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: भारत, ऑस्ट्रेलिया और कनाडा ने AI के क्षेत्र में घनिष्ठ…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — भारत, ऑस्ट्रेलिया और कनाडा ने AI के क्षेत्र में घनिष्ठ…",
+    "भारत, ऑस्ट्रेलिया और कनाडा ने AI के क्षेत्र में घनिष्ठ… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Business Standard: भारत, ऑस्ट्रेलिया और कनाडा ने AI के क्षेत्र में घनिष्ठ सहयोग के लिए कार्य योजना पर सहमति जताई",
+    "News On AIR: भारत, ऑस्ट्रेलिया और कनाडा ने AI और सेमीकंडक्टर इनोवेशन के क्षेत्र में सहयोग को बढ़ावा देने के लिए ऐक्शन प्लान पर सहमति जताई",
+    "2 स्रोतों में ख़बर"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "भारत, ऑस्ट्रेलिया और…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Business Standard",
+     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTEQxSUlIR0h4V1hZS3dqZnd6QjJCVVY4akpNSlFVSGdXRmYxSWl5TTlqcHFiMEl6WGxtSTBfN3ZtNVp2c2VpTGJqaE80VlFNMmM3TlFubDRURE50QzhkOEl4WHBPSWJwbzZHNGk5X29ZYXB2RV9nMllRMm1Nenc4UmhkcHBDZFVLRVFkMklZdEN1NExLVUFnbHRUQ1ZleVNMbkIxZkFlejdWSmwxUEVfaV9jMnJxQThlNGpVYWVDazR1R2lxMGhHYzRFSjA1T194N0hsdy14RW9kLV8yTWUxbV9xQU85YkVrZE1jZXl3SmpJZUdyUl9CTtIB_gFBVV95cUxQNENKZG5QYlU1RmZ2WFY0clFkNHMtdnhBWnQ1cGJOQmRabVF6NTdsOUxCUll5QjVfZTNmdFVRSlowbG1wMjN4YVYxSHBQSWZaZlk4aXE2SVJtZmRGQ3FwQzBnZ0pMdlozZlZMTGNIamJoVWNCc2JEWWN2aF94ZExvWnM2QjVSLWFNTWRUNjNuTnpBdmltbV8zS0lWc1YxeE01Z3NvX3NlR2JQQUswalBKNGVCVXB2cHJVWk96Zlp5WldkLWNNdlZ5ZWFoVmpRWC0yOWtZVTVOemU4RTdNMDZINGMzaXAxWV9IY0tENXRZM2pqazJRcjlhMU9nRjl5Zw?oc=5",
+     "en"
+    ],
+    [
+     "news",
+     "News On AIR",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ253c1k2eUpjUmEzeXoxYm9ERmlxUG1wUlpxejE0VHoxMHItSllhcXAza25KWXRyUVpVeW5fRFdOeEc4cEMzRGgtZFdKRV9ZQjhiTEZoZGhrWlY3Q1p5MUpWWElpR3pJRTlnc3NGSmtUTXVUUXlWR191eDFucXFLOERkTnRIWFdtelRCdDJLTENILTlhVk5wemR3MVU1UEROUWJieGc3S0JrVno5ZVhtdFh0M2lYYnhnOUhoSGVPTHhaSVgwVzU4cw?oc=5",
+     "en"
     ]
    ]
   },
@@ -1704,790 +2481,6 @@
      "এইমাত্র",
      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XZEc1UEthVmdTSmZGbmwtX2tZWHVOb21icTcxVEpqcmpfQ21sSk1ZSnN1dm1VblBFSVVPd1pKZkRaR01JYUVGNk5OcHdBcmtTV1lid3ZqRmhTbGM3YVRkTDZR?oc=5",
      "bn"
-    ]
-   ]
-  },
-  {
-   "id": "aaec95b9c52",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T03:16:50Z",
-   "l": [
-    "gu"
-   ],
-   "t": "जम्मू-कश्मीर में उपराज्यपाल ने अपने अधिकार का इस्तेमाल करते हुए भाजपा के 5 नए विधायकों को चुना, सत्ताधारी नेशनल कॉन्फ्रेंस भड़की",
-   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: जम्मू-कश्मीर में उपराज्यपाल ने अपने अधिकार का इस्तेमाल करते हुए भाजपा के 5 नए विधायकों को चुना, सत्ताधारी नेशनल कॉन्फ्रेंस भड़की। मूल शीर्षक: “જમ્મુ-કાશ્મીરમાં ઉપ રાજ્યપાલે સત્તાનો ઉપયોગ કરી ભાજપના નવા 5 ધારાસભ્યો ચૂંટ્યા, સત્તાધારી NC ભડકી”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "जम्मू-कश्मीर में उपराज्यपाल ने अपने…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "गुजराती"
-   ],
-   "hooks": [
-    "ब्रेकिंग: जम्मू-कश्मीर में उपराज्यपाल ने अपने अधिकार का इस्तेमाल…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — जम्मू-कश्मीर में उपराज्यपाल ने अपने अधिकार का इस्तेमाल…",
-    "जम्मू-कश्मीर में उपराज्यपाल ने अपने अधिकार का इस्तेमाल… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Gujarat Samachar: जम्मू-कश्मीर में उपराज्यपाल ने अपने अधिकार का इस्तेमाल करते हुए भाजपा के 5 नए विधायकों को चुना, सत्ताधारी नेशनल…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: गुजराती मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "जम्मू-कश्मीर में…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Gujarat Samachar",
-     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRDVGSjR1NHBMOWtxTFdnNGNsMkhnOElCLXNPV2FwOXkyNTR2YU45MGF0bmR2a2NhRFhlcFlxOVFJMjFna2E5ZWw1bkkweURPSFdneGpPT1hGTU5iVFVncC1wdE1GNGV0M0Y4Z3R3TEhmOTVRcEp5M1dBU2plRzZORVN3Uk1CcHdvQ3licGt1WVVWWDRGQ0duNUFtNm5xaC1xbkE1SzdiWTN1QnN0Z0JkQk5yNXMwZ2x1TUo0VkRtN2tuYWJWWnllXzQ0aUxPaV9mRWNTUkFvbFYyZktGS1V5QmlfaU51RzNrNWxCZG1kQnZxWHZva293?oc=5",
-     "gu"
-    ]
-   ]
-  },
-  {
-   "id": "a35ac5b003e",
-   "auto": 1,
-   "c": "राजनीति",
-   "ts": "2026-12-16T03:14:53Z",
-   "l": [
-    "en"
-   ],
-   "t": "यूरोपीय संघ की संसद अप्रैल-मई 2027 में भारत-यूरोपीय संघ FTA पर वोट करेगी | ज़्यादा जानकारी के लिए टैप करें | Inshorts",
-   "s": "Inshorts (अंग्रेज़ी) की रिपोर्ट के मुताबिक: यूरोपीय संघ की संसद अप्रैल-मई 2027 में भारत-यूरोपीय संघ FTA पर वोट करेगी | ज़्यादा जानकारी के लिए टैप करें | Inshorts। मूल शीर्षक: “EU Parliament to vote on India-EU FTA in Apr-May 2027 | Tap to know more | Inshorts”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "यूरोपीय संघ की संसद अप्रैल-मई 2027 में…",
-   "en": "EU Parliament to vote on India-EU FTA in Apr-May 2027 | Tap to know more | Insho",
-   "keys": [
-    "राजनीति",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: यूरोपीय संघ की संसद अप्रैल-मई 2027 में भारत-यूरोपीय संघ…",
-    "राजनीति से जुड़ी बड़ी ख़बर — यूरोपीय संघ की संसद अप्रैल-मई 2027 में भारत-यूरोपीय संघ…",
-    "यूरोपीय संघ की संसद अप्रैल-मई 2027 में भारत-यूरोपीय संघ… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Inshorts: यूरोपीय संघ की संसद अप्रैल-मई 2027 में भारत-यूरोपीय संघ FTA पर वोट करेगी | ज़्यादा जानकारी के लिए टैप करें | Inshorts",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#IndianPolitics",
-    "#Politics",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "यूरोपीय संघ की संसद…",
-    "राजनीति"
-   ],
-   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Inshorts",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMEZfWUNIZ1lrVzVEX0k0b1VMRURmbmptc2Z6cE44UUpOWlV4SVN5VEtlQzg5WS1jSGh6VnBydDNpV0pjT1YwX1Rqdlc3QU1aZ2xlOHdRMWVlRzlMVFM1WEtvZk9GLWpKenpOeFlRbVREYzRPTWlCNlVHYnhBT3FLWC1jSXhjQ1NUcTlfWC1lMzZSMHFfOVlBWmxlREjSAaIBQVVfeXFMTnZaUUNjTWs5VnhZQWU1bDZROWpLcVhRTDZ1MC11eFVSUEloSEtONGh4bk1NcW84SzVvSlkwOVBWMlVZRE8zTWtkLXRhNTZiWS1nOXkzUHJXaWkwQm1KRG93RFBxdTczTjBjMjNXb0I3SHpCMDJ4NGRHbWJSbGJNOTdJeFVKQVJIc25SclQ1WnhzMkFENm5yM0oySWRHWXN2aGhR?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "a271cd1c6bc",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T03:13:00Z",
-   "l": [
-    "bn"
-   ],
-   "t": "चिनाकुड़ी के मौत के कुएं में मौत का जुलूस! भारत में 97% कोयला उत्पादन खुली खदानों से होता है, ज़मीन के नीचे उतरकर जोखिम भरा उत्खनन कब तक चलेगा?",
-   "s": "News18 Bengali (बांग्ला) की रिपोर्ट के मुताबिक: चिनाकुड़ी के मौत के कुएं में मौत का जुलूस! भारत में 97% कोयला उत्पादन खुली खदानों से होता है, ज़मीन के नीचे उतरकर जोखिम भरा उत्खनन कब तक चलेगा?। मूल शीर्षक: “চিনাকুড়ির মরণকূপে মৃত্যুমিছিল! ভারতে ৯৭% কয়লা উৎপাদন খোলামুখ খনি থেকেই, মাটির নীচে নেমে ঝুঁকির উত্তোলন আর কতদিন?”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "चिनाकुड़ी के मौत के कुएं में मौत का…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: चिनाकुड़ी के मौत के कुएं में मौत का जुलूस! भारत में 97%…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — चिनाकुड़ी के मौत के कुएं में मौत का जुलूस! भारत में 97%…",
-    "चिनाकुड़ी के मौत के कुएं में मौत का जुलूस! भारत में 97%… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 Bengali: चिनाकुड़ी के मौत के कुएं में मौत का जुलूस! भारत में 97% कोयला उत्पादन खुली खदानों से होता है, ज़मीन के नीचे उतरकर जोखिम…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "चिनाकुड़ी के मौत के…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News18 Bengali",
-     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUTNwdk5fNUc1UHJWR2Q5RmJUR3hyelFyTWNkVkpxYUJ6cjRhRV8zaDdhOUcwMExBaWlEelFIZHNWX3JaMi1qMFNXYV8ydTBkQjNhc1lDU3N6UXpjZnZEd0NaRlQ0QVpBUzRZeFNKdFJyZFdfdHlvRmFKQnBQRkF4N2pzVnFUaU1leEpmT1pHRmNOZ3NDaFZzWjVDbjU3cVpoOWRBSEY1WXVHS2xISXVXdXdLOXdhOU1lLVhQQnFNdU00Mk82bzl2c2NmLWwtUi1nOC0tYWNXNUE?oc=5",
-     "bn"
-    ]
-   ]
-  },
-  {
-   "id": "a6dd1653df0",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T03:10:38Z",
-   "l": [
-    "gu"
-   ],
-   "t": "ट्रेड डील हुए अभी एक दिन ही हुआ था कि ट्रंप ने रंग दिखा दिया,…",
-   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: ट्रेड डील हुए अभी एक दिन ही हुआ था कि ट्रंप ने रंग दिखा दिया,…। मूल शीर्षक: “ટ્રેડ ડીલ થયાને માંડ એક દિવસ થયો ત્યાં ટ્રમ્પે રંગ બતાવ્યો,…”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "ट्रेड डील हुए अभी एक दिन ही हुआ था कि…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "गुजराती"
-   ],
-   "hooks": [
-    "ब्रेकिंग: ट्रेड डील हुए अभी एक दिन ही हुआ था कि ट्रंप ने रंग दिखा…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — ट्रेड डील हुए अभी एक दिन ही हुआ था कि ट्रंप ने रंग दिखा…",
-    "ट्रेड डील हुए अभी एक दिन ही हुआ था कि ट्रंप ने रंग दिखा… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Gujarat Samachar: ट्रेड डील हुए अभी एक दिन ही हुआ था कि ट्रंप ने रंग दिखा दिया,…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: गुजराती मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "ट्रेड डील हुए अभी एक…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Gujarat Samachar",
-     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbHhlMzlIWTVBTnFUaEVzemNrT2NrcTY1UmNRTWYxVldQLVJPREZULUI4TFNKTExYeTNSMnZiNEpwaG9tLXZvckxXSzloZk9CdkQ0dF9LX2htRzFlUzBVeGhSUlhiNEkxT19HdVFMYkhvTlBBeXNyWk1YZjIwTlZpVkxsLTlOdUUtWHRhbXF6V1hONmptcUdtZXVMV2tIdkNMdVQ2R0V6ZDc4V01ESW5SMTYxR0pRd2xiLWxEZUNWa19aRjVxNlpDTGhnRVFGR3htaWk5UEd0bXNSYkh1d2pn?oc=5",
-     "gu"
-    ]
-   ]
-  },
-  {
-   "id": "ae98de45811",
-   "auto": 1,
-   "c": "विज्ञान",
-   "ts": "2026-12-16T03:08:10Z",
-   "l": [
-    "hi"
-   ],
-   "t": "हिंद महासागर में फिर हलचल, ISRO के सैटेलाइट ने पकड़े घने बादल; दक्षिण भारत में बारिश के आसार",
-   "s": "AajTak (हिंदी) की रिपोर्ट के मुताबिक: हिंद महासागर में फिर हलचल, ISRO के सैटेलाइट ने पकड़े घने बादल; दक्षिण भारत में बारिश के आसार। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "हिंद महासागर में फिर हलचल, ISRO के…",
-   "en": "",
-   "keys": [
-    "विज्ञान",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: हिंद महासागर में फिर हलचल, ISRO के सैटेलाइट ने पकड़े घने…",
-    "विज्ञान से जुड़ी बड़ी ख़बर — हिंद महासागर में फिर हलचल, ISRO के सैटेलाइट ने पकड़े घने…",
-    "हिंद महासागर में फिर हलचल, ISRO के सैटेलाइट ने पकड़े घने… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "AajTak: हिंद महासागर में फिर हलचल, ISRO के सैटेलाइट ने पकड़े घने बादल; दक्षिण भारत में बारिश के आसार",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Science",
-    "#ISRO",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "हिंद महासागर में फिर…",
-    "विज्ञान"
-   ],
-   "fmt": "विज़ुअल एक्सप्लेनर (आधिकारिक तस्वीरें/वीडियो, स्रोत सहित)",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOcGZLeWlLbjRhcVQyMkJrVmxBc2xUanE4Tlk2RDV5LTJ6eDN5VnFCSGhfbk9tZktkLS1JT19sTFZpOWFjTmFSMFNDRXRCUFpybUd4Slc0N3c3SjhkQ1VwOXhLUWdReldtLXNiX295ZWs0MVRNYndoUFNuZUdaNVB4b2h4V0ZsalVFREhrd28xNTdDN3NKTl80ai1lbjV6OXNxUE9tQWZYUDBJQ1gyNnJOU0FpaE1nMklmUGtBZm5tRWRla1dfY3JRNDFJalNKSjJ4TVNTVE16eUhPVEl3SHdJQWZYMFV1U2VZaG02V3NJdkVid2RpSWlfcE9tTVJraUHSAYQCQVVfeXFMT0wtS2lXV3YzYVFwbldhYjF5WUIzQU5uenRCeXVqQkh4RjQ2YWszZXltRkdBLWFMWko5UmJpZ2FsVzFVc1NOSG1KLWEwT1VwRTNySmQxNzBDSFBqOGNvd0F4dGVCcGtUSmlVUUR0RzBRWG1uVnVjNXFsUEU0RElFbWZQTF9fOU4zRFNaWWlhQ05UTE4wT1ZuVlkzNFBPT2RxRDNPc2NOekJ0eFZyMHl1Z0JLd01kdnJLOHdxb0NoakpYUnUwd2ZkZXhMbTBHVVZEMjFFdW12WV9XSThhZUFKZGp5aTBXeW4wSTB0SFNNNnBHVFVENmR0UGdCTWR5ZHEtVE1iVlA?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a26892f00a6",
-   "auto": 1,
-   "c": "राजनीति",
-   "ts": "2026-12-16T03:04:27Z",
-   "l": [
-    "hi"
-   ],
-   "t": "'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी है', विधानसभा तोड़फोड़ के बाद आदिवासी नेता की चे",
-   "s": "India TV Hindi (हिंदी) की रिपोर्ट के मुताबिक: 'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी है', विधानसभा तोड़फोड़ के बाद आदिवासी नेता की चे। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और…",
-   "en": "",
-   "keys": [
-    "राजनीति",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी…",
-    "राजनीति से जुड़ी बड़ी ख़बर — 'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी…",
-    "'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "India TV Hindi: 'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी है', विधानसभा तोड़फोड़ के बाद आदिवासी नेता की चे",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#IndianPolitics",
-    "#Politics",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "'यह तो सिर्फ ट्रेलर…",
-    "राजनीति"
-   ],
-   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "India TV Hindi",
-     "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVE5pb2VIUVZVczBmVGh2dzBlWXVFRFpoeEVzeFk4eTNaeDJCaHJzR1R6S2djR3hXQl9NaklibHpfblZnbkJESTF3ekZ2QzhNaFBOcGc4UnNxVEEwV1VyZnpJWTlRWVpELUd6ZXRueVlCTUh6SS1wX0RPVlNtbmJ1eWtWTzlKTm4xTWIyY0d6XzNmdUViRUJrMmUxWGw1dGtWREhVeURIQm5UU1R4YTJ3R2hjckJ0ZndXWlA3Uzh4V2Zvd05hcTlzLTlHTmdPLVJSbm1SQ2ROa0pPaDd4NVVERHZ0VlQtWHo3bkpJV1dwazlocGdTN1JwSUs4M0hSTnVWRi1r0gGIAkFVX3lxTE9MQ2RNd0VRZXU0UTJqUi1FM1lEUjdRWWxDSnpuTzYzUzExTVh2c01tX3U1WEpnYTh3b1RCdUNoTW5VMFZEZ0JwUlN4QnpNTThPMDNPajlNd0RGZHFLRzlsbnB0bThONXc2N09VaDJjdk94Sy1FamRFdGlEMi0xWjZvT1RFaUtaamtxQ3FqZG9uOFpLbFVSdGhfcldMNTN2SWZXbHRwbEs4MWdzSjJKWmxLUHNQbWhiUEJyd3RLdDNvN19zZVZVM2tqTmdxT1dSSU50X0hPRnFyUks0MUNKV0M0YTdDSzZzOW83ZFBLN3ZZOXdERkVDX2duWGduaGM3NURPc1NDOVJEaw?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a778dd122c8",
-   "auto": 1,
-   "c": "विज्ञान",
-   "ts": "2026-12-16T03:03:31Z",
-   "l": [
-    "en"
-   ],
-   "t": "गगनयान मिशन: अंतरिक्ष यात्रियों को सुरक्षित ढंग से धरती पर वापस लाने के लिए इसरो ने 5.25 टन के पैराशूट सिस्टम का परीक्षण किया",
-   "s": "Moneycontrol.com (अंग्रेज़ी) की रिपोर्ट के मुताबिक: गगनयान मिशन: अंतरिक्ष यात्रियों को सुरक्षित ढंग से धरती पर वापस लाने के लिए इसरो ने 5.25 टन के पैराशूट सिस्टम का परीक्षण किया। मूल शीर्षक: “Gaganyaan Mission: ISRO tests 5.25-tonne parachute system to bring astronauts safely back to Earth”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "गगनयान मिशन: अंतरिक्ष यात्रियों को…",
-   "en": "Gaganyaan Mission: ISRO tests 5.25-tonne parachute system to bring astronauts sa",
-   "keys": [
-    "विज्ञान",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: गगनयान मिशन: अंतरिक्ष यात्रियों को सुरक्षित ढंग से धरती पर…",
-    "विज्ञान से जुड़ी बड़ी ख़बर — गगनयान मिशन: अंतरिक्ष यात्रियों को सुरक्षित ढंग से धरती पर…",
-    "गगनयान मिशन: अंतरिक्ष यात्रियों को सुरक्षित ढंग से धरती पर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Moneycontrol.com: गगनयान मिशन: अंतरिक्ष यात्रियों को सुरक्षित ढंग से धरती पर वापस लाने के लिए इसरो ने 5.25 टन के पैराशूट सिस्टम का परीक्षण…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Science",
-    "#ISRO",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "गगनयान मिशन: अंतरिक्ष…",
-    "विज्ञान"
-   ],
-   "fmt": "विज़ुअल एक्सप्लेनर (आधिकारिक तस्वीरें/वीडियो, स्रोत सहित)",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Moneycontrol.com",
-     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcGdFRWVmNW45emlpZFFEYWdZRVBCMmw3S1kySEw2MHRjQTBzdE5mS3BObkFyVFYxUWNXVXhBcHM4R2x6U0dSLUllaXBwUXplQmdHMVNOZ241Zjh1T0JnN1E2ODcyb2RfaUlLTjA4NGZxa1BoU25mX3piZ3VaZTk2NDdoN3UxRzNHUEhEMGItVjV4TzN0WkdPbjVIRFpYY2NmRUdaX2dKd1ZsdmcyUlBULXl2dl92RmZrU2xVTGNhTlVMYUZQaUpZaDBYZlVMcE0zeXVsVjB6U3BFa0hBazgyUnB6MC1FQm1lYzdQY9IB8gFBVV95cUxOS041VmNBNmExdW41cWg3R2tnYW1qQjhwTHlMLU8tdlQ3R1ZPT3RWckRWX3RYMlJaTUU3V2l4cWQ3VEh3XzlzUllyTlZGQnlpTnVTbDJrcl9obHNrRlNfbFJlMlRDNVN6YW5xdGM2Z2ZEVDZfVklXVTQzcUR0QnZCWThPaUZ6NzZadE9uQWVBdEQtZnpqbUNUUnlmVTRyVHpjSko2RER1LTNnWVhTRmtmOW1xYTF1Ukl0MV9yWUtjQ1EwTVlVcDNjMVI2YmZuQkMyeUVqSVRXOXQ2dHJIOFFiNXlxcXZ6SlEydWYyZEtpNEdqdw?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "abfcda38078",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T02:59:33Z",
-   "l": [
-    "ml"
-   ],
-   "t": "14000 दूल्हों को दुल्हनों की तलाश है! महिलाओं के रजिस्ट्रेशन के लिए करंतूर हरहर महादेव मंदिर",
-   "s": "Mathrubhumi (मलयालम) की रिपोर्ट के मुताबिक: 14000 दूल्हों को दुल्हनों की तलाश है! महिलाओं के रजिस्ट्रेशन के लिए करंतूर हरहर महादेव मंदिर। मूल शीर्षक: “വധുക്കളെ വേണ്ടത് 14000 വരന്മാർക്ക്! സ്ത്രീകൾക്ക് രജിസ്‌ട്രേഷനുമായി കാരന്തൂർ ഹരഹര മഹാദേവ ക്ഷേത്രം”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "14000 दूल्हों को दुल्हनों की तलाश है!…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 14000 दूल्हों को दुल्हनों की तलाश है! महिलाओं के…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 14000 दूल्हों को दुल्हनों की तलाश है! महिलाओं के…",
-    "14000 दूल्हों को दुल्हनों की तलाश है! महिलाओं के… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Mathrubhumi: 14000 दूल्हों को दुल्हनों की तलाश है! महिलाओं के रजिस्ट्रेशन के लिए करंतूर हरहर महादेव मंदिर",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "14000 दूल्हों को…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Mathrubhumi",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbDhGcGJvTlBSTXJ3WWdZc1JVcjJLQnAybGFhT3Zac3dWWVlCYlpzQTJuenpLc2JLWjE4UXVHbFA5UHQ5SGxDTzR2cWFzMHRBS1IzVWdNcVU0MFV3N0lyRC1tTEVJUWN5TExKZUUwVnNRU196dFotbGlna2lVeDZ4NXZUTFhxX1ZsamdMZTUtbF96TkhsTnhHLUFRMy1FQVRF0gGmAUFVX3lxTE5WTE1HNVRFN29jTTNFWDRvMXRYLVdIOW9BOTFKWjBKLTBHbVZVaDZ3cm8xZF9TanVLbTFuMHZ4Y1FRUUZlUUJmd0R2NllwRVRKb2lBUGswTU9aYmk2TlZkbTc4LXVSaVBLMUIySWYzUWhXbEQwN3IySnp3U0V6aHcwdVlmUWhORDJSUFlaMDJjU1JsOExGWGljZVRvX2hhTl80ZnRxQVE?oc=5",
-     "ml"
-    ]
-   ]
-  },
-  {
-   "id": "ad56472ab2c",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T02:30:21Z",
-   "l": [
-    "gu"
-   ],
-   "t": "पाकिस्तान में BLF का बड़ा हमला, 46 सैनिकों को मारने का दावा…",
-   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: पाकिस्तान में BLF का बड़ा हमला, 46 सैनिकों को मारने का दावा…। मूल शीर्षक: “પાકિસ્તાનમાં BLFનો મોટો હુમલો, 46 સૈનિકોને ઠાર માર્યાનો દાવ…”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "पाकिस्तान में BLF का बड़ा हमला, 46…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "गुजराती"
-   ],
-   "hooks": [
-    "ब्रेकिंग: पाकिस्तान में BLF का बड़ा हमला, 46 सैनिकों को मारने का दावा…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — पाकिस्तान में BLF का बड़ा हमला, 46 सैनिकों को मारने का दावा…",
-    "पाकिस्तान में BLF का बड़ा हमला, 46 सैनिकों को मारने का दावा… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Gujarat Samachar: पाकिस्तान में BLF का बड़ा हमला, 46 सैनिकों को मारने का दावा…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: गुजराती मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "पाकिस्तान में BLF का…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Gujarat Samachar",
-     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTU14eldyRlV5NnBnc0pWYXIwTlQwVzlnbXc2cXpoTExOSzg3dFQ4TzRJNklLbUx3emtnOFpCbVI3X1g0V3N2Rk0tQ2ozVkxMUUt0ODhsTGlCMDRWRzczdTBMSzNpNUpMS2JrWmIwYy1oeUROOUZDQzdpc2Fib0x2WE91dEYwWEtBUlFwSFdlUXBHY0FDdlpmN0NSelNXY2t2Y2RRTU1lVmVBU1lZbFh2SnRuOXMwNDJMWno1WlVxZTQ0dVkySHI2S3dWSnlfRDg3Umg4cnRaamxaX1FSLXlpMk84ZEhtRVVuZkhNYzBuZmhkTU5xd09vRw?oc=5",
-     "gu"
-    ]
-   ]
-  },
-  {
-   "id": "a24f79d7914",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T02:26:57Z",
-   "l": [
-    "bn"
-   ],
-   "t": "कुलित की खदान दुर्घटना में बचाव कार्य किस स्तर पर है। आईपीएल की नीलामी। राज्य में कितना ठंडा पड़ेगा। क्या-क्या देखने लायक है?",
-   "s": "Anandabazar Patrika (बांग्ला) की रिपोर्ट के मुताबिक: कुलित की खदान दुर्घटना में बचाव कार्य किस स्तर पर है। आईपीएल की नीलामी। राज्य में कितना ठंडा पड़ेगा। क्या-क्या देखने लायक है?। मूल शीर्षक: “কুলটির খনি বিপর্যয়ে উদ্ধারকাজ কোন পর্যায়ে। আইপিএলের নিলাম। কেমন ঠান্ডা পড়বে রাজ্যে। নজরে কী কী”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "कुलित की खदान दुर्घटना में बचाव कार्य…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: कुलित की खदान दुर्घटना में बचाव कार्य किस स्तर पर है।…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — कुलित की खदान दुर्घटना में बचाव कार्य किस स्तर पर है।…",
-    "कुलित की खदान दुर्घटना में बचाव कार्य किस स्तर पर है।… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Anandabazar Patrika: कुलित की खदान दुर्घटना में बचाव कार्य किस स्तर पर है। आईपीएल की नीलामी। राज्य में कितना ठंडा पड़ेगा। क्या-क्या देखने…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "कुलित की खदान दुर्घटना…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Anandabazar Patrika",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMTNlNTcxWlBCbjFGZWxFdXdFcVBNcHZWNDJ2M1FTMXhJQ1pIWUJOc0lHbENfcGxHVEhJd2RQclVCUTBIVURfa3BISG0xMU1sZlVNZ1dIZEFza2Q1bTlkenRZZHMwQ0hVZ2JiZV8tM0pXellaMEQtMmN5VXUwTU9MS18wYV9aVVVGMnc5V1Y1VkpqYkVjLWpkNFN0NA?oc=5",
-     "bn"
-    ]
-   ]
-  },
-  {
-   "id": "a9b02f11d51",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T02:25:00Z",
-   "l": [
-    "bn"
-   ],
-   "t": "सरकारी अधिकारियों के पैड, सील और स्टैम्प का इस्तेमाल करके फर्जी दस्तावेज बनाने के आरोप में बंगा में 2 बांग्लादेशियों सहित 3 गिरफ्तार",
-   "s": "News18 Bengali (बांग्ला) की रिपोर्ट के मुताबिक: सरकारी अधिकारियों के पैड, सील और स्टैम्प का इस्तेमाल करके फर्जी दस्तावेज बनाने के आरोप में बंगा में 2 बांग्लादेशियों सहित 3 गिरफ्तार। मूल शीर्षक: “সরকারি আধিকারিকদের প্যাড, সিল ও স্ট্যাম্প ব্যবহার করে জাল নথি তৈরির অভিযোগ, বনগাঁয় ২ বাংলাদেশি-সহ গ্রেফতার ৩”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "सरकारी अधिकारियों के पैड, सील और…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: सरकारी अधिकारियों के पैड, सील और स्टैम्प का इस्तेमाल करके…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — सरकारी अधिकारियों के पैड, सील और स्टैम्प का इस्तेमाल करके…",
-    "सरकारी अधिकारियों के पैड, सील और स्टैम्प का इस्तेमाल करके… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 Bengali: सरकारी अधिकारियों के पैड, सील और स्टैम्प का इस्तेमाल करके फर्जी दस्तावेज बनाने के आरोप में बंगा में 2 बांग्लादेशियों सहित…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "सरकारी अधिकारियों के…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News18 Bengali",
-     "https://news.google.com/rss/articles/CBMixAJBVV95cUxQOGVlWnB0MXc5MDJGaEVNbEJCcjNfZHZmR3F5ZUI5ZGJYU043RUZFczlrUU5IV2NVNXlVZ25BcDgwZWROZDBLQmlpTmFoT3RCR3p2VE5vdFNSZTFmbnBiZTJPVTdzMDlwd0kxMjJBQlZQMWliTjRHZER2ZktrN3RNbWRURHF1MzlpMVFYWkFMenZOX21VTjF3cnIwcTlVdUp1RVhnb2c0SVoxTW1ZVjc1Tm9IZ2dzNlRVa18tNFNVQU1PR3BlMU5ITGd4Tl9LVDg5M2F6azNTUnBLazFSWElOOUd2VUk1YVYxNWFtT0dJRmNRWXZWYUVjY1VSeVJMbnlxQWM4Rnl4dlVNdW1ERzNUZVo4NG5adEpWOFVwT3B3UHYyZnlORldHRE5WbHB2eDdteWVFOHBsRnI2a0xLRFViUnlBaDI?oc=5",
-     "bn"
-    ]
-   ]
-  },
-  {
-   "id": "a1dca038d1a",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T02:24:48Z",
-   "l": [
-    "ml"
-   ],
-   "t": "डिग्री पूरी न होने पर भी मिलेगा सर्टिफिकेट और डिप्लोमा; उच्च शिक्षा के क्षेत्र में बदलाव",
-   "s": "Samakalika Malayalam (मलयालम) की रिपोर्ट के मुताबिक: डिग्री पूरी न होने पर भी मिलेगा सर्टिफिकेट और डिप्लोमा; उच्च शिक्षा के क्षेत्र में बदलाव। मूल शीर्षक: “ബിരുദം പൂര്‍ത്തിയാക്കാനായില്ലെങ്കിലും സര്‍ട്ടിഫിക്കറ്റും ഡിപ്ലോമയും; ഉന്നതവിദ്യാഭ്യാസ മേഖലയില്‍ മാറ്റം”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "डिग्री पूरी न होने पर भी मिलेगा…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: डिग्री पूरी न होने पर भी मिलेगा सर्टिफिकेट और डिप्लोमा;…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — डिग्री पूरी न होने पर भी मिलेगा सर्टिफिकेट और डिप्लोमा;…",
-    "डिग्री पूरी न होने पर भी मिलेगा सर्टिफिकेट और डिप्लोमा;… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Samakalika Malayalam: डिग्री पूरी न होने पर भी मिलेगा सर्टिफिकेट और डिप्लोमा; उच्च शिक्षा के क्षेत्र में बदलाव",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "डिग्री पूरी न होने पर…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Samakalika Malayalam",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlFWTzd2eENJbXlvZ3J4bTVxdENOODBiMWlGWXlVMjNHYjU1amg3Y1dJVVh1NXNNLUxnQ0xaa1o1LTdaZGY4SEtFVkItcllKd2NnbXBGallrWTh3bnh2OUdyYkFxQ0dadnZHTWk2X3czMEQ3MXdnNEJqVmNnekJCVWNfY2hHN0Qyemcxc3NualozcXhlLTF1dmlDMS14R2_SAawBQVVfeXFMTW9BX0NvX1VjLUhndkVINEVCcGNKZnBPNmxrWkdsRUdQcHRiUTdlWmRCUENKLXNsbHVJeXI2SUIycmpKV2o2bHphRndVUm92OHBickRQb1NOTVV1SFIxNGR1cktEWlN3WUNWYkt1SU4wT2ZBT3lUXzQwbUZPbEZLc1AzaXc3YTZjNjc3Z3JFaExzNlZEYjh4UENHQV9zWWx0Q0t4bmVmaE9CRUVBeQ?oc=5",
-     "ml"
-    ]
-   ]
-  },
-  {
-   "id": "a1bef2c1327",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T02:23:04Z",
-   "l": [
-    "gu"
-   ],
-   "t": "वन-पहाड़ों को बचाने के नारे के साथ नवी मुंबई में रविवार को साइकिल रैली",
-   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: वन-पहाड़ों को बचाने के नारे के साथ नवी मुंबई में रविवार को साइकिल रैली। मूल शीर्षक: “વન-પહાડો બચાવવાના નારા સાથે નવી મુંબઈમાં રવિવારે સાઇકલ રેલી”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "वन-पहाड़ों को बचाने के नारे के साथ नवी…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "गुजराती"
-   ],
-   "hooks": [
-    "ब्रेकिंग: वन-पहाड़ों को बचाने के नारे के साथ नवी मुंबई में रविवार को…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — वन-पहाड़ों को बचाने के नारे के साथ नवी मुंबई में रविवार को…",
-    "वन-पहाड़ों को बचाने के नारे के साथ नवी मुंबई में रविवार को… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Gujarat Samachar: वन-पहाड़ों को बचाने के नारे के साथ नवी मुंबई में रविवार को साइकिल रैली",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: गुजराती मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "वन-पहाड़ों को बचाने के…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Gujarat Samachar",
-     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbGE2QUFTbnZMZnBfUG5RWUFjWS04N0VFQmwwVW5NcWE4a3pXbFI5VjBrR29vbl9ZX2VVRTQ1RW9wN0RELTVRcUI1TkJlNUhaUFJuekh0NUJyVWhfekxJTUtpU05SVk4xNktFQk5lLU5pa2VQQTg4SmFVZW9JM1M3ZDdLVGZIZFJ1TGtkUUk5a0wzbnVkVjdkWG9iR3MwczZtNUw3Nk5KcnBLR2dFLTVleGtSeHlHd3dSQmRSY2l6bmt5Smh0ZW9YRTJCdjN3cVRLR2c?oc=5",
-     "gu"
-    ]
-   ]
-  },
-  {
-   "id": "a1f2711399b",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T02:23:02Z",
-   "l": [
-    "gu"
-   ],
-   "t": "शैक्षणिक समाचार लेख के लिए प्रोफेसर पर अनुशासनात्मक कार्रवाई पर विचार...",
-   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: शैक्षणिक समाचार लेख के लिए प्रोफेसर पर अनुशासनात्मक कार्रवाई पर विचार...। मूल शीर्षक: “શૈક્ષણિક ન્યૂઝ લેખ બદલ પ્રોફેસર પર ભંગની કાર્યવાહી પર મન…”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "शैक्षणिक समाचार लेख के लिए प्रोफेसर पर…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "गुजराती"
-   ],
-   "hooks": [
-    "ब्रेकिंग: शैक्षणिक समाचार लेख के लिए प्रोफेसर पर अनुशासनात्मक…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — शैक्षणिक समाचार लेख के लिए प्रोफेसर पर अनुशासनात्मक…",
-    "शैक्षणिक समाचार लेख के लिए प्रोफेसर पर अनुशासनात्मक… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Gujarat Samachar: शैक्षणिक समाचार लेख के लिए प्रोफेसर पर अनुशासनात्मक कार्रवाई पर विचार...",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: गुजराती मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "शैक्षणिक समाचार लेख के…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Gujarat Samachar",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUmdhSGl2Wmx6S0wxWXJjdnVKVTVDUHZ3bzBrUkJKVnVIMXhjTC1RSW94YmNQRldKVG02ejRJZXVwZmdTZi1FblZNaEgtcl9RUFBlRW9jLVZkR0JQRzlLZVdLUXVTajNIS0hTVjBLR3FyTEkwaFpKTGNfZW45Qy1RVjl2LTlGQmRFYkdRMXVRVy1fX2ZRNTY4c2hEamozUUtIWC1nU2V0UWRWdjRQVnVRVWc4bTdTeVUyX0NMd2ozTUJXNHJQRVcyUlNXRXVYdw?oc=5",
-     "gu"
     ]
    ]
   }
@@ -3758,6 +3751,687 @@
    ]
   },
   {
+   "id": "addbff1bf4a",
+   "auto": 1,
+   "c": "संविधान",
+   "ts": "2026-12-16T04:59:19Z",
+   "l": [
+    "hi"
+   ],
+   "t": "शीतकालीन सत्र: सरकार के एजेंडे में 9 अहम बिल, जेल जाने पर PM-CM को हटाने वाला संविधान संशोधन पास कराने की तैयारी",
+   "s": "NDTV India (हिंदी) की रिपोर्ट के मुताबिक: शीतकालीन सत्र: सरकार के एजेंडे में 9 अहम बिल, जेल जाने पर PM-CM को हटाने वाला संविधान संशोधन पास कराने की तैयारी। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "शीतकालीन सत्र: सरकार के एजेंडे में 9…",
+   "en": "",
+   "keys": [
+    "संविधान",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: शीतकालीन सत्र: सरकार के एजेंडे में 9 अहम बिल, जेल जाने पर…",
+    "संविधान से जुड़ी बड़ी ख़बर — शीतकालीन सत्र: सरकार के एजेंडे में 9 अहम बिल, जेल जाने पर…",
+    "शीतकालीन सत्र: सरकार के एजेंडे में 9 अहम बिल, जेल जाने पर… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "NDTV India: शीतकालीन सत्र: सरकार के एजेंडे में 9 अहम बिल, जेल जाने पर PM-CM को हटाने वाला संविधान संशोधन पास कराने की तैयारी",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Constitution",
+    "#संविधान",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "शीतकालीन सत्र: सरकार…",
+    "संविधान"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "NDTV India",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObndSTGcxbm5QX1ZJNEtsT0I2bGdCSEZrZ1lvSnBnWjQ2czhTdkEtYmwzVWFMUzBTUWFjdUY3RlFjZUxKOE0xenQwV3pCRVcyU2NrT1pfaGVUbTZnSGJDMXpncmgxeVh3eDFxXy1xTmxKY0s1eEFoaklvYTE0U0lqd0FqV2tULU4wbHpscjlNejdpdC1QQmVvcmpEeGhmSTlvUkZ6RnVMNXVJbXpNeHRobXlVVmF6dFZyWXI2dmVLUnpQdEVsbkpEckVzWVhfUVZnNlMwXzlVdVMyZw?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a14629b2f30",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-16T04:53:57Z",
+   "l": [
+    "hi"
+   ],
+   "t": "आदिवासी आंदोलन को कांग्रेस के मत्थे मढ़ने की कोशिश कहीं साय सरकार को भारी न पड़ जाए!",
+   "s": "जनचौक (हिंदी) की रिपोर्ट के मुताबिक: आदिवासी आंदोलन को कांग्रेस के मत्थे मढ़ने की कोशिश कहीं साय सरकार को भारी न पड़ जाए!। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आदिवासी आंदोलन को कांग्रेस के मत्थे…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: आदिवासी आंदोलन को कांग्रेस के मत्थे मढ़ने की कोशिश कहीं…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी आंदोलन को कांग्रेस के मत्थे मढ़ने की कोशिश कहीं…",
+    "आदिवासी आंदोलन को कांग्रेस के मत्थे मढ़ने की कोशिश कहीं… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "जनचौक: आदिवासी आंदोलन को कांग्रेस के मत्थे मढ़ने की कोशिश कहीं साय सरकार को भारी न पड़ जाए!",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासी आंदोलन को…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "जनचौक",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EZXVNeTZOR3VTd0hkaGo5XzBmVkdLTkZaVVh4aWVKVFFWcUNsUWE3akdjV1VRT243cldselFmT245czFzaXVyaWp3YUxVdjV1MXZtQjZvY3c4dUE2S1ktSmxsZWQyRjhKRS1JSVJHZVhZUFB4ZGx3?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a5126145964",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-16T04:50:49Z",
+   "l": [
+    "mr"
+   ],
+   "t": "आदिवासी विभाग की 500 करोड़ की टेंडर में विवाद; हजारों छोटे उद्यमियों को दरकिनार कर सिर्फ सात बोलीदाताओं को मौका?",
+   "s": "mymarathi.net (मराठी) की रिपोर्ट के मुताबिक: आदिवासी विभाग की 500 करोड़ की टेंडर में विवाद; हजारों छोटे उद्यमियों को दरकिनार कर सिर्फ सात बोलीदाताओं को मौका?। मूल शीर्षक: “आदिवासी विभागाची ५०० कोटींची निविदा वादात; हजारो लघुउद्योजकांना डावलून सातच निविदाधारकांना संधी?”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आदिवासी विभाग की 500 करोड़ की टेंडर…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "मराठी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: आदिवासी विभाग की 500 करोड़ की टेंडर में विवाद; हजारों छोटे…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी विभाग की 500 करोड़ की टेंडर में विवाद; हजारों छोटे…",
+    "आदिवासी विभाग की 500 करोड़ की टेंडर में विवाद; हजारों छोटे… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "mymarathi.net: आदिवासी विभाग की 500 करोड़ की टेंडर में विवाद; हजारों छोटे उद्यमियों को दरकिनार कर सिर्फ सात बोलीदाताओं को मौका?",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मराठी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासी विभाग की 500…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "mymarathi.net",
+     "https://news.google.com/rss/articles/CBMiREFVX3lxTE1NQTlmM0FGYXhNVFdhRFVhbWdBak9LVkQySXhqUkxUV3ZYanRBRzZJY2R0dkV0eVBwRnQtNzlNdlRrR2FY?oc=5",
+     "mr"
+    ]
+   ]
+  },
+  {
+   "id": "a9bebb9df51",
+   "auto": 1,
+   "c": "अल्पसंख्यक",
+   "ts": "2026-12-16T04:47:32Z",
+   "l": [
+    "en"
+   ],
+   "t": "AIMPLB के प्रमुख ने मुसलमानों से संवैधानिक तरीकों से अपने अधिकारों की रक्षा करने, निराशा और लापरवाह आंदोलन को ठुकराने का आग्रह किया",
+   "s": "The Observer Post (अंग्रेज़ी) की रिपोर्ट के मुताबिक: AIMPLB के प्रमुख ने मुसलमानों से संवैधानिक तरीकों से अपने अधिकारों की रक्षा करने, निराशा और लापरवाह आंदोलन को ठुकराने का आग्रह किया। मूल शीर्षक: “AIMPLB Chief Urges Muslims to Defend Rights Through Constitutional Means, Reject Despair and Reckless Agitation”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "AIMPLB के प्रमुख ने मुसलमानों से…",
+   "en": "AIMPLB Chief Urges Muslims to Defend Rights Through Constitutional Means, Reject",
+   "keys": [
+    "अल्पसंख्यक",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: AIMPLB के प्रमुख ने मुसलमानों से संवैधानिक तरीकों से अपने…",
+    "अल्पसंख्यक से जुड़ी बड़ी ख़बर — AIMPLB के प्रमुख ने मुसलमानों से संवैधानिक तरीकों से अपने…",
+    "AIMPLB के प्रमुख ने मुसलमानों से संवैधानिक तरीकों से अपने… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "The Observer Post: AIMPLB के प्रमुख ने मुसलमानों से संवैधानिक तरीकों से अपने अधिकारों की रक्षा करने, निराशा और लापरवाह आंदोलन को ठुकराने…",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Minorities",
+    "#HumanRights",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "AIMPLB के प्रमुख ने…",
+    "अल्पसंख्यक"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "The Observer Post",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNR1EzN3lxTEZrY3FEeFpKaUdiVnpFMFpzdDBHRVhIazR2cFdXc243eTg0VUt4NFBZS3hWR2NzZVVtWVpsY01jVUI3SHFrbDgxNkRFSTFxUm1nWDYzYUltdzJkck9icU9sX1hvTzhod1htZFpHbEwta1NxcEVGVEh2TU1WUFRUMVljZ2lCV2FhY1ZUcEZfMmE2OXhBOUE5c21FRkN0ejdnRDJEMzlqVkVPSmE2eDlpN1QwS3NUY2M3WndmRUF6REg4aDBsLUl4Wi1lejhiejBB?oc=5",
+     "en"
+    ]
+   ]
+  },
+  {
+   "id": "a7533294abc",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-16T04:32:43Z",
+   "l": [
+    "hi"
+   ],
+   "t": "आरक्षण पर आर-पार के मूड में संजय निषाद: विधानभवन घेराव से पहले योगी से मिलने पहुंचे, भाजपा मनाने में जुटी",
+   "s": "Amar Ujala (हिंदी) की रिपोर्ट के मुताबिक: आरक्षण पर आर-पार के मूड में संजय निषाद: विधानभवन घेराव से पहले योगी से मिलने पहुंचे, भाजपा मनाने में जुटी। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आरक्षण पर आर-पार के मूड में संजय…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: आरक्षण पर आर-पार के मूड में संजय निषाद: विधानभवन घेराव से…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — आरक्षण पर आर-पार के मूड में संजय निषाद: विधानभवन घेराव से…",
+    "आरक्षण पर आर-पार के मूड में संजय निषाद: विधानभवन घेराव से… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Amar Ujala: आरक्षण पर आर-पार के मूड में संजय निषाद: विधानभवन घेराव से पहले योगी से मिलने पहुंचे, भाजपा मनाने में जुटी",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आरक्षण पर आर-पार के…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOG1fd1E4ekVlOUM0SnQtNUdZdnRHNHNsenVGZzZndWhCdkNXZHdtd2dwTnFKNENzTUdzbGh4UVROTGdndkRyQU1aZUY2cW5oelB3MjllcmpjczlXUXBKRkVWLVllclpmX2ZNMUF5RHlSNmY4NmtFN2N1VXM5dGctdk1jWGc0ZXl0RkpZc3JGZ21YS3ZQLW9MT0VidjFyUTBsV0NiZ09KdE50dmpSdVFIY3pjOVBkbmFBbW1xVmxpM04zME12TkthREE4dS1Lbmg1eVBsWENGSHlsUkdHSmhKR2pwc9IB6AFBVV95cUxNRXVxQkxUcjh1LXkyUWZmRzZQdTB4R0phOTBVaTZLdm5ORjBUeFBTRG1fb010YVVYdE9mT3NsblpTczRwTHR1RGVueld2QW9CbllseW1qNU9weGd1VGRHeUpfeTJCVmJsNDJVWVVvVEthY0xjS2Jodk51NE95bldLOC1DMVBMVUFIdHR1MlluVTVQUVRjeUIydnlPZzNFcEtCazhEc1QxcUZMWFRLWnNqQk9lOEVXZmpLbllkWFFHTnBXcFMxemlyYWpaYzNsRWhPV0t5WmpFNVlpSFJhWGNGSE1IZ2dubTV0?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a6a6d96b089",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-16T04:32:22Z",
+   "l": [
+    "en"
+   ],
+   "t": "आदिवासी प्रदर्शनकारियों ने छत्तीसगढ़ विधानसभा पर धावा क्यों बोला? उनकी 15 माँगें क्या हैं?",
+   "s": "Organiser (अंग्रेज़ी) की रिपोर्ट के मुताबिक: आदिवासी प्रदर्शनकारियों ने छत्तीसगढ़ विधानसभा पर धावा क्यों बोला? उनकी 15 माँगें क्या हैं?। मूल शीर्षक: “Why did tribal protesters storm Chhattisgarh assembly? What are their 15 demands?”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "आदिवासी प्रदर्शनकारियों ने छत्तीसगढ़…",
+   "en": "Why did tribal protesters storm Chhattisgarh assembly? What are their 15 demands",
+   "keys": [
+    "आदिवासी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: आदिवासी प्रदर्शनकारियों ने छत्तीसगढ़ विधानसभा पर धावा…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी प्रदर्शनकारियों ने छत्तीसगढ़ विधानसभा पर धावा…",
+    "आदिवासी प्रदर्शनकारियों ने छत्तीसगढ़ विधानसभा पर धावा… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Organiser: आदिवासी प्रदर्शनकारियों ने छत्तीसगढ़ विधानसभा पर धावा क्यों बोला? उनकी 15 माँगें क्या हैं?",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासी…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Organiser",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWkJaeWlFTDJybDVGaUF6bDVqRFZjdjJfdldzeDZQejFxdldzVG1LX3ZnN3BGa2hySS1hUUJsbXpjOV9sMDlJNEdVdmZ2eW5VRldGWm5kcDF1Z2FmbW8wR0RmSFFJNG1vSnFmckh1NlFBYUZ3RXN5ZnhmMVhHSk4xMnlUNkJLeVVVc21WZktIQnJOMy1CVzRkM2MyZnQ4cF9UNkdmZkFJSnZWNHlmYnVlalp0aGJLVG1Icm5HZkxWaHRxdTQyWEHSAcsBQVVfeXFMUGU1RDgwVkhidUxxWGZSV0hWNktxX2ZDX251S0hqWFl4dk11aFpFTXgzdmdqdVlFc2VQYmtET2NjVTh2M3R4R2JZRkw5V0h1eEVCejQxRTRqdU9oUW1IRmpZbTVoQWJvM25IZkJadVdhX1MwcmNEUDRrRXFVaWk2THVYNHFEVG8wVjVKaEN1SlNiNkcwZlZiV19OeG9DdUV6VjUwVGpuMHg3NUJPWVZuSkdRLVRMU1Q1S3RIWkpDbzF4aXVIRmJheXkzUHc?oc=5",
+     "en"
+    ]
+   ]
+  },
+  {
+   "id": "abc6b826085",
+   "auto": 1,
+   "c": "दलित",
+   "ts": "2026-12-16T04:31:53Z",
+   "l": [
+    "ml"
+   ],
+   "t": "वृद्ध व्यक्ति का शव मिला; पत्नी ने पुलिस को बताया कि उसने अपने पति को अकेले ही दफनाया था",
+   "s": "Reporter Tv (मलयालम) की रिपोर्ट के मुताबिक: वृद्ध व्यक्ति का शव मिला; पत्नी ने पुलिस को बताया कि उसने अपने पति को अकेले ही दफनाया था। मूल शीर्षक: “വയോധികന്റെ മൃതദേഹം കണ്ടെത്തിയ സംഭവം; താൻ ഒറ്റയ്ക്കാണ് ഭർത്താവിനെ കുഴിച്ചിട്ടതെന്ന് ഭാര്യ പൊലീസിനോട്”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "वृद्ध व्यक्ति का शव मिला; पत्नी ने…",
+   "en": "",
+   "keys": [
+    "दलित",
+    "मलयालम"
+   ],
+   "hooks": [
+    "ब्रेकिंग: वृद्ध व्यक्ति का शव मिला; पत्नी ने पुलिस को बताया कि उसने…",
+    "दलित से जुड़ी बड़ी ख़बर — वृद्ध व्यक्ति का शव मिला; पत्नी ने पुलिस को बताया कि उसने…",
+    "वृद्ध व्यक्ति का शव मिला; पत्नी ने पुलिस को बताया कि उसने… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Reporter Tv: वृद्ध व्यक्ति का शव मिला; पत्नी ने पुलिस को बताया कि उसने अपने पति को अकेले ही दफनाया था",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मलयालम मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Dalit",
+    "#दलित",
+    "#DalitLivesMatter",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "वृद्ध व्यक्ति का शव…",
+    "दलित"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
+   "src": [
+    [
+     "news",
+     "Reporter Tv",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUVVWbENqelhsLVgyTHBRVDcybm5uZWwzaEZiSEtIWWdnbmhoS2VGUkNaRS16VWsyaG91NkhFbTBiYzQ3MlpUaW40aFQxa1ZxWXlMM1Vxa25GNWRNYlRRekIzVWVueFlUOXF4UjhVZGVueW5CZGlEc05pMlIwSjRKSzRHejRGUUdCZHg1MjFONGF3c1doYzN6YVhYM2hDVG83elFN0gGoAUFVX3lxTE1zU1dKVlNtekJKdURadkZYUE1LM1VpdHNsX2RxTl95VU4tSjRFSlhPSUdWSTlOQ29uN3ZrZXcwbURNOUpWdnpMU0Q4MG5Iem91UHZQRjdGenA4blNNRnpBLVBvbjBEelBYaktzaDRHckkzYlFUQVdvRHhnLWNfbHpRcEJwTkl0dExoUGdvQ2VhU2VnZWhqNDI4V0lKTi10LVpfM3ltZXQwTQ?oc=5",
+     "ml"
+    ]
+   ]
+  },
+  {
+   "id": "a9584bfd674",
+   "auto": 1,
+   "c": "OBC",
+   "ts": "2026-12-16T04:29:06Z",
+   "l": [
+    "hi"
+   ],
+   "t": "हमीरपुर में BJP-सपा में सीधा मुकाबला, OBC और अनुसूचित जाति के मतदाता निर्णायक",
+   "s": "ABP News (हिंदी) की रिपोर्ट के मुताबिक: हमीरपुर में BJP-सपा में सीधा मुकाबला, OBC और अनुसूचित जाति के मतदाता निर्णायक। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "हमीरपुर में BJP-सपा में सीधा मुकाबला,…",
+   "en": "",
+   "keys": [
+    "OBC",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: हमीरपुर में BJP-सपा में सीधा मुकाबला, OBC और अनुसूचित जाति…",
+    "OBC से जुड़ी बड़ी ख़बर — हमीरपुर में BJP-सपा में सीधा मुकाबला, OBC और अनुसूचित जाति…",
+    "हमीरपुर में BJP-सपा में सीधा मुकाबला, OBC और अनुसूचित जाति… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "ABP News: हमीरपुर में BJP-सपा में सीधा मुकाबला, OBC और अनुसूचित जाति के मतदाता निर्णायक",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#OBC",
+    "#OBCReservation",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "हमीरपुर में BJP-सपा…",
+    "OBC"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "ABP News",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc3JjRjI1SExCaDBzaHRyMkcwb1RWd3VCZm5xVkVWUUhGanJ0RTd3U3B6SXg0QjFRbkExeDhkZlV4NUgwZW1LbEgwS3NLajZOWGZVTzRYUzBYcGhNbE5hY1ZlVFJxUzdxRDdIS2ctWFk2TWJ3Rkx5M3FwaFN2eFpkTG9xZVRvdVBEVnpRclBpeTRQT1gxTHhEUjdpWVVpWTFmaUFJcHl1bXNwdVRhVHQwbGp4MFNqOGNCOEZ5YktTMNIBxAFBVV95cUxQV3JLNXpfWFpwMUxuOVZBTHd5b1l6RVRuX2Y1SmU1VHZPUUpkSnBCMXlzM2M3OUpmelpaWXRmZEc4aDMtSDZEV3QzT0lmcHo5cnBCdTBxQTFrU0R1d2JLMGM1TW05b1FNNWxZd1ZtV1RHWG0tRVc0bVF3c2VjcFk5eWZsbC1Qc1E5LTN4dkZkUXoxRUJjR2VFMW4zaEF5MkRjNFVtY3pWMm54MzZtRGN4cU5mUzAzZ0ExLURkWDAwczR2Q2hh?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "ae712c50326",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-16T04:24:20Z",
+   "l": [
+    "hi"
+   ],
+   "t": "क्या रामभुआल निषाद से असहज हैं डॉ. संजय निषाद, चुनाव से पहले निषाद आरक्षण और सत्ता में हिस्सेदारी की मांग तेज",
+   "s": "Navbharat Live (हिंदी) की रिपोर्ट के मुताबिक: क्या रामभुआल निषाद से असहज हैं डॉ. संजय निषाद, चुनाव से पहले निषाद आरक्षण और सत्ता में हिस्सेदारी की मांग तेज। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "क्या रामभुआल निषाद से असहज हैं डॉ.…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: क्या रामभुआल निषाद से असहज हैं डॉ. संजय निषाद, चुनाव से…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — क्या रामभुआल निषाद से असहज हैं डॉ. संजय निषाद, चुनाव से…",
+    "क्या रामभुआल निषाद से असहज हैं डॉ. संजय निषाद, चुनाव से… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Navbharat Live: क्या रामभुआल निषाद से असहज हैं डॉ. संजय निषाद, चुनाव से पहले निषाद आरक्षण और सत्ता में हिस्सेदारी की मांग तेज",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "क्या रामभुआल निषाद से…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Navbharat Live",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVE83SFZYNnRYLUJJUlo1dEo3ejlTZTM1QmxEUzlZYnZ6S3ZBWW1JZjA4MTZCNm5ZVF8tQTNMSUVfZ2N1ZkhKYlM2b1B1NzBlRG5iU0RzZDhOTEF6VzFpdndqVmZzcGFMenlQMzJtc3dkT2dKZkJxT0xZckx1TVpWRGRuOHpNNU1ZSnJ4LTBaSy1mVVdUWVNFODhTQzBQWDVOazVibklCUnlNelJ5RlU1ZnFNUnpjemQ2ZWZGYzFrMzNIREts0gHSAUFVX3lxTE00V2dGTjZRM1dUMEczR0RVMHR5SmwzRGlpLXpIT1hwTXBheW4tZng4U1JsV0JBMWFiRXJPRlF2MFg0OE1scC1xb1hoS2xVeEg1cnhnRE5veWpfTmNwUjlZX2hPNzFaRE9OUy14WWZWbmxGOTFlTTZXMC1LZ0RCLWo3cHRtZXF3NUg3aEgxbWhUSURzMXdqT2lCdm9JRFBrWUx3bUwxMDhNUE12RWdaNW1KeWJUZEtDTXZwa0JEMnRsTDB6cDBnRjlIMGlLbzZGbHphZw?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a0c9abb0b9f",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-16T04:24:07Z",
+   "l": [
+    "hi"
+   ],
+   "t": "आदिवासी छात्रों की धरपकड़ पर विधानसभा में घमासान, विजय वडेट्टीवार ने पुलिस पर लगाए गंभीर आरोप",
+   "s": "Navbharat Live (हिंदी) की रिपोर्ट के मुताबिक: आदिवासी छात्रों की धरपकड़ पर विधानसभा में घमासान, विजय वडेट्टीवार ने पुलिस पर लगाए गंभीर आरोप। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आदिवासी छात्रों की धरपकड़ पर विधानसभा…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: आदिवासी छात्रों की धरपकड़ पर विधानसभा में घमासान, विजय…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी छात्रों की धरपकड़ पर विधानसभा में घमासान, विजय…",
+    "आदिवासी छात्रों की धरपकड़ पर विधानसभा में घमासान, विजय… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Navbharat Live: आदिवासी छात्रों की धरपकड़ पर विधानसभा में घमासान, विजय वडेट्टीवार ने पुलिस पर लगाए गंभीर आरोप",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासी छात्रों की…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Navbharat Live",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHJHVWhKcUpvZEdKS19ldW05MVdLdHJyaTVhNlNPVENWVFpYTWV1aWtLTHF2b1lDM0YzbGNYcnZneGlUOHN6TURCcXlVWmlXdzUybGV6czhpRjFoLTJuT2ZqRVdSVXJOVjlHeVhaVENoSEU2QWFLVnRSZVpOaC1mYUhQUVJqLXFzbnBXNnVZVXU5NEhVV1lFOXRlRS04aHNBSzVRczktejlKWjlYRDFxUmZhSUfSAcIBQVVfeXFMTnMwbHFsNUtOWm1Xb2MyV0d6WG56MTNCNUlTMkZqai1pekNWVEpXU3c3TzZ4R2lucXVZcmU2WG5WTjNNbDdDRkZCSTBmVXhJMnF6TW1tVjRNUmpsUTNMcXRsSElkWGp3OXFuNGtrTFMzMG9hTUZxMl9CUnl1eVY0Q3Rhb0dkc1VHQVd5dDdaOWNTLUUwZldXRjlKNnhielFFLVBHdDlSRUV4WWdhQmV4WFkyOGZmWGpTeFRxclN1QTFCNmc?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "ab1bb94a112",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-16T04:23:00Z",
+   "l": [
+    "mr"
+   ],
+   "t": "शिवनेरी-भीमाशंकर मार्ग पर चलेगी एसटी बस; दूरदराज के आदिवासी गांवों को मिलेगी राहत",
+   "s": "Lokmat.com (मराठी) की रिपोर्ट के मुताबिक: शिवनेरी-भीमाशंकर मार्ग पर चलेगी एसटी बस; दूरदराज के आदिवासी गांवों को मिलेगी राहत। मूल शीर्षक: “शिवनेरी-भीमाशंकर मार्गावर एसटी धावणार; दुर्गम आदिवासी गावांना मिळणार दिलासा”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "शिवनेरी-भीमाशंकर मार्ग पर चलेगी एसटी…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "मराठी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: शिवनेरी-भीमाशंकर मार्ग पर चलेगी एसटी बस; दूरदराज के…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — शिवनेरी-भीमाशंकर मार्ग पर चलेगी एसटी बस; दूरदराज के…",
+    "शिवनेरी-भीमाशंकर मार्ग पर चलेगी एसटी बस; दूरदराज के… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Lokmat.com: शिवनेरी-भीमाशंकर मार्ग पर चलेगी एसटी बस; दूरदराज के आदिवासी गांवों को मिलेगी राहत",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मराठी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "शिवनेरी-भीमाशंकर मार्ग…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Lokmat.com",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMkpsX3JfSDdaUE1ZU0F3bUJOZEFiQVZoM0N1c0d2Y2x2dm1jcnF5ZXRBRkdSS0IzTGdQVTNMN1F0TUJBYklPWlgxRFh4MEJEUmkxU0RET3RFWXRqVUJCS001dktJdFE3SG9sVWgyd1RXV2VOTldWeWszUzliamN6bDZ0X2toQnA1SFVfRmxwT0Ezc3JsT2FyX01jTWx1WEFNS3NlZFM5M2dpT3ZLRkFNV2JJQW5DLVBNeDZCa093c2xjU09H0gHKAUFVX3lxTE1qdjNHM3VnRjBSX1BfQ01WTFRvcWxTQjh2THFkak5XNVl3aV90aE9vTXJNQ0p0akdxT1pXMG8wSy1OY2NmaE16UlJSdGFhVjBDcEV2UGI0cGpYWWN4X1VlUTBtVXlMT25PNm03bF9aRldBUm1fRGpOTzBkcVVGem53LVNWNUhyT1FDeEJrUVBoNnVHNjYwRERyWllJazBKQU5MbUlEcGc3WE9qWmRlSkxhUkg0djkyZGhGRkdFQ2FrTl9MbmhpRTh1Y0E?oc=5",
+     "mr"
+    ]
+   ]
+  },
+  {
+   "id": "a9e53f89255",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-16T04:22:24Z",
+   "l": [
+    "hi"
+   ],
+   "t": "छत्तीसगढ़ विधानसभा में आदिवासियों द्वारा तोड़फोड़",
+   "s": "आज का आनंद (हिंदी) की रिपोर्ट के मुताबिक: छत्तीसगढ़ विधानसभा में आदिवासियों द्वारा तोड़फोड़। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "छत्तीसगढ़ विधानसभा में आदिवासियों…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: छत्तीसगढ़ विधानसभा में आदिवासियों द्वारा तोड़फोड़",
+    "आदिवासी से जुड़ी बड़ी ख़बर — छत्तीसगढ़ विधानसभा में आदिवासियों द्वारा तोड़फोड़",
+    "छत्तीसगढ़ विधानसभा में आदिवासियों द्वारा तोड़फोड़ — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "आज का आनंद: छत्तीसगढ़ विधानसभा में आदिवासियों द्वारा तोड़फोड़",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "छत्तीसगढ़ विधानसभा में…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "आज का आनंद",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMXpCX1V0ZWN4TWc3QVFtcTRBOFlOU0VrMXpWUnJ1cEJ1c3dyakd1dkZFdlBybTdwOUpBYmMxSkxoRUFVeVZvZlZGaDdDNHpTWUphZC0yQTJhcmZQQm1IUm9BV1MyQkpJU1NvYXZlR2RtMnkxVERiWTEtT1M3R0liQTlyVkhqVG5MdkRONkZSWXlnN0dvaHRSVA?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
    "id": "a569d2109c4",
    "auto": 1,
    "c": "आरक्षण",
@@ -3815,70 +4489,6 @@
    ]
   },
   {
-   "id": "aa42099b9af",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-16T04:06:00Z",
-   "l": [
-    "en",
-    "bn"
-   ],
-   "t": "छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन, तोड़फोड़ के बाद मंत्रियों के आवासों पर भी कड़ी सुरक्षा",
-   "s": "हिन्दुस्थान समाचार (बांग्ला) की रिपोर्ट के मुताबिक: छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन, तोड़फोड़ के बाद मंत्रियों के आवासों पर भी कड़ी सुरक्षा। मूल शीर्षक: “ছত্তিশগড় বিধানসভায় আদিবাসী সংগঠনের বিক্ষোভ, ভাঙচুরের পর মন্ত্রীদের আবাসনেও কড়া নিরাপত্তা”। 2 स्रोतों ने यह ख़बर दी, 2 भाषाओं में।",
-   "w": "2 स्रोत, 2 भाषाएँ — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "2 रिपोर्टें, 2 भाषाओं में"
-   ],
-   "e": 63,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "छत्तीसगढ़ विधानसभा में आदिवासी संगठनों…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन,…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन,…",
-    "छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन,… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "हिन्दुस्थान समाचार: छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन, तोड़फोड़ के बाद मंत्रियों के आवासों पर भी कड़ी सुरक्षा",
-    "ANI News: आदिवासी समुदाय के विरोध-प्रदर्शन और तोड़फोड़ के बाद छत्तीसगढ़ विधानसभा के इर्द-गिर्द सुरक्षा व्यवस्था कड़ी की गई",
-    "2 स्रोतों में ख़बर, 2 भाषाओं में"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "छत्तीसगढ़ विधानसभा में…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "हिन्दुस्थान समाचार",
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3RoTnJnT182RjRWTTVZMnpnc0R1SWhFdy1BX2xRdWVkWFltZWNLaEhYV0VJckZaY0xJSW9wRllDckhfMlA2TTY0aFA3Zy1Bb0pVT1R2a0hOX0R6Q2Nsa0hPSkp5Mk9FdjBQVnFZQkdrRW5sMTg4NXFsUjloSktVZFZRNGE0UXZUSkxlVHVfbVFQcjNhS0VnTnBtSllnMGV5S24yN0U4MXZicEU?oc=5",
-     "bn"
-    ],
-    [
-     "news",
-     "ANI News",
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaEZZcFVqUENzRkl1OXNlR08xS1p1SDBGVzVfN2tGQ015TllScTNaTUZSbmxlcmRFbHZJSldzall1b3JsaGUzSzQ0TzBoVWw0Z240bHFzVWJBMGhtQnFJMVl1MXJJNV81UGx0ZExHSzROdFdPTGNmOVlRVnVFc1BEZjl2dUIwbG91Tjl4OWZFNUo4UDZNM1VLdkpsWUlKZm51NVVrcGRYSmM1Q3NRUXhVRENXRUt0M2FRNUJQckYtLUhsNENlMHJuRHBqbHNuU1ZaU0FQQ1VKS0J0dw?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
    "id": "aa211900ed4",
    "auto": 1,
    "c": "आरक्षण",
@@ -3932,6 +4542,63 @@
      "Punjabi Jagran",
      "https://news.google.com/rss/articles/CBMiigJBVV95cUxQd0RESFhrX1V1NndTMlhIUjhacHpWNVd0M3gzajFRNXU5U2dlNVJLelQxUEpyZUJ0UDFXdTV2b0lrcjAwbFRhZDhaS3ptZlRPMS05OXY4ZVVHNlphelB6OVU2WUloLUR4X2FNa0NoeFFMOFpMVFVWWWEzNU9HaWg1c2hOczB3eEFPTnVBSVNHeGNISHRJY2xINm1xcGh1M1VDTnRnaU0wejVITWw5Zl9YeWM0MDJJMWEzbVhZTmFkcVZlc1Ftalk0WWxlRFdrUnlKOWZ1XzQxR2VaZWZ0RXFrV3V0cjUxNGlucGhYQmRpN2RMYzJyWU9Pbms4VEdCb1g2NDJrS0lNMUJxQQ?oc=5",
      "pa"
+    ]
+   ]
+  },
+  {
+   "id": "aa42099b9af",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-16T03:56:37Z",
+   "l": [
+    "bn"
+   ],
+   "t": "छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन, तोड़फोड़ के बाद मंत्रियों के आवासों पर भी कड़ी सुरक्षा",
+   "s": "हिन्दुस्थान समाचार (बांग्ला) की रिपोर्ट के मुताबिक: छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन, तोड़फोड़ के बाद मंत्रियों के आवासों पर भी कड़ी सुरक्षा। मूल शीर्षक: “ছত্তিশগড় বিধানসভায় আদিবাসী সংগঠনের বিক্ষোভ, ভাঙচুরের পর মন্ত্রীদের আবাসনেও কড়া নিরাপত্তা”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "छत्तीसगढ़ विधानसभा में आदिवासी संगठनों…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "ब्रेकिंग: छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन,…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन,…",
+    "छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन,… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "हिन्दुस्थान समाचार: छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन, तोड़फोड़ के बाद मंत्रियों के आवासों पर भी कड़ी सुरक्षा",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "छत्तीसगढ़ विधानसभा में…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "हिन्दुस्थान समाचार",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV3RoTnJnT182RjRWTTVZMnpnc0R1SWhFdy1BX2xRdWVkWFltZWNLaEhYV0VJckZaY0xJSW9wRllDckhfMlA2TTY0aFA3Zy1Bb0pVT1R2a0hOX0R6Q2Nsa0hPSkp5Mk9FdjBQVnFZQkdrRW5sMTg4NXFsUjloSktVZFZRNGE0UXZUSkxlVHVfbVFQcjNhS0VnTnBtSllnMGV5S24yN0U4MXZicEU?oc=5",
+     "bn"
     ]
    ]
   },
@@ -4330,708 +4997,6 @@
      "V6 Velugu",
      "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRS04RGpvakw2ZFQ5WVdoYzE0ZzV4bl9maU04SXk5bURkbHlKTzdtMkg1T3NVVUdudWdPdllXWUNFUGJGM1BWdGotMDYyWUk5Mk9lN0VvcVlOck12M2RjUDVDSmFHY2lzMEhNaTBzcUp4NE5GWURnYTFMSDJnTkk0RTg0U3lhOGpsanlJaXFXYzVWdlg4OXJkcndkVXQxSHhEaTdZVWZBSmxRSmR5ZUVXc2hiWGVLZ1lpN3VFU2FHWnlfZ0UxR3ZpTmptbDFrdWlINnhMc0JVNHhyaHNwdHN2UFZNSQ?oc=5",
      "te"
-    ]
-   ]
-  },
-  {
-   "id": "a5e6acb3f63",
-   "auto": 1,
-   "c": "दलित",
-   "ts": "2026-12-16T03:07:40Z",
-   "l": [
-    "en"
-   ],
-   "t": "तिरुनेलवेली में हुई झड़प के दौरान हमले में 70 वर्षीय दलित महिला की मौत के बाद हत्या का मामला दर्ज",
-   "s": "The New Indian Express (अंग्रेज़ी) की रिपोर्ट के मुताबिक: तिरुनेलवेली में हुई झड़प के दौरान हमले में 70 वर्षीय दलित महिला की मौत के बाद हत्या का मामला दर्ज। मूल शीर्षक: “Murder case booked after 70-year-old Dalit woman dies following assault in Tirunelveli clash”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "तिरुनेलवेली में हुई झड़प के दौरान हमले…",
-   "en": "Murder case booked after 70-year-old Dalit woman dies following assault in Tirun",
-   "keys": [
-    "दलित",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: तिरुनेलवेली में हुई झड़प के दौरान हमले में 70 वर्षीय दलित…",
-    "दलित से जुड़ी बड़ी ख़बर — तिरुनेलवेली में हुई झड़प के दौरान हमले में 70 वर्षीय दलित…",
-    "तिरुनेलवेली में हुई झड़प के दौरान हमले में 70 वर्षीय दलित… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The New Indian Express: तिरुनेलवेली में हुई झड़प के दौरान हमले में 70 वर्षीय दलित महिला की मौत के बाद हत्या का मामला दर्ज",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Dalit",
-    "#दलित",
-    "#DalitLivesMatter",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "तिरुनेलवेली में हुई…",
-    "दलित"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "The New Indian Express",
-     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOEFmUU9ndm5wVnRMcHg2Q1lYUlh4ZVdoQWttSTVmVXRkZzJMcFN0b2R5NURQRmJrM3JFMFhFc3Q3eEdTbFloM2FDSE1CZnBTYXFKeFVKXzBza2VkLTVTQzVDUHp0N25HY2tIaERRc2pwME9ZWkJYbVFWUDVYNGZiTm5mbE5oVjR3b3JtUklMWXEtTktWX1cxMUJ4cW1WR1VNczZhaDFoaUxENGpOcmZnTEw2NG1qci04Q1BNRTdYZzBkQTRlMm5IUGZ1UE1IOWlLbnNaQVljSFVkQWJVamdQMHpnOGFyZVB3alZR0gH4AUFVX3lxTE83UnBCZC1aQXRpT1VhdHh3eXV1VXJRZnpwOXBqejlhdjVhNlhCUGxiQXkwbEpSWU5EZ19KVzU5dEN0cktRTjRqVm9nQVpMb2lVdVhRdEZObDRzSTJLS3pWU2hmcGp3aURsbXN5b0k4SURkRm4zV3lKejlBSWx1bnk0R2FndkhOUnVKMFhTVUx5a0R1anBvalZadnRpSGFhcl9XaldFY0FRNnJCTW12RXRBTk1NTHNCNExYUjg3VmtaenNiWE55UW43eGFDZ2ZxajNXM2VFZE5iUkhMOXhobC1OUVVFbkFqXzdlaWpzQ2dPdzE4QjNlWWJX?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "a26892f00a6",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-16T03:04:27Z",
-   "l": [
-    "hi"
-   ],
-   "t": "'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी है', विधानसभा तोड़फोड़ के बाद आदिवासी नेता की चे",
-   "s": "India TV Hindi (हिंदी) की रिपोर्ट के मुताबिक: 'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी है', विधानसभा तोड़फोड़ के बाद आदिवासी नेता की चे। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — 'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी…",
-    "'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "India TV Hindi: 'यह तो सिर्फ ट्रेलर था, बड़ा आंदोलन और संसद घेराव अभी बाकी है', विधानसभा तोड़फोड़ के बाद आदिवासी नेता की चे",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "'यह तो सिर्फ ट्रेलर…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "India TV Hindi",
-     "https://news.google.com/rss/articles/CBMigwJBVV95cUxOVE5pb2VIUVZVczBmVGh2dzBlWXVFRFpoeEVzeFk4eTNaeDJCaHJzR1R6S2djR3hXQl9NaklibHpfblZnbkJESTF3ekZ2QzhNaFBOcGc4UnNxVEEwV1VyZnpJWTlRWVpELUd6ZXRueVlCTUh6SS1wX0RPVlNtbmJ1eWtWTzlKTm4xTWIyY0d6XzNmdUViRUJrMmUxWGw1dGtWREhVeURIQm5UU1R4YTJ3R2hjckJ0ZndXWlA3Uzh4V2Zvd05hcTlzLTlHTmdPLVJSbm1SQ2ROa0pPaDd4NVVERHZ0VlQtWHo3bkpJV1dwazlocGdTN1JwSUs4M0hSTnVWRi1r0gGIAkFVX3lxTE9MQ2RNd0VRZXU0UTJqUi1FM1lEUjdRWWxDSnpuTzYzUzExTVh2c01tX3U1WEpnYTh3b1RCdUNoTW5VMFZEZ0JwUlN4QnpNTThPMDNPajlNd0RGZHFLRzlsbnB0bThONXc2N09VaDJjdk94Sy1FamRFdGlEMi0xWjZvT1RFaUtaamtxQ3FqZG9uOFpLbFVSdGhfcldMNTN2SWZXbHRwbEs4MWdzSjJKWmxLUHNQbWhiUEJyd3RLdDNvN19zZVZVM2tqTmdxT1dSSU50X0hPRnFyUks0MUNKV0M0YTdDSzZzOW83ZFBLN3ZZOXdERkVDX2duWGduaGM3NURPc1NDOVJEaw?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a3365d68537",
-   "auto": 1,
-   "c": "अंबेडकर",
-   "ts": "2026-12-16T03:02:19Z",
-   "l": [
-    "hi"
-   ],
-   "t": "टूटी नाली का पानी सड़क पर भर रहा: अंबेडकर नगर के फतेहपुर मोहितपुर में कई महीनों से परेशानी, राहगीरों को आने...",
-   "s": "Dainik Bhaskar (हिंदी) की रिपोर्ट के मुताबिक: टूटी नाली का पानी सड़क पर भर रहा: अंबेडकर नगर के फतेहपुर मोहितपुर में कई महीनों से परेशानी, राहगीरों को आने...। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "टूटी नाली का पानी सड़क पर भर रहा:…",
-   "en": "",
-   "keys": [
-    "अंबेडकर",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: टूटी नाली का पानी सड़क पर भर रहा: अंबेडकर नगर के फतेहपुर…",
-    "अंबेडकर से जुड़ी बड़ी ख़बर — टूटी नाली का पानी सड़क पर भर रहा: अंबेडकर नगर के फतेहपुर…",
-    "टूटी नाली का पानी सड़क पर भर रहा: अंबेडकर नगर के फतेहपुर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Dainik Bhaskar: टूटी नाली का पानी सड़क पर भर रहा: अंबेडकर नगर के फतेहपुर मोहितपुर में कई महीनों से परेशानी, राहगीरों को आने...",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Ambedkar",
-    "#JaiBhim",
-    "#अंबेडकर",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "टूटी नाली का पानी सड़क…",
-    "अंबेडकर"
-   ],
-   "fmt": "स्टोरीटेलिंग वॉइसओवर + पुरानी तस्वीरें",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Dainik Bhaskar",
-     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNaDNDcnNxelpMc0t0Y3RERlR3TVVOTkdOS2Zrb3pUaXVlLXlTNmxJeWFrVXA3Y0ZzaGx1Q1QwS2JvWEFkay1HTmJwdnVKM1dpNUdfSENDa2M0ckRiTzU1WjRycC1RU3FVR3pJNE9zWVBFUW80NW1uZm5QR0EzWkNKcVJ2VFVxT3VsSlNod043M0pocno1OHQ1R3lQT1JZNDVLNlpUTTdNekZ5Y1dxWm9NVE1ZQjdvTHg0Wi16MjdNR0QzNnRLRWlWSkhCRW03TTlicUU5T2l6SzlsU3hfNy1SeEpOVzJfRW9mZXVpWU5FZi1ObVZ40gH6AUFVX3lxTE13aHRVZGxvRm1nUm5JTjdKLTZ3Z0ZUZmxQMzNrZWFQMjVicWx5R1o2aFIyV1NJNWFvY21FVFR3dUh0Qi1JR2hFSk94ZEhXRDJqRDVTT1N0cmZfUmZEbFNEVTJHSDZrQ2hmbG5NTEF1akFOWDVCdzUzTlRGOHE2Ui1PSFJUUEpLTkY2T2tja0tkZy14cXRMSy16QW1oTXdkREc5b3ptVnRQRHlTejNfOW1oS1dXaG91TE1pZHBFZ2dqYkxyNzRTMGpkc01jMGFkVmJpRGtIY25oMUtIQkEzMEdMX2Rsci1hUFVlNnd1Yy1fc3R4cTVPNVdPNnc?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a69c9b85ce2",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-16T03:00:08Z",
-   "l": [
-    "mr"
-   ],
-   "t": "छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा; सुरक्षा चूक पर कलेक्टर, एसपी सहित एडीजी का तबादला",
-   "s": "The Focus India (मराठी) की रिपोर्ट के मुताबिक: छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा; सुरक्षा चूक पर कलेक्टर, एसपी सहित एडीजी का तबादला। मूल शीर्षक: “छत्तीसगड विधानसभेत आदिवासी आंदोलकांची तोडफोड; सुरक्षा त्रुटीवरून जिल्हाधिकारी, पोलीस अधीक्षकासह एडीजींची उचलबांगडी”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "छत्तीसगढ़ विधानसभा में आदिवासी…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "मराठी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा;…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा;…",
-    "छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा;… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Focus India: छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा; सुरक्षा चूक पर कलेक्टर, एसपी सहित एडीजी का तबादला",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मराठी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "छत्तीसगढ़ विधानसभा में…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "The Focus India",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcUxVQ1l0azRvTmIzeW9aa3ZoZndwNnpmbkJjb21PeTdHM1MzTXJjUkFoVFhfVjNNX2wzcF9XbEZlc0k5czh3Z29qYkh3emJjLS1ZWVdGTmRNWElwQ3lUYlY3cTFLWlNFN2pFblFYS09RWV8zSUZlN0x0aEFGeG5HcmhpMmdHaXV0czlYN1JOdUt3bjdkc0dPSThrd3BWYXlBbFY2N3ZxUjVOYTlkc0dDR3pWcEZlendDVW42TFp4eUg?oc=5",
-     "mr"
-    ]
-   ]
-  },
-  {
-   "id": "ac64f2da1d8",
-   "auto": 1,
-   "c": "अल्पसंख्यक",
-   "ts": "2026-12-16T02:59:38Z",
-   "l": [
-    "hi"
-   ],
-   "t": "जातीय अल्पसंख्यकों के लिए स्वास्थ्य बीमा प्रीमियम के कम से कम 70% हिस्से को कवर करने वाली सहायता प्रदान करें।",
-   "s": "Vietnam.vn (हिंदी) की रिपोर्ट के मुताबिक: जातीय अल्पसंख्यकों के लिए स्वास्थ्य बीमा प्रीमियम के कम से कम 70% हिस्से को कवर करने वाली सहायता प्रदान करें।। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "जातीय अल्पसंख्यकों के लिए स्वास्थ्य…",
-   "en": "",
-   "keys": [
-    "अल्पसंख्यक",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: जातीय अल्पसंख्यकों के लिए स्वास्थ्य बीमा प्रीमियम के कम से…",
-    "अल्पसंख्यक से जुड़ी बड़ी ख़बर — जातीय अल्पसंख्यकों के लिए स्वास्थ्य बीमा प्रीमियम के कम से…",
-    "जातीय अल्पसंख्यकों के लिए स्वास्थ्य बीमा प्रीमियम के कम से… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Vietnam.vn: जातीय अल्पसंख्यकों के लिए स्वास्थ्य बीमा प्रीमियम के कम से कम 70% हिस्से को कवर करने वाली सहायता प्रदान करें।",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Minorities",
-    "#HumanRights",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "जातीय अल्पसंख्यकों के…",
-    "अल्पसंख्यक"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Vietnam.vn",
-     "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLXBwLWNFN0Fsc3ZLV0dhQ3VJR19ScW1nSXR3ZXJsbGtnQnh6Q2RlQWJZamxYZXNVdE9ISG85b2U2Q0VqbjFrak1mS0p6VERxZXdQaC0zRm5ZSlpvNXZuQlNrYnAwRmFmZFlYdEVSRHY2b2s3S1V1ZjluM3F3OGtxbnpuTlR2c1dzS2FWcER3Yw?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a03942059a1",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-16T02:59:15Z",
-   "l": [
-    "ml"
-   ],
-   "t": "अनादर का विस्फोटः छत्तीसगढ़ विधानसभा में जो हुआ उसके पीछे क्या है",
-   "s": "Azhimukham (मलयालम) की रिपोर्ट के मुताबिक: अनादर का विस्फोटः छत्तीसगढ़ विधानसभा में जो हुआ उसके पीछे क्या है। मूल शीर्षक: “അവഗണനയുടെ പൊട്ടിത്തെറി: ഛത്തീസ്ഗഡ് നിയമസഭയില്‍ സംഭവിച്ചതിന് പിന്നില്‍”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "अनादर का विस्फोटः छत्तीसगढ़ विधानसभा…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: अनादर का विस्फोटः छत्तीसगढ़ विधानसभा में जो हुआ उसके पीछे…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — अनादर का विस्फोटः छत्तीसगढ़ विधानसभा में जो हुआ उसके पीछे…",
-    "अनादर का विस्फोटः छत्तीसगढ़ विधानसभा में जो हुआ उसके पीछे… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Azhimukham: अनादर का विस्फोटः छत्तीसगढ़ विधानसभा में जो हुआ उसके पीछे क्या है",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "अनादर का विस्फोटः…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Azhimukham",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmZ3TW1GVTQyT0h1aGtfNm85SmhfVUxTV3RNMFBzdzVzTUZLd0Q3VFZfZm9iMnhvc1lDV0lwTmNPbF81bnZydjZ5d0Y4SXRnSE1lcFRkSGNpOURqdzJmak1nekZMN3BFUHoxWUd3TFRPYWxLS1BDbGVQVTdkcGZGRFZ5QlZ2ZFd4dk9qdnFhamtQX1E?oc=5",
-     "ml"
-    ]
-   ]
-  },
-  {
-   "id": "add7922700d",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-16T02:50:00Z",
-   "l": [
-    "mr"
-   ],
-   "t": "छत्तीसगढ़ विधानसभा में हजारों आदिवासी प्रदर्शनकारियों का हंगामा; सदन में घुसकर तोड़फोड़",
-   "s": "Lokmat.com (मराठी) की रिपोर्ट के मुताबिक: छत्तीसगढ़ विधानसभा में हजारों आदिवासी प्रदर्शनकारियों का हंगामा; सदन में घुसकर तोड़फोड़। मूल शीर्षक: “छत्तीसगड विधानसभेत हजारो आदिवासी आंदोलकांचा धुडगूस; सभागृहात घुसून तोडफोड”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "छत्तीसगढ़ विधानसभा में हजारों आदिवासी…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "मराठी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: छत्तीसगढ़ विधानसभा में हजारों आदिवासी प्रदर्शनकारियों का…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — छत्तीसगढ़ विधानसभा में हजारों आदिवासी प्रदर्शनकारियों का…",
-    "छत्तीसगढ़ विधानसभा में हजारों आदिवासी प्रदर्शनकारियों का… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Lokmat.com: छत्तीसगढ़ विधानसभा में हजारों आदिवासी प्रदर्शनकारियों का हंगामा; सदन में घुसकर तोड़फोड़",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मराठी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "छत्तीसगढ़ विधानसभा में…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Lokmat.com",
-     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTjF0QWpQdXpfVzJwN2hEeHQ4YldPNVZYSEoycUowak4tMnFRM0U4QU1yZnpKQlo4T3l2RkJSbjM4dzJ2bU0zbFlGSHVPVUpSb1FPN2ZuVFlBcjVyT2F4Qzd1cHZaS3lNSHNTN0pOM2F4N3hZVVlBbVBVWVFkNjJqMFI3X01xamEwcTJVTU9UdnM3c2gzQlFTV1dqVmdVTmRCTFdkZmxVTDhERGdaa3VUcGtJZ1pQSnNmYzVMcWl3bVdMdlN1Z3FTSHVOY3lxM2FBTVBFQjNKcW1qWmIxTVdjbVUtclZqTTd1QVHSAe8BQVVfeXFMT2xEUTMtSTdHdDVxS1V4VW1oYWc0azUzRFN4RERSWXFTRmNSQmRrWENvckNuYXlQdEM5dU93S1RncDJ4dWJQSjJCYnR6MDRWMTNQRjBXT1R6bEhzR2xHUm1lTlE4enFXd0Jac2NzcXdreFQ2V2ZMQV9QNGNxTkI4SVBYdWdpeGV5RmZQYTBSLUpBeW1OcHNNMTFhTEFmUWZBWk5KT2xSY3VEUWdqc2NZT3lJSTM1YkgwMTV5dVoteVdJREdZa2tuOWp4NjU2bHg4blFRUGpxRHJsUWo3SjJiYm9JRmhyY0VZZUt1V1ZacEE?oc=5",
-     "mr"
-    ]
-   ]
-  },
-  {
-   "id": "abcc509fb4f",
-   "auto": 1,
-   "c": "अल्पसंख्यक",
-   "ts": "2026-12-16T02:49:53Z",
-   "l": [
-    "hi"
-   ],
-   "t": "हरदोई में अल्पसंख्यक मोर्चा के नए जिलाध्यक्ष का स्वागत: भाजपा कार्यालय में पदाधिकारियों ने माला पहनाकर किया...",
-   "s": "Dainik Bhaskar (हिंदी) की रिपोर्ट के मुताबिक: हरदोई में अल्पसंख्यक मोर्चा के नए जिलाध्यक्ष का स्वागत: भाजपा कार्यालय में पदाधिकारियों ने माला पहनाकर किया...। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "हरदोई में अल्पसंख्यक मोर्चा के नए…",
-   "en": "",
-   "keys": [
-    "अल्पसंख्यक",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: हरदोई में अल्पसंख्यक मोर्चा के नए जिलाध्यक्ष का स्वागत:…",
-    "अल्पसंख्यक से जुड़ी बड़ी ख़बर — हरदोई में अल्पसंख्यक मोर्चा के नए जिलाध्यक्ष का स्वागत:…",
-    "हरदोई में अल्पसंख्यक मोर्चा के नए जिलाध्यक्ष का स्वागत:… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Dainik Bhaskar: हरदोई में अल्पसंख्यक मोर्चा के नए जिलाध्यक्ष का स्वागत: भाजपा कार्यालय में पदाधिकारियों ने माला पहनाकर किया...",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Minorities",
-    "#HumanRights",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "हरदोई में अल्पसंख्यक…",
-    "अल्पसंख्यक"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Dainik Bhaskar",
-     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMExfOE02V3NVWlJSUVhPbVBnV0NjdElvNGhJNkt1dk9odlgzNVVrWjJyUHhMdHhISlkxWGUybFUzY3B4a0NIc0NKY01idXhfaUo0UkxhWUwyU1RHVmhzbUt6elJoRU1rdDlqRjZQd0hONnBRYzhPZUlfQnM1ZF9la0xYMzhiUG1pMlJwUzBYd3JvRzBwMXhlbGJVMEdxVUdnLUJFX3JPQjJ1U2ZFOE9vdFhMeVVPTGtITFd2R21PazRTdklQZjlHNjBDeHAzSll10gHWAUFVX3lxTE01QW1qRjVId3FyRUE4SGk3eG1YejZQay0tWmxZYl9rUnBqa1VQbUdTbTVyNTdzUmF0WlExMDVjZGw1TjBjWVljZjNqLXU5bHZiLVd3a0g2akoyN3lpMGs4VzY3QXZINElMOThxUnRNWVZPaF8zWFNyT2FtYXV4OXYwWEotMVgtNjBZNGI3VEtGdkQ2S2xEcVppTkY1RmVGNGlBMW1fa0FRY2VkNkZxVHpZbGM4NFAtZkxKTzJqS0VtQjFKa1FTYk9aSDRCWUZUOW84dVkwUnc?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "ab7350fa3e4",
-   "auto": 1,
-   "c": "दलित",
-   "ts": "2026-12-16T02:23:35Z",
-   "l": [
-    "en"
-   ],
-   "t": "दलित कर्मचारी को पैर छूने और जूते चाटने के लिए मजबूर करने के मामले में टीवीके पदाधिकारी और उसका बेटा गिरफ्तार, वीडियो आया सामने",
-   "s": "شبكة تواصل الإخبارية (अंग्रेज़ी) की रिपोर्ट के मुताबिक: दलित कर्मचारी को पैर छूने और जूते चाटने के लिए मजबूर करने के मामले में टीवीके पदाधिकारी और उसका बेटा गिरफ्तार, वीडियो आया सामने। मूल शीर्षक: “TVK functionary, son held for forcing dalit employee to fall at feet, lick shoes; video surfaces”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "दलित कर्मचारी को पैर छूने और जूते…",
-   "en": "TVK functionary, son held for forcing dalit employee to fall at feet, lick shoes",
-   "keys": [
-    "दलित",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: दलित कर्मचारी को पैर छूने और जूते चाटने के लिए मजबूर करने…",
-    "दलित से जुड़ी बड़ी ख़बर — दलित कर्मचारी को पैर छूने और जूते चाटने के लिए मजबूर करने…",
-    "दलित कर्मचारी को पैर छूने और जूते चाटने के लिए मजबूर करने… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "شبكة تواصل الإخبارية: दलित कर्मचारी को पैर छूने और जूते चाटने के लिए मजबूर करने के मामले में टीवीके पदाधिकारी और उसका बेटा गिरफ्तार,…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Dalit",
-    "#दलित",
-    "#DalitLivesMatter",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "दलित कर्मचारी को पैर…",
-    "दलित"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "شبكة تواصل الإخبارية",
-     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MZEMyOXc1c09mRWlsRUF0bGZ2VngtbkpnVFFhSVNlbXlBUFJ2N05MSHdGaDR2Q0taakx4ck82SE1JZnRmRmxqTXd5ZEpVUWsyRmVJ?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "a685a932a10",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-16T02:15:55Z",
-   "l": [
-    "mr"
-   ],
-   "t": "चेन्नई में TVK नेता ने आदिवासी युवक को जूते चाटने पर मजबूर किया: लड़के ने बनाया वीडियो, दोनों गिरफ्तार; CM विजय के खिलाफ मामला दर्ज",
-   "s": "Divya Marathi (मराठी) की रिपोर्ट के मुताबिक: चेन्नई में TVK नेता ने आदिवासी युवक को जूते चाटने पर मजबूर किया: लड़के ने बनाया वीडियो, दोनों गिरफ्तार; CM विजय के खिलाफ मामला दर्ज। मूल शीर्षक: “चेन्नईत TVK नेत्याने आदिवासी तरुणाला बूट चाटायला लावले: मुलाने बनवला व्हिडिओ, दोघांना अटक; CM विजय यांच्या ...”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "चेन्नई में TVK नेता ने आदिवासी युवक को…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "मराठी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: चेन्नई में TVK नेता ने आदिवासी युवक को जूते चाटने पर मजबूर…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — चेन्नई में TVK नेता ने आदिवासी युवक को जूते चाटने पर मजबूर…",
-    "चेन्नई में TVK नेता ने आदिवासी युवक को जूते चाटने पर मजबूर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Divya Marathi: चेन्नई में TVK नेता ने आदिवासी युवक को जूते चाटने पर मजबूर किया: लड़के ने बनाया वीडियो, दोनों गिरफ्तार; CM विजय के खिलाफ…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मराठी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "चेन्नई में TVK नेता ने…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Divya Marathi",
-     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdkJhR3BVTzNPZXd3RkdvV05sY2tRbk16bDEyOURobGxCS1NmN1ota3RCOFo0cVNJYk9NR3Q5c2VWNEpBX1A1b3laZFRjRUhFVE9JQWxaM3FwNjNabkZiWWtKY096SEpoX2x6U3pJd1pmNm5NeHhibjNNSmxyNTFpemt0WXMxR19YNVlXeThERUEtNUNpcDJRRzdwYmRIZWdIR2plbXpOZ0NPS25GTHBrdlU4eEdiYjhodXIxakdxSzEtbmNqa21tZNIBzgFBVV95cUxQYmhxQUpzRE83MTZNZ0pJTER5d2xSRkIxQ0tSYnJiSVlvY3BiTGtXU3RDcTlsQ09BSlJrZFJmZUZlNUE0VHI2dVVOM0NJVnRFcjRnVjZ5Z19zcTAtQ0hnMm1teS1xVk15VGxIZERkUE5nS0JjdkNyM0RJXzJ4aV9pVlhZMTJwWVBTcWJBOURwNGV1blFmZ3E4RWhuWnpQNENkczZWenAwWE9aV3VrYkdvcERvdHd1Unltak45ZGtNcGN5RFE0SUlONHBfTTVBUQ?oc=5",
-     "mr"
-    ]
-   ]
-  },
-  {
-   "id": "ad369dd60e7",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-16T02:15:29Z",
-   "l": [
-    "hi",
-    "mr"
-   ],
-   "t": "छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा, की तोड़फोड़",
-   "s": "AajTak (हिंदी) की रिपोर्ट के मुताबिक: छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा, की तोड़फोड़। 3 स्रोतों ने यह ख़बर दी, 2 भाषाओं में।",
-   "w": "3 स्रोत, 2 भाषाएँ — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "3 रिपोर्टें, 2 भाषाओं में"
-   ],
-   "e": 71,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "छत्तीसगढ़ विधानसभा में आदिवासी…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा,…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा,…",
-    "छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा,… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "AajTak: छत्तीसगढ़ विधानसभा में आदिवासी प्रदर्शनकारियों का हंगामा, की तोड़फोड़",
-    "ThePrint Hindi: छत्तीसगढ़ विधानसभा में सर्व आदिवासी समाज के प्रदर्शनकारियों ने की तोड़फोड़, CM से मिलने की मांग",
-    "NDTV Marathi: Video | छत्तीसगढ़ विधानसभा में जमकर हंगामा, प्रदर्शनकारियों ने की तोड़फोड़; आदिवासी समाज आक्रामक"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "छत्तीसगढ़ विधानसभा में…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWjBrWnVjQTJ2Umc4ei1SbldOSG1KR3Q1S0V5U2V5aHVPM0E4OXZvZzVuTVQ1T0tOMHNLajJ5dDZ3S21NeVpORWhmSzNHdHNCeUR2RWpnSVBoeC1OWW9JU2ctdWpwRlhnV2N5aF8yV3RwM3BlVFM1enVVeUZWcnZnWVozY1BnSnFldFR3WC1xbnFTeDExRUk4eEdaQS1LaTR0d0tPQ2tOZFh0ZnhrWThZMW5PSVpGUkJrb1cwVGRWZ0Z3MTRLcXFIOXdtU2hkSndlT0HSAdcBQVVfeXFMTkMxdHZRcmY5b2k2Qll6MXZDVVRrWlRTMkprN19Yck9XdVZXRnNiSGk0ZVVmZlFTRjd5RlRLN2YtUDNMV0c4MG8zZGt0SHgyYkgwQk4ybWd5Vi1sQ2V6QlJqajNSRTZ0RE16Nk1DcDlBQlljVlEzVDlBUU5zNnAzZDFPd1haN0Q3REwxYlVKd01JZzZQUDhZY1d3c2l3VGxjWUM4cmhKV3hOSGlubFBYSWZWS1dBeHFFbUI1ZDEtYlc2R0lWa2NCRC1zSFFuR2ZORUZMTVRSZkk?oc=5",
-     "hi"
-    ],
-    [
-     "news",
-     "ThePrint Hindi",
-     "https://news.google.com/rss/articles/CBMikwJBVV95cUxPYkpEaXFqejhQMFZ6OTRhZzJrUXZkM2o3WWoxWVI5dmNxVUsxZFZKNnNQdm5PTEtHM0c2RlR6X1hFd0gwNTUySHRQMmRDTDJtNTNPVWVINDdCS3RWcDk4YTR3SDBYTEpUS1VvNGFxb1cyYUlVOVR1TkZ2VllPVm54ZTN0Vk9MSWd2SHQzc29CR3RweU51LXRJVmkxN2VOTlhEcnFaWDh0UTJWVjhIUjRGNWc0XzhXblJuYWMxb2NSaDk1NmZ2R1k3bHFmMTFkeXlKN3ZHaGJXMkRsTVRKUjhYYkZuQWplVTlsVGNBRnE2M2tTS1VaWVhjQnRrZjRVdEdxeVM4elA5REFnUmpmOWhydFFXWdIBmAJBVV95cUxONk9fMHFSMXl6YUxtbGFVTlRWcWlqeWZEVHZoSG5zVm5JeUtOdXByUFRsOUdvUDJ3NWZBR3oyTHJ0T1VTQkltVDNva0dQREswY2QxMWVzb1Iya1ZaTlFoMFBTQUJtcDNzTVgzaS1xTk9ma2daTkdqNTZmM3lzc1FCUTBhSWxsclpNSllWUjFzT2w5MnpwTVlfSm5IY1dhczhBRkU1TFNWMDRqdHkyczdFZ2k2Vi1jcE0yMlBoa3MzaGVwbERCQllfcW5QX05pTVNQQi12aDJEUVlBNkJXS0JrNnZJUHlCY3VSdEFMU3RFOFRWMnk4Q3g1VkNITWU1Wm9jNWJQbGc1RnQzUzNIM2Zyb0Y5dHp0UndE?oc=5",
-     "hi"
-    ],
-    [
-     "news",
-     "NDTV Marathi",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYzNwUG1XWjlEc0JRd0VVaUJUbmY2VmRVam80Z2JqTFRfUWo5REs4WDN2R1NTT2dBbnVZOExhdWtjaVhjSTRRalZiZW9oZGJCNkRlWGRhOHVCTTh1X09ORXpYTFhrdTRmWFJ3eGk5RnVtNG9ZYXhJcTZlQVp6dzdiMGxTUjVOaWo0V3NlX0NwSi1uTHNEc2xSZVRSMlZGZG1kTWNyME8wM2dRdGJVVUpVVlMydHYycDRFRUprVw?oc=5",
-     "mr"
-    ]
-   ]
-  },
-  {
-   "id": "ab72711f66c",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-16T02:14:35Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Sandeep Chaudhary LIVE: आरक्षण पर रार..युवा मांगे रोजगार! | Sanjay Nishad | CM Yogi | UP Elections",
-   "s": "ABP NEWS (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Sandeep Chaudhary LIVE: आरक्षण पर रार..युवा मांगे रोजगार! | Sanjay Nishad | CM Yogi | UP Elections। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा, YouTube पर ~48,779 व्यूज़/घंटा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में",
-    "YouTube: ~48,779 व्यूज़/घंटा"
-   ],
-   "e": 64,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Sandeep Chaudhary LIVE: आरक्षण पर…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: Sandeep Chaudhary LIVE: आरक्षण पर रार..युवा मांगे रोजगार!…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — Sandeep Chaudhary LIVE: आरक्षण पर रार..युवा मांगे रोजगार!…",
-    "Sandeep Chaudhary LIVE: आरक्षण पर रार..युवा मांगे रोजगार!… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "ABP NEWS (YouTube): Sandeep Chaudhary LIVE: आरक्षण पर रार..युवा मांगे रोजगार! | Sanjay Nishad | CM Yogi | UP Elections",
-    "ABP NEWS (YouTube): Sandeep Chaudhary LIVE: Sanjay Nishad का 'आरक्षण प्रण'..चुनाव से पहले 'रण'? | CM Yogi | UP Politics",
-    "1 स्रोतों में ख़बर"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Sandeep Chaudhary…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "ABP NEWS (YouTube)",
-     "https://www.youtube.com/watch?v=mnr3hQWvMWY",
-     "hi"
-    ],
-    [
-     "yt",
-     "ABP NEWS (YouTube)",
-     "https://www.youtube.com/watch?v=gUcKhkOOzwU",
-     "hi"
     ]
    ]
   }
@@ -5737,6 +5702,26 @@
   "165b74f33aff0e87": "छत्तीसगढ़ विधानसभा पर हमला; सरकार ने प्रदर्शनकारियों के खिलाफ सख्त कार्रवाई के लिए पुलिस को निर्देश दिया",
   "18968c377f950668": "छत्तीसगढ़ विधानसभा में आदिवासी संगठनों का प्रदर्शन, तोड़फोड़ के बाद मंत्रियों के आवासों पर भी कड़ी सुरक्षा",
   "6c3c53115790607d": "चेन्नई में TVK नेता ने आदिवासी युवक से जूते चटवाए: बेटे ने बनाया वीडियो, दोनों गिरफ्तार; CM विजय की पार्टी से जुड़े हैं नेता",
-  "dd511255c1c89e65": "आदिवासी समुदाय के विरोध-प्रदर्शन और तोड़फोड़ के बाद छत्तीसगढ़ विधानसभा के इर्द-गिर्द सुरक्षा व्यवस्था कड़ी की गई"
+  "dd511255c1c89e65": "आदिवासी समुदाय के विरोध-प्रदर्शन और तोड़फोड़ के बाद छत्तीसगढ़ विधानसभा के इर्द-गिर्द सुरक्षा व्यवस्था कड़ी की गई",
+  "57779cd39166db00": "Latest Marathi News Live Updates: पिटाई किए गए संजू परब को एकनाथ शिंदे का फोन; ताज़ा घटनाक्रम पढ़ें",
+  "f02d946dbccdca6f": "उझलाव एक्सप्रेस ट्रेन को बम से उड़ाने की धमकी",
+  "73dd356e627dbb1e": "OTT: ओटीटी पर धूम मचा रही तेलुगु थ्रिलर फिल्म... क्या पीकर बनाई है यार.. ट्विस्ट्स के कारण दो दिन से नींद नहीं आई..!",
+  "491e57393f6d96c8": "तिरुवनंतपुरम मेडिकल कॉलेज में कई रिक्तियां;\nवेतन 67,000 रुपये तक",
+  "d80b3470e7e50f33": "चिनारकुड़ी दुर्घटना अपडेट: 27 नंबर पिलर के पास 10 और शव बरामद, चिनारकुड़ी की खदान में मरने वालों की संख्या बढ़कर 18 हुई | पश्चिम बर्धमान",
+  "344c47550c7ef555": "उत्तर भारत में कड़ाके की ठंड, दिल्ली-यूपी सहित इन राज्यों में अगले 5 दिनों तक घने कोहरे और शीत लहर का अलर्ट - Bitter cold in North India alert issued for dense fog and cold wave over the next 5 days in several states including",
+  "82b769cc9a7a6805": "विदेशी खिलाड़ियों के PSL की ओर रुख करने पर BCCI का चौंकाने वाला फैसला, IP…",
+  "3821277cf8e37570": "भारत, ऑस्ट्रेलिया और कनाडा ने AI के क्षेत्र में घनिष्ठ सहयोग के लिए कार्य योजना पर सहमति जताई",
+  "41411bc8a8c1223c": "'जिन्ना मुसलमान नहीं थे, बल्कि श्रीवास्तव थे...', समाजवादी पार्टी के सांसद का विवादित बयान",
+  "4afea4a7f715ba7f": "डेटा फ़ॉर इंडिया एक शब्दावली लॉन्च कर रहा है",
+  "91cca781804d01e2": "Meta भारत में अपना निजी AI एजेंट Muse ला रहा है: आइए जानें कि यह किस तरह से अलग है",
+  "26253f541b2c2791": "IPL को अलविदा कहकर PSL की ओर रुख किया लियाम लिविंगस्टोन ने, मिशेल मार्श के बाद कॉन्ट्रैक्ट तोड़ने वाले दूसरे खिलाड़ी",
+  "b6045b9210131b35": "केरल मुस्लिम जमात फेडरेशन के प्रदेश अध्यक्ष कडाक्कल अब्दुल अजीज मौलवी का निधन हो गया है।",
+  "b06f2041ea5c01d0": "कम्प्यूट, ग्राहक और नीति: भारत के AI स्टार्टअप्स को विकास के लिए किन चीज़ों की ज़रूरत है",
+  "2bb221b34776fa3f": "भारत, ऑस्ट्रेलिया और कनाडा ने AI और सेमीकंडक्टर इनोवेशन के क्षेत्र में सहयोग को बढ़ावा देने के लिए ऐक्शन प्लान पर सहमति जताई",
+  "8602335d0a203464": "आदिवासी विभाग की 500 करोड़ की टेंडर में विवाद; हजारों छोटे उद्यमियों को दरकिनार कर सिर्फ सात बोलीदाताओं को मौका?",
+  "db08863e8179cf6a": "वृद्ध व्यक्ति का शव मिला; पत्नी ने पुलिस को बताया कि उसने अपने पति को अकेले ही दफनाया था",
+  "3d3287a6b4a6cd64": "AIMPLB के प्रमुख ने मुसलमानों से संवैधानिक तरीकों से अपने अधिकारों की रक्षा करने, निराशा और लापरवाह आंदोलन को ठुकराने का आग्रह किया",
+  "446dfe22d8cb848f": "आदिवासी प्रदर्शनकारियों ने छत्तीसगढ़ विधानसभा पर धावा क्यों बोला? उनकी 15 माँगें क्या हैं?",
+  "3cc4815d6851adfa": "शिवनेरी-भीमाशंकर मार्ग पर चलेगी एसटी बस; दूरदराज के आदिवासी गांवों को मिलेगी राहत"
  }
 }
