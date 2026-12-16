@@ -61,8 +61,10 @@ jobs:
       - name: साइट फ़ाइलें तैयार करें
         run: mkdir _site && cp index.html data.json .nojekyll _site/
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
+      - name: Wait for artifact indexing
+        run: sleep 20
       - id: deployment
         uses: actions/deploy-pages@v4
