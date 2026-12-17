@@ -1,5 +1,5 @@
 {
- "scan": "2026-12-17T09:14:54Z",
+ "scan": "2026-12-17T10:11:09Z",
  "p": [
   {
    "id": "kohli",
@@ -1079,6 +1079,348 @@
    ]
   },
   {
+   "id": "a81e095cc6a",
+   "auto": 1,
+   "c": "अर्थव्यवस्था",
+   "ts": "2026-12-17T10:07:25Z",
+   "l": [
+    "hi"
+   ],
+   "t": "रिपोर्ट: वित्त वर्ष 2028 में भारतीय अर्थव्यवस्था 7.2% की रफ्तार से बढ़ने की संभावना",
+   "s": "DD News (हिंदी) की रिपोर्ट के मुताबिक: रिपोर्ट: वित्त वर्ष 2028 में भारतीय अर्थव्यवस्था 7.2% की रफ्तार से बढ़ने की संभावना। 2 स्रोतों ने यह ख़बर दी।",
+   "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "2 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 57,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "रिपोर्ट: वित्त वर्ष 2028 में भारतीय…",
+   "en": "",
+   "keys": [
+    "अर्थव्यवस्था",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: रिपोर्ट: वित्त वर्ष 2028 में भारतीय अर्थव्यवस्था 7.2% की…",
+    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — रिपोर्ट: वित्त वर्ष 2028 में भारतीय अर्थव्यवस्था 7.2% की…",
+    "रिपोर्ट: वित्त वर्ष 2028 में भारतीय अर्थव्यवस्था 7.2% की… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "DD News: रिपोर्ट: वित्त वर्ष 2028 में भारतीय अर्थव्यवस्था 7.2% की रफ्तार से बढ़ने की संभावना",
+    "Newsnation: वित्त वर्ष 2028 में भारतीय अर्थव्यवस्था के 7.2 प्रतिशत की दर से बढ़ने का अनुमान: रिपोर्ट",
+    "2 स्रोतों में ख़बर"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Economy",
+    "#Business",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "रिपोर्ट: वित्त वर्ष…",
+    "अर्थव्यवस्था"
+   ],
+   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "DD News",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaXpLQ3B3VUtBaEtWYlczTkFlX0x1SVJNa0syM1hLeWpGRVhFU1cxREt5SGxESnRqNUxoSlFEVlBla2QtbDdtVllhUWlxbDRyeWpQMnVRQkxQNlNoRktyZU95VzU3THNvSU5xc2phamJObkxPNEE1b3o2ckFxZ1hQcXVRNXQ1STVaNFppd2hGblNkcVBuVHZ0b09jblpoSlU?oc=5",
+     "hi"
+    ],
+    [
+     "news",
+     "Newsnation",
+     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeEZjRnBGdDJCQ3FNalJvUjFFZ0VQT1ZnbmhxajJxeUVWdl85UWROdWI1M0l5X3l5a2RPWFZ1OVlhdVQzNDdrUFd6ck9GNDE5TEp0eHoxZ0RKb1oySzFwWWlYcEtBWFpJWmhZd1BJTEl1V2tkcXVNYW40d2pVZDV3ZUVyaUljUkRhZWkyZ2Y2QmktbFlET21KcE12SUZIdWo0UHBmQjBfZkFYNG02ckIwWEVzdFJ3S2tMM0tKNjN5bjF2bWtTLUlpT2ZVTkc1alQyb0ZweXd2eDNTR2lPSFV5Y2pqYmdHWVlwcExIX19HUDY5Mkt4alFFRzVR0gH6AUFVX3lxTE14RmNGcEZ0MkJDcU1qUm9SMUVnRVBPVmduaHFqMnF5RVZ2XzlRZE51YjUzSXlfeXlrZE9YVnU5WWF1VDM0N2tQV3pyT0Y0MTlMSnR4ejFnREpvWjJLMXBZaVhwS0FYWklaaFl3UElMSXVXa2RxdU1hbjR3alVkNXdlRXJpSWNSRGFlaTJnZjZCaS1sWURPbUpwTXZJRkh1ajRQcGZCMF9mQVg0bTZyQjBYRXN0UndLa0wzS0o2M3luMXZta1MtSWlPZlVORzVqVDJvRnB5d3Z4M1NHaU9IVXljampiZ0dZWXBwTEhfX0dQNjkyS3hqUUVHNVE?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a8c8c701451",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-17T10:07:12Z",
+   "l": [
+    "gu"
+   ],
+   "t": "Microsoft 365 और आउटलुक में फिर तकनीकी गड़बड़ी: लॉगिन मैसेज अ…",
+   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: Microsoft 365 और आउटलुक में फिर तकनीकी गड़बड़ी: लॉगिन मैसेज अ…। मूल शीर्षक: “Microsoft 365 અને આઉટલુકમાં ફરી ટેકનિકલ ખામી: લોગિન મેસેજ અ…”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Microsoft 365 और आउटलुक में फिर तकनीकी…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "गुजराती"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Microsoft 365 और आउटलुक में फिर तकनीकी गड़बड़ी: लॉगिन…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — Microsoft 365 और आउटलुक में फिर तकनीकी गड़बड़ी: लॉगिन…",
+    "Microsoft 365 और आउटलुक में फिर तकनीकी गड़बड़ी: लॉगिन… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Gujarat Samachar: Microsoft 365 और आउटलुक में फिर तकनीकी गड़बड़ी: लॉगिन मैसेज अ…",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: गुजराती मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Microsoft 365 और…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Gujarat Samachar",
+     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUnJhdGdObVlLdEMtUkNXVHluY2dNeG0yY0dxejdtYkRIel9SNEs3WDUtbXRiMXlOUmFOZURNcEhEZExIZXZGb0I0R2ZIbmNLb3dkdEFwdV9xY3JBNGxja01lTjhOazNNWUVMRHBqSl9nRGM3Nk12MGZULUhrRmFMakpmeEthNHVHOC1LbWN2NG9NWWJ4X3dGMFc1SndHWWtSY0tTbDVzMmhLalp0dDgwY0hZMUVUX0ZOR00xN3JzMnNTM2R1OXJLTk1TVGQyVldSU0kxd3E4RHpGUk52N2hiY2RvQ28wT095X2dfVmtiWDUyRHho?oc=5",
+     "gu"
+    ]
+   ]
+  },
+  {
+   "id": "a3f573467e6",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-17T10:03:00Z",
+   "l": [
+    "ml"
+   ],
+   "t": "'अगर लॉटरी टैक्स नहीं होता, तो केरल 12वें स्थान पर होता', हर महीने टैक्स राजस्व बढ़ने पर दिखावा न करें: थॉमस इसाक",
+   "s": "SouthLive (मलयालम) की रिपोर्ट के मुताबिक: 'अगर लॉटरी टैक्स नहीं होता, तो केरल 12वें स्थान पर होता', हर महीने टैक्स राजस्व बढ़ने पर दिखावा न करें: थॉमस इसाक। मूल शीर्षक: “‘ലോട്ടറി നികുതി ഇല്ലെങ്കിൽ കേരളം 12-ാം സ്ഥാനത്ത്’, ഓരോ മാസവും നികുതിവരുമാനം കൂടുമ്പോൾ ഇല്ലാത്ത മേനി നടിച്ച് ഗീർവാണം വിടരുത് : തോമസ് ഐസക്”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "'अगर लॉटरी टैक्स नहीं होता, तो केरल…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "मलयालम"
+   ],
+   "hooks": [
+    "ब्रेकिंग: 'अगर लॉटरी टैक्स नहीं होता, तो केरल 12वें स्थान पर होता',…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 'अगर लॉटरी टैक्स नहीं होता, तो केरल 12वें स्थान पर होता',…",
+    "'अगर लॉटरी टैक्स नहीं होता, तो केरल 12वें स्थान पर होता',… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "SouthLive: 'अगर लॉटरी टैक्स नहीं होता, तो केरल 12वें स्थान पर होता', हर महीने टैक्स राजस्व बढ़ने पर दिखावा न करें: थॉमस इसाक",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मलयालम मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "'अगर लॉटरी टैक्स नहीं…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "SouthLive",
+     "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUThaekIzdEszR1VHMFlDaXB5NVBleFJGSkFXSkg5Ym5NZXlBcHlyRzhBcjRHRXY5MVBmMjJtNkI2SE1FYXB0anc4MGFnWnNER05kcWgyZmg2bTdJc1NfSlY0XzV4NmJMZzFHTnZ3eXlVb0NUVVktbnNiSGxGbXoyd1ZTV1l6bzN2VGVoMkxIRzA5UUFaeFgzWnpOUWN6X3VyMVN5eFphdVVSNVA5ejNvNEZZeC1CenFocHVaby0ydU14cjB0dmlBTGg4bkdMRllrMUFWSHVKclc0eFc0MWZVZ2pUNnlZZi1LcE80Q0hqV3h0S0FmUnd2SDhzTUFOZ3AtVzRkc0dzd1VwQTNtX3R4MEZBRnM5UQ?oc=5",
+     "ml"
+    ]
+   ]
+  },
+  {
+   "id": "a8d2aaec4cd",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-17T10:03:00Z",
+   "l": [
+    "bn"
+   ],
+   "t": "चिनाकुड़ी खदान में बचाव अभियान के लिए नई पहल, CMPDIL की ओर से 2D और 3D सिस्मिक सर्वे की तैयारी",
+   "s": "News18 Bengali (बांग्ला) की रिपोर्ट के मुताबिक: चिनाकुड़ी खदान में बचाव अभियान के लिए नई पहल, CMPDIL की ओर से 2D और 3D सिस्मिक सर्वे की तैयारी। मूल शीर्षक: “চিনাকুড়ি খনিতে উদ্ধার অভিযানে নতুন উদ্যোগ, 2D ও 3D সিসমিক সার্ভের প্রস্তুতি CMPDIL-এর”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "चिनाकुड़ी खदान में बचाव अभियान के लिए…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "ब्रेकिंग: चिनाकुड़ी खदान में बचाव अभियान के लिए नई पहल, CMPDIL की ओर…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — चिनाकुड़ी खदान में बचाव अभियान के लिए नई पहल, CMPDIL की ओर…",
+    "चिनाकुड़ी खदान में बचाव अभियान के लिए नई पहल, CMPDIL की ओर… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "News18 Bengali: चिनाकुड़ी खदान में बचाव अभियान के लिए नई पहल, CMPDIL की ओर से 2D और 3D सिस्मिक सर्वे की तैयारी",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "चिनाकुड़ी खदान में…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "News18 Bengali",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVkZEN0R6QlZ5WHFqbW9DanZacjNvdlo1b3d2NmVBdjYwQk94S3UtbWtxOV93eGJ3Q3JFV3VHRXRNdDVXZFJKWmZkUVRudzIwT0JxR3dKclBtNTQ4N05MNUdNWFpaWXZBT29Cam5GdjZiR0tRbWc2WnBhN1pKdkZuSGl4UEZCM0ZFb2tOZV9GcWxYaV9FUGxyZTR2Q0h2Z0FBZmU5OU55ck5xS19GaFptLWRpcko2TmlhNm1BV1RSMFFhUk1JNldPcQ?oc=5",
+     "bn"
+    ]
+   ]
+  },
+  {
+   "id": "a554cd059b2",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-17T09:54:59Z",
+   "l": [
+    "pa"
+   ],
+   "t": "बैंक अवकाश: क्या कल बैंक खुलेंगे या बंद रहेंगे? छुट्टियों की लिस्ट देखें, जानें पंजाब पर क्या असर पड़ेगा?",
+   "s": "ABP Sanjha (पंजाबी) की रिपोर्ट के मुताबिक: बैंक अवकाश: क्या कल बैंक खुलेंगे या बंद रहेंगे? छुट्टियों की लिस्ट देखें, जानें पंजाब पर क्या असर पड़ेगा?। मूल शीर्षक: “Bank Holiday : ਕੱਲ੍ਹ ਬੈਂਕ ਖੁੱਲ੍ਹਣਗੇ ਜਾਂ ਬੰਦ? ਦੇਖੋ ਛੁੱਟੀਆਂ ਦੀ ਲਿਸਟ ,ਜਾਣੋ ਪੰਜਾਬ ਚ ਕੀ ਹੋਵੇਗਾ ਅਸਰ?”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "बैंक अवकाश: क्या कल बैंक खुलेंगे या…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "पंजाबी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: बैंक अवकाश: क्या कल बैंक खुलेंगे या बंद रहेंगे? छुट्टियों…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — बैंक अवकाश: क्या कल बैंक खुलेंगे या बंद रहेंगे? छुट्टियों…",
+    "बैंक अवकाश: क्या कल बैंक खुलेंगे या बंद रहेंगे? छुट्टियों… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "ABP Sanjha: बैंक अवकाश: क्या कल बैंक खुलेंगे या बंद रहेंगे? छुट्टियों की लिस्ट देखें, जानें पंजाब पर क्या असर पड़ेगा?",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: पंजाबी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "बैंक अवकाश: क्या कल…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "ABP Sanjha",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdWQyY1AzZWVfUjAyYlZpTUVIbXZCd01WcTZua0NEZ3FVd2xTT24yUmdHMUVnd1VrLXVSQ0hfWUpCLU16ZjFYd0dFeHVSUU5LV3lvYnE3YzBGUGlIY3ZHVmY2S2ZJYUlUSTRrMGh5YlBVWDdDX3hJdk8wdklfbXAzMnJFT0o2eEVzc0ppbjcxS01jZy1uSm5pRTQtM2ZKZzhhT3VqTGZNWU85SjTSAbABQVVfeXFMTlczeTVrcDNwaVU5dlJaZm5hU0NuUHR5SHFUYjdRdF83cVMyNnN5MGQwUXh2RExiSlIxSUJ1dmVfYXF5MS1qMEdaZWFpUllhS2N1MVUwRlNreWV4VnpzTE42cW53Wllhd3BOT2FualRuUWVvRF9uOVhranRJM0ptWE8tVG5ULVpaNHFuMTdPMDByalgtVndTQnZNdFRZZ04yQWoxMTNRQTZOWWI2VXpyNlA?oc=5",
+     "pa"
+    ]
+   ]
+  },
+  {
+   "id": "a92d006017b",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-17T09:25:19Z",
+   "l": [
+    "ta"
+   ],
+   "t": "मट्टुपलायम - कुन्नूर पहाड़ी सड़क को जल्द से जल्द दुरुस्त किया जाना चाहिए: मुख्यमंत्री ने नितिन गडकरी को लिखा पत्र",
+   "s": "DinaMani (तमिल) की रिपोर्ट के मुताबिक: मट्टुपलायम - कुन्नूर पहाड़ी सड़क को जल्द से जल्द दुरुस्त किया जाना चाहिए: मुख्यमंत्री ने नितिन गडकरी को लिखा पत्र। मूल शीर्षक: “மேட்டுப்பாளையம் – குன்னூர் மலைப்பாதையை விரைந்து சீரமைக்க வேண்டும்: நிதின் கட்கரிக்கு முதல்வர் கடிதம்”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "मट्टुपलायम - कुन्नूर पहाड़ी सड़क को…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "तमिल"
+   ],
+   "hooks": [
+    "ब्रेकिंग: मट्टुपलायम - कुन्नूर पहाड़ी सड़क को जल्द से जल्द दुरुस्त…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — मट्टुपलायम - कुन्नूर पहाड़ी सड़क को जल्द से जल्द दुरुस्त…",
+    "मट्टुपलायम - कुन्नूर पहाड़ी सड़क को जल्द से जल्द दुरुस्त… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "DinaMani: मट्टुपलायम - कुन्नूर पहाड़ी सड़क को जल्द से जल्द दुरुस्त किया जाना चाहिए: मुख्यमंत्री ने नितिन गडकरी को लिखा पत्र",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: तमिल मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "मट्टुपलायम - कुन्नूर…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "DinaMani",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZUV2d1ZFYVhkaHRjS0F5MlFDWFpRZXAyZm02Q0Y2cEdjM0VLZEJZMG1jWlRmVEdkTFlYVkpuVEJ6TUhHYWdEdXh5d3ZtelFNVjBkWTY1YkltcjNobkIzcld4NUV2MElObVZiTE4yM2RDSU1rZEdDYk5EMXVyWXdTNVlib2JMMExFaGFZZmtZWlQ3eUt3V0RTTjI2Wm11NWtjemgwXzVBeUg0TjNqNHRxYUE0UTZfZHJhWXlUUTdJb0w5SWNzNFN5NG9CamE1NGpINlRhUWVlYjAxUjjSAegBQVVfeXFMUFN4NF9NYjhNRXhxdU1QanZySTMzTS1iWEVKOWRTaFVxaXlTME5za1lUSVdBc0pYemNSRW9pX0JzM1FzT05jS2d4RG1yVmszUTVqemJqZkQyOHFXOC1sYzM4czdIdE1VMkk5MWFabGRyX2wwUVk0Um9DWHo4LTZwUkhuSEFpb3VhbTdvZmowRGRnLXpiano5NDZIbldIX2IyZ01FREswSGVvUW1GVDN0ckJuR1NsMWttSFpERUkyVDRQbHl2a2wxZk1ZQlY5UHc4akZyNGpyTmdOVVdmaWNUclZNTjhPZkJNWA?oc=5",
+     "ta"
+    ]
+   ]
+  },
+  {
    "id": "a007edaecbc",
    "auto": 1,
    "c": "राष्ट्रीय",
@@ -2139,342 +2481,6 @@
      "Maharashtra Times",
      "https://news.google.com/rss/articles/CBMiogJBVV95cUxPLXhhbENvSWtLV2tVYl9IR01uTllqMlR1d2VTOGRIWHgxaldNVUgwQ0JKcnIybFUtT2V3Wi1HakNFOWdFRTBobTY3bW4yQWF3dzUzV0tMRG5NZFJBOENlTExHQ0UzY2ptRzQ5OTZ0bDFtVzh3RzJqNmlVOFhoS1pwb3NjMXcyemd6czBZUlp4VmVkNDFOUHNZTzY0VThkVkJ3WVg5RkgtNVEzNHBodUl4d3Q1bEs1dUM0c3JXTWk3eUdkM3k1SWJMOEdrM2JDWXpkTlRtUTVTb0E5NGFlckx3dGpNR0VmTEFsS1BOblFHSXY2S3l5TGd5RE9qUmxZdnhncGVZd19KeUYyNWRZQXUybDVFSGhNWjdDMF91NEZfcnlLd9IBpwJBVV95cUxNZFdSOHBzMk5HeXRJTzJSZWh0MC05Z0lLUHQzakZHbzU5N00wc3o1Ymk1ZVdIV0cwenh1bHE0YlZpQWNBVnFueVJwdllDdmg0MmVhbkYzdm5RclJuWkkyckp6WG1DMEhaYTM1OXFQRklHdjl4TWg2aTRKRzBTbzVGMDZkOWtYTHZGamN5bHMwTDVKX05nck9mM2FSWFNVdkNEVTNBZ0NYdGs1VnR3V0NhY3NqVHRxejAzTTVqYTZicjZ2azYzUExrQW5vbHB4WVktMzloOVVDUXF1QldXcU81ZXI0d0hTS2V5X1pVZ00zR01jMnhsa0ZfQzFhVFhCMV9TNW40WkZUSTFiZnlZMkVRUjRhQlpQNlNySjJSeVQweTFOVHJVMy13?oc=5",
      "mr"
-    ]
-   ]
-  },
-  {
-   "id": "a33a5467665",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-17T07:49:29Z",
-   "l": [
-    "bn"
-   ],
-   "t": "स्ट्रैंड रोड की इमारत में आग, CEO का कार्यालय जलकर खाक, 6 लोगों को बचाया गया, एक की मौत | Hindustan Times Hindi",
-   "s": "Hindustan Times (बांग्ला) की रिपोर्ट के मुताबिक: स्ट्रैंड रोड की इमारत में आग, CEO का कार्यालय जलकर खाक, 6 लोगों को बचाया गया, एक की मौत | Hindustan Times Hindi। मूल शीर्षक: “স্ট্র্যান্ড রোডের ভবনে আগুন, ভস্মীভূত CEO-র দফতর, ৬ জন উদ্ধার, একজনের মৃত্যু | Hindustan Times Bangla”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "स्ट्रैंड रोड की इमारत में आग, CEO का…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: स्ट्रैंड रोड की इमारत में आग, CEO का कार्यालय जलकर खाक, 6…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — स्ट्रैंड रोड की इमारत में आग, CEO का कार्यालय जलकर खाक, 6…",
-    "स्ट्रैंड रोड की इमारत में आग, CEO का कार्यालय जलकर खाक, 6… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Hindustan Times: स्ट्रैंड रोड की इमारत में आग, CEO का कार्यालय जलकर खाक, 6 लोगों को बचाया गया, एक की मौत | Hindustan Times Hindi",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "स्ट्रैंड रोड की इमारत…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Hindustan Times",
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdjlEQkdfUnd6VEUtWG9ha2dOUWpHSldoZkx6ZXdrQzFmOGVHVFhzVlpwazRvRGN4c0drTDh1eHN0cnFSMjZ4NW93c3ZVQlp6XzR2cEQwcXQwT1RBNEU2d3F3d09BeXljTUhSd3NTZnBXOWdPdmM5R0EweXhKd1lwMUlJVGZIV3N3YVNldnFUUW9WVFRkbURoX2tSckIyMkcyRFdYQlB5MGdMRnhZUjY5VWRSY2I0MkVMV1huS0lFRXR2TU90Zy11eDJyWVpNREdkamhsWE5TSURud9IB3wFBVV95cUxObS1tNXk0TFVfZ1NSa3VVZERmVHE2UFpEZlY4YUlTUFBfMDlySVBGMllhRE1pdU11MlZVdkgzMVN4a2pack5DbHdoTVZCZ3JwbTc0ZlkwUlVOYTZxMzMwejlHT3RLRUIyV01NTWg2M2VGdEM3ZEM3aXEyWnllN0ZQNncwV3loeW0tR2I1VUpEWGdIX09qbkdUMmFUTlB1cUUzNmNyY2VSemh6UTJJMmV5ZTdYMWs0b25zeElCaXkwYkRsUTlzTGxGZWx2alNVVnhFSi1WZVZXajFvZm5hVFhj?oc=5",
-     "bn"
-    ]
-   ]
-  },
-  {
-   "id": "aeb8b149bb2",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-17T07:45:56Z",
-   "l": [
-    "ml"
-   ],
-   "t": "SFI यूनिट सचिव को हॉस्टल में प्रवेश न दें; एकल पीठ ने आदेश रद्द किया",
-   "s": "Manorama Online (मलयालम) की रिपोर्ट के मुताबिक: SFI यूनिट सचिव को हॉस्टल में प्रवेश न दें; एकल पीठ ने आदेश रद्द किया। मूल शीर्षक: “എസ്എഫ്ഐ യൂണിറ്റ് സെക്രട്ടറിയെ ഹോസ്റ്റലിൽ പ്രവേശിപ്പിക്കരുത്; സിംഗിൾ ബെഞ്ച് ഉത്തരവ് റദ്ദാക്കി”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "SFI यूनिट सचिव को हॉस्टल में प्रवेश न…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: SFI यूनिट सचिव को हॉस्टल में प्रवेश न दें; एकल पीठ ने आदेश…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — SFI यूनिट सचिव को हॉस्टल में प्रवेश न दें; एकल पीठ ने आदेश…",
-    "SFI यूनिट सचिव को हॉस्टल में प्रवेश न दें; एकल पीठ ने आदेश… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Manorama Online: SFI यूनिट सचिव को हॉस्टल में प्रवेश न दें; एकल पीठ ने आदेश रद्द किया",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "SFI यूनिट सचिव को…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Manorama Online",
-     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQWJRYjY5OS1pLVp3b2pQTnhROUJTY2tYWmxtdExZbGFRQ0ZkcHd4RTRMVGtfdzJ2VXhMZlA5cUVtUlhiRVFBQ29uSWNEMy1VRXRmXzI1aG56bXBvWTExNlMxei11bXhYdjdtNE1ITG9jcG15VkJTZDk2N1pGU0hNUkZrUnd3TnY1Snc3ZER4VWY0b240NTdEZ2tzdDc3WU4wRWdnMnd2TFpvN1JNdlFUYy0wdXdnbEdxbUpqbHV3UE55azNMNHlKN1VLbFAtT0ZLRWstZVZIOFQwN0hM?oc=5",
-     "ml"
-    ]
-   ]
-  },
-  {
-   "id": "a060951aa62",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-17T07:40:44Z",
-   "l": [
-    "ta"
-   ],
-   "t": "निजी स्कूलों में अतिरिक्त शुल्क: सेवानिवृत्त उच्च न्यायालय के न्यायाधीश की अध्यक्षता में समिति! राजमोहन",
-   "s": "DinaMani (तमिल) की रिपोर्ट के मुताबिक: निजी स्कूलों में अतिरिक्त शुल्क: सेवानिवृत्त उच्च न्यायालय के न्यायाधीश की अध्यक्षता में समिति! राजमोहन। मूल शीर्षक: “தனியார் பள்ளிகளில் கூடுதல் கட்டணம்: ஓய்வுபெற்ற உயர்நீதிமன்ற நீதிபதி தலைமையில் குழு! ராஜ்மோகன்”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "निजी स्कूलों में अतिरिक्त शुल्क:…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तमिल"
-   ],
-   "hooks": [
-    "ब्रेकिंग: निजी स्कूलों में अतिरिक्त शुल्क: सेवानिवृत्त उच्च न्यायालय…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — निजी स्कूलों में अतिरिक्त शुल्क: सेवानिवृत्त उच्च न्यायालय…",
-    "निजी स्कूलों में अतिरिक्त शुल्क: सेवानिवृत्त उच्च न्यायालय… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "DinaMani: निजी स्कूलों में अतिरिक्त शुल्क: सेवानिवृत्त उच्च न्यायालय के न्यायाधीश की अध्यक्षता में समिति! राजमोहन",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: तमिल मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "निजी स्कूलों में…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "DinaMani",
-     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZS1vVElQVFU4bTlINEtlcXljdmNRcTFTR29JOGlTaDJWTWpYLTZQbkdwdWJfU1U0ZU1HSlBJNHNNc19FWEdmY1JXOG81RW9IcWZaQUQ3a3JWQkk0TnJaMnRaQkJwVHNYcjdWMTlmcXVLcmVtNjBtTUw3bkVCWmtSR1F3bWpDVVRzVzlfX0MxWS1fTVZXdjlwd3V1aTN5S19FNzg4ak15RkpMclkxMWx4a0lPQXFrOWZVN2hCeXVhVk5HcllPeUxfakVURTd1QkVFeWdEMlZJNVjSAeYBQVVfeXFMT2lPNlNIX040VmRESEZWSWZDRWdYRUVYTWZkTTI5MXJpa1JvTzhXUnNGYzFfZFFJUmNlcE9TZWctR2FfbmJ0X0QtaDA4NEluV0lwTjVPajNsaVJHRHdUQmVMeDRIdzhVWG1jbGYxcS1kZTktSVhBaVZaMDd4MC1aaFNEdVd2SUNQVktTc0ZLNk0zVWZmczBBbnp1WjFMLVprS1FjZGZLUUw3dGRUWWhwNG9vLUF0bFF2ek5DeHhuUzRKR01hSms3alV1VV9TOWk3WnFuTkxKcUpURms3cFIwVGhDaHBheXc?oc=5",
-     "ta"
-    ]
-   ]
-  },
-  {
-   "id": "a932db0b013",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-17T07:26:19Z",
-   "l": [
-    "te"
-   ],
-   "t": "क्या आपने देखा है यह क्यूट वीडियो जो सामंथा ने बेबी के लिए पिता और चाची के सुरों को शेयर किया है?",
-   "s": "AP7AM (तेलुगु) की रिपोर्ट के मुताबिक: क्या आपने देखा है यह क्यूट वीडियो जो सामंथा ने बेबी के लिए पिता और चाची के सुरों को शेयर किया है?। मूल शीर्षक: “బాబు కోసం తండ్రి, అత్త సరిగమలు.. సమంత షేర్ చేసిన ఈ క్యూట్‌ వీడియో చూశారా?”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "क्या आपने देखा है यह क्यूट वीडियो जो…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "ब्रेकिंग: क्या आपने देखा है यह क्यूट वीडियो जो सामंथा ने बेबी के लिए…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — क्या आपने देखा है यह क्यूट वीडियो जो सामंथा ने बेबी के लिए…",
-    "क्या आपने देखा है यह क्यूट वीडियो जो सामंथा ने बेबी के लिए… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "AP7AM: क्या आपने देखा है यह क्यूट वीडियो जो सामंथा ने बेबी के लिए पिता और चाची के सुरों को शेयर किया है?",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "क्या आपने देखा है यह…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "AP7AM",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMF9SWFZKRlFYNlRmN2hoeEUzXy1UUUFJbHhHUjc4Z3E2c0tvVXBRYWhHUEMtV3FJY1FMaDBjRDYtbzlhLV9PbzY5aVJiVXVsWWFxS1NURi1pOEVvTm0yNmc5N1k3NFJZZWFlXzdPM0ZHc0ZjakpvQko2X0RZTTdjME02aGh3dUd5V2ZJZ0N6YmEzWGowMjRxdmx1eG5BUkk?oc=5",
-     "te"
-    ]
-   ]
-  },
-  {
-   "id": "a796ebf4d2d",
-   "auto": 1,
-   "c": "न्यायपालिका",
-   "ts": "2026-12-17T07:24:49Z",
-   "l": [
-    "en"
-   ],
-   "t": "सुप्रीम कोर्ट ने केंद्र से पुरुष बलात्कार पीड़ितों के बारे में क्यों पूछा?",
-   "s": "TheWire.in (अंग्रेज़ी) की रिपोर्ट के मुताबिक: सुप्रीम कोर्ट ने केंद्र से पुरुष बलात्कार पीड़ितों के बारे में क्यों पूछा?। मूल शीर्षक: “Why the Supreme Court Asked the Centre About Male Rape Survivors”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "सुप्रीम कोर्ट ने केंद्र से पुरुष…",
-   "en": "Why the Supreme Court Asked the Centre About Male Rape Survivors",
-   "keys": [
-    "न्यायपालिका",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: सुप्रीम कोर्ट ने केंद्र से पुरुष बलात्कार पीड़ितों के बारे…",
-    "न्यायपालिका से जुड़ी बड़ी ख़बर — सुप्रीम कोर्ट ने केंद्र से पुरुष बलात्कार पीड़ितों के बारे…",
-    "सुप्रीम कोर्ट ने केंद्र से पुरुष बलात्कार पीड़ितों के बारे… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "TheWire.in: सुप्रीम कोर्ट ने केंद्र से पुरुष बलात्कार पीड़ितों के बारे में क्यों पूछा?",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#SupremeCourt",
-    "#Law",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "सुप्रीम कोर्ट ने…",
-    "न्यायपालिका"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "TheWire.in",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxQZmM5Y2hWUGw3cHRScE1pbDR2cGVxbktLLVAwdGFWMlNhRERQei04bldlTzJPdFNRaE9QWWlSazBmazk4YmhkM0FXUzdDcEo1a2xtM1oxMFRWYk5TVmRMalhCeDc0ZGhiaGJkeDliRkxtX1JETFdNaVRtLVBXRG0zOWp2bks1bHIxNlBvSllKWEFDTkpVNjNoLXZseVAzQdIBowFBVV95cUxQRm44UC1qbzRGdmdFRDNOVVphdTN3Q1p1NElOdE03b1VkOGd6YTdaSzFEUzBEbllmWU13cG1hOXZ2TGt5dVJBNExIbkFrWFQ5dy1RRFVJbTNuNzhEaVV5dVk2c25STmxJcmRyQmJfQkxSUlB4eG1oRnRiWUZqUEtlODhxLVUzeGluQ3poTHJIbW4zOVdUeUp5T3lfYURpVGF3MGw4?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "a34b0170916",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-17T07:24:13Z",
-   "l": [
-    "gu"
-   ],
-   "t": "जामनगर बार एसोसिएशन का चुनाव कल होगा: अध्यक्ष सहित…",
-   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: जामनगर बार एसोसिएशन का चुनाव कल होगा: अध्यक्ष सहित…। मूल शीर्षक: “જામનગર બાર એસોસીએશનની ચૂંટણી આવતીકાલે યોજાશે : પ્રમુખ સહિતન…”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "जामनगर बार एसोसिएशन का चुनाव कल होगा:…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "गुजराती"
-   ],
-   "hooks": [
-    "ब्रेकिंग: जामनगर बार एसोसिएशन का चुनाव कल होगा: अध्यक्ष सहित…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — जामनगर बार एसोसिएशन का चुनाव कल होगा: अध्यक्ष सहित…",
-    "जामनगर बार एसोसिएशन का चुनाव कल होगा: अध्यक्ष सहित… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Gujarat Samachar: जामनगर बार एसोसिएशन का चुनाव कल होगा: अध्यक्ष सहित…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: गुजराती मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "जामनगर बार एसोसिएशन का…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Gujarat Samachar",
-     "https://news.google.com/rss/articles/CBMitwJBVV95cUxPVlJXZWk4dnpqSzd5YlVNVHRRTWlWMU4xUVRoaTZuWjJTeDM0SXNtQUxlbGxFTkM1anhJUEl1R09QbXpCU2xwSXBDcFZ0QUVNQUFFZU1RV3JtcG1LenhWUUVBN2R3anljaFRHdmNlUHE3UkpfazYzTE1NN2lzYUltcG11M1JHaFVQVmhVT1g1eW9vUnR5OU5FdGVmeTNjTTVOQ0xRM3MyRWV5enZ3VmRnSUp1NFBScUtHSmxRdVRzZmF3dUMzVFlZNXVaV3p1Nm1tVnV5RHdoS25kTzVZdWR3RW44MHVHbnpvc1pwNU51VlEyTWI0R3dRdFBIeGJLQzdpT0JyWjlQWEVqdmVEa2lLcnhyUlM2UzR4YU96M0JTUEpZT2o2Z0RDUWREZEd4MS1NQUpjR29kaw?oc=5",
-     "gu"
     ]
    ]
   }
@@ -3674,6 +3680,297 @@
    ]
   },
   {
+   "id": "aba33ed7b79",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-17T10:05:29Z",
+   "l": [
+    "ml"
+   ],
+   "t": "योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव करने उतरे, रोने लगे; सपा ने खोला दरवाजा | योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव करने",
+   "s": "Mathrubhumi (मलयालम) की रिपोर्ट के मुताबिक: योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव करने उतरे, रोने लगे; सपा ने खोला दरवाजा | योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव करने उतरे, रोने लगे। मूल शीर्षक: “യോഗിയെ കണ്ടതിന് പിന്നാലെ നിയമസഭ ഉപരോധിക്കാനിറങ്ങി മന്ത്രി സഞ്ജയ് നിഷാദ്, കരച്ചിൽ; വാതിൽ തുറന്നിട്ട് എസ്പി | യോഗിയെ കണ്ടതിന് പിന്നാലെ നിയമസഭ ഉപരോധിക്കാനിറങ്ങി മന്ത്രി സഞ്ജയ് നിഷാ”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "योगी से मिलने के बाद मंत्री संजय निषाद…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "मलयालम"
+   ],
+   "hooks": [
+    "ब्रेकिंग: योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव…",
+    "योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Mathrubhumi: योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव करने उतरे, रोने लगे; सपा ने खोला दरवाजा | योगी से मिलने के बाद…",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मलयालम मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "योगी से मिलने के बाद…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Mathrubhumi",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ05SempxMVNGU1VxaU15SmV3VFFLWFZTa1dmcGdLLXI3aTZIMG84bDBkY1QwTzZsLVlkWEh1cVBwbjNlTVZmcGhqTUNUVWRkaC0yaElPNzI5emdzWHR1SjdnQ2dQaUcwWFFhRWl6azJJeDQ4X1U0VWxYSGVkWTVLVFptcHBkWWRwaEJkSEVOWUw4eGg2andBVNIBngFBVV95cUxNaDZMcUYzN0FIRWJzdkhWdXZRMWNDVGlLZWEwREpTYjdNb1Z5bjI5bWNlRS1XZHprTF9BVi0wOFRtYnhNeU1NWTAtaElRRk0zN1RmOF81RFJ2bFpZc2hfbS1GdGJZWmFLSW9hMXBBYVNxREJtS0d6SU9YSkZEbmhnalRfZ1VCUllKdjM1dnJYYm05MXVUanFFbVN6TWtKUQ?oc=5",
+     "ml"
+    ]
+   ]
+  },
+  {
+   "id": "ad58070994d",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-17T10:03:42Z",
+   "l": [
+    "te"
+   ],
+   "t": "Nishad Party | यूपी विधानसभा चुनाव के दौरान एनडीए में मतभेद.. लखनऊ में सहयोगी दल निषाद पार्टी का धरना..!",
+   "s": "Namasthe Telangana (तेलुगु) की रिपोर्ट के मुताबिक: Nishad Party | यूपी विधानसभा चुनाव के दौरान एनडीए में मतभेद.. लखनऊ में सहयोगी दल निषाद पार्टी का धरना..!। मूल शीर्षक: “Nishad Party | యూపీ అసెంబ్లీ ఎన్నిక‌ల వేళ ఎన్డీఏలో లుక‌లుక‌లు.. ల‌క్నోలో మిత్ర‌ప‌క్షం నిషాద్ పార్టీ ధ‌ర్నా..!”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "Nishad Party | यूपी विधानसभा चुनाव के…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Nishad Party | यूपी विधानसभा चुनाव के दौरान एनडीए में…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — Nishad Party | यूपी विधानसभा चुनाव के दौरान एनडीए में…",
+    "Nishad Party | यूपी विधानसभा चुनाव के दौरान एनडीए में… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Namasthe Telangana: Nishad Party | यूपी विधानसभा चुनाव के दौरान एनडीए में मतभेद.. लखनऊ में सहयोगी दल निषाद पार्टी का धरना..!",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "Nishad Party | यूपी…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Namasthe Telangana",
+     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSmZwTDI0dUhJX3R0MXdkeGo0VTQzTUdkTlN0eGo1eC1VNE02WEFTZDY4YTFyUHNySElPaGtfek5vd2NIYnBrR0IwTW1mWGpMWUd2QWNhajVtSG04N1R2R3NrYXN6b1g3VlpyMkNjaXBndFZjdDBieU1ZalBEOFlvTTlUdGdRR1V2cXcyTW9Tb2R1U0hyYW9yTTVuNFYtcnpONDRUeVFna1JtaUhiQ2xtQmtlMW1lTGI0dmNPT3JGWUtXTE8taGt0MUtuc25tODJ3SXN4Qm04ZWR4S1R5YTluR1RzN0MyN1Z0?oc=5",
+     "te"
+    ]
+   ]
+  },
+  {
+   "id": "a7eb263db62",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-17T09:33:29Z",
+   "l": [
+    "ta"
+   ],
+   "t": "ट्रांसजेंडर आरक्षण: उच्च न्यायालय का आदेश",
+   "s": "Tamil Murasu (तमिल) की रिपोर्ट के मुताबिक: ट्रांसजेंडर आरक्षण: उच्च न्यायालय का आदेश। मूल शीर्षक: “திருநங்கையர் இடஒதுக்கீடு: உயர் நீதிமன்றம் உத்தரவு”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "ट्रांसजेंडर आरक्षण: उच्च न्यायालय का…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "तमिल"
+   ],
+   "hooks": [
+    "ब्रेकिंग: ट्रांसजेंडर आरक्षण: उच्च न्यायालय का आदेश",
+    "आरक्षण से जुड़ी बड़ी ख़बर — ट्रांसजेंडर आरक्षण: उच्च न्यायालय का आदेश",
+    "ट्रांसजेंडर आरक्षण: उच्च न्यायालय का आदेश — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Tamil Murasu: ट्रांसजेंडर आरक्षण: उच्च न्यायालय का आदेश",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: तमिल मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "ट्रांसजेंडर आरक्षण:…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Tamil Murasu",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUF94azVVR2V4dXdjdGVsMENXUXlxdnJZZGdxTEt3YkZqU3l5OE0zNnBrOFVoWDRLakZ3N3JMUVlTazV3M09GaXY1Ym96cEtwNnA0Z2xfQ0ItVmZjeXlDc3JGb20tZjIxNDUwX25IRkpyakZiTUUwclNjQlZrTUxwZUVpU3B0WVJiQnlvT0IySnh1VjRsWndoVm9Bdm5oemx4Qnc?oc=5",
+     "ta"
+    ]
+   ]
+  },
+  {
+   "id": "a84a393c1b3",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-17T09:30:30Z",
+   "l": [
+    "mr"
+   ],
+   "t": "नागपुर के पास सावनेर में आदिवासी महिला से बलात्कार का आरोप; 80 वर्षीय आरोपी गिरफ्तार",
+   "s": "Nagpur Today (मराठी) की रिपोर्ट के मुताबिक: नागपुर के पास सावनेर में आदिवासी महिला से बलात्कार का आरोप; 80 वर्षीय आरोपी गिरफ्तार। मूल शीर्षक: “नागपूर जवळच्या सावनेरमध्ये आदिवासी महिलेवर अत्याचाराचा आरोप; ८० वर्षीय आरोपीला अटक”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "नागपुर के पास सावनेर में आदिवासी महिला…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "मराठी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: नागपुर के पास सावनेर में आदिवासी महिला से बलात्कार का…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — नागपुर के पास सावनेर में आदिवासी महिला से बलात्कार का…",
+    "नागपुर के पास सावनेर में आदिवासी महिला से बलात्कार का… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Nagpur Today: नागपुर के पास सावनेर में आदिवासी महिला से बलात्कार का आरोप; 80 वर्षीय आरोपी गिरफ्तार",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मराठी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "नागपुर के पास सावनेर…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
+   "src": [
+    [
+     "news",
+     "Nagpur Today",
+     "https://news.google.com/rss/articles/CBMib0FVX3lxTE82MGwyMGQySmJTZVMxY3ZLV1p4eGE0aGFxYnVjWFNtcXYzME1TMDVLT2V5bW9NOXJtZ2tHc1RqY1dDR19XNGowS2g3c2FVWmNGMU5oR2VvRW5OZG1pN3pSQWI2ekNVUHNfbW5aVkNDSQ?oc=5",
+     "mr"
+    ]
+   ]
+  },
+  {
+   "id": "a7493dd9379",
+   "auto": 1,
+   "c": "दलित",
+   "ts": "2026-12-17T09:26:46Z",
+   "l": [
+    "en"
+   ],
+   "t": "राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में त्वरित न्याय और दोषियों को कड़ी सजा देने की मांग की",
+   "s": "Deccan Herald (अंग्रेज़ी) की रिपोर्ट के मुताबिक: राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में त्वरित न्याय और दोषियों को कड़ी सजा देने की मांग की। मूल शीर्षक: “Rahul Gandhi demands swift justice in Dalit lynching case, harsh punishment for guilty”। 2 स्रोतों ने यह ख़बर दी।",
+   "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "2 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 57,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "राहुल गांधी ने दलित युवक की पीट-पीटकर…",
+   "en": "Rahul Gandhi demands swift justice in Dalit lynching case, harsh punishment for ",
+   "keys": [
+    "दलित",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में…",
+    "दलित से जुड़ी बड़ी ख़बर — राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में…",
+    "राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Deccan Herald: राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में त्वरित न्याय और दोषियों को कड़ी सजा देने की मांग की",
+    "National Herald: राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में न्याय की मांग की, दोषियों को कड़ी सजा देने की मांग की",
+    "2 स्रोतों में ख़बर"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Dalit",
+    "#दलित",
+    "#DalitLivesMatter",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "राहुल गांधी ने दलित…",
+    "दलित"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
+   "src": [
+    [
+     "news",
+     "Deccan Herald",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYjZQUGVJSExhOFV2eGNGMld3THlQeGlWVXlpUkl4M0ZqS0czTVhXZkV1eWFwMzl3dWcyaS1aY0NoZFMzSWIxNW5oTTlWLXNqa3podFUwNXhtRG5iT19Gb2c4TjBiTTI3ZGVXdl9aMFpxbW9NMzRaV0ZEOFRnc1R3aW5VV0ZTZndUX3FpbWZzTTQ2cmhUT1RQNnZaRTJ2ckw2Q1lSaHRqd3A4Ylg0T0Fja0V0WEttTlVCNndvZmhFNFI2YlZVVWJN?oc=5",
+     "en"
+    ],
+    [
+     "news",
+     "National Herald",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGhoNkFVZUY1NzI4Rk9iYzljcUNFUTE1Wm5waEtGUF9fTG82UVFkNE44ck1LZlhROFdINE5NRmpGTF9HNTJTOHA4RU0yS2U5VTZFY3VGWFY3RnZkVG9xQjN2TnQtRERKRmN4eEdEZHg4UC04ellFUC1GWFl4Tk50T01GMmpRbWVGVUxQRzVNY2JCQndINmlKUzRHUFQtSjRTV3pXM1o3WGdWclJjaTBnVElFV2JxNFM5ejE5b2tmZ9IBzAFBVV95cUxPWTdFQVltU0VRaW92VEdMY0JEYkZLekhzQ1huYUxLVGNDT0pPRWFYVDVWVjJHVWNqdEY1d2czSEJ2dFB5RE1BS3U4bkp3UFZjVl9yY3BIUU9sMW5odjlHaVlMWGpYM0tPdDVqMUE5LVFPZFRhOHdmWFpTZlAtbXZDVHRaUk9MMldaUkVMTlV2SHppUE5HaXJzUDdCc1k4ZUdJSmZpX21SZURxem92VHg0NGpGcUlRbUEySU1uRjZCTmN4THJUTU9fX3JqLWQ?oc=5",
+     "en"
+    ]
+   ]
+  },
+  {
    "id": "a32e0a68a5e",
    "auto": 1,
    "c": "ट्रांसजेंडर",
@@ -3736,7 +4033,7 @@
     [
      "news",
      "India Today",
-     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa1d4WWpBWkIwTldYOHZsRmdLOHprYkdrSDg2TDludzJ1bHVjQWV1cEw2d29jdUt4R3BBcnhSRjNpLUVLMjhUWXl0a3lxR2U0SEVyaWxYWjVTRmNqOGZrUUhoeEdkVmR5NGY0SDR3V3dsOUU1T2tadC0xZ0ZaZzRHei1kckJBakJwRUNvbVV3Vk5mVWJ2VThpMDJNdTNJR3owQmR3bGpjaEljQnlNbGZrMmIyM004dVlHY2xHMkVSNVZjcS1VZERyN19RbFc5SU9ZLW5WaVczZHBpclXSAeABQVVfeXFMUExKSm1WTG80c2g1TjV1MS1fSGxZSFkxX3E1bFFIekZhRGtBSEx4Q0hMMnhkVTVORzJtbV9VRy1ZZEtIZklkMkROTGZZXzJlNmVOZXp4LXA1aURoQ3BJMjNuZU9heXJxX0NUSmI5YWNLYW5aeHQ3cjZMeXViVjdabUl3SGdaUTRoeHo1c2VLTkRwZXZNNDRmZzV5SUd3Z0NCRTczTmN5VlctZVZGbVRMWi1mTjltOUFab21Nb2hldF9ibk1idVpjMmE5VTIydXdWcjZNc1FZTXhaUDByZUJTeWI?oc=5",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQa1d4WWpBWkIwTldYOHZsRmdLOHprYkdrSDg2TDludzJ1bHVjQWV1cEw2d29jdUt4R3BBcnhSRjNpLUVLMjhUWXl0a3lxR2U0SEVyaWxYWjVTRmNqOGZrUUhoeEdkVmR5NGY0SDR3V3dsOUU1T2tadC0xZ0ZaZzRHei1kckJBakJwRUNvbVV3Vk5mVWJ2VThpMDJNdTNJR3owQmR3bGpjaEljQnlNbGZrMmIyM004dVlHY2xHMkVSNVZjcS1VZERyN19RbFc5SU9ZLW5WaVczZHBpclU?oc=5",
      "en"
     ]
    ]
@@ -4138,6 +4435,69 @@
    ]
   },
   {
+   "id": "a4d3878244d",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-17T09:05:17Z",
+   "l": [
+    "en"
+   ],
+   "t": "अखिलेश यादव ने निषाद समुदाय की आरक्षण की मांग को लेकर बीजेपी पर सवाल उठाए",
+   "s": "Vartha Bharati (अंग्रेज़ी) की रिपोर्ट के मुताबिक: अखिलेश यादव ने निषाद समुदाय की आरक्षण की मांग को लेकर बीजेपी पर सवाल उठाए। मूल शीर्षक: “Akhilesh Yadav questions BJP over Nishad community's reservation demand”। 2 स्रोतों ने यह ख़बर दी।",
+   "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "2 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 57,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "अखिलेश यादव ने निषाद समुदाय की आरक्षण…",
+   "en": "Akhilesh Yadav questions BJP over Nishad community's reservation demand",
+   "keys": [
+    "आरक्षण",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: अखिलेश यादव ने निषाद समुदाय की आरक्षण की मांग को लेकर…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — अखिलेश यादव ने निषाद समुदाय की आरक्षण की मांग को लेकर…",
+    "अखिलेश यादव ने निषाद समुदाय की आरक्षण की मांग को लेकर… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Vartha Bharati: अखिलेश यादव ने निषाद समुदाय की आरक्षण की मांग को लेकर बीजेपी पर सवाल उठाए",
+    "The Hans India: अखिलेश ने निषाद समुदाय की आरक्षण की मांग को लेकर बीजेपी पर निशाना साधा",
+    "2 स्रोतों में ख़बर"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "अखिलेश यादव ने निषाद…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Vartha Bharati",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSEtjcFVNNk1SR1Qxdmt0R21BZFlELU5EcTd1YW9ILW1mblV1OEU0X0gtM2tzTUFhSHNDNTZ6QkxEQ0xUNnp6aks2RHlwcU1naXVxdzBkeE1lSjluYjF4amJnTEl1a2F6WllFYXRGWWdUeV9mQnoyVG9hLW16N0llZEFMVXpIV0xkX3o5UldqSE5mWmJyb0NWZG8wb09vTDF3bHFYNlRXOS1RdF9RTEZ5ZU1mZ3pZY19X0gG-AUFVX3lxTFBUREtmYjVSZU84WW94aEs3M1pyUGR5RHJXOFdlYmwxMXRQb3J6UVlNdzBEbVpEcHNKVjJoVm1uclUzOWEwRGE3cGdGU0JGMFJTQTZkTGV1b2UzQWlVMUVLMDBscDhxR0l0S3lXc1V2MkU1S0ZMbHp4dEYzUXNuSkJRTTRpY19VektBaGFlUmNGZGZOSnRtTGY0QWNRUktqT3dMNExvZ1NfSmVxcG9xR2s2bE9JYU5YX3BZODZxNGc?oc=5",
+     "en"
+    ],
+    [
+     "news",
+     "The Hans India",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT0JCYWxDSmo4V1BFbm1CXzlxODZBWUxUMjFXRFNNdGNoeFQ2MTA1REhDOXJQQUl4dmJ3T1BGazh5NmdSTjUtMjFBb3ZBVmRRVGFVOFlKRW5UVl9NelBadFhVZDhRcUlnWUotZ09jbHhtRHQtZ25TaXdwWTRNTDhQQWdHTTcwQ3d1TXhDM1NLUlVvMDdhMUhtWFVnVm9tWHJRemNZc3g3VkRPYVNLcTJFazdWd9IBuAFBVV95cUxNUVhkU0ZlQ3hhNHYxR1Z1R1Q2Rk9XMzVDVEZ1YU1RZmtKZ3Z3bU1pSWkzZVB3RUJmVkozLUZFYjZXRkFmQTRTOTlRMWM4S0xCZzEteGhZcEY5UnE0MFN0VFJ4RmxnX3ZIb2NTa0NKNzZjT254WU8wMnJfMWgtQWxZZzVPS1hIdHllRXQ5ZHNUY09BYjRzV0tBQkhMSjFTZ2V0eXMzeXAzU2h6anJScFQ1RDhqaVRPaVNu?oc=5",
+     "en"
+    ]
+   ]
+  },
+  {
    "id": "a18662670db",
    "auto": 1,
    "c": "आरक्षण",
@@ -4190,6 +4550,63 @@
      "news",
      "Gujarat Vandan",
      "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSWhXSVZvWldYY082cnlMTDhhcDUzUGpFOU1DYWsyZzhYMFowcWViX2dVTG9ZQUd0Q3BTdlVQLWlyQmIwWDRiNmNNS1FpQzZyVmJNZWV5MHA1MDZZUWlycFFDSHNpVTZxdWs4Q25NNlF2ZWtfX0haU2RfdzUzNmU3T0NCSGRaYjE1dFFTNWhlVy1HcEZ1d0pQWHRiNWdrVEhEbmEyTkthOVlxcHFvbkh1QWhKZVRYT3BQbXQwWm03Zkl6V0xJ?oc=5",
+     "gu"
+    ]
+   ]
+  },
+  {
+   "id": "a3030506275",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-17T08:48:51Z",
+   "l": [
+    "gu"
+   ],
+   "t": "निशाद आरक्षण मुद्दे पर यूपी में हाईवोल्टेज ड्रामा: विधानसभा का घेराव करने निकले मंत्री संजय निषाद फूट-फूटकर रो पड़े",
+   "s": "Gujarat Vandan (गुजराती) की रिपोर्ट के मुताबिक: निशाद आरक्षण मुद्दे पर यूपी में हाईवोल्टेज ड्रामा: विधानसभा का घेराव करने निकले मंत्री संजय निषाद फूट-फूटकर रो पड़े। मूल शीर्षक: “નિષાદ અનામત મુદ્દે UPમાં હાઈવોલ્ટેજ ડ્રામા: વિધાનસભા ઘેરાવ માટે નીકળેલા મંત્રી સંજય નિષાદ ધ્રુસકે-ધ્રુસકે રડી પડ્યા”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "निशाद आरक्षण मुद्दे पर यूपी में…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "गुजराती"
+   ],
+   "hooks": [
+    "ब्रेकिंग: निशाद आरक्षण मुद्दे पर यूपी में हाईवोल्टेज ड्रामा:…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — निशाद आरक्षण मुद्दे पर यूपी में हाईवोल्टेज ड्रामा:…",
+    "निशाद आरक्षण मुद्दे पर यूपी में हाईवोल्टेज ड्रामा:… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Gujarat Vandan: निशाद आरक्षण मुद्दे पर यूपी में हाईवोल्टेज ड्रामा: विधानसभा का घेराव करने निकले मंत्री संजय निषाद फूट-फूटकर रो पड़े",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: गुजराती मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "निशाद आरक्षण मुद्दे पर…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Gujarat Vandan",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPenhVWWViSXM1dXRIVlk1TXNHLV9ZWTZGeFlSR0cwZGwzNi0tNnVPQWI2LWZHcWxBTlB4SHJ4R29PNkRkclE1Y1RnMzBiWFlCbEthaURac091TTJzdHQ5VWVYQlpaRnc1V1ZGWkRHdmpCWnpCN3FXM0lmMkJEQ2dZVGFISlNBN2phVXk4Q1EyMzBUY0RWOVFma3BIc1RKM2NYR3BJTlFXcXFtRjgzRDJkVVBwVWhpZw?oc=5",
      "gu"
     ]
    ]
@@ -4252,15 +4669,15 @@
    ]
   },
   {
-   "id": "a0456477ecc",
+   "id": "a2985d72caf",
    "auto": 1,
    "c": "दलित",
-   "ts": "2026-12-17T08:33:04Z",
+   "ts": "2026-12-17T08:30:32Z",
    "l": [
     "en"
    ],
-   "t": "राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में न्याय की मांग की, दोषियों को कड़ी सजा देने की मांग की",
-   "s": "National Herald (अंग्रेज़ी) की रिपोर्ट के मुताबिक: राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में न्याय की मांग की, दोषियों को कड़ी सजा देने की मांग की। मूल शीर्षक: “Rahul Gandhi seeks justice in Dalit lynching case, harsh punishment for guilty”। 2 स्रोतों ने यह ख़बर दी।",
+   "t": "‘दलित की जान सस्ती नहीं है’: राहुल गांधी ने रायबरेली लिंचिंग मामले में न्याय की मांग की",
+   "s": "Telegraph India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: ‘दलित की जान सस्ती नहीं है’: राहुल गांधी ने रायबरेली लिंचिंग मामले में न्याय की मांग की। मूल शीर्षक: “‘A dalit's life is not cheap’: Rahul Gandhi seeks justice in Raebareli lynching case”। 2 स्रोतों ने यह ख़बर दी।",
    "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
    "sig": [
     "2 रिपोर्टें, 1 भाषाओं में"
@@ -4269,20 +4686,20 @@
    "m": 85,
    "f": 92,
    "q": 75,
-   "kw": "राहुल गांधी ने दलित युवक की पीट-पीटकर…",
-   "en": "Rahul Gandhi seeks justice in Dalit lynching case, harsh punishment for guilty",
+   "kw": "‘दलित की जान सस्ती नहीं है’: राहुल…",
+   "en": "‘A dalit's life is not cheap’: Rahul Gandhi seeks justice in Raebareli lynching ",
    "keys": [
     "दलित",
     "अंग्रेज़ी"
    ],
    "hooks": [
-    "ब्रेकिंग: राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में…",
-    "दलित से जुड़ी बड़ी ख़बर — राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में…",
-    "राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में… — पूरा मामला क्या है?"
+    "ब्रेकिंग: ‘दलित की जान सस्ती नहीं है’: राहुल गांधी ने रायबरेली…",
+    "दलित से जुड़ी बड़ी ख़बर — ‘दलित की जान सस्ती नहीं है’: राहुल गांधी ने रायबरेली…",
+    "‘दलित की जान सस्ती नहीं है’: राहुल गांधी ने रायबरेली… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "National Herald: राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में न्याय की मांग की, दोषियों को कड़ी सजा देने की मांग की",
     "Telegraph India: ‘दलित की जान सस्ती नहीं है’: राहुल गांधी ने रायबरेली लिंचिंग मामले में न्याय की मांग की",
+    "The Times of India: 'दलित की जान सस्ती नहीं है': राहुल गांधी ने रायबरेली लिंचिंग मामले में न्याय में देरी का दावा किया",
     "2 स्रोतों में ख़बर"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
@@ -4294,7 +4711,7 @@
     "#HindiNews"
    ],
    "thumb": [
-    "राहुल गांधी ने दलित…",
+    "‘दलित की जान सस्ती…",
     "दलित"
    ],
    "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
@@ -4302,14 +4719,14 @@
    "src": [
     [
      "news",
-     "National Herald",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaGhoNkFVZUY1NzI4Rk9iYzljcUNFUTE1Wm5waEtGUF9fTG82UVFkNE44ck1LZlhROFdINE5NRmpGTF9HNTJTOHA4RU0yS2U5VTZFY3VGWFY3RnZkVG9xQjN2TnQtRERKRmN4eEdEZHg4UC04ellFUC1GWFl4Tk50T01GMmpRbWVGVUxQRzVNY2JCQndINmlKUzRHUFQtSjRTV3pXM1o3WGdWclJjaTBnVElFV2JxNFM5ejE5b2tmZ9IBzAFBVV95cUxPWTdFQVltU0VRaW92VEdMY0JEYkZLekhzQ1huYUxLVGNDT0pPRWFYVDVWVjJHVWNqdEY1d2czSEJ2dFB5RE1BS3U4bkp3UFZjVl9yY3BIUU9sMW5odjlHaVlMWGpYM0tPdDVqMUE5LVFPZFRhOHdmWFpTZlAtbXZDVHRaUk9MMldaUkVMTlV2SHppUE5HaXJzUDdCc1k4ZUdJSmZpX21SZURxem92VHg0NGpGcUlRbUEySU1uRjZCTmN4THJUTU9fX3JqLWQ?oc=5",
+     "Telegraph India",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTYxM0h5WVNNZHBCeWNDUjNveTFkOVdIVE9mQkFPSk1LZm1tVGM2Nk5iRTZaSkRnTXl0YllKVVpOTzhQc3pGMHlhVnMzbVJncDJ1TG5vaFZvLTJrNGxEbnR4UFlMelJxSW5KWXBBSnpkWUZaS2RIMEhZUy1YeVBYYWl0Q3hGZUVTTUdUWlNBbUhqRVJpVXFUajdjd0hEWGRodnhnMDJ0NlRsY0VrekhlekFzVDcwSVZ5MXNLTkVn0gHDAUFVX3lxTE1NWUMwdmhrZXFvbS13cnMwM2MwVXdaeW5vTG4tOEwxeTBjdUJEUWtRMjFodUw2Qi1NQ2Izakp6VzdualFpZThfSWFMcU9kNDUzWGhLTUFaeHpsUzBvYmhHLW15OVZiTDBpVFNMa1FlV3ZmTHZ5eWhYcEtjRkkwaXdRM1d5OWx2OEV2dDYza3pGaFAtWHVLMkptQVFVTU1WVlNVSWEzd3k0WFhKMFFVYTIyMVJpQnY1aUJ2S1dOWm1WM00tWQ?oc=5",
      "en"
     ],
     [
      "news",
-     "Telegraph India",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTYxM0h5WVNNZHBCeWNDUjNveTFkOVdIVE9mQkFPSk1LZm1tVGM2Nk5iRTZaSkRnTXl0YllKVVpOTzhQc3pGMHlhVnMzbVJncDJ1TG5vaFZvLTJrNGxEbnR4UFlMelJxSW5KWXBBSnpkWUZaS2RIMEhZUy1YeVBYYWl0Q3hGZUVTTUdUWlNBbUhqRVJpVXFUajdjd0hEWGRodnhnMDJ0NlRsY0VrekhlekFzVDcwSVZ5MXNLTkVn0gHDAUFVX3lxTE1NWUMwdmhrZXFvbS13cnMwM2MwVXdaeW5vTG4tOEwxeTBjdUJEUWtRMjFodUw2Qi1NQ2Izakp6VzdualFpZThfSWFMcU9kNDUzWGhLTUFaeHpsUzBvYmhHLW15OVZiTDBpVFNMa1FlV3ZmTHZ5eWhYcEtjRkkwaXdRM1d5OWx2OEV2dDYza3pGaFAtWHVLMkptQVFVTU1WVlNVSWEzd3k0WFhKMFFVYTIyMVJpQnY1aUJ2S1dOWm1WM00tWQ?oc=5",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVDFTdW44eG1VdURlSXYzcTVsRUJqWnB1ejBwaGRlcTRLQ3dtWDRrb1VwSm83ZXZPSDdfSnlpSzZnaXNBZ3RjYVUtQktreFFZNUxJX0lFOC1EOEtMX3VPajU3bmg5b0czVmZSYXJvZGVQMDNReV95dTNQczV4ajZ0a0ZkT0lxdU5nRUt6OUdmc1FRYmFwcld3Mjd1QndwNHlBbXN0NW1wMkdPMW9FZ0JMRmE1ZnVLN04zbUJha2pDOVRpY0xfUGw5VUtZZXRQMHU5YlRMcGFqVTl1dzg4OGEtSTVrbUFiOVFwVzhyalV30gHzAUFVX3lxTE9CaWkxUjdvRjB2RUxsaFBsa1NPTERrUmpFejN6Qjhla1g5UUN6SFhpeWJnZlp1ZVczTWF1M1RQdWxXTGh3Z2VPVjhtcXc1czZhR0pnZERwV202dGd6UnNuYTJzZGpxb2ZFNDVzcDVlNG95ZVduaEQ0Vy1pbGNYQVQxRXNrNjBCZHFzc05rQ1Fsd2p6TEkwOGh4RTJKNDFYZGt3ckdRZnNfY05COWx4UjJLRHJ6T0JHd184YkI3RkhvWjZnN0swWXA4eUFDMElScV9LNThoMWFoRXk5U2ItcUZwOTYyRjlFd1Y5MVo1QnVjaHFYcw?oc=5",
      "en"
     ]
    ]
@@ -4368,6 +4785,69 @@
      "SouthLive",
      "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWG5VVWMyeTMwUFF1T19ZdEtVRmJ5NkZfM1VrcXhGSVJtTTFtbXhiSEVQOEJkTmpUb0lzQjNfOHh1enlvWEozT0tLOWo0U2Q5Q0NXYjJsandtN1FTd08wT19uazdXRlBDLWVIbFRwN3V2aUNRdDdDMUtPbGdXRm9DU2pKZW1iT0M0aElSWkhoaFBGTFp0VkE?oc=5",
      "ml"
+    ]
+   ]
+  },
+  {
+   "id": "a42245396fa",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-17T08:19:00Z",
+   "l": [
+    "hi"
+   ],
+   "t": "निषाद आरक्षण के आंदोलन पर संजय निषाद को मिला ओमप्रकाश राजभर का साथ, बोले-संजय जी संघर्ष करो हम तुम्हारे साथ - om prakash rajbhar supports dr sanjay nishad prote",
+   "s": "Jagran (हिंदी) की रिपोर्ट के मुताबिक: निषाद आरक्षण के आंदोलन पर संजय निषाद को मिला ओमप्रकाश राजभर का साथ, बोले-संजय जी संघर्ष करो हम तुम्हारे साथ - om prakash rajbhar supports dr sanjay nishad protest for demand of nishad community reservation in sch। 2 स्रोतों ने यह ख़बर दी।",
+   "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "2 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 57,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "निषाद आरक्षण के आंदोलन पर संजय निषाद…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: निषाद आरक्षण के आंदोलन पर संजय निषाद को मिला ओमप्रकाश…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — निषाद आरक्षण के आंदोलन पर संजय निषाद को मिला ओमप्रकाश…",
+    "निषाद आरक्षण के आंदोलन पर संजय निषाद को मिला ओमप्रकाश… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Jagran: निषाद आरक्षण के आंदोलन पर संजय निषाद को मिला ओमप्रकाश राजभर का साथ, बोले-संजय जी संघर्ष करो हम तुम्हारे साथ - om prakash rajbhar…",
+    "AajTak: 'संजय जी संघर्ष करो हम तुम्हारे साथ हैं...', निषाद आरक्षण के आंदोलन पर बोले ओमप्रकाश राजभर",
+    "2 स्रोतों में ख़बर"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "निषाद आरक्षण के आंदोलन…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTWRlUkJmSEQ3Z0J4T3F0bzNGMmZxZW1yZV9ucENaMHI2ODFLemNRWkE5eXk3SldELWd2SjF2TS1JRDVDYXBydWxuWVptY3JacXlsUGFXZ2dXbW1td2tBNnp2U0NWN0hNZkNEcU9QLTVweGJtSkRKaU55SnRnbkwtMm1oMzNnd2NCeXlrbml5UjRreE56ZFZ5MFNCYXVjTG1DMHNxSGRCeVBNdV93U0lmb01XanJ1aUlpTGc1bUoyU1dyYjhrTWVuUHpNWDU0b1VuNTJTdk50bGN1Mi1tVHdLOHBadEZjd2w1ekx4OEpNbEI1dXgwMEV5N0RNSE8yeTh5UTg0RHRUNlJXRXNRamdGSW1tZTczTDI0Q1RrZnY4UVdvVVBWcUFKc3hyUVUxb2YxWnlhblV0Uk1JS1ZCdlBJ?oc=5",
+     "hi"
+    ],
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUtpel9IM0pVWTQ0RHZlSWFwNVVyQXUxcjRzTGZ3MDk2dnZVRmtJZHd5WlRraWhsbkEtN081aUNhMndGX0NVWVRiU2otV1ZEeU5UTjZLaUlIU0JjSVNwYWV0WXpyWDNiZEZ6U2dtWUhwazFmbnZLaW1UQnlfVkJFYTFwbThyMHdLX3AyMm1udF9CUFZfU1dtYUtjUTdGQWxkdEUyN0FBdkVLWEZwTHV1NXEweDFwTTdTRmZuS3dFZURINHQ2c3YwTm5JdjdhR2IxbnhNSjdSdzRFNjUwSWhpT2RoOTY4YU12N1ZoYTZn0gHzAUFVX3lxTFBCWFMtZ1VQeGZRZlZ2R0dJM2JGb0VOSGc2UUozUUhkQW1XUklrZWV1XzhiT0VTd3c3RWxhTW9xaXJpRHFiQThjd3d3bWJwQm5ia3d5Ukd0Sm1EY2VNWjFxRi1wWGNwQVhNbjZkSmFOUF9aQWZWZ045T2YyWVlfMzFYRzZzSXBpVG5ZMm5TOGxPMmFfNWd3LVRHNlViV3h6M0hydkZRT01Xam13V2F0bTVESjBwdTl3dHVOTklQWlpJOXJJMEZEZzZ3UURUQ1loMVR4T0plQU5BczNZdlVQaVRGUFRVTmtlSWhyT0FlZUR1YlJIOA?oc=5",
+     "hi"
     ]
    ]
   },
@@ -4545,484 +5025,6 @@
      "Prahaar.in",
      "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWnVfTGhiRmJlREUyZnVHY0tKMmdNZjBMWFZwY0dYUHNENnBaYVpvcGtOdG12ZjhOdmRkczJuUEtkX3RXaEpJQk81UVBTTEJ3WFdLci1IOWkzODVhY3NsSWQxNjVNU2tRSjctOW14eWNfMUtyLWx5NzE3UlRhZVM4TmxrOURMQUxaLWc?oc=5",
      "mr"
-    ]
-   ]
-  },
-  {
-   "id": "a96b2c1765c",
-   "auto": 1,
-   "c": "ट्रांसजेंडर",
-   "ts": "2026-12-17T07:51:10Z",
-   "l": [
-    "hi"
-   ],
-   "t": "महिला के रूप में मान्यता प्राप्त ट्रांसजेंडर से दुष्कर्म के आरोपी पुरुष पर मुकदमा चल सकता है: अदालत",
-   "s": "ThePrint Hindi (हिंदी) की रिपोर्ट के मुताबिक: महिला के रूप में मान्यता प्राप्त ट्रांसजेंडर से दुष्कर्म के आरोपी पुरुष पर मुकदमा चल सकता है: अदालत। 2 स्रोतों ने यह ख़बर दी।",
-   "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "2 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 57,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "महिला के रूप में मान्यता प्राप्त…",
-   "en": "",
-   "keys": [
-    "ट्रांसजेंडर",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: महिला के रूप में मान्यता प्राप्त ट्रांसजेंडर से दुष्कर्म…",
-    "ट्रांसजेंडर से जुड़ी बड़ी ख़बर — महिला के रूप में मान्यता प्राप्त ट्रांसजेंडर से दुष्कर्म…",
-    "महिला के रूप में मान्यता प्राप्त ट्रांसजेंडर से दुष्कर्म… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "ThePrint Hindi: महिला के रूप में मान्यता प्राप्त ट्रांसजेंडर से दुष्कर्म के आरोपी पुरुष पर मुकदमा चल सकता है: अदालत",
-    "Law Trend: Section 64 BNS | कानूनी रूप से महिला की मान्यता प्राप्त ट्रांसजेंडर महिला से बलात्कार के आरोप में पुरुष पर मुकदमा चलाया जा सकता…",
-    "2 स्रोतों में ख़बर"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Transgender",
-    "#TransRights",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "महिला के रूप में…",
-    "ट्रांसजेंडर"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "ThePrint Hindi",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRFNRNDNUYUFFcnJiNWx5dmlhUkY1akFNc3BuNmxHZTY2cU9oSFFmSWl6WkRhNWJuSEtVX0dnYkUxZGlaMHd2MmVhZlhIeWZoNTJwUlRRWFloNDFldVl6cUFMeTBBaVBIUEN0NXlKWkpnVVMyNms3cGNoSWgtTkVMdVhycllSbXFRRUlCbmhEWmtPYnpHcDhLSngzNF9qUEJjaFd5SHdyN0dWS1hMOGlJZVhmOUNCS0FpSWhv0gHAAUFVX3lxTFBRdGhYT0lfWlM1T29PQkhvaTdMU3ZMbGFWMUpYSWtpNUo2MVZXc1djVzJVM3NzVjFUS0ZXeTI4eXNSS3Vod2xQcVptQkltQkxNRW56WGh1ZzZxNUVycEdWUTBoQlBfemlYb0t1ckp3VXAyVXkxd1d4ZVprdFdBTy1aNDRsSld1YnNBaENlYndVOWxiMFFCd2k0TmJ4V09BZDJGTENZQVVnaE9FTlo5N0l3VFpjZ0ZnRXViRmxJX0JRQQ?oc=5",
-     "hi"
-    ],
-    [
-     "news",
-     "Law Trend",
-     "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3WHFuUmtOdUxieVFMcE1MdEJud1NnR2VBRDNhbzZCam1NNzhTUmxRTlNiVlA4WWhCMXRTUUpfMGwxd0xlam9Hc0JqWXlUVWNyb0dPcGpwbklCeXRNc1lPbHUwM1FJeWhfS2tDdTJ1eXA0Qmwxd3FKZDhXNE1jUQ?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a2ecd40a733",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-17T07:34:28Z",
-   "l": [
-    "ml"
-   ],
-   "t": "छत्तीसगढ़ में आदिवासी आंदोलन: पीएमके ने आरक्षण की 50 प्रतिशत सीमा हटाने के लिए संवैधानिक संशोधन की मांग की | PMK Chief",
-   "s": "Times Kerala (मलयालम) की रिपोर्ट के मुताबिक: छत्तीसगढ़ में आदिवासी आंदोलन: पीएमके ने आरक्षण की 50 प्रतिशत सीमा हटाने के लिए संवैधानिक संशोधन की मांग की | PMK Chief। मूल शीर्षक: “ഛത്തീസ്ഗഡിലെ ആദിവാസി പ്രക്ഷോഭം: സംവരണത്തിന് ഏർപ്പെടുത്തിയ 50 ശതമാനം പരിധി എടുത്തുകളയാൻ ഭരണഘടനാ ഭേദഗതി വേണമെന്ന് പിഎംകെ | PMK Chief”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "छत्तीसगढ़ में आदिवासी आंदोलन: पीएमके…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: छत्तीसगढ़ में आदिवासी आंदोलन: पीएमके ने आरक्षण की 50…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — छत्तीसगढ़ में आदिवासी आंदोलन: पीएमके ने आरक्षण की 50…",
-    "छत्तीसगढ़ में आदिवासी आंदोलन: पीएमके ने आरक्षण की 50… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Times Kerala: छत्तीसगढ़ में आदिवासी आंदोलन: पीएमके ने आरक्षण की 50 प्रतिशत सीमा हटाने के लिए संवैधानिक संशोधन की मांग की | PMK Chief",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "छत्तीसगढ़ में आदिवासी…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Times Kerala",
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM18ydUZPNnNGLWJYSjVoY3dfam5EemFOMVNkVWtmaUxXTS0yLVFuc2s4b2xTNWtCdFNPZ2V4a0ZNakRYR3REZ2RFWEZSaGh1NHFuaGN6SzEzempsclhzRXZudjlLNUFpLXMyamJNNWh0NXY0V2x3RmUtYTdLUFIxdXRrOFQwN1ZIejctcWNqcDVSWWxFbnFYNnBmMHdna1NYSTFob21URjhQY2RKcVVya3ZHcGJXWW5YcmVNWm5hdEFoZ0tkWUtuWlU3SnJGSnJXd3pBNDZhdFhRZw?oc=5",
-     "ml"
-    ]
-   ]
-  },
-  {
-   "id": "a410da82e41",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-17T07:26:00Z",
-   "l": [
-    "te"
-   ],
-   "t": "यूपी में आरक्षण की आग.. विधानसभा को घेरने की निषाद समुदाय की कोशिश.. एनडीए में हलचल!",
-   "s": "News18 Telugu (तेलुगु) की रिपोर्ट के मुताबिक: यूपी में आरक्षण की आग.. विधानसभा को घेरने की निषाद समुदाय की कोशिश.. एनडीए में हलचल!। मूल शीर्षक: “యూపీలో రిజర్వేషన్ల సెగ.. అసెంబ్లీ ముట్టడికి నిషాద్ వర్గం యత్నం.. ఎన్డీఏలో కలకలం!”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "यूपी में आरक्षण की आग.. विधानसभा को…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "ब्रेकिंग: यूपी में आरक्षण की आग.. विधानसभा को घेरने की निषाद समुदाय…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — यूपी में आरक्षण की आग.. विधानसभा को घेरने की निषाद समुदाय…",
-    "यूपी में आरक्षण की आग.. विधानसभा को घेरने की निषाद समुदाय… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 Telugu: यूपी में आरक्षण की आग.. विधानसभा को घेरने की निषाद समुदाय की कोशिश.. एनडीए में हलचल!",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "यूपी में आरक्षण की…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News18 Telugu",
-     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbkxvVWJvcU1jNTNENzJUakx4T2FRSG0wYlpYRXJfekQyVmJsQVdTZTFDQmU2RlJYcENnR2xKWDNWQlpQSkxJckVTWlVPeVlLSE9icHhyMzZhdjEzeC1qWEIxWUZxV3Y3cFNBQk1WUFhBSWtmbXFvWGU2dmR6MXZzTmgyZnBTVkJSSGFlVG41eUhsRjFwdzhuLWxsNzJzUmloR01zYlVmSm54QTV4RjRibC14UGlhX2psUVZZQnR5bmZHVHpSZzFla2xRaTE?oc=5",
-     "te"
-    ]
-   ]
-  },
-  {
-   "id": "af533365afb",
-   "auto": 1,
-   "c": "दलित",
-   "ts": "2026-12-17T07:16:00Z",
-   "l": [
-    "en"
-   ],
-   "t": "'दलित की जान सस्ती नहीं है': राहुल गांधी ने रायबरेली लिंचिंग मामले में न्याय में देरी का दावा किया",
-   "s": "The Times of India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: 'दलित की जान सस्ती नहीं है': राहुल गांधी ने रायबरेली लिंचिंग मामले में न्याय में देरी का दावा किया। मूल शीर्षक: “'A Dalit's life is not cheap': Rahul Gandhi claims justice delayed in Raebareli lynching case”। 3 स्रोतों ने यह ख़बर दी।",
-   "w": "3 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "3 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 65,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "'दलित की जान सस्ती नहीं है': राहुल…",
-   "en": "'A Dalit's life is not cheap': Rahul Gandhi claims justice delayed in Raebareli ",
-   "keys": [
-    "दलित",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 'दलित की जान सस्ती नहीं है': राहुल गांधी ने रायबरेली…",
-    "दलित से जुड़ी बड़ी ख़बर — 'दलित की जान सस्ती नहीं है': राहुल गांधी ने रायबरेली…",
-    "'दलित की जान सस्ती नहीं है': राहुल गांधी ने रायबरेली… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Times of India: 'दलित की जान सस्ती नहीं है': राहुल गांधी ने रायबरेली लिंचिंग मामले में न्याय में देरी का दावा किया",
-    "ANI News: “दलित का जीवन सस्ता नहीं है”: राहुल गांधी ने रायबरेली हत्या मामले में न्याय में देरी का आरोप लगाया",
-    "The News Mill: राहुल गांधी ने रायबरेली दलित हत्या मामले की सुनवाई में देरी की निंदा की"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Dalit",
-    "#दलित",
-    "#DalitLivesMatter",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "'दलित की जान सस्ती…",
-    "दलित"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVDFTdW44eG1VdURlSXYzcTVsRUJqWnB1ejBwaGRlcTRLQ3dtWDRrb1VwSm83ZXZPSDdfSnlpSzZnaXNBZ3RjYVUtQktreFFZNUxJX0lFOC1EOEtMX3VPajU3bmg5b0czVmZSYXJvZGVQMDNReV95dTNQczV4ajZ0a0ZkT0lxdU5nRUt6OUdmc1FRYmFwcld3Mjd1QndwNHlBbXN0NW1wMkdPMW9FZ0JMRmE1ZnVLN04zbUJha2pDOVRpY0xfUGw5VUtZZXRQMHU5YlRMcGFqVTl1dzg4OGEtSTVrbUFiOVFwVzhyalV30gHzAUFVX3lxTE9CaWkxUjdvRjB2RUxsaFBsa1NPTERrUmpFejN6Qjhla1g5UUN6SFhpeWJnZlp1ZVczTWF1M1RQdWxXTGh3Z2VPVjhtcXc1czZhR0pnZERwV202dGd6UnNuYTJzZGpxb2ZFNDVzcDVlNG95ZVduaEQ0Vy1pbGNYQVQxRXNrNjBCZHFzc05rQ1Fsd2p6TEkwOGh4RTJKNDFYZGt3ckdRZnNfY05COWx4UjJLRHJ6T0JHd184YkI3RkhvWjZnN0swWXA4eUFDMElScV9LNThoMWFoRXk5U2ItcUZwOTYyRjlFd1Y5MVo1QnVjaHFYcw?oc=5",
-     "en"
-    ],
-    [
-     "news",
-     "ANI News",
-     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbjFVNEpiZDkxMW9qUU5WeFRUM0ktMmdudXNpSTRsRHhuTERtckw2ZGtTcFJpQmdyaFdtb3FYUHFNaWNtNHJzNjMtZGxlTndsTndBZktOdTlJZzAyNDk3bGhPaDNmMlAxVFVUZHJUODhsWDI0ZVpJNVBFd0E5NXdTTi1lM3NJMkJEMW9FLVdicDBJYUMxYWZZdHAtS3NpV2w4Z3ZlLXowR2xhSnM1cmNaTjBOa2wzSE1WUWg1S1k2UWp6c0xDM1B6dE5Ia1gtNWxzQ21FTVBaaGFoOU4zTGJEWlJ6ZWxURDlmcXpQalhwS3k2ZUpB?oc=5",
-     "en"
-    ],
-    [
-     "news",
-     "The News Mill",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc3d5LS1tZGRoZlJSbjI0SUt2ZWRkSHhUbUFrcGxZRWtfcmppTVc3c1dFbzFfNW9QcnY4OVI3cm9CN21YemRKUzdaNmUzdXZ2d00zRVhiR0dXbkltdl94OUVsWXRLYXhab1VLNV9WLUhXM192eDd6dUpuTUR0Uk9OcXBwSVp5NHhVUUs1VjhYX2JDNldQSnlR?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "a813b8d6a9f",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-17T07:15:40Z",
-   "l": [
-    "ml"
-   ],
-   "t": "यूपी में नाटकीय दृश्य; मंत्री संजय निषाद अनुसूचित जाति आरक्षण की मांग को लेकर सड़कों पर उतरे; कैबिनेट बैठक से दूर रहे",
-   "s": "News18 Malayalam (मलयालम) की रिपोर्ट के मुताबिक: यूपी में नाटकीय दृश्य; मंत्री संजय निषाद अनुसूचित जाति आरक्षण की मांग को लेकर सड़कों पर उतरे; कैबिनेट बैठक से दूर रहे। मूल शीर्षक: “യുപിയിൽ നാടകീയ രംഗങ്ങൾ; പട്ടികജാതി സംവരണം ആവശ്യപ്പെട്ട് മന്ത്രി സഞ്ജയ് നിഷാദ് തെരുവിൽ; മന്ത്രിസഭാ യോഗത്തിൽ നിന്ന് വിട്ടുനിന്നു”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "यूपी में नाटकीय दृश्य; मंत्री संजय…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: यूपी में नाटकीय दृश्य; मंत्री संजय निषाद अनुसूचित जाति…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — यूपी में नाटकीय दृश्य; मंत्री संजय निषाद अनुसूचित जाति…",
-    "यूपी में नाटकीय दृश्य; मंत्री संजय निषाद अनुसूचित जाति… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 Malayalam: यूपी में नाटकीय दृश्य; मंत्री संजय निषाद अनुसूचित जाति आरक्षण की मांग को लेकर सड़कों पर उतरे; कैबिनेट बैठक से दूर रहे",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "यूपी में नाटकीय दृश्य;…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News18 Malayalam",
-     "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWWpaSzR3eWE0Z0Z1OGo5eGoydUd0ZVNHSkY5UkszSmhzNnVuRF84Mng2MVByTnhoUDYwdnZ0YWZObWJzYWNpVlFNTjVWYk5tZG9mUHN6UG15SFk4Tnd3VmRsZEJFTDFKcFp1cUN5TGkwcGV1ckhKdzR3NUpnbUtnSERxZ1VsdG9pYTJBaW1LMXU2cmFhX1NUaTI3VEIxNEJPcGlfbmgzM1V5dHN6SUtwOFZhNjJMVGdUMTllamtLalRhcENFWVAwaURRYVpaNy12Nk5FN21idHVnd2F5c2tJdGRibzVjazJKMElvTUlhalhoWnYxOGlGdmE2WFRCOXhmdGRZ?oc=5",
-     "ml"
-    ]
-   ]
-  },
-  {
-   "id": "a11f7e816eb",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-17T07:09:20Z",
-   "l": [
-    "hi"
-   ],
-   "t": "योगी से मुलाकात के बाद भी संजय निषाद का शक्ति प्रदर्शन, आरक्षण पर भाजपा को दी चेतावनी",
-   "s": "India Voice (हिंदी) की रिपोर्ट के मुताबिक: योगी से मुलाकात के बाद भी संजय निषाद का शक्ति प्रदर्शन, आरक्षण पर भाजपा को दी चेतावनी। 2 स्रोतों ने यह ख़बर दी।",
-   "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "2 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 57,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "योगी से मुलाकात के बाद भी संजय निषाद…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: योगी से मुलाकात के बाद भी संजय निषाद का शक्ति प्रदर्शन,…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — योगी से मुलाकात के बाद भी संजय निषाद का शक्ति प्रदर्शन,…",
-    "योगी से मुलाकात के बाद भी संजय निषाद का शक्ति प्रदर्शन,… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "India Voice: योगी से मुलाकात के बाद भी संजय निषाद का शक्ति प्रदर्शन, आरक्षण पर भाजपा को दी चेतावनी",
-    "NDTV India: CM योगी से मुलाकात के बाद भी पलटे संजय निषाद? आरक्षण की मांग को लेकर सड़क पर प्रदर्शन",
-    "2 स्रोतों में ख़बर"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "योगी से मुलाकात के बाद…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "India Voice",
-     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEw1UjRXV3hSc1RRZ3dTUF9sd2I5SERNM2pNMDBqZnNzdHo3bnA5azFiT1NfOHpwUVdrRjJ0VVJ4TkExNXVFQzBvcllqbE9TUWlEZkdUblFyOEYwOGFUcWpLa0xGS1UwM1l2eE5qeGVLNDg0aVlPaHF4MHItVkVoT2JJekFvN3U0V084dWN3?oc=5",
-     "hi"
-    ],
-    [
-     "news",
-     "NDTV India",
-     "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPSm9rMl9mdE5uRW51a2RONUMwSzRaSG5lTXAwOVZicDFiQ3JCVjRSUDJtVkFfQzJfMEJJVEJVczQtTURaTEc4Vm1rYmNwR0hUeEhFRWs5OXJJNzRCODMtR1pPcWJ3ZkFVcDhfT0h4MEtGVmJQOFozMVo1NkRvSklaaGgyRU1PM2h6SjhGaXJJU1FjZ0FVY2ZZVDZ1azdoallRRFRDMWh0OWdscVV6TG1zMDNMQlpPY1JDUlBxSVRlalpSWEdCbHhxLXFmNWRzWE5GREEtZGF3aGlmcDk0Yk44Z2tlTlVRLUNZelBmbERmd0s5S1l4MkJfblpSMGI0b3JXR2kwNkNLOUVqTUk?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a0be6b69d3d",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-17T07:05:00Z",
-   "l": [
-    "ml"
-   ],
-   "t": "यूपी में आरक्षण आंदोलन भड़का; मंत्री संजय निषाद को हिरासत में लिया गया, लखनऊ में नाटकीय दृश्य",
-   "s": "Mangalam (मलयालम) की रिपोर्ट के मुताबिक: यूपी में आरक्षण आंदोलन भड़का; मंत्री संजय निषाद को हिरासत में लिया गया, लखनऊ में नाटकीय दृश्य। मूल शीर्षक: “യുപി യിൽ സംവരണ പ്രക്ഷോഭം ആളിക്കത്തുന്നു; മന്ത്രി സഞ്ജയ് നിഷാദിനെ കസ്റ്റഡിയിലെടുത്തു, ലഖ്‌നൗവിൽ നാടകീയ രംഗങ്ങൾ”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "यूपी में आरक्षण आंदोलन भड़का; मंत्री…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: यूपी में आरक्षण आंदोलन भड़का; मंत्री संजय निषाद को हिरासत…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — यूपी में आरक्षण आंदोलन भड़का; मंत्री संजय निषाद को हिरासत…",
-    "यूपी में आरक्षण आंदोलन भड़का; मंत्री संजय निषाद को हिरासत… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Mangalam: यूपी में आरक्षण आंदोलन भड़का; मंत्री संजय निषाद को हिरासत में लिया गया, लखनऊ में नाटकीय दृश्य",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "यूपी में आरक्षण आंदोलन…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Mangalam",
-     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNX2hBU3l4NWRKNVZCTTJ0X1pKcXhhWkNoLU9UUHAwT0pIdDBFLVFfakdkSS1ESzc5OGctaFFlcVVKbkRJVnF4V3hocEhPNVNlYy1FdlM5N3N2YVFvRXFBTlh3SG9SVTFvSFUtdVBzc25jYUZtZEFGdTJBcVZRS3dZeGJmM094V2dwMk9TZFlaeUZ0MHlOZ2FTc29McEFicndPNUdHbklSbDNwN2ZnQWNHOWMxVml0SDFhXzhocXZqLU9yOGZneVZKbDdZT3BBOTBiSVc1UXJaYjJ4WnNES1YzTDY1Q2JrbHh5RDVjNmlEVDVldw?oc=5",
-     "ml"
-    ]
-   ]
-  },
-  {
-   "id": "a75f3f71dad",
-   "auto": 1,
-   "c": "ट्रांसजेंडर",
-   "ts": "2026-12-17T07:01:49Z",
-   "l": [
-    "hi"
-   ],
-   "t": "केरल हाईकोर्ट का फैसला: ट्रांसजेंडर महिलाओं के यौन शोषण पर चलेगा दुष्कर्म का केस, पुलिसकर्मी पर क्या है आरोप?",
-   "s": "Amar Ujala (हिंदी) की रिपोर्ट के मुताबिक: केरल हाईकोर्ट का फैसला: ट्रांसजेंडर महिलाओं के यौन शोषण पर चलेगा दुष्कर्म का केस, पुलिसकर्मी पर क्या है आरोप?। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "केरल हाईकोर्ट का फैसला: ट्रांसजेंडर…",
-   "en": "",
-   "keys": [
-    "ट्रांसजेंडर",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: केरल हाईकोर्ट का फैसला: ट्रांसजेंडर महिलाओं के यौन शोषण पर…",
-    "ट्रांसजेंडर से जुड़ी बड़ी ख़बर — केरल हाईकोर्ट का फैसला: ट्रांसजेंडर महिलाओं के यौन शोषण पर…",
-    "केरल हाईकोर्ट का फैसला: ट्रांसजेंडर महिलाओं के यौन शोषण पर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Amar Ujala: केरल हाईकोर्ट का फैसला: ट्रांसजेंडर महिलाओं के यौन शोषण पर चलेगा दुष्कर्म का केस, पुलिसकर्मी पर क्या है आरोप?",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Transgender",
-    "#TransRights",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "केरल हाईकोर्ट का…",
-    "ट्रांसजेंडर"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZlJ5TVdlNmlHMjUzYm5HUHVkZ1RuX3g1UlQ0elF1aGJVanRVVGpBWlB0NXA2YVdvN2Fkajg1MHVHZ1BhdDZRM2oxd3VoX3VjcU9pNUdvQmZqOHYyeEIwTzgwNzNNQy0yOUJnRzI5Zm1Sc21ieU9IMy1IZjRRZks3dkpyYTJiNGN0bTNCZy1acmRzczRGLURPS0lvam9rQmNKc2pfaVZqWTNCYWQ5VE1aZDFDNldQbUlWUlU5STNwN01MRFNVaUxLVkN4VUNWTXFCVkFF0gHYAUFVX3lxTFByenRWT01SZDR4bkx6YjBoOXZEWXlqZDNaM2xKdGZENFYzZWd1OEZrbGNZNThYaGsxYTQ1bFN4dDJOcl92eG9YZ0dpWGpFSGppdjJXRDlYUVRsajFYbTBCaTNENHkxWUtqRXFJSUdSTkxtVXdRTW1MVE9YNmxxNWFWWkxXT1piLXJzNmtzOThnaGRhWkQ4NmtIRG40WWhTYWhyZHhDV3NDSlIyMDJiQkNuOVV4OEZnZHk3am11RGpqT05JYnhOcU9jdmZ1TVVQVnc3WW9tV0pqVQ?oc=5",
-     "hi"
     ]
    ]
   }
@@ -6160,6 +6162,18 @@
   "2698452593f471e1": "मध्य प्रदेश में आदिवासी महिलाओं का अपमान",
   "c2be90fb11e4249d": "प्रजातियों के संरक्षण के लिए फ्रांस के दो विशाल पांडा चीन भेजे जा रहे हैं | अंतर्राष्ट्रीय | बांग्लादेश समाचार एजेंसी (BSS)",
   "06cff77e5ed65bcb": "छात्रों की विविधता सुनिश्चित करने के लिए जापानी विश्वविद्यालयों में पुरुषों के लिए अलग से आरक्षण",
-  "0338c3d9ca00db73": "‘दलित की जान सस्ती नहीं है’: राहुल गांधी ने रायबरेली लिंचिंग मामले में न्याय की मांग की"
+  "0338c3d9ca00db73": "‘दलित की जान सस्ती नहीं है’: राहुल गांधी ने रायबरेली लिंचिंग मामले में न्याय की मांग की",
+  "339c5e7c223c5049": "मट्टुपलायम - कुन्नूर पहाड़ी सड़क को जल्द से जल्द दुरुस्त किया जाना चाहिए: मुख्यमंत्री ने नितिन गडकरी को लिखा पत्र",
+  "ac8f8122c8f5f3fa": "'अगर लॉटरी टैक्स नहीं होता, तो केरल 12वें स्थान पर होता', हर महीने टैक्स राजस्व बढ़ने पर दिखावा न करें: थॉमस इसाक",
+  "b03e415e53b31a22": "चिनाकुड़ी खदान में बचाव अभियान के लिए नई पहल, CMPDIL की ओर से 2D और 3D सिस्मिक सर्वे की तैयारी",
+  "6290f190ef0ac486": "बैंक अवकाश: क्या कल बैंक खुलेंगे या बंद रहेंगे? छुट्टियों की लिस्ट देखें, जानें पंजाब पर क्या असर पड़ेगा?",
+  "a14d3ec4169f3a56": "Microsoft 365 और आउटलुक में फिर तकनीकी गड़बड़ी: लॉगिन मैसेज अ…",
+  "8c777a347e2cb3cc": "नागपुर के पास सावनेर में आदिवासी महिला से बलात्कार का आरोप; 80 वर्षीय आरोपी गिरफ्तार",
+  "52ac485e21690017": "ट्रांसजेंडर आरक्षण: उच्च न्यायालय का आदेश",
+  "74f86716781132ac": "Nishad Party | यूपी विधानसभा चुनाव के दौरान एनडीए में मतभेद.. लखनऊ में सहयोगी दल निषाद पार्टी का धरना..!",
+  "66c208ca15e9c90c": "योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव करने उतरे, रोने लगे; सपा ने खोला दरवाजा | योगी से मिलने के बाद मंत्री संजय निषाद विधानसभा का घेराव करने उतरे, रोने लगे",
+  "f83b8512a85f9be4": "राहुल गांधी ने दलित युवक की पीट-पीटकर हत्या के मामले में त्वरित न्याय और दोषियों को कड़ी सजा देने की मांग की",
+  "3d075b1b00c377f1": "अखिलेश यादव ने निषाद समुदाय की आरक्षण की मांग को लेकर बीजेपी पर सवाल उठाए",
+  "5bd73d8e6208a3a8": "अखिलेश ने निषाद समुदाय की आरक्षण की मांग को लेकर बीजेपी पर निशाना साधा"
  }
 }
