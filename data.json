@@ -1,5 +1,5 @@
 {
- "scan": "2026-12-17T01:29:42Z",
+ "scan": "2026-12-17T02:13:19Z",
  "p": [
   {
    "id": "kohli",
@@ -1079,38 +1079,38 @@
    ]
   },
   {
-   "id": "a7a27aaeb36",
+   "id": "a9597f05ebd",
    "auto": 1,
    "c": "राष्ट्रीय",
-   "ts": "2026-12-17T01:24:00Z",
+   "ts": "2026-12-17T02:04:14Z",
    "l": [
-    "ml"
+    "gu"
    ],
-   "t": "केरल में एचआईवी का प्रसार दर राष्ट्रीय औसत से कम है, रोकथाम के उपायों में सतर्कता आवश्यक है: स्वास्थ्य मंत्री",
-   "s": "Asianet News Malayalam (मलयालम) की रिपोर्ट के मुताबिक: केरल में एचआईवी का प्रसार दर राष्ट्रीय औसत से कम है, रोकथाम के उपायों में सतर्कता आवश्यक है: स्वास्थ्य मंत्री। मूल शीर्षक: “കേരളത്തിൽ എച്ച്‌ഐവി വ്യാപന നിരക്ക് ദേശീയ ശരാശരിയേക്കാൾ താഴെ, പ്രതിരോധ പ്രവർത്തനങ്ങളിൽ ജാഗ്രത അനിവാര്യം: ആരോഗ്യ വകുപ്പ് മന്ത്രി”। 3 स्रोतों ने यह ख़बर दी।",
-   "w": "3 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "t": "वैश्विक शेयर बाजारों की तुलना में भारत में कारोबार करना अधिक महंगा",
+   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: वैश्विक शेयर बाजारों की तुलना में भारत में कारोबार करना अधिक महंगा। मूल शीर्षक: “વૈશ્વિક શેરબજારોની સરખામણીએ ભારતમાં વેપાર કરવાનું વધુ ખર્ચાળ”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
    "sig": [
-    "3 रिपोर्टें, 1 भाषाओं में"
+    "1 रिपोर्टें, 1 भाषाओं में"
    ],
-   "e": 65,
+   "e": 49,
    "m": 60,
    "f": 80,
    "q": 65,
-   "kw": "केरल में एचआईवी का प्रसार दर राष्ट्रीय…",
+   "kw": "वैश्विक शेयर बाजारों की तुलना में भारत…",
    "en": "",
    "keys": [
     "राष्ट्रीय",
-    "मलयालम"
+    "गुजराती"
    ],
    "hooks": [
-    "ब्रेकिंग: केरल में एचआईवी का प्रसार दर राष्ट्रीय औसत से कम है,…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — केरल में एचआईवी का प्रसार दर राष्ट्रीय औसत से कम है,…",
-    "केरल में एचआईवी का प्रसार दर राष्ट्रीय औसत से कम है,… — पूरा मामला क्या है?"
+    "ब्रेकिंग: वैश्विक शेयर बाजारों की तुलना में भारत में कारोबार करना…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — वैश्विक शेयर बाजारों की तुलना में भारत में कारोबार करना…",
+    "वैश्विक शेयर बाजारों की तुलना में भारत में कारोबार करना… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "Asianet News Malayalam: केरल में एचआईवी का प्रसार दर राष्ट्रीय औसत से कम है, रोकथाम के उपायों में सतर्कता आवश्यक है: स्वास्थ्य मंत्री",
-    "News18 Malayalam: केरल में एचआईवी प्रसार दर राष्ट्रीय औसत से कम है; निवारक उपायों में सतर्कता आवश्यक है: मंत्री के. मुरलीधरन",
-    "Jaihind News: केरल में एचआईवी दर राष्ट्रीय औसत से कम है; पूर्ण एचआईवी साक्षरता का लक्ष्य है - स्वास्थ्य मंत्री के. मुरलीधरन"
+    "Gujarat Samachar: वैश्विक शेयर बाजारों की तुलना में भारत में कारोबार करना अधिक महंगा",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: गुजराती मीडिया"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
@@ -1120,7 +1120,7 @@
     "#Explained"
    ],
    "thumb": [
-    "केरल में एचआईवी का…",
+    "वैश्विक शेयर बाजारों…",
     "राष्ट्रीय"
    ],
    "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
@@ -1128,21 +1128,295 @@
    "src": [
     [
      "news",
-     "Asianet News Malayalam",
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanduc3p0U0pPYUg2VG1GcnZqd01CWjlhRWV1dkItZE5XUDJRSnZfX3NCYTRsR0p1SklobzAxTDVyeXh5WV9ZVGp4OHBfU1hHYVV0d0d2VDhxSzVwdlgzV3JBWDVmU2NFR1M1SXFpSE1ZSDVMeWFsM2hCSThhMTlsek10VGR6TFdBbEFMU2JkVWhiSEY5RWdLaWs1M0xiMmpPQkxDSjk0VWszSG5iSzcxbXVhTFRScktmeHdHVHVSMVZXLVpCTnQwVThyWjNYNllhSmZIODBkMNIB3AFBVV95cUxORVdSc1ZoVVVPVmpXZ3JjdUtPekVqLVJDd3BOdXp3T2hoY2RNbElMZURKU0J3NnhRNFlBLWp0TG1WWHdwYV9lY1c2N29nUUtYaVNNd0EySDl6WEI0OTdYNW9sc3BIaE9TZ3poVXE0c0ZrVi1MQ3dsblZ5M0R1clFXNHlOeGU1RlloaFR0Uk9IR2I4RGtNa3dBVGZXbWt0RDBBb1FWTVE4azQ0SHhJRHE0WTZscmZpT3V6aEtkYXJUUGZlQmVqSVktbkxDUHphVlhDdzluVFRPQ0EzTDFj?oc=5",
-     "ml"
+     "Gujarat Samachar",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQlhkLU1tRVFFeGhJbjNMdmZqS3Q3ZzRZbkFXekxBVVpvYVdPdU5sXzRrQUNJOEk3XzY2TWl2VUVlbkJlUFZqVW9OQlRaamtFRkYzaV9ra2RVYnk4VFJhZEdaQnpXX0NWNmRqN3RBR3NrdG1aSVR6RVhTeGl2WnVOdGRYRURNeXhkWXhBQlZxeUtUVnZqLXBwX0FfQzE0SnNjWkk3dUtzU3RlSmtpdVhURTZZbWlhQndMaFE?oc=5",
+     "gu"
+    ]
+   ]
+  },
+  {
+   "id": "a1cfbfd2861",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-17T02:00:00Z",
+   "l": [
+    "bn"
+   ],
+   "t": "दुर्गापुर हत्या: फर्श पर पत्नी का खून से लथपथ शव, बगल में पति कराह रहा है! बेटे ने माता-पिता पर हमला किया? दुर्गापुर में रहस्य",
+   "s": "News18 Bengali (बांग्ला) की रिपोर्ट के मुताबिक: दुर्गापुर हत्या: फर्श पर पत्नी का खून से लथपथ शव, बगल में पति कराह रहा है! बेटे ने माता-पिता पर हमला किया? दुर्गापुर में रहस्य। मूल शीर्षक: “Durgapur Murder: মেঝেতে রক্তাক্ত স্ত্রীর দেহ, পাশে কাতরাচ্ছেন স্বামী! মা-বাবার উপরে হামলা ছেলের? দুর্গাপুরে রহস্য”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "दुर्गापुर हत्या: फर्श पर पत्नी का खून…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "ब्रेकिंग: दुर्गापुर हत्या: फर्श पर पत्नी का खून से लथपथ शव, बगल में…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — दुर्गापुर हत्या: फर्श पर पत्नी का खून से लथपथ शव, बगल में…",
+    "दुर्गापुर हत्या: फर्श पर पत्नी का खून से लथपथ शव, बगल में… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "News18 Bengali: दुर्गापुर हत्या: फर्श पर पत्नी का खून से लथपथ शव, बगल में पति कराह रहा है! बेटे ने माता-पिता पर हमला किया? दुर्गापुर में…",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "दुर्गापुर हत्या: फर्श…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "News18 Bengali",
+     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSUtUTUxZazFENjN6NHczZWpzV0JHTFpmWGtmWTBkdkh6aXlXYXU1dlRLTkdieUd3RU9ERTFCeXNFUmhPNWoxRVNvUURROTg1V1JsWDR5bUpzejVlMXVFZnk1VkhhWUJ5NEJkQlVQS3ZWOV93VHZzX1phRWc3RXVQTmpVdDlZVkVuTTFsaDF1ei01eDFyOWhqMEdkSTlUYnd2WWJSeHVUdFEydUlkYmtoRFhUdWhOUDZmeDBtRFc4M2JsLXZvamtwX2pjamFpQ1BMclpmcGE3ek4tZG5RbHZuMlJpUWppV1k?oc=5",
+     "bn"
+    ]
+   ]
+  },
+  {
+   "id": "a0fe044c874",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-17T01:58:39Z",
+   "l": [
+    "mr"
+   ],
+   "t": "गिरीश महाजन: विवादित भूखंडों के प्रस्ताव रद्द? कैबिनेट मंत्री गिरीश महाजन के सुझाव; आज की आम सभा पर सभी की नज़रें टिकी हैं",
+   "s": "Maharashtra Times (मराठी) की रिपोर्ट के मुताबिक: गिरीश महाजन: विवादित भूखंडों के प्रस्ताव रद्द? कैबिनेट मंत्री गिरीश महाजन के सुझाव; आज की आम सभा पर सभी की नज़रें टिकी हैं। मूल शीर्षक: “Girish Mahajan: वादग्रस्त भूखंडांचे ठराव रद्द? पालकमंत्री गिरीश महाजनांच्या सूचना; आजच्या महासभेकडे लागले लक्ष”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "गिरीश महाजन: विवादित भूखंडों के…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "मराठी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: गिरीश महाजन: विवादित भूखंडों के प्रस्ताव रद्द? कैबिनेट…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — गिरीश महाजन: विवादित भूखंडों के प्रस्ताव रद्द? कैबिनेट…",
+    "गिरीश महाजन: विवादित भूखंडों के प्रस्ताव रद्द? कैबिनेट… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Maharashtra Times: गिरीश महाजन: विवादित भूखंडों के प्रस्ताव रद्द? कैबिनेट मंत्री गिरीश महाजन के सुझाव; आज की आम सभा पर सभी की नज़रें टिकी…",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मराठी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "गिरीश महाजन: विवादित…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Maharashtra Times",
+     "https://news.google.com/rss/articles/CBMilAJBVV95cUxNYkhzanBUTWJvWE90My1XQmJYVUMtX1JZMS1jVk1pQ0dqQk1aNUtkRk8tLS1aenFTZ1FGaTlYRndYczNWVGM0a09BRUxzZ3JteTE4enUyZmY5dVE2WFZEUTc3NURpMGNJYl80ZXRsSkd1TUlreWdyM2FlQUoxaDJZTTFnVlBXa3QxMXZfaFoyWS1UeXFDSU1XSTBPcllHdU1PZ2lUSzBlYXBEOXlfYjRpMjZlR3JueE5MS3hMV21CZ255VmhhVm5jU3FVNTAzaEUtMU43MlBHdm9oWHRIRGFBSkc5dkdTc2FTRng5bzBZZmM5ekVVUzRBcGV1Qnkwc3hURkg1eDJRY3o2Z3V3a21lTlFINUnSAZoCQVVfeXFMUDZKbXV5aElfZENjbWJDRGpZdWZrbFVVU3hVRU9xdEJtNGlsTXlFVWpNM3EzakJJOFduVWE5SHctNWNMQUx5Nkg3Vng2b2I3Zjc5Ry1TVERsTjhxSTZzdzlIM00zbnl4OG5TUmptb3B0VmdReWw2WTYxZUdheWo2bzJiRUM5bzJ2djI3MlJaQmJEUmxrdl8zMTkyYVBTZUpXS2tFTkZKM1htX2p6V2ZYVjBzWm1nQTVNR0lRLWVmOW94Z2ZuYlp1aGhwbDdCWS1hOWNPb1MxY0pGaC1reUJzaFhmbUpxaGthbndUb09lYk01ZkxyblVZSjJyM0hVTUpaOE82X3FfT2FvOTNTcklSZFkyNlZuM3U3RE9n?oc=5",
+     "mr"
+    ]
+   ]
+  },
+  {
+   "id": "a9382ceb2aa",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-17T01:54:50Z",
+   "l": [
+    "ta"
+   ],
+   "t": "तमिलनाडु में बारिश की संभावना किन जिलों में है?",
+   "s": "kumudam.com (तमिल) की रिपोर्ट के मुताबिक: तमिलनाडु में बारिश की संभावना किन जिलों में है?। मूल शीर्षक: “தமிழகத்தில் அதிகரிக்கும் பனிமூட்டம்... எந்தெந்த மாவட்டங்களில் மழைக்கு வாய்ப்பு?”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "तमिलनाडु में बारिश की संभावना किन…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "तमिल"
+   ],
+   "hooks": [
+    "ब्रेकिंग: तमिलनाडु में बारिश की संभावना किन जिलों में है?",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — तमिलनाडु में बारिश की संभावना किन जिलों में है?",
+    "तमिलनाडु में बारिश की संभावना किन जिलों में है? — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "kumudam.com: तमिलनाडु में बारिश की संभावना किन जिलों में है?",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: तमिल मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "तमिलनाडु में बारिश की…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "kumudam.com",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1hiR3NsdjZUOXpJRzZXcFJNaGVVYi1rVUVRNVVpaFhZY2xkUDdIM3N0OVF1OXhEWHlQNmpyU0tIOVltX1UxVnR4RDRVd1hkbGR1Yml0aHVnZ1VWUUJRM3U4TEEycV93bVBhQmlxTWVPVGJUdWJKYWZlbmMwa2lVYQ?oc=5",
+     "ta"
+    ]
+   ]
+  },
+  {
+   "id": "a6d0e28f56a",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-17T01:51:31Z",
+   "l": [
+    "te"
+   ],
+   "t": "रोज़ाना 1 रुपया, 10 लाख का स्वास्थ्य बीमा!",
+   "s": "Andhraprabha Daily (तेलुगु) की रिपोर्ट के मुताबिक: रोज़ाना 1 रुपया, 10 लाख का स्वास्थ्य बीमा!। मूल शीर्षक: “రోజుకు రూపాయి.. రూ.10 లక్షల ఆరోగ్య బీమా!”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "रोज़ाना 1 रुपया, 10 लाख का स्वास्थ्य…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "ब्रेकिंग: रोज़ाना 1 रुपया, 10 लाख का स्वास्थ्य बीमा!",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — रोज़ाना 1 रुपया, 10 लाख का स्वास्थ्य बीमा!",
+    "रोज़ाना 1 रुपया, 10 लाख का स्वास्थ्य बीमा! — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Andhraprabha Daily: रोज़ाना 1 रुपया, 10 लाख का स्वास्थ्य बीमा!",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "रोज़ाना 1 रुपया, 10…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Andhraprabha Daily",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdlBHQzgyeFNFMHRCYnl0VzM2MjRIb3lDUUgtU29QWlFtTGdnMGswbDI3X3J4QjRnXzItTklmMDZzRGs1UUlMOFIyTWpRRjVvWU5LSXVtR1h1eC00N1VMb2lzbEM0Um5GTUFkTjRkZXpHeS1vUWJkTzZVNjVpV1Q0aU90UHlDOHBLWWpRZW9vN0VDejdT?oc=5",
+     "te"
+    ]
+   ]
+  },
+  {
+   "id": "a658304c388",
+   "auto": 1,
+   "c": "विज्ञान",
+   "ts": "2026-12-17T01:30:04Z",
+   "l": [
+    "en"
+   ],
+   "t": "इसरो ने गगनयान क्रू मॉड्यूल के लिए दो-स्टेज रीफ़िंग मेन पैराशूट का परीक्षण किया",
+   "s": "Decode Civils (अंग्रेज़ी) की रिपोर्ट के मुताबिक: इसरो ने गगनयान क्रू मॉड्यूल के लिए दो-स्टेज रीफ़िंग मेन पैराशूट का परीक्षण किया। मूल शीर्षक: “ISRO tests two-stage reefing main parachute for Gaganyaan crew module”। 2 स्रोतों ने यह ख़बर दी।",
+   "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "2 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 57,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "इसरो ने गगनयान क्रू मॉड्यूल के लिए…",
+   "en": "ISRO tests two-stage reefing main parachute for Gaganyaan crew module",
+   "keys": [
+    "विज्ञान",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: इसरो ने गगनयान क्रू मॉड्यूल के लिए दो-स्टेज रीफ़िंग मेन…",
+    "विज्ञान से जुड़ी बड़ी ख़बर — इसरो ने गगनयान क्रू मॉड्यूल के लिए दो-स्टेज रीफ़िंग मेन…",
+    "इसरो ने गगनयान क्रू मॉड्यूल के लिए दो-स्टेज रीफ़िंग मेन… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Decode Civils: इसरो ने गगनयान क्रू मॉड्यूल के लिए दो-स्टेज रीफ़िंग मेन पैराशूट का परीक्षण किया",
+    "Manorama Yearbook: इसरो ने गगनयान के लिए दो-चरण वाले पैराशूट सिस्टम का परीक्षण किया",
+    "2 स्रोतों में ख़बर"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Science",
+    "#ISRO",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "इसरो ने गगनयान क्रू…",
+    "विज्ञान"
+   ],
+   "fmt": "विज़ुअल एक्सप्लेनर (आधिकारिक तस्वीरें/वीडियो, स्रोत सहित)",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Decode Civils",
+     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQVNjZnkwTnJjVmdybVJrUlZfeVJ1eTRyaXVvNmNzVlg0bl9IOWxDdW9vaTA5VkdXQy1yVXJPUVBPSDZHa25waE1YTFFGQXpsTjZfclo2cUhrZHd5RWl3OVlGZkV1LUVfeDVNNy01eXNzRjRLYXE0TnhXbVY3dFBOcjd0ankwQnBXcUpjRzh4TmhHTlBUTHJLYTYxSmVkQ3ZpcEhtYWQ4dGFGVXhtNTJwVGFqelVUTFUwX2M1b3ZqMU50RUlEZmZycmRvWi04X1hWY3JZOUNIT28xTGljY0FQc29FQjRHc3ZzM24yQmlYb0kzZGhW?oc=5",
+     "en"
     ],
     [
      "news",
-     "News18 Malayalam",
-     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbGVDRExwRWRhMkJqaFJWbjBkR05uUk05ZThUWWZGUnFZRnVhYl9WZFdodldMYl9HOThRalRqc2lRWG1nNkFkdEhCVHgza3Q5YjFDMlZ0VWhvMlB6VFRDYS1nMjNfMFJMdUluc25rNF80NXVfWVprZm1RZzBRQWVXTVMtelNGWjIwNGRMWVJaLWFOM3Y3MFQxaUxxUV92alI0UWswVXMxNEJDeldQTTdmT0ZfVzRHLXR0M2ZPZnBhUzFWT256bUVmSUdKQzVaTzk4U0R6OHEtUUZETVlTRVo2dXFGUXoycWJvMGZLMHBJTWdXY3pXei1PY0YtT0l0V0x3Snc3UjhxUng?oc=5",
-     "ml"
-    ],
-    [
-     "news",
-     "Jaihind News",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlU2VVA3MFhZT3dTRHk5QWR1Ni1pSGJFaWpMblBVM1JZODVxdU1CbnZZNU9fcmhXX0g3NHU5MlJ5YlN2Yk9HYVRHcjdMcnJxemVRcVdZTVpfVWZKZ05PdWt0QVExTFpaVXhTVEJOMmZPdWFMRHJINGtJNzF5dHZmZm1YeFlMbUdESzh4enM2ajQ?oc=5",
-     "ml"
+     "Manorama Yearbook",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOTRoYUE0Z3dpSzJ1WWlTUTRJR2oxWTdMT0o4WGwwQUpycGlaN2VBMXNRazR5N0pmT3p4c3JuOU0waUtjT29oN1hxaXVjUnB5a1lpX2U5T2UzdUxMdkJtN2FvYXV0ckdfLUIwMklHemU5YnpDS0xmN2dFSXBybm5icEtUQjZjQm43RDJZM1pTczdWX0xXMVRGa2FjdWNUWm9UQmphbkpPSUpFZXZOWTRKUVROeWpQYjl1Nk1TMF9R?oc=5",
+     "en"
     ]
    ]
   },
@@ -2207,305 +2481,6 @@
      "Erithazhal News",
      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94dm01ckIyeVRTaldwSGgyaXotTm9qU05oeE4tY1BTZTBVdVhPMk0zN1FlbE9KUlc1a1JlZWNfZncxTXcwWW1ZT1ZHSGQ2dG9wVnFz?oc=5",
      "ta"
-    ]
-   ]
-  },
-  {
-   "id": "addac5cf37a",
-   "auto": 1,
-   "c": "राजनीति",
-   "ts": "2026-12-16T23:36:00Z",
-   "l": [
-    "hi",
-    "en"
-   ],
-   "t": "प्रधानमंत्री मोदी ने यूरोपीय संसद की अध्यक्ष से की मुलाकात",
-   "s": "News On AIR (हिंदी) की रिपोर्ट के मुताबिक: प्रधानमंत्री मोदी ने यूरोपीय संसद की अध्यक्ष से की मुलाकात। 4 स्रोतों ने यह ख़बर दी, 2 भाषाओं में।",
-   "w": "4 स्रोत, 2 भाषाएँ — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "4 रिपोर्टें, 2 भाषाओं में"
-   ],
-   "e": 79,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "प्रधानमंत्री मोदी ने यूरोपीय संसद की…",
-   "en": "",
-   "keys": [
-    "राजनीति",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: प्रधानमंत्री मोदी ने यूरोपीय संसद की अध्यक्ष से की मुलाकात",
-    "राजनीति से जुड़ी बड़ी ख़बर — प्रधानमंत्री मोदी ने यूरोपीय संसद की अध्यक्ष से की मुलाकात",
-    "प्रधानमंत्री मोदी ने यूरोपीय संसद की अध्यक्ष से की मुलाकात — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News On AIR: प्रधानमंत्री मोदी ने यूरोपीय संसद की अध्यक्ष से की मुलाकात",
-    "Amar Ujala: बेल्जियम: प्रधानमंत्री मोदी ने यूरोपीय संसद की अध्यक्ष रोबर्टा मेत्सोला से की मुलाकात, सांसदों से भी की बातचीत",
-    "DD India: पीएम मोदी ने ब्रसेल्स में यूरोपीय संसद की अध्यक्ष रॉबर्टा मेट्सोला से मुलाकात की"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#IndianPolitics",
-    "#Politics",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "प्रधानमंत्री मोदी ने…",
-    "राजनीति"
-   ],
-   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News On AIR",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPamdKblBhY19uSXNYSFY3UjUwUk9MTWdqdndvVXBkNk1ZNndqUkVIN0ZOclAyT3FGZUQzeVVkaThVTzN3T3YzdTF2RFVidmUwTHZlZUVXNDVOT1ZBd0dUMmF3OUpJQWlLUVJuczdXc0Z4ZjQ3WVR5UDJrQkw3bHMzdkZIbnFlTEFRb19oN2IwNWlCOXYxUm1aZlNZUFJ3T1E?oc=5",
-     "hi"
-    ],
-    [
-     "news",
-     "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWXkyS0QzdU4xNUxpR1I5NFgzMzFXZi1wcXlObTItX3dtdk1CZHlsSUxiSm1UVExXQ3JLa19fQlp5VDlHeHpkdXVXUzRRMmVGcEViOU1jUjI3bEZBVC1fMnRNLWppSlBFd3FaUW80blpZMlVXMk9pUjNIRmJ6RmNHaWJCaF85b1BZZEN2N2NrVVR2VkpWVjVaZTB0SDhZSDM4U28yNWtpanh4M1pYWGszSjRuRkpQSU5Lak8tUFgwSTVQcGtsVTNQN2RHVW56VGvSAdQBQVVfeXFMTm9vRlhRNG1nVXpFMExVU2pRWGRlVThmZzd6bklMZlM1SXJFemJYdk0wdmlKOG1WalJfR3NKTl84V3BFNndTZTJJUUd6Zi1Xek5TaXNUVjZ0QjgzOW1YM0xhc0QwQnJLMWo1ekgwMkRHUU9ScW5ZM0x6RTJtUHFKQnAyUUpZaTctQklPSWd1dmUtbUJTak9hQWtzQXp3emFQcWUyN2picDJucS04SmhPQzNWNDAwWVVBT3BuNWZzMmtKS0dGVU5IUEhhLWExRkFKak1fdjY?oc=5",
-     "hi"
-    ],
-    [
-     "news",
-     "DD India",
-     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXpBd3AxaUl5VHQ1elhLSDNoaHdScHZPcUR2MW51YjRXcXNfQXEwZDNqTnBzMWNHZTI2VkhnU3haUkJKcDltMmtkOWY1dXo1UlVaSkhWbmNPLURPTE9PeWR5dlBaTllvSkRyQW1xcTlPYWRjTUVkNVdkLUNNMmdmV0hlZDM4QXg4UGZDaEd0YUxQQ1k1RXExd1pTMnRtZDVfVzdGeg?oc=5",
-     "en"
-    ],
-    [
-     "news",
-     "Moneycontrol.com",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV2lzNW5adkxkcjVWM1VPNF9qX1RJMXUwc0RTUVo1bkVzTHJ6dUxxUlZzTVd6ZThLZGZJcFpTaWFjdV9QYU80cXVvUDVmQzFfMXRwX3JvMWctbVlQdWhNclpIa3JzQm1CRXZnd0F3V2h1MlBPWE4zNEFsY1dsdmFVUThiRUpYM3l5WjBER1NnVWQyaUVNcFJEazBxbnVuamVtNVBWdjFadG1UeHJIZkxFaUlPUjNmSlZRd01pU1BNR0M5bGo0ZjhwOGtDdno3aGRueS1FV25QWkgzV3pfVkNKYXQyVdIB4wFBVV95cUxOV2lzNW5adkxkcjVWM1VPNF9qX1RJMXUwc0RTUVo1bkVzTHJ6dUxxUlZzTVd6ZThLZGZJcFpTaWFjdV9QYU80cXVvUDVmQzFfMXRwX3JvMWctbVlQdWhNclpIa3JzQm1CRXZnd0F3V2h1MlBPWE4zNEFsY1dsdmFVUThiRUpYM3l5WjBER1NnVWQyaUVNcFJEazBxbnVuamVtNVBWdjFadG1UeHJIZkxFaUlPUjNmSlZRd01pU1BNR0M5bGo0ZjhwOGtDdno3aGRueS1FV25QWkgzV3pfVkNKYXQyVQ?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "ac606dffe0e",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T22:41:29Z",
-   "l": [
-    "te"
-   ],
-   "t": "जनवरी 2027 में एक और भव्य आयोजन - कौन-कौन से साल की फ़िल्में?",
-   "s": "Andhraprabha Daily (तेलुगु) की रिपोर्ट के मुताबिक: जनवरी 2027 में एक और भव्य आयोजन - कौन-कौन से साल की फ़िल्में?। मूल शीर्षक: “Nandi Awards 2027 జనవరిలో మరో గ్రాండ్ ఈవెంట్.. ఏయే ఏడాది సినిమాలకంటే?”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "जनवरी 2027 में एक और भव्य आयोजन -…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "ब्रेकिंग: जनवरी 2027 में एक और भव्य आयोजन - कौन-कौन से साल की…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — जनवरी 2027 में एक और भव्य आयोजन - कौन-कौन से साल की…",
-    "जनवरी 2027 में एक और भव्य आयोजन - कौन-कौन से साल की… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Andhraprabha Daily: जनवरी 2027 में एक और भव्य आयोजन - कौन-कौन से साल की फ़िल्में?",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "जनवरी 2027 में एक और…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Andhraprabha Daily",
-     "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tQkJYSmV4bXczWldZdEJjc0R1b0VlU21OZXhqRUpyM3R2Tlh3Uy15RzhwT2VZX1JBaG5JX1lUMEdENUwzNDIzYTlxT0swR0U0a2VGVm15R1hqNlBGaHhfZy1DUXpwRVFkcHAyR0JjbklFNVFMdEVNQjFR?oc=5",
-     "te"
-    ]
-   ]
-  },
-  {
-   "id": "a725029dcd1",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T22:41:25Z",
-   "l": [
-    "te"
-   ],
-   "t": "तीन दिनों की बच्ची की हत्या",
-   "s": "Andhraprabha Daily (तेलुगु) की रिपोर्ट के मुताबिक: तीन दिनों की बच्ची की हत्या। मूल शीर्षक: “మూడు రోజుల ప‌సికందు హ‌త్య‌”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "तीन दिनों की बच्ची की हत्या",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "ब्रेकिंग: तीन दिनों की बच्ची की हत्या",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — तीन दिनों की बच्ची की हत्या",
-    "तीन दिनों की बच्ची की हत्या — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Andhraprabha Daily: तीन दिनों की बच्ची की हत्या",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "तीन दिनों की बच्ची की…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Andhraprabha Daily",
-     "https://news.google.com/rss/articles/CBMijgFBVV95cUxONjFJbTUyQUlzZmJFS05WYmF2SnQzWTQ2XzdjNnBGa2VEMTZUSjNKY3hVUDFmNWp5bkE3cksyNUcxRTl3UVN5N0ItQlRoX3FQdzBtRkZVNjRhVlFac0lTOXI5YkFjVW9XVkY4aVIxSW9EZW9NYjB3dWNsRGpsbnQzVFJ2VHJCN2p4UDVONFhB?oc=5",
-     "te"
-    ]
-   ]
-  },
-  {
-   "id": "a923b59d4e5",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T22:38:00Z",
-   "l": [
-    "pa"
-   ],
-   "t": "विभिन्न राजनीतिक दलों के नेताओं द्वारा कमल किशोर शर्मा की हत्या की निंदा",
-   "s": "Punjabi Jagran (पंजाबी) की रिपोर्ट के मुताबिक: विभिन्न राजनीतिक दलों के नेताओं द्वारा कमल किशोर शर्मा की हत्या की निंदा। मूल शीर्षक: “ਕਮਲ ਕਿਸ਼ੋਰ ਸ਼ਰਮਾ ਦੇ ਕਤਲ ਦੀ ਵੱਖ-ਵੱਖ ਸਿਆਸੀ ਪਾਰਟੀਆਂ ਦੇ ਆਗੂਆਂ ਵੱਲੋਂ ਨਿਖੇਧੀ”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "विभिन्न राजनीतिक दलों के नेताओं द्वारा…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "पंजाबी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: विभिन्न राजनीतिक दलों के नेताओं द्वारा कमल किशोर शर्मा की…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — विभिन्न राजनीतिक दलों के नेताओं द्वारा कमल किशोर शर्मा की…",
-    "विभिन्न राजनीतिक दलों के नेताओं द्वारा कमल किशोर शर्मा की… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Punjabi Jagran: विभिन्न राजनीतिक दलों के नेताओं द्वारा कमल किशोर शर्मा की हत्या की निंदा",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: पंजाबी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "विभिन्न राजनीतिक दलों…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Punjabi Jagran",
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQlhPZm1mVzNLYlRxUV9aSHhRaV9RT1dWSXNOR21Md01KWjBjUGhKR2JnQzBTcnhwWWxCVU1qNWZhR3h2NDd0eFlxMkIxYVVOMWVVQ0lNUWczVUZmdWM5aEJWb2REdVRkOE9LSzJPbU9lZEJTM05BVmgxanNyN3MtX21ERkthUHptaDJZNmdQY1JYdS16R3VlVm1kbS02OHhqZnE5c0p3cjRFMjBUZXgyOTVsRk9KeXcxQ0hkdTZHVlJEcUpaZXNuZG1fNk1tdThyNC1Tc01Kcw?oc=5",
-     "pa"
-    ]
-   ]
-  },
-  {
-   "id": "a89b5f770e3",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-16T22:37:00Z",
-   "l": [
-    "pa"
-   ],
-   "t": "तीन बड़ी हत्याएँ, तीन बार चंडीगढ़ पुलिस की नाकामी, हत्यारे शहर पार करके हुए फरार",
-   "s": "Punjabi Jagran (पंजाबी) की रिपोर्ट के मुताबिक: तीन बड़ी हत्याएँ, तीन बार चंडीगढ़ पुलिस की नाकामी, हत्यारे शहर पार करके हुए फरार। मूल शीर्षक: “ਤਿੰਨ ਵੱਡੀਆਂ ਹੱਤਿਆਵਾਂ, ਤਿੰਨੇ ਵਾਰ ਚੰਡੀਗੜ੍ਹ ਪੁਲਿਸ ਦੀ ਨਾਕਾਮੀ, ਕਾਤਲ ਸ਼ਹਿਰ ਪਾਰ ਕਰ ਕੇ ਹੋਏ ਫਰਾਰ”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "तीन बड़ी हत्याएँ, तीन बार चंडीगढ़…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "पंजाबी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: तीन बड़ी हत्याएँ, तीन बार चंडीगढ़ पुलिस की नाकामी, हत्यारे…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — तीन बड़ी हत्याएँ, तीन बार चंडीगढ़ पुलिस की नाकामी, हत्यारे…",
-    "तीन बड़ी हत्याएँ, तीन बार चंडीगढ़ पुलिस की नाकामी, हत्यारे… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Punjabi Jagran: तीन बड़ी हत्याएँ, तीन बार चंडीगढ़ पुलिस की नाकामी, हत्यारे शहर पार करके हुए फरार",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: पंजाबी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "तीन बड़ी हत्याएँ, तीन…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Punjabi Jagran",
-     "https://news.google.com/rss/articles/CBMifkFVX3lxTE40RW5FTmVwV2Mwc0Q3Q3p0TXdKU2VDSThLNDhWLWRrRkxmRXViN2ptYTRLY1ROVjVhNk1vVW5IZlpBVUh4T2NqcG5BNWdYbl8wWm92WjFjR2VRRDFCSzlNVUNZOVctT081VmxCNUJ5emRCZ3dmTk9XZE9nYUtudw?oc=5",
-     "pa"
     ]
    ]
   }
@@ -3705,6 +3680,175 @@
    ]
   },
   {
+   "id": "a72e7e9ce8a",
+   "auto": 1,
+   "c": "अल्पसंख्यक",
+   "ts": "2026-12-17T02:04:19Z",
+   "l": [
+    "hi"
+   ],
+   "t": "खान्ह होआ प्रांत ने जातीय अल्पसंख्यक समुदायों को कानूनी जानकारी प्रसारित करने के लिए 30 सम्मेलनों का आयोजन किया।",
+   "s": "Vietnam.vn (हिंदी) की रिपोर्ट के मुताबिक: खान्ह होआ प्रांत ने जातीय अल्पसंख्यक समुदायों को कानूनी जानकारी प्रसारित करने के लिए 30 सम्मेलनों का आयोजन किया।। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "खान्ह होआ प्रांत ने जातीय अल्पसंख्यक…",
+   "en": "",
+   "keys": [
+    "अल्पसंख्यक",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: खान्ह होआ प्रांत ने जातीय अल्पसंख्यक समुदायों को कानूनी…",
+    "अल्पसंख्यक से जुड़ी बड़ी ख़बर — खान्ह होआ प्रांत ने जातीय अल्पसंख्यक समुदायों को कानूनी…",
+    "खान्ह होआ प्रांत ने जातीय अल्पसंख्यक समुदायों को कानूनी… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Vietnam.vn: खान्ह होआ प्रांत ने जातीय अल्पसंख्यक समुदायों को कानूनी जानकारी प्रसारित करने के लिए 30 सम्मेलनों का आयोजन किया।",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Minorities",
+    "#HumanRights",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "खान्ह होआ प्रांत ने…",
+    "अल्पसंख्यक"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Vietnam.vn",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUk1iVEFGaGUzZWxhUXJnUk1JVkNMenZpX3A3MDRSbHdNenZCZjJaS2JlUDh5TVUtVldPdm1hQVE0WnI5eVptcWhad192YWNaS0V4Y1U5MnktMEdUajV4czdPaHFYbGdtZUpDS2ppWmtmcmxWX3lROEMwWFZDZnQtaEtWSVRSNWNiWEM2Z0F4OUZYS0lXNmZJ?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "aa704b83865",
+   "auto": 1,
+   "c": "अल्पसंख्यक",
+   "ts": "2026-12-17T02:04:14Z",
+   "l": [
+    "hi"
+   ],
+   "t": "हम पहाड़ी क्षेत्रों में बाल विवाह को रोकने के लिए शादी के दिन तक इंतजार नहीं कर सकते।",
+   "s": "Vietnam.vn (हिंदी) की रिपोर्ट के मुताबिक: हम पहाड़ी क्षेत्रों में बाल विवाह को रोकने के लिए शादी के दिन तक इंतजार नहीं कर सकते।। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "हम पहाड़ी क्षेत्रों में बाल विवाह को…",
+   "en": "",
+   "keys": [
+    "अल्पसंख्यक",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: हम पहाड़ी क्षेत्रों में बाल विवाह को रोकने के लिए शादी के…",
+    "अल्पसंख्यक से जुड़ी बड़ी ख़बर — हम पहाड़ी क्षेत्रों में बाल विवाह को रोकने के लिए शादी के…",
+    "हम पहाड़ी क्षेत्रों में बाल विवाह को रोकने के लिए शादी के… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Vietnam.vn: हम पहाड़ी क्षेत्रों में बाल विवाह को रोकने के लिए शादी के दिन तक इंतजार नहीं कर सकते।",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Minorities",
+    "#HumanRights",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "हम पहाड़ी क्षेत्रों…",
+    "अल्पसंख्यक"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Vietnam.vn",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdWM4Z29GUzZhcHE4Z2MyaUxfUUdDR3ZBTjhzTG9pdU1PZWpoXzJEUG4tWkJrRDU3MkJJMFNFNG9NTGEwanlHekZOMmt4SWtMOXRLbmYyUnN3N0ZhS044dVlaMHYwa2tQcGxZNVRtRk1PMGUxa3U1SjBEaHhZUWZlWHNPejlJSkJm?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a2dc0021c91",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-17T01:36:44Z",
+   "l": [
+    "ml"
+   ],
+   "t": "आदिवासी आंदोलन को समर्थन देने के लिए आदिवासी अधिकार राजनीतिक मंच; 15 सूत्रीय मांगों को लागू करने की मांग",
+   "s": "DoolNews (मलयालम) की रिपोर्ट के मुताबिक: आदिवासी आंदोलन को समर्थन देने के लिए आदिवासी अधिकार राजनीतिक मंच; 15 सूत्रीय मांगों को लागू करने की मांग। मूल शीर्षक: “ആദിവാസി പ്രക്ഷോഭത്തിന് പിന്തുണയുമായി ആദിവാസി അധികാർ രാഷ്ട്രീയ മഞ്ച് ; 15 ഇന ആവശ്യങ്ങൾ നടപ്പാക്കണമെന്ന് ആവശ്യം”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आदिवासी आंदोलन को समर्थन देने के लिए…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "मलयालम"
+   ],
+   "hooks": [
+    "ब्रेकिंग: आदिवासी आंदोलन को समर्थन देने के लिए आदिवासी अधिकार…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी आंदोलन को समर्थन देने के लिए आदिवासी अधिकार…",
+    "आदिवासी आंदोलन को समर्थन देने के लिए आदिवासी अधिकार… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "DoolNews: आदिवासी आंदोलन को समर्थन देने के लिए आदिवासी अधिकार राजनीतिक मंच; 15 सूत्रीय मांगों को लागू करने की मांग",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मलयालम मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासी आंदोलन को…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "DoolNews",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOEZsR05BSGdHNVZJdENtQjd2Mm91T2x1LVZLRGtEMDVyeGw0RmlLckRkQThVUjlnWDFjVjhOUThZRWtqNDVONzZ1cjVQN2ZPQzE5V1RXQlQxYnkyYmJPSVEtcnZQSzBwV3ZHVmc0eERZZ0VjQ0t4anJjUWtXT2kwWEZyRzV4OWhuSG5KLWx5SkNCaTBpMWloQVNQd0lfbUpxdnZWQm02UFJZejdSYmfSAbMBQVVfeXFMTXpsSThyaEozakNKaVRvZ1VMSndaQ05FV2Ffc2xtTXh6RnV4ZTJ4MnlQSXkwUExpY2xCb3RnYnBRaGoyR1BlUy11YTB0dmoxZ2RldGpLOW1sLVk5Vi1RcDBTRFItaDFiVGMyQ0xkd3NmQzJxSC1VUmJYSzg5eGVMcHRKN25raG9ZYVBRZ3Q0d3huaU5UaFByUzg3N3I2YnlMWDdQejkwMkI2NDFPajUyOHRvak0?oc=5",
+     "ml"
+    ]
+   ]
+  },
+  {
    "id": "a3d5564e499",
    "auto": 1,
    "c": "आदिवासी",
@@ -4868,176 +5012,6 @@
      "en"
     ]
    ]
-  },
-  {
-   "id": "a2acfcbd48d",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-16T22:04:23Z",
-   "l": [
-    "hi"
-   ],
-   "t": "छत्तीसगढ़ विधानसभा में घुसे सर्व आदिवासी समाज के लोगों पर क्या बोले राहुल गांधी",
-   "s": "Facebook (हिंदी) की रिपोर्ट के मुताबिक: छत्तीसगढ़ विधानसभा में घुसे सर्व आदिवासी समाज के लोगों पर क्या बोले राहुल गांधी। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "छत्तीसगढ़ विधानसभा में घुसे सर्व…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: छत्तीसगढ़ विधानसभा में घुसे सर्व आदिवासी समाज के लोगों पर…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — छत्तीसगढ़ विधानसभा में घुसे सर्व आदिवासी समाज के लोगों पर…",
-    "छत्तीसगढ़ विधानसभा में घुसे सर्व आदिवासी समाज के लोगों पर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Facebook: छत्तीसगढ़ विधानसभा में घुसे सर्व आदिवासी समाज के लोगों पर क्या बोले राहुल गांधी",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "छत्तीसगढ़ विधानसभा में…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Facebook",
-     "https://news.google.com/rss/articles/CBMimAdBVV95cUxPZ3I0M0NQN0hLZ1FtSU5kZHVRUF9DUTRFZnJwbXBzMU96bEpqUy0za25taFpKX2NBQ24yNEhnN2czM09femtxMXJXZS15SzQ4OU94bTZMVkpWcUdSNGZuZXM3WXNWSWVYTjBFYnpoZGFQSXRZaDhhY0g0TTBDRmkzQmlsdnR4TE15MFFLd1hzRl9faWhtdFNzcFpaZFl5dmMtU1huUTdCS0dkdUlMcU1pYnl2a3RPUjRfRWtUMVFiRURWMTZZa2tBR3hKMHJQWFJ1XzA1Y3dPUjR3QVJMYkM0Q2ZRVzFycGxjQ3Z3Sl9kTURCZEp1R0VtamE4WWFSV1Y5NlJGZTVZcDQwUjY0bFJCdXFxeTdZM2JRTkQwaGpoWURBZ04zLS0wTWpoWHM1X3JHN09Oc1NZV0U1QTlhck4ycG9SWUIza0V1UXZ3c2ZxbmxBR3NqYU1mYUd2R2FYZ0lzbC1hWmthcmVjYlpHNmhMVm1iVW9wT3A4dlphbWQtS0JrdmJwaG11OWtYTFgzbHBPeUdGQkVsMkdhOGd5OXR2WXdqN2dlZ1hBRXBvRmZuMTl5Z0ViSkwxeFk5d2VONGhGNVlVdEV2N2ZNZjFteFBUWWdNaUVVS2o0RUNhRUZDY2lhWUR3ZUM0UV8wSVUwSmxXa0pjbDlianlzb0lJdGZETlMxMnVIQ2djZVVYckxpdVF3M2Y5TXAzcEZlZE84Y3l3NFJjT3BVLWprODZZb1dJSjdNZ2h5UFNBZ1lJLVRuOXlPWU9kTmFoMmduU1E5NVJyUk5GR2tWN3FXLTVhMEM3T0dvWTlyUnk0cS03OHJuenl3aWVSc1BRZ19KWjg1R1VMTkRfRF9qdUhCaTlyMUhIU0NLeDBjU0hBTHhZSE41SlE0SlgtTVJzZGZmM3VDNzItNnd5cGpSV0pKMnQ1NWNuOVE2alFnRUUxWF9VQmI3QW5mYTNvSzVfOFN5cjZBRGNZYTBsa2x5Sy1fUk5jdTZfM1dobDI5YUQ4RTluOGx0NEpjQk9sSzBDQ3U0V2xtOWRpempFYm9OMW9sZnAzZmt4d3BIZVl3d3RVVGpRYndaRGRmYzl3VDJfTWRaVU5OV3FMNDFISXloQmlPWEVZdnpOQXB3TEl1MWRzT3pCTDVlclh5LVhxbkJwcjBOV2p6OE9XRnZoQjJQb2ttcExCQXRMZDlGdVdTS1VMNGtoWEttSkhuSnEySFNHOQ?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a216bcf9a53",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-16T22:01:31Z",
-   "l": [
-    "bn"
-   ],
-   "t": "उत्पादन में विश्वविजय, विपणन और भंडारण के जाल में किसान",
-   "s": "Daily Times Of Bangladesh (बांग्ला) की रिपोर्ट के मुताबिक: उत्पादन में विश्वविजय, विपणन और भंडारण के जाल में किसान। मूल शीर्षक: “উৎপাদনে বিশ্বজয়, বিপণন ও সংরক্ষণের ফাঁদে কৃষক”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "उत्पादन में विश्वविजय, विपणन और भंडारण…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: उत्पादन में विश्वविजय, विपणन और भंडारण के जाल में किसान",
-    "आरक्षण से जुड़ी बड़ी ख़बर — उत्पादन में विश्वविजय, विपणन और भंडारण के जाल में किसान",
-    "उत्पादन में विश्वविजय, विपणन और भंडारण के जाल में किसान — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Daily Times Of Bangladesh: उत्पादन में विश्वविजय, विपणन और भंडारण के जाल में किसान",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "उत्पादन में विश्वविजय,…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Daily Times Of Bangladesh",
-     "https://news.google.com/rss/articles/CBMivwJBVV95cUxPemZWd2x1Q2toalhkUzBkRHh4Tkx0ZmNnSDlLU1pOdTJrX0JIREdlUExrZG1Gbk9kMWdyWUlMaExSanBJOGNCSlFiSDJ4NVpsQnRBNnNyOUZ1VFNPMDJkRGVOenlZMHdfOXIwc2VGSEhSZEpEaF9YS0Zvc3VUdm9DMWFOVkdOLUlGbWVYRFlvT0dmdmNfZHRlTG9Sbk80cnE3alZvRWZwTndBZWYtLUVtWFJEZE9ybjRfWHdMMy12UENaamNTc0xSc05zVy1RNXRwUDBCUEZiSGdWVmFqRnJPdzNUMWZMOGR4RE00RHZhLWtRZDB0S21BUjhKQUUwaWJldmVSUGlXLS1sMDVYcFdnUUtWR3dFZG5uWWF5Nk5XY3V1MmFFN01pV0pSbVJ4bkthd1NmRGZ2MTBBemxUbnJB?oc=5",
-     "bn"
-    ]
-   ]
-  },
-  {
-   "id": "a339e7c817b",
-   "auto": 1,
-   "c": "ट्रांसजेंडर",
-   "ts": "2026-12-16T21:30:00Z",
-   "l": [
-    "en"
-   ],
-   "t": "पश्चिम बंगाल पुलिस को मिला पहला ट्रांसजेंडर अधिकारी",
-   "s": "The Times of India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: पश्चिम बंगाल पुलिस को मिला पहला ट्रांसजेंडर अधिकारी। मूल शीर्षक: “WB Police gets first trans officer”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "पश्चिम बंगाल पुलिस को मिला पहला…",
-   "en": "WB Police gets first trans officer",
-   "keys": [
-    "ट्रांसजेंडर",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: पश्चिम बंगाल पुलिस को मिला पहला ट्रांसजेंडर अधिकारी",
-    "ट्रांसजेंडर से जुड़ी बड़ी ख़बर — पश्चिम बंगाल पुलिस को मिला पहला ट्रांसजेंडर अधिकारी",
-    "पश्चिम बंगाल पुलिस को मिला पहला ट्रांसजेंडर अधिकारी — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Times of India: पश्चिम बंगाल पुलिस को मिला पहला ट्रांसजेंडर अधिकारी",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Transgender",
-    "#TransRights",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "पश्चिम बंगाल पुलिस को…",
-    "ट्रांसजेंडर"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQakJuX0h1N1cycnVZV2JoVU9lMk1OYnhUZDhFVkZ6X205cjM3UTZMUDFJQVYtU0lpT3RNcGRLN25FQVRmSmZjaEpzNUFlSGxaYW5ROGU5Z0N6Z0pxbktCYzYycUg1dVBPa01zOWtjYjhWRUhaallna2VWTTQ1NnU2VWxUcUU3N2l6em1DeldsUWl1OEJ3RUxjeUNIaElHd2U0MGVsdFJJMlZRWjdKaXfSAbMBQVVfeXFMUElNWUk2RDFWQjVRdkdIOTZ0RmQ0QmU3SHU1Z1VSaUdUU1FFX1ktT1Y0NkJtN0I2dkwwMmhUaV9XQnkwbnB3d0tHNTcwLUJQRzRMV3VWM2xGU2hyOUpVN2FtVEJweXZoZmw2UW9zVE53OXdBNkxIektLdzlieUxmN1N1X0pDRTN5c1BGQzdxTlZPOVhJNERnMVdFeUlFWTVPTUdROHhQdWQyMk5ValJSajB2MDg?oc=5",
-     "en"
-    ]
-   ]
   }
  ],
  "tx": {
@@ -6056,6 +6030,13 @@
   "529e859351acca51": "यह गुस्सा पानी, जंगल और जमीन के लिए है।",
   "7147f299a2420c79": "उत्पादन में विश्वविजय, विपणन और भंडारण के जाल में किसान",
   "b673a7a350065c49": "आदिवासी विद्रोह...",
-  "84d5cf29b89f47c2": "अखिलेश यादव का अयोध्या दाँव: सिर्फ़ मंदिर की राजनीति से उत्तर प्रदेश में जीत हासिल नहीं की जा सकती"
+  "84d5cf29b89f47c2": "अखिलेश यादव का अयोध्या दाँव: सिर्फ़ मंदिर की राजनीति से उत्तर प्रदेश में जीत हासिल नहीं की जा सकती",
+  "bc3409a2ca6fb5ce": "गिरीश महाजन: विवादित भूखंडों के प्रस्ताव रद्द? कैबिनेट मंत्री गिरीश महाजन के सुझाव; आज की आम सभा पर सभी की नज़रें टिकी हैं",
+  "cda8fd349d003cf8": "तमिलनाडु में बारिश की संभावना किन जिलों में है?",
+  "7dd3988631fb1b09": "रोज़ाना 1 रुपया, 10 लाख का स्वास्थ्य बीमा!",
+  "66a08d479e7090f2": "दुर्गापुर हत्या: फर्श पर पत्नी का खून से लथपथ शव, बगल में पति कराह रहा है! बेटे ने माता-पिता पर हमला किया? दुर्गापुर में रहस्य",
+  "a2a6301dac7ed51c": "वैश्विक शेयर बाजारों की तुलना में भारत में कारोबार करना अधिक महंगा",
+  "fe70af4ff2bd73a0": "इसरो ने गगनयान क्रू मॉड्यूल के लिए दो-स्टेज रीफ़िंग मेन पैराशूट का परीक्षण किया",
+  "9a0c3130a7f55494": "आदिवासी आंदोलन को समर्थन देने के लिए आदिवासी अधिकार राजनीतिक मंच; 15 सूत्रीय मांगों को लागू करने की मांग"
  }
 }
