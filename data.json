@@ -1,5 +1,5 @@
 {
- "scan": "2026-12-20T03:25:46Z",
+ "scan": "2026-12-20T04:05:00Z",
  "p": [
   {
    "id": "kohli",
@@ -354,65 +354,238 @@
    ]
   },
   {
-   "id": "fog",
-   "c": "मौसम",
-   "ts": "2026-12-13T03:57:00Z",
+   "id": "ad11b62f53e",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-20T04:02:21Z",
    "l": [
-    "pa"
+    "mr"
    ],
-   "t": "उत्तर भारत में बढ़ेगी ठंड, 18 दिसंबर तक घने कोहरे की चेतावनी",
-   "s": "पंजाबी पोर्टल देशक्लिक के मुताबिक मौसम विभाग ने 18 दिसंबर तक पंजाब, हरियाणा, उत्तर प्रदेश, बिहार और दिल्ली-NCR में घने से बहुत घने कोहरे की चेतावनी दी है; सुबह-रात दृश्यता घटने से सड़क, रेल और हवाई यातायात प्रभावित हो सकता है। पहाड़ी राज्यों में बारिश और बर्फ़बारी के आसार हैं।",
-   "w": "करोड़ों लोगों की रोज़मर्रा से जुड़ी उपयोगी ख़बर — “सुरक्षित ड्राइविंग टिप्स” जोड़ने पर शेयर बढ़ते हैं।",
+   "t": "महाराष्ट्र न्यूज़ लाइव अपडेट: मनोज जरांगे के आंदोलन का दूसरा दिन: तबीयत बिगड़ी, अपडेट पढ़ें",
+   "s": "TV9 Marathi (मराठी) की रिपोर्ट के मुताबिक: महाराष्ट्र न्यूज़ लाइव अपडेट: मनोज जरांगे के आंदोलन का दूसरा दिन: तबीयत बिगड़ी, अपडेट पढ़ें। मूल शीर्षक: “Maharashtra News LIVE Update: मनोज जरांगे यांच्या आंदोलनाचा दुसरा दिवस: प्रकृती खालावली, वाचा अपडेट्स”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
    "sig": [
-    "पंजाबी मीडिया, आज सुबह"
+    "1 रिपोर्टें, 1 भाषाओं में"
    ],
-   "e": 55,
-   "m": 55,
+   "e": 49,
+   "m": 60,
    "f": 80,
-   "q": 85,
-   "kw": "कोहरा अलर्ट 18 दिसंबर तक",
-   "en": "Dense fog warning North India IMD",
+   "q": 65,
+   "kw": "महाराष्ट्र न्यूज़ लाइव अपडेट: मनोज…",
+   "en": "",
    "keys": [
-    "मौसम विभाग",
-    "ठंड",
-    "कोहरे में ड्राइविंग"
+    "राष्ट्रीय",
+    "मराठी"
    ],
    "hooks": [
-    "अलर्ट: 18 दिसंबर तक घना कोहरा — घर से निकलने से पहले देख लें",
-    "ट्रेन-फ़्लाइट लेट होंगी? मौसम विभाग की चेतावनी",
-    "कोहरे में गाड़ी चलाने के 5 ज़रूरी नियम"
+    "ब्रेकिंग: महाराष्ट्र न्यूज़ लाइव अपडेट: मनोज जरांगे के आंदोलन का…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — महाराष्ट्र न्यूज़ लाइव अपडेट: मनोज जरांगे के आंदोलन का…",
+    "महाराष्ट्र न्यूज़ लाइव अपडेट: मनोज जरांगे के आंदोलन का… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "पंजाब, हरियाणा, UP, बिहार, दिल्ली-NCR में घना कोहरा (18 दिसंबर तक)",
-    "सड़क, रेल और हवाई यातायात पर असर संभव",
-    "पहाड़ों में बारिश-बर्फ़बारी के आसार"
+    "TV9 Marathi: महाराष्ट्र न्यूज़ लाइव अपडेट: मनोज जरांगे के आंदोलन का दूसरा दिन: तबीयत बिगड़ी, अपडेट पढ़ें",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: मराठी मीडिया"
    ],
-   "ask": "आपके शहर में आज कितना कोहरा है?",
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
-    "#FogAlert",
-    "#ColdWave",
-    "#IMD",
-    "#Weather",
-    "#मौसम"
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
    ],
    "thumb": [
-    "कोहरा अलर्ट",
-    "18 दिसंबर तक"
+    "महाराष्ट्र न्यूज़ लाइव…",
+    "राष्ट्रीय"
    ],
-   "fmt": "मौसम-नक्शा + सुरक्षा टिप्स",
-   "risk": "IMD का ताज़ा बुलेटिन देखकर ही पोस्ट करें।",
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
    "src": [
     [
      "news",
-     "देशक्लिक (पंजाबी)",
-     "https://www.deshclick.com/2026/12/13/cold-to-intensify-in-north-india-including-punjab-warning-issued-for-dense-fog-until-december-18/",
-     "pa"
+     "TV9 Marathi",
+     "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPcGwzOEEzRHV1RTFqM01fRHZEMTdQZzgwQmtaRXN3SGhRQ1R3cy1fVW9VZTk5Q3R6N3VkRkJMa1Fsc09NcXh1aS1VTVRoT3lzSlFvcXZCdHYwaXNhUFBLU2dTeGZsYXVMTGVYU0luY1V1VWNFY2VwdWN1ZmtjVUVQSVhqV2xKdXhwWm40M1FRSEViY0FQSmhCeldINXVDeGRtcEFzeVA3a3dLNzhtZWZ2UjRldXliUW1rRXBhVHR4cXI1MjNjblY0MzhLQW5sQ3BDYXNyYXhmaFJoSkNYb2d4VlIwR1FsRWZoanhBZUh4NEJDV0tFZ2RiSF9ON3pKSTVZTDJsb0E1dk1PZFhoTHZ5X2gxbDQ3eS11cFdlR09FRGJLVDhWSE1UTjcyTjNIWjZORnl2SkhTNDRoOTZuZ2NsS25seDRQb2dTOHRzd05FZFNTc2hTQ0dzdnhLN3lWWlNZZEU4MmU1RW_SAe4CQVVfeXFMTVlZRkg5QmNxcFBMZFNTbEFVRlhZYW0wX2JySmx4blJydEhNR1NTN0dXd2hGeXRXaEFDZURVdTlRQS1JRXQyN0hnTU9QUGI3TGdfRzFaWVI5LTIxdzZuUDZ5R0FFUzRiZDNyb2lzQjhFa3lwSDdlS0N2OHJMcGd1dm0xeEF0OGoxVV96NXB1TmtDWUNfcHppRlhtbjlRVnlESlFxTTRURE5keFBaLVJtYk1UWm93a01VaHFIZ2MtaWVFcHpKS1FYaHZBUldyZjU3TzBtbldaazJqRnEzZVNHdUhoUHY2S0d0ajl6VWhRaEdkOVgzSXA4c0paR2MzYlUxYlNDUTBrQ1VaTkpvSzZnN29fR0VjNnhhUjBobDVOWFpORWp0R1dWNnlCVWpHY240WERUR1dOMXFwREVPYXdOaWlXNlpRNUZvX0l3VEFqdjRXOUFvaDZGVUlKeGVWS2ZYQUFzTVFZNXZDRXZWVWhn?oc=5",
+     "mr"
+    ]
+   ]
+  },
+  {
+   "id": "ad3b27c8b56",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-20T03:57:37Z",
+   "l": [
+    "gu"
+   ],
+   "t": "होरमुज़ से गुजरते हुए दो तेल टैंकरों में विस्फोट, ईरानी सेना ने कहा-",
+   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: होरमुज़ से गुजरते हुए दो तेल टैंकरों में विस्फोट, ईरानी सेना ने कहा-। मूल शीर्षक: “હોર્મુઝમાંથી પસાર થતાં બે ઓઈલ ટેન્કર્સમાં વિસ્ફોટ, ઈરાની સૈ…”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "होरमुज़ से गुजरते हुए दो तेल टैंकरों…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "गुजराती"
+   ],
+   "hooks": [
+    "ब्रेकिंग: होरमुज़ से गुजरते हुए दो तेल टैंकरों में विस्फोट, ईरानी…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — होरमुज़ से गुजरते हुए दो तेल टैंकरों में विस्फोट, ईरानी…",
+    "होरमुज़ से गुजरते हुए दो तेल टैंकरों में विस्फोट, ईरानी… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Gujarat Samachar: होरमुज़ से गुजरते हुए दो तेल टैंकरों में विस्फोट, ईरानी सेना ने कहा-",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: गुजराती मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "होरमुज़ से गुजरते हुए…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Gujarat Samachar",
+     "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZDVKSXl3SFRTalFIZWsxU0xsTVNoSWNteHNfMVNldHRqcTZGMU9ZNkVHclhJbHh1M2JBdWxpZEVXbkxHb2xCTzhoUzFIOWxubEJtOC1MdEZ3Q3JPS0hCNEZxOXFJTk13UU90ZERzN21MOHhZUTVDTFg5aWl1VXZMa1d5TDJxM0ItaDJudzRKdnZ2Ykt4QUNRUmZHeVVTTWEtaThmSDNGa0Z0anVLOE1mRnpKcXRZdFV3UEl2MkJlcnFkSGJ2UHdLT19zaGRhN3QzNnBVQWxlRTN3UXZ5WW1xclNacDhUbl9JNTNaLTRoblpicHhXYXVSVG1xUU9oZjM0cDN1Mldwd01lLU5jS1Y0?oc=5",
+     "gu"
+    ]
+   ]
+  },
+  {
+   "id": "a848113cc38",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-20T03:48:52Z",
+   "l": [
+    "bn"
+   ],
+   "t": "बंगाल की जीत को उदाहरण बनाकर आगे बढ़ने का संदेश दिया नितिन ने",
+   "s": "Anandabazar Patrika (बांग्ला) की रिपोर्ट के मुताबिक: बंगाल की जीत को उदाहरण बनाकर आगे बढ़ने का संदेश दिया नितिन ने। मूल शीर्षक: “বঙ্গজয়কে দৃষ্টান্ত করেই এগোনোর বার্তা নিতিনের”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "बंगाल की जीत को उदाहरण बनाकर आगे बढ़ने…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "ब्रेकिंग: बंगाल की जीत को उदाहरण बनाकर आगे बढ़ने का संदेश दिया नितिन…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — बंगाल की जीत को उदाहरण बनाकर आगे बढ़ने का संदेश दिया नितिन…",
+    "बंगाल की जीत को उदाहरण बनाकर आगे बढ़ने का संदेश दिया नितिन… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Anandabazar Patrika: बंगाल की जीत को उदाहरण बनाकर आगे बढ़ने का संदेश दिया नितिन ने",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "बंगाल की जीत को उदाहरण…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Anandabazar Patrika",
+     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZ3d6WWRUaWJjQkl0aGQxaF9jZ0FyQ3BVcDY2RmstaTZrSk14X2QweTJHNkZEc0NqNkxuZHNYSk9vLXVJSVFLUTI2ZS1yaTkxdEU0VW04aUtnQUxBR0V4aExDWW0wWUZxTkhra3dPd01NWks4QTFvWmctZlB3b2dnbXhHV1l1T01VYVlKMjNGMVF1OFNINWRfS0lfM19iUTQ5OFFHQWhSUmF1SWV3QnBoejBhWVhsSUM4MHVEalpEZG9CU01OQUp2ZE9MazVlYjBJQWVFbmZSTXVqMWZkSmtuYU9yLUx1emhiaWlZX1RmajBlX3NxT2xKZ3Bn?oc=5",
+     "bn"
+    ]
+   ]
+  },
+  {
+   "id": "a2bf8baebf7",
+   "auto": 1,
+   "c": "स्वास्थ्य",
+   "ts": "2026-12-20T03:26:43Z",
+   "l": [
+    "en"
+   ],
+   "t": "WHO की रिपोर्ट: तेलंगाना में निपाह के 7 मामले, 5 मौतें; सार्वजनिक स्वास्थ्य जोखिम को कम बताया",
+   "s": "The Economic Times (अंग्रेज़ी) की रिपोर्ट के मुताबिक: WHO की रिपोर्ट: तेलंगाना में निपाह के 7 मामले, 5 मौतें; सार्वजनिक स्वास्थ्य जोखिम को कम बताया। मूल शीर्षक: “WHO reports 7 Nipah cases, 5 deaths in Telangana; rates public health risk as low”। 3 स्रोतों ने यह ख़बर दी।",
+   "w": "3 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "3 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 65,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "WHO की रिपोर्ट: तेलंगाना में निपाह के…",
+   "en": "WHO reports 7 Nipah cases, 5 deaths in Telangana; rates public health risk as lo",
+   "keys": [
+    "स्वास्थ्य",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: WHO की रिपोर्ट: तेलंगाना में निपाह के 7 मामले, 5 मौतें;…",
+    "स्वास्थ्य से जुड़ी बड़ी ख़बर — WHO की रिपोर्ट: तेलंगाना में निपाह के 7 मामले, 5 मौतें;…",
+    "WHO की रिपोर्ट: तेलंगाना में निपाह के 7 मामले, 5 मौतें;… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "The Economic Times: WHO की रिपोर्ट: तेलंगाना में निपाह के 7 मामले, 5 मौतें; सार्वजनिक स्वास्थ्य जोखिम को कम बताया",
+    "Firstpost: WHO ने तेलंगाना में निपाह वायरस के 7 मामले और 5 मौतों की पुष्टि की; कहा- वैश्विक स्तर पर जोखिम कम है",
+    "ThePrint: WHO की रिपोर्ट: तेलंगाना में निपाह के 7 मामले, 5 मौतें; सार्वजनिक स्वास्थ्य जोखिम को कम बताया गया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Health",
+    "#HealthAlert",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "WHO की रिपोर्ट:…",
+    "स्वास्थ्य"
+   ],
+   "fmt": "डॉक्टर/सरकारी बुलेटिन के हवाले से 5 पॉइंट वाला एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "The Economic Times",
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVnVBTENPeVZQa3hVd05IenlkOHJjZS0tYWNmZU15UjFXWlNtNXBmcmVsTHdvWk45RmdRYlphVzhDLVhOX2hoT1RWeFg4TDlsR3VtdGZaOXNEemRYNHo3Z2tXNTNDNUtqMnRMWEt0bDBXMDM3cVN4OF9ObEpjaFRwazlUWTV0T1pDWkpiemt0Yzc3UWJNNzVLVTJOb1FHUnRTZjlDTXFXbkZBVEd4ZDFHdFdpYUxCTjZMa2xFNGFnMWdQTG4yMzYtV29CVC1BTWM5TThJYjhDNGvSAd4BQVVfeXFMTVJnaWlaMFo0Vk1RWXNGdFlVN3hEeWRBY3JWSEhLMXhkM1Z4bTVMMTQzcVRYM0kxWF92SXJvck5RY05MMWVVMWFhVGVXUk5neU5RMmMyeUFfMFlvb1ExNXJIUU8yYUZMeUhqVjc5WjVhcmpaU2ROX2loenZvTEtaQkFHZE9zMVVpYzcxR2xTdXA5azY1LXNGRjFIcm9SUlpjcEZLSVFld283SF9ZbmtER0MtOVlhYVc3MmV0eV81dnc4b3VQblRWRDVzcFNKS1N3NXdtZkpiRGREZ2xLZFZ3?oc=5",
+     "en"
     ],
     [
      "news",
-     "रोज़ाना स्पोक्समैन (पंजाबी)",
-     "https://www.rozanaspokesman.in/news/punjab/121226/punjab-weather-update.html",
-     "pa"
+     "Firstpost",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNanpGSjI3NW1CRjlwVkxudml2dG9tUC0zUE1OWjFQUTl3dHpublVnZ1JRZHlEdWd3MjlDcTlUanR5Ukdqcm14TlBfaC1pUjFvaDNoUmxUd0ZxLWtlemc0NVhsdlBNSUdQQ2ZxTDJET0tTWVBSbTdLUlZNWmdaQ01aWkVIZUx0NzdrdnZ4emYxYXlJbklQS1F0UjFWdHBCNVVMMTVja09FTDBUbVlYM1BSVW5xUDlvUdIBuwFBVV95cUxOZ3gwWVhJRHprY3M3NF9fZUVNYnNhZUxHVXZtWnZ2Tk1xdzRTVzVVVWVac1liMkxGSUJCMGJPbDE5RGpyWGRibmltRDNXUUp4THVpclVFQXU2bUlOeGREdFRUZXVlZXBVY244RF9zdVVYMWE4Zi14alNzN05XTUVCVWhHdXBQSTNYMlFaeEd1Zi0yOGVYeHktRzRldjFiQjdRTHFrNTR6QVVJdHhqaXVzN0hTZUtHN0tBTHhN?oc=5",
+     "en"
+    ],
+    [
+     "news",
+     "ThePrint",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORFFKRzg5Rnd6a2wyQUcxRVVkMzVDd1l3VzlVd0w3VTFtVjE1LXdxRHBoRkRaU2lDYUxqSkpLUWoxNEliUmpKTjdfMGEyR2NuQVhYSFZJWnVYV1hhWWI3WFd4cTdhNW1MeU8tTnNJNVd3QUp4Vlpxb2dRbmhOcEltTTVnbGZMVVVYSVlObXEzeGwwdXI2MExPNV9lRW5iWEp2aTZXTkVNaUFTTUtTazA5dW1IeFNCTkpB0gG-AUFVX3lxTE85T0pqM3hVejV6clczUkNVOFlBTk5Wbklkdy1UekhtNzRyWlVVUktQdFpGaHEzaWZEWnJLWE51RVpJQjh2aThkd2RYVkFlMlVaVU1IWXdGcHFOREFtc0VjUkU2TW1oaGZIYWxMTDVBSF9qZklSbzk1MlhoaTlSNk9pb1BBdlVXMksyZnlnWUlwbXpQUHFfOHpsTkQ1aExhN2xjSzJUVVRoWS14bFdTbTBteWM0cXlCLVhxLUxOTmc?oc=5",
+     "en"
     ]
    ]
   },
@@ -581,6 +754,62 @@
      "The Week",
      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSGN0T3dBRzFibjdZWVpWMTVOYVFRUmxxUHREZ2gzRnZCbGYtU2xUaDRYNExiQWQ4UWl5UXVwcldjZXc3Wk85dDRmVUtLSlZTUGF1dlNsZjZOX2U1U25PTTZ1bE84bVJpLXNuc3JKRk8yRThpMFhOYXoxcWpNNDh3ZWdwc1VRSWZxZ2VKWHNqRExVaVlxVU5JcjJsM3dfUzdsUS1aSm9SaVpVZ3B1dTJnNTVmUWV2enJmMUxQZmZqWFVLM21QOXFLb0puQjdXREJ5OFBsUlFOdWNtQdIB3wFBVV95cUxPZjdnVjM3eDhGeE5YWXZrV05Jc0Jub0pOUm55emRYM2ZsTU93SzR2djNyN1hUc1hOcWFidExYdTU0a1NjcmdKM0xaclVhVHBDZmc5T20yZ3hBazRxcko0OXRaWUFtcjRPOHVNeHpIa0hqYU9qVVl6SjJQd0FiQ0dENElTMlRCdlh5MmUyc01CTWtkSGgyLWlPMFdSUDFSOWxPVDFoelVmbC04X3cyMi1PUUhCMG8tck04c0R3ell5Rzg3Q0gzcHJlQl92MkVuWWF2UWQ0cmRsN3hsbTh5NmdF?oc=5",
      "en"
+    ]
+   ]
+  },
+  {
+   "id": "a9dba1ab10a",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-20T03:13:00Z",
+   "l": [
+    "pa"
+   ],
+   "t": "भारत-पाक सीमा पर बीएसएफ को बड़ी सफलता, साढ़े बारह किलो हेरोइन और ड्रोन बरामद",
+   "s": "Punjabi Jagran (पंजाबी) की रिपोर्ट के मुताबिक: भारत-पाक सीमा पर बीएसएफ को बड़ी सफलता, साढ़े बारह किलो हेरोइन और ड्रोन बरामद। मूल शीर्षक: “ਭਾਰਤ-ਪਾਕਿ ਸਰਹੱਦ ’ਤੇ ਬੀਐੱਸਐੱਫ ਨੂੰ ਮਿਲੀ ਵੱਡੀ ਸਫ਼ਲਤਾ, ਸਾਢੇ ਬਾਰਾਂ ਕਿੱਲੋ ਹੈਰੋਇਨ ਤੇ ਡਰੋਨ ਬਰਾਮਦ”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "भारत-पाक सीमा पर बीएसएफ को बड़ी सफलता,…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "पंजाबी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: भारत-पाक सीमा पर बीएसएफ को बड़ी सफलता, साढ़े बारह किलो…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — भारत-पाक सीमा पर बीएसएफ को बड़ी सफलता, साढ़े बारह किलो…",
+    "भारत-पाक सीमा पर बीएसएफ को बड़ी सफलता, साढ़े बारह किलो… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Punjabi Jagran: भारत-पाक सीमा पर बीएसएफ को बड़ी सफलता, साढ़े बारह किलो हेरोइन और ड्रोन बरामद",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: पंजाबी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "भारत-पाक सीमा पर…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Punjabi Jagran",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMGx3UnYyQ2k0ZWo2dlZEQWFQQ3RpR2lIV1pRUlZYczJ0ZWF5dGlqeDhvTXJVck8tNFJFTWxmSnJtcVBSYlQtb3JzNkNNeUZESm5OQ1RFcjgwenRSVWNPTHJwS0lQTC1JcThsN2JUSGMtMTJGTF80bzIybHhQX3BtYVpqX2V6N1JJLUduV0tSVFp6SjZtR2o5amdSWHJEQmVzeTA2S2lWVlRrdWhuY1FodHZRemUyNzdVRVo5c19zWDlFUW5JdWNmc1dnMk14cGRWaktNclF2NzlZMTg?oc=5",
+     "pa"
     ]
    ]
   },
@@ -2107,230 +2336,6 @@
      "mr"
     ]
    ]
-  },
-  {
-   "id": "a80a4003c24",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-20T01:44:14Z",
-   "l": [
-    "mr"
-   ],
-   "t": "महाराष्ट्र का मौसम : राज्य में ठंड का प्रकोप बढ़ गया है! धुले में तापमान 7 डिग्री; आज आपके इलाके में कैसा रहेगा मौसम? IMD के नए पूर्वानुमान के बारे में जानें",
-   "s": "Esakal (मराठी) की रिपोर्ट के मुताबिक: महाराष्ट्र का मौसम : राज्य में ठंड का प्रकोप बढ़ गया है! धुले में तापमान 7 डिग्री; आज आपके इलाके में कैसा रहेगा मौसम? IMD के नए पूर्वानुमान के बारे में जानें। मूल शीर्षक: “Maharashtra Weather : राज्यात थंडीचा कडाका वाढला ! धुळ्यात पारा ७ अंशांवर; तुमच्या भागात आज कसे असेल हवामान? जाणून घ्या IMD चा नवा अंदाज”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "महाराष्ट्र का मौसम : राज्य में ठंड का…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मराठी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: महाराष्ट्र का मौसम : राज्य में ठंड का प्रकोप बढ़ गया है!…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — महाराष्ट्र का मौसम : राज्य में ठंड का प्रकोप बढ़ गया है!…",
-    "महाराष्ट्र का मौसम : राज्य में ठंड का प्रकोप बढ़ गया है!… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Esakal: महाराष्ट्र का मौसम : राज्य में ठंड का प्रकोप बढ़ गया है! धुले में तापमान 7 डिग्री; आज आपके इलाके में कैसा रहेगा मौसम? IMD के नए…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मराठी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "महाराष्ट्र का मौसम :…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Esakal",
-     "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQ3VLc3Npa25PcE43TGoxY1JEaDdlQ2hlZ01ydzU2eDZpczRqUlNoVkZ0eWZCSFFNeURsYktpNWlxbkFuUEFpeXh3RU14aUtNMUxTOHBNSE9FVzJ0VE82b1VZcG9ObXUzWEJ1SmtFTEVXdXJ1TlJrX1oxZjQ3RUhYWWc0bzNEalA0UDFsOGpacjNLeUpfdmFqWFhJRm1ZYkg3azdmYmJ4WEJpR3lURm5ZZVFoNXVIVHE1ZW41bUhOeF95Zm5LS1JMSF9oSXhiaWlhUHREcU9UeS1VRzNoN05oNWpLS2ROTlBNUkxic0tuSGxVQ0Y3Y0NUYXlwRHlXWk0?oc=5",
-     "mr"
-    ]
-   ]
-  },
-  {
-   "id": "a47a244648d",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-20T01:43:00Z",
-   "l": [
-    "mr"
-   ],
-   "t": "महाराष्ट्र में सनसनीखेज वारदात, एक ही घर में मिले 4 लोगों के शव, 2 महीने के बच्चे का भी शव शामिल",
-   "s": "News18 Marathi (मराठी) की रिपोर्ट के मुताबिक: महाराष्ट्र में सनसनीखेज वारदात, एक ही घर में मिले 4 लोगों के शव, 2 महीने के बच्चे का भी शव शामिल। मूल शीर्षक: “महाराष्ट्राला हादरवणारी घटना! एकाच घरात आढळले 4 जणांचे संशयास्पद मृतदेह, 2 महिन्याच्या बाळाचाही समावेश”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "महाराष्ट्र में सनसनीखेज वारदात, एक ही…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मराठी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: महाराष्ट्र में सनसनीखेज वारदात, एक ही घर में मिले 4 लोगों…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — महाराष्ट्र में सनसनीखेज वारदात, एक ही घर में मिले 4 लोगों…",
-    "महाराष्ट्र में सनसनीखेज वारदात, एक ही घर में मिले 4 लोगों… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 Marathi: महाराष्ट्र में सनसनीखेज वारदात, एक ही घर में मिले 4 लोगों के शव, 2 महीने के बच्चे का भी शव शामिल",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मराठी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "महाराष्ट्र में…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News18 Marathi",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTjM5d0d2b2dpLVYzMkpvcUZSUlZTanBTemY4RlRsSDZ5Rnh5dmdWbFZPT2djLV9UNHlvZDdNNHdtdmhYSGNMQUJmNHRYcFZRM2JnZGxVX29GTUhXa0h6YmhZZk9odUV3V284c0VrdnNYOTdBbWNCRXliaDV1TnVRa1VIZDk5VTBVTUJIanVRd1VfZ21mMUduTlhOY3NPSUdZdXczZUR5Q21xTDZ5UEFvMGpRYWRtbURRZU9jcFg1LXRReW5ScC1kN1N0TQ?oc=5",
-     "mr"
-    ]
-   ]
-  },
-  {
-   "id": "ab5fd3577e5",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-20T01:41:55Z",
-   "l": [
-    "te"
-   ],
-   "t": "इजराइल में हिंसा",
-   "s": "Andhraprabha Daily (तेलुगु) की रिपोर्ट के मुताबिक: इजराइल में हिंसा। मूल शीर्षक: “ఇజ్రాయెల్‌లో హింసాత్మక అల్లర్లు..”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "इजराइल में हिंसा",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "ब्रेकिंग: इजराइल में हिंसा",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — इजराइल में हिंसा",
-    "इजराइल में हिंसा — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Andhraprabha Daily: इजराइल में हिंसा",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "इजराइल में हिंसा",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Andhraprabha Daily",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTFkUE15VUtRa2Z2Vy0wRWVpTVlxV0R5OWt0dXVXVlhfQ0V6WWwxNUZIYkJwUm9Fc1RZTzVfSkZKY19DREVCbndNMTZhdk1TSzBZNzN0d3RuUG1sM2EyT01hamJQTy1yQVJtbzVseDBXTE1yQVkyZG1Ed3VqWDNhNF9LaUlZRzMzNm0tY2lWSDk4TXJOa3VR?oc=5",
-     "te"
-    ]
-   ]
-  },
-  {
-   "id": "a6771e8c268",
-   "auto": 1,
-   "c": "राजनीति",
-   "ts": "2026-12-20T01:39:37Z",
-   "l": [
-    "hi"
-   ],
-   "t": "LIVE: संसद के शीतकालीन सत्र से पहले आज सर्वदलीय बैठक, राजनाथ सिंह की अध्यक्षता में अहम मुद्दों और विधायी कार्यों पर होगी चर्चा",
-   "s": "NDTV India (हिंदी) की रिपोर्ट के मुताबिक: LIVE: संसद के शीतकालीन सत्र से पहले आज सर्वदलीय बैठक, राजनाथ सिंह की अध्यक्षता में अहम मुद्दों और विधायी कार्यों पर होगी चर्चा। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "LIVE: संसद के शीतकालीन सत्र से पहले आज…",
-   "en": "",
-   "keys": [
-    "राजनीति",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: LIVE: संसद के शीतकालीन सत्र से पहले आज सर्वदलीय बैठक,…",
-    "राजनीति से जुड़ी बड़ी ख़बर — LIVE: संसद के शीतकालीन सत्र से पहले आज सर्वदलीय बैठक,…",
-    "LIVE: संसद के शीतकालीन सत्र से पहले आज सर्वदलीय बैठक,… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "NDTV India: LIVE: संसद के शीतकालीन सत्र से पहले आज सर्वदलीय बैठक, राजनाथ सिंह की अध्यक्षता में अहम मुद्दों और विधायी कार्यों पर होगी चर्चा",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#IndianPolitics",
-    "#Politics",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "LIVE: संसद के शीतकालीन…",
-    "राजनीति"
-   ],
-   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "NDTV India",
-     "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmpuaFZjMHl2aVVRbHZmWmF6QXZ3VXo5bkdkSTN2amRRemYzZlFuaEtEc2JWTHNmdzRTb25uWC11SGw4WEJkQk5pM0ZZYU5VSDN2WjRDRkRWTjB0U2ZWSkViY3VwNnB2VUo4WEN0TTFHYXlnMDJuOWNzaGxaajRoMEY0VV80RVFUVjItSEV6QWpOek5ITENocG5BYUlZT0pVR3llc1phVHExYUkwS3lUUFJ1akhaRWJGSWh1OG54VHN6Wk1UejZhMzRXWV8xWUVhMDNFd0VuSEY1UUo4cEM4UFhxWXFfYkZ0UEQ2MlRnN1F5SVNqU1NiNTNabnJRR3BJTXdxdkFPVjBpdURi?oc=5",
-     "hi"
-    ]
-   ]
   }
  ],
  "m": [
@@ -2796,6 +2801,459 @@
    ],
    "l": [
     "en"
+   ]
+  },
+  {
+   "id": "a1e4270cc0e",
+   "auto": 1,
+   "c": "संविधान",
+   "ts": "2026-12-20T04:01:06Z",
+   "l": [
+    "hi"
+   ],
+   "t": "योगेंद्र यादव ने लोकतंत्र में नागरिकों की भूमिका बताई: ‘देश मेरा, वोट मेरा’ कार्यक्रम में संविधान के मूल्यो...",
+   "s": "Dainik Bhaskar (हिंदी) की रिपोर्ट के मुताबिक: योगेंद्र यादव ने लोकतंत्र में नागरिकों की भूमिका बताई: ‘देश मेरा, वोट मेरा’ कार्यक्रम में संविधान के मूल्यो...। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "योगेंद्र यादव ने लोकतंत्र में नागरिकों…",
+   "en": "",
+   "keys": [
+    "संविधान",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: योगेंद्र यादव ने लोकतंत्र में नागरिकों की भूमिका बताई:…",
+    "संविधान से जुड़ी बड़ी ख़बर — योगेंद्र यादव ने लोकतंत्र में नागरिकों की भूमिका बताई:…",
+    "योगेंद्र यादव ने लोकतंत्र में नागरिकों की भूमिका बताई:… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Dainik Bhaskar: योगेंद्र यादव ने लोकतंत्र में नागरिकों की भूमिका बताई: ‘देश मेरा, वोट मेरा’ कार्यक्रम में संविधान के मूल्यो...",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Constitution",
+    "#संविधान",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "योगेंद्र यादव ने…",
+    "संविधान"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Dainik Bhaskar",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLXNSVHNfTEJubjhPZl93MDE0U3l1aGlaZ1F4MWlaNGZ3ZTRuZjdFM0wzaThxM0E0d0R4anoxTWgxcnVfeGNMc0NuZkNyZFFwZUQteExFUDdzVjM5bTQ2S1k4WjNkdjA5ekxJSjRFOWw4djVzVDBsUnl4Tnk1YWxVbFFMVmFwZ2FnMGFjd1d1bF9WTm1FVWduMHF5aWxPd1p0WDkzU2tiWmlENHk4ZnV2T0N6UHZTa1BwTnU3LWN3bkJ1TFRnOVJMcURtM1Q5UWPSAdQBQVVfeXFMUDF0MnRLTWdxWTI2OUxBUGNab2pKd09YeGdpOUNJYkxHS011cHRzcEpPeTJrV3Q0UnRUazVJV0lyZEJJMUh1QmF5cnlQQTdKRTh6cVh2aXg0Sl9kcTRCeU9UV1ZLMXNPWW83STR2UU1jbm8weGRsWGJJMFR4UElwQ2FXTVJiUXBRSHRCcEJrZ1pGd2VMcENURjItUS1WRVZPZ2ZGdXZINGtGQ20wVktaZDBvUXhpX0lEWm9oWDZDSm9XdEhRZnVOTEZqeXNmQlBlZXc3dHU?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a91dac660bf",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-20T03:58:38Z",
+   "l": [
+    "bn"
+   ],
+   "t": "कल्याण की बैठक से पहले सलीम की कार तोड़ी गई, हमला हुआ",
+   "s": "Anandabazar Patrika (बांग्ला) की रिपोर्ट के मुताबिक: कल्याण की बैठक से पहले सलीम की कार तोड़ी गई, हमला हुआ। मूल शीर्षक: “সেলিমের গাড়ি ভাঙচুর, কল্যাণের সভার আগে হামলা”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "कल्याण की बैठक से पहले सलीम की कार…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "ब्रेकिंग: कल्याण की बैठक से पहले सलीम की कार तोड़ी गई, हमला हुआ",
+    "आदिवासी से जुड़ी बड़ी ख़बर — कल्याण की बैठक से पहले सलीम की कार तोड़ी गई, हमला हुआ",
+    "कल्याण की बैठक से पहले सलीम की कार तोड़ी गई, हमला हुआ — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Anandabazar Patrika: कल्याण की बैठक से पहले सलीम की कार तोड़ी गई, हमला हुआ",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "कल्याण की बैठक से पहले…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Anandabazar Patrika",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNREVTX0tzdUQtN1F1aVZDZGZjTkZzaXBfRDl1WEZ6TFVOejE3bWs4ZUEzMFVQUE1USmM2LTBnNkxOZnVmb2Q1Tlc2dDlLU0djY2VZY1piNDUxQ0pxY1psN1hHRWVEVVkxMDRGdFI1YnVTSUVEejhXZ0dEUWVTNl9GTnY3dzV6WXR2S3VJRWlCY1VRZ1F4ZUZNY0Zn?oc=5",
+     "bn"
+    ]
+   ]
+  },
+  {
+   "id": "abbef87908a",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-20T03:57:11Z",
+   "l": [
+    "hi"
+   ],
+   "t": "सत्र से पहले कांग्रेस ने उठाया एसआइआर, आदिवासियों का मुद्दा | Dainik Jagran - newspaper",
+   "s": "Magzter (हिंदी) की रिपोर्ट के मुताबिक: सत्र से पहले कांग्रेस ने उठाया एसआइआर, आदिवासियों का मुद्दा | Dainik Jagran - newspaper। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "सत्र से पहले कांग्रेस ने उठाया एसआइआर,…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: सत्र से पहले कांग्रेस ने उठाया एसआइआर, आदिवासियों का…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — सत्र से पहले कांग्रेस ने उठाया एसआइआर, आदिवासियों का…",
+    "सत्र से पहले कांग्रेस ने उठाया एसआइआर, आदिवासियों का… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Magzter: सत्र से पहले कांग्रेस ने उठाया एसआइआर, आदिवासियों का मुद्दा | Dainik Jagran - newspaper",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "सत्र से पहले कांग्रेस…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Magzter",
+     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Wa3VxUXc1TmVCUGJXc0JvMFYxREhQbEI5c0laX0c5SVZSbXNrdWlHV1oyXy1HSnY3bnRMWWo4VDFxalhrOU5VOUk0UDF2Y213eEt1YnZsdlBuSlNhLUl2QThlU2dmOWIxOFFhdjRKYlBCSjRHMjFTbQ?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a3dde7ef83b",
+   "auto": 1,
+   "c": "जातीय हिंसा",
+   "ts": "2026-12-20T03:56:27Z",
+   "l": [
+    "ta"
+   ],
+   "t": "वैकुंठ एकादशी महोत्सव: श्रीरंगम रंगनाथ मंदिर में परमपद द्वार का उद्घाटन",
+   "s": "Hindu Tamil Thisai (तमिल) की रिपोर्ट के मुताबिक: वैकुंठ एकादशी महोत्सव: श्रीरंगम रंगनाथ मंदिर में परमपद द्वार का उद्घाटन। मूल शीर्षक: “வைகுண்ட ஏகாதசி பெருவிழா: ஸ்ரீரங்கம் ரங்கநாதர் கோயிலில் பரமபத வாசல் திறப்பு”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "वैकुंठ एकादशी महोत्सव: श्रीरंगम रंगनाथ…",
+   "en": "",
+   "keys": [
+    "जातीय हिंसा",
+    "तमिल"
+   ],
+   "hooks": [
+    "ब्रेकिंग: वैकुंठ एकादशी महोत्सव: श्रीरंगम रंगनाथ मंदिर में परमपद…",
+    "जातीय हिंसा से जुड़ी बड़ी ख़बर — वैकुंठ एकादशी महोत्सव: श्रीरंगम रंगनाथ मंदिर में परमपद…",
+    "वैकुंठ एकादशी महोत्सव: श्रीरंगम रंगनाथ मंदिर में परमपद… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Hindu Tamil Thisai: वैकुंठ एकादशी महोत्सव: श्रीरंगम रंगनाथ मंदिर में परमपद द्वार का उद्घाटन",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: तमिल मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#CasteViolence",
+    "#JusticeForDalits",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "वैकुंठ एकादशी महोत्सव:…",
+    "जातीय हिंसा"
+   ],
+   "fmt": "ग्राउंड-रिपोर्ट स्टाइल + क़ानूनी अधिकारों का ग्राफ़िक (पीड़ित की पहचान छिपाकर)",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
+   "src": [
+    [
+     "news",
+     "Hindu Tamil Thisai",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZjJfSXhmQk1Ec090bDVySE1kOV9ubEpmd0FTT1ZQWkNOcnhXTnE1cHpwSloyR2lnZjhMNm5yRDdqd0pLTnRqdGc4Yk5tWlp2NHBZVDJSdGEzMWx2Um5WZ1k3dkxNUFZtcXhUZU8yZmJTU0Q5eEh6b25tSHhCV1prZXV2WnE3Q1E2N180eGxqcnVWM2JWeERsVVJHcnVXLUN2N3VzU1VQWE9PZ0NPenkyZmU2ZWZxenpDOUxmX2ItczZiQ3AxdGRzeE83SdIB2AFBVV95cUxQWWUwSVZrbGxIUEhiS0V4OTYyQlVzYmlyak9PZHVVVFhVUTZnQ1lwc0ktTWx1WWhJYUw4TEJ1MHNvZ1VteFdPRjUwVlBzcC14WVRLZzBmb2dmaV92UXFMZTY1WnFLck9sMUJxQS1SUFVTMU1tQlRtaEFieE1tWUVqV052VGd4WEd0aVBXZ05oYmdXMjZHVEx3WGV5X2dFS1E5MnZoZURsV0VqMWlIekc2VzZDUXZrTEJEN3czSHBWZHZ3Q0NQdW1BZzJMUlBjTnVuLV9zRlJ0dHI?oc=5",
+     "ta"
+    ]
+   ]
+  },
+  {
+   "id": "a5e11d8b8c2",
+   "auto": 1,
+   "c": "अल्पसंख्यक",
+   "ts": "2026-12-20T03:50:00Z",
+   "l": [
+    "en"
+   ],
+   "t": "‘दलितों और आदिवासियों के साथ विश्वासघात’: बिहार यूथ कांग्रेस ने परिसीमन पर बीजेपी का साथ देने के लिए तेजस्वी को ‘गद्दार’ करार दिया",
+   "s": "The Times of India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: ‘दलितों और आदिवासियों के साथ विश्वासघात’: बिहार यूथ कांग्रेस ने परिसीमन पर बीजेपी का साथ देने के लिए तेजस्वी को ‘गद्दार’ करार दिया। मूल शीर्षक: “‘Betrayed Dalits, Adivasis’: Bihar Youth Congress labels Tejashwi ‘traitor’ for siding with BJP on delimi”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "‘दलितों और आदिवासियों के साथ…",
+   "en": "‘Betrayed Dalits, Adivasis’: Bihar Youth Congress labels Tejashwi ‘traitor’ for ",
+   "keys": [
+    "अल्पसंख्यक",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: ‘दलितों और आदिवासियों के साथ विश्वासघात’: बिहार यूथ…",
+    "अल्पसंख्यक से जुड़ी बड़ी ख़बर — ‘दलितों और आदिवासियों के साथ विश्वासघात’: बिहार यूथ…",
+    "‘दलितों और आदिवासियों के साथ विश्वासघात’: बिहार यूथ… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "The Times of India: ‘दलितों और आदिवासियों के साथ विश्वासघात’: बिहार यूथ कांग्रेस ने परिसीमन पर बीजेपी का साथ देने के लिए तेजस्वी को…",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Minorities",
+    "#HumanRights",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "‘दलितों और आदिवासियों…",
+    "अल्पसंख्यक"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMigwJBVV95cUxQam42QTdVRlZIa2NhTFpHb0ppUWRueW1veFRBVG0zNzZZd0dqVFVSODAzcWlVWFRJQjFENVQzY1Zna25yR01tZXpncmZHZUNjMUpVaks2UFpQN3ozRjJrc3VmbXNuVUE0RlNXMnZFX0VNRFprbzZxSGotLW4zMHF0Q0d3YkJ2MGF6RmRPMUdoaTg3aDBtRGxDMjZ0RFkzcmlCWlFJTGtfazF1VkFDVmJSZ1F2YTBVNGt5OHJMOGdpcEotZmRQZXNZQXQzZTR1R1QtZzFCVzdFaTVJVkpUVXFzb0FWOUd1bFFqR0R6cGRDR0luQkpoN2pfZkNxZ1ZKTTJOdURJ0gGIAkFVX3lxTE1HczZVMW5JeHdxNk5scFp4UEZiUkFGQ0pBY2hsOS1KVFR6MzZDQzcwREhyWE9oRmt2Y3hxaFNUQ2prb0lWZjUybnFWUGRuS0c3bzl3UnhfN2lCSENIVEdaY19IN0YxdmNFYUtZaElLdnJzZ1FZWFY2TTBGbjdfZHlSZm9tWVZVS2tMYVhONlF5YVlLMVdJQTFjZGJnZmJodWQ1dVBoZ0Z6UEFTSXlUWmJnLVg5QWprVVgxX0NrQ3NfQmhRYkdvMFZORm1zbldUTnZ0alhJUTJmLUQ4ZHRESTRWMGs3dUlpekx6clBkbF9ZVWlSMTZyOS1tOGExLWFZNlgwWXRzVXlEag?oc=5",
+     "en"
+    ]
+   ]
+  },
+  {
+   "id": "a84253ccebe",
+   "auto": 1,
+   "c": "दलित",
+   "ts": "2026-12-20T03:48:23Z",
+   "l": [
+    "te"
+   ],
+   "t": "यूपी चुनाव से पहले कांग्रेस-सपा गठबंधन पर विवाद: इमरान मसूद के तीखे बोल",
+   "s": "prime9news.com (तेलुगु) की रिपोर्ट के मुताबिक: यूपी चुनाव से पहले कांग्रेस-सपा गठबंधन पर विवाद: इमरान मसूद के तीखे बोल। मूल शीर्षक: “UP ఎన్నికలకు ముందు కాంగ్రెస్-ఎస్పీ పొత్తు వివాదం: ఇమ్రాన్ మసూద్ ఘాటు వ్యాఖ్యలు”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "यूपी चुनाव से पहले कांग्रेस-सपा गठबंधन…",
+   "en": "",
+   "keys": [
+    "दलित",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "ब्रेकिंग: यूपी चुनाव से पहले कांग्रेस-सपा गठबंधन पर विवाद: इमरान…",
+    "दलित से जुड़ी बड़ी ख़बर — यूपी चुनाव से पहले कांग्रेस-सपा गठबंधन पर विवाद: इमरान…",
+    "यूपी चुनाव से पहले कांग्रेस-सपा गठबंधन पर विवाद: इमरान… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "prime9news.com: यूपी चुनाव से पहले कांग्रेस-सपा गठबंधन पर विवाद: इमरान मसूद के तीखे बोल",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Dalit",
+    "#दलित",
+    "#DalitLivesMatter",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "यूपी चुनाव से पहले…",
+    "दलित"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
+   "src": [
+    [
+     "news",
+     "prime9news.com",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNllCdkwxQWlvcTVSLXc3bHBFb0dIMVFfNm1wdTY0OTZEZjVROVJXZ3FFZU5QYVY0Tk9waGwtSGhsZ2ExaEpyUkdBbXBiZVV0MXVtY0dzamJGTmEzMFVlcnhnNGgtcnFZMkxUMXFQLUZGLVVjRjd3ZGc3X1FpVTNzZGhEZ0Fta1ZPSXJrdVN3?oc=5",
+     "te"
+    ]
+   ]
+  },
+  {
+   "id": "ab3788e470d",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-20T03:41:00Z",
+   "l": [
+    "hi"
+   ],
+   "t": "झारखंड में पंचायत चुनाव की तैयारी तेज, अप्रैल-मई 2027 में हो सकता है मतदान; OBC आरक्षण पर टिकी नजर",
+   "s": "Jagran (हिंदी) की रिपोर्ट के मुताबिक: झारखंड में पंचायत चुनाव की तैयारी तेज, अप्रैल-मई 2027 में हो सकता है मतदान; OBC आरक्षण पर टिकी नजर। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "झारखंड में पंचायत चुनाव की तैयारी तेज,…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: झारखंड में पंचायत चुनाव की तैयारी तेज, अप्रैल-मई 2027 में…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — झारखंड में पंचायत चुनाव की तैयारी तेज, अप्रैल-मई 2027 में…",
+    "झारखंड में पंचायत चुनाव की तैयारी तेज, अप्रैल-मई 2027 में… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Jagran: झारखंड में पंचायत चुनाव की तैयारी तेज, अप्रैल-मई 2027 में हो सकता है मतदान; OBC आरक्षण पर टिकी नजर",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "झारखंड में पंचायत…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEEwWHdTdWptWDZJOG9mZkZyVkNWeXl3dktHLUhTMTc2VUktMjhOc3dTY1lFWlA3V0ExYk1KdlBYMU1ZcDlPejlCUWRrbTBJM0pUTFptdThEVkx5M3lDOTd3UlVwTzlZSzBnWDNrZ0sybzlxRlZwSUpJcUhkOHpKZHZLTnVCSzVqc3AwSU1PYkRhaE1taWl2eHI0c3Z6N3Qtc1hpZWMtaVJnSlpPRHBOSEthWjM0c0VwR3c?oc=5",
+     "hi"
+    ]
+   ]
+  },
+  {
+   "id": "a338b9ff153",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-20T03:30:00Z",
+   "l": [
+    "bn"
+   ],
+   "t": "भारत की प्रकृति से गायब हुई पाँच दुर्लभ पक्षी प्रजातियों की खोज में विशेष अभियान",
+   "s": "Aaro Ananda (बांग्ला) की रिपोर्ट के मुताबिक: भारत की प्रकृति से गायब हुई पाँच दुर्लभ पक्षी प्रजातियों की खोज में विशेष अभियान। मूल शीर्षक: “ভারতের প্রকৃতি থেকে হারিয়ে যাওয়া পাঁচ বিরল প্রজাতির পাখির সন্ধানে বিশেষ অভিযান”। 1 स्रोतों ने यह ख़बर दी।",
+   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
+   "sig": [
+    "1 रिपोर्टें, 1 भाषाओं में"
+   ],
+   "e": 49,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "भारत की प्रकृति से गायब हुई पाँच…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "ब्रेकिंग: भारत की प्रकृति से गायब हुई पाँच दुर्लभ पक्षी प्रजातियों…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — भारत की प्रकृति से गायब हुई पाँच दुर्लभ पक्षी प्रजातियों…",
+    "भारत की प्रकृति से गायब हुई पाँच दुर्लभ पक्षी प्रजातियों… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Aaro Ananda: भारत की प्रकृति से गायब हुई पाँच दुर्लभ पक्षी प्रजातियों की खोज में विशेष अभियान",
+    "1 स्रोतों में ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "भारत की प्रकृति से…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Aaro Ananda",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWl9ra0dtUEFHbEhEb2lEYkNEQ3lNbEE4V1hpaXFZRGJSekNaY3dab2NUUTB6QnhMdGZtSEVFcEZ2LVc4Njl2SURFdm1JRUF6MnNZemVhV2c4S0hPSFF6dFUxejBkc3QybkxwdnJMV1BNUTVFVFBVQTRSSFFUTVk0M3NmUDhGdk9LOUZZSjRrQVVvcmhZS3plSllCbkJYM3RweGN4bm9KM0pmSTlBYVhlU2wxUQ?oc=5",
+     "bn"
+    ]
    ]
   },
   {
@@ -4218,473 +4676,9 @@
      "hi"
     ]
    ]
-  },
-  {
-   "id": "a278574ebeb",
-   "auto": 1,
-   "c": "जातीय हिंसा",
-   "ts": "2026-12-19T23:55:18Z",
-   "l": [
-    "ta"
-   ],
-   "t": "श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के नारों से भक्तगण रोमांचित",
-   "s": "Dinakaran (तमिल) की रिपोर्ट के मुताबिक: श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के नारों से भक्तगण रोमांचित। मूल शीर्षक: “ஸ்ரீரங்கத்தில் அதிகாலை சொர்க்கவாசல் திறப்பு: `ரங்க ரங்கா’ கோஷம் விண்ணதிர பக்தர்கள் பரவசம்”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "श्रीरंगम में सुबह स्वर्गद्वार का…",
-   "en": "",
-   "keys": [
-    "जातीय हिंसा",
-    "तमिल"
-   ],
-   "hooks": [
-    "ब्रेकिंग: श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के…",
-    "जातीय हिंसा से जुड़ी बड़ी ख़बर — श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के…",
-    "श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Dinakaran: श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के नारों से भक्तगण रोमांचित",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: तमिल मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#CasteViolence",
-    "#JusticeForDalits",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "श्रीरंगम में सुबह…",
-    "जातीय हिंसा"
-   ],
-   "fmt": "ग्राउंड-रिपोर्ट स्टाइल + क़ानूनी अधिकारों का ग्राफ़िक (पीड़ित की पहचान छिपाकर)",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "Dinakaran",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjdMNjBtRW9oX25ERnlKUk5ZVjJGcUNEV21KcXEyUUhQeEN5YkszcmEzcDRnUVByZGVfbmVCbFZWWnZrN3ZXWEdRb1E2RXFNMkp2c2FFcGp2bE9MOVZlcTdCMFR4R0xNcldIRFBkT1VLb2c3SHFsckJYbnRSWHk2dHJwMFFULVo2UUJXX3hjODkwZUXSAZcBQVVfeXFMTTVjM0I3QVRQM3FqOFBlUXJwajZLZ1dTajNkazFycTBkMUFGQm9sZzF1LWdubEhfUWRMWDZTRjZCZjlFOG1nRXhqWWdUX0JSZ0Z6SVdxUk1jZ2s5WF9IOVFSdDRiQkp0a3o4ekRLYzlWQUhlSDNFMjNkZGN0MWlJYUxrUGVteXp6YUV0Tnc5S2xJc0p0Y0s4MA?oc=5",
-     "ta"
-    ]
-   ]
-  },
-  {
-   "id": "a42c071035a",
-   "auto": 1,
-   "c": "जातीय हिंसा",
-   "ts": "2026-12-19T23:55:18Z",
-   "l": [
-    "ta"
-   ],
-   "t": "श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के नारों से भक्तगण रोमांचित",
-   "s": "Dinakaran (तमिल) की रिपोर्ट के मुताबिक: श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के नारों से भक्तगण रोमांचित। मूल शीर्षक: “ஸ்ரீரங்கத்தில் அதிகாலை சொர்க்கவாசல் திறப்பு: `ரங்க ரங்கா’ கோஷம் விண்ணதிர பக்தர்கள் பரவசம்”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "श्रीरंगम में सुबह स्वर्गद्वार का…",
-   "en": "",
-   "keys": [
-    "जातीय हिंसा",
-    "तमिल"
-   ],
-   "hooks": [
-    "ब्रेकिंग: श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के…",
-    "जातीय हिंसा से जुड़ी बड़ी ख़बर — श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के…",
-    "श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Dinakaran: श्रीरंगम में सुबह स्वर्गद्वार का उद्घाटन: 'रंग-रंग' के नारों से भक्तगण रोमांचित",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: तमिल मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#CasteViolence",
-    "#JusticeForDalits",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "श्रीरंगम में सुबह…",
-    "जातीय हिंसा"
-   ],
-   "fmt": "ग्राउंड-रिपोर्ट स्टाइल + क़ानूनी अधिकारों का ग्राफ़िक (पीड़ित की पहचान छिपाकर)",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "Dinakaran",
-     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjdMNjBtRW9oX25ERnlKUk5ZVjJGcUNEV21KcXEyUUhQeEN5YkszcmEzcDRnUVByZGVfbmVCbFZWWnZrN3ZXWEdRb1E2RXFNMkp2c2FFcGp2bE9MOVZlcTdCMFR4R0xNcldIRFBkT1VLb2c3SHFsckJYbnRSWHk2dHJwMFFULVo2UUJXX3hjODkwZUU?oc=5",
-     "ta"
-    ]
-   ]
-  },
-  {
-   "id": "a888450c7d5",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-19T23:41:00Z",
-   "l": [
-    "hi"
-   ],
-   "t": "आदिवासी सम्मेलन के ऐलान के बाद भोपाल में अलर्ट: विधायक के पहुंचने के आह्वान के बाद 10 से ज्यादा आउटर नाकों ...",
-   "s": "Dainik Bhaskar (हिंदी) की रिपोर्ट के मुताबिक: आदिवासी सम्मेलन के ऐलान के बाद भोपाल में अलर्ट: विधायक के पहुंचने के आह्वान के बाद 10 से ज्यादा आउटर नाकों ...। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "आदिवासी सम्मेलन के ऐलान के बाद भोपाल…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: आदिवासी सम्मेलन के ऐलान के बाद भोपाल में अलर्ट: विधायक के…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी सम्मेलन के ऐलान के बाद भोपाल में अलर्ट: विधायक के…",
-    "आदिवासी सम्मेलन के ऐलान के बाद भोपाल में अलर्ट: विधायक के… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Dainik Bhaskar: आदिवासी सम्मेलन के ऐलान के बाद भोपाल में अलर्ट: विधायक के पहुंचने के आह्वान के बाद 10 से ज्यादा आउटर नाकों ...",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "आदिवासी सम्मेलन के…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Dainik Bhaskar",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSC00OVBiTWVnR1UxWFVmOFZXZ1lFUExPQ3IzWUhXTTdSb0FtUTZhTGFwM2tmNmhGQXBPZThGQzRIa2tBeHpsZkdCRXZhbEhSSFlwNDV5YWNRd3J2TnJNdmJYQm9FNEtQZHp3azRWTHFiUlgxcTk5NTUzLVh5QkYta2lEVDFPQjZkb3FTbUNBVTBKM21La3lTWmdvRXJ0eWZod1lCb1FXZU9ncDM3SjFIS1l3Y0xkSy1USUNFYVFkQdIBxAFBVV95cUxQZk9tRl9VM0NWWmdmamRrS3drQTI4Y0xkTjFaU0tuSXVZYnlhclFzMDBmTDEzWHFPLWowUWpEaUt5NUJxQXlmSDUwREdyTnM5WUFacVNLcjBkZjBaV2JiY19HSmR3TmpSSUFXajdFaGswRkxCTnNiZHhFN2IydFRwbEZDRTRHSjNjQUJpOFc4VkIzaEdndzFuWTZpNDVqejhmZXRNZklRVDFLaG1LWmd2Q0pDSlV3WXE4SE1RSVRhajFXZU1a?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a96ac1740b7",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-19T23:26:13Z",
-   "l": [
-    "en"
-   ],
-   "t": "आदिवासी अपने अस्तित्व की लड़ाई लड़ रहे हैं: कर्रा",
-   "s": "Daily Excelsior (अंग्रेज़ी) की रिपोर्ट के मुताबिक: आदिवासी अपने अस्तित्व की लड़ाई लड़ रहे हैं: कर्रा। मूल शीर्षक: “Adivasi people fighting battle of their existence: Karra”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "आदिवासी अपने अस्तित्व की लड़ाई लड़ रहे…",
-   "en": "Adivasi people fighting battle of their existence: Karra",
-   "keys": [
-    "आदिवासी",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: आदिवासी अपने अस्तित्व की लड़ाई लड़ रहे हैं: कर्रा",
-    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी अपने अस्तित्व की लड़ाई लड़ रहे हैं: कर्रा",
-    "आदिवासी अपने अस्तित्व की लड़ाई लड़ रहे हैं: कर्रा — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Daily Excelsior: आदिवासी अपने अस्तित्व की लड़ाई लड़ रहे हैं: कर्रा",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "आदिवासी अपने अस्तित्व…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Daily Excelsior",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcWo1Ui1JN1Vsd2o5SG0yVnVZWC1yejhyWnZ3c0xpa3ZCR0h4QzNXWFNpU3pnTnNia0xpRTQwYmRBTjBlUnQxSEEtSXNBaHpRWXFWcDZra1JqOV9ieFRFTHJfSlpSdmx4TWJSOS1ncTZXWDdXTy1KZFBKbXhTM2x6M2h6WWY4NExTUk81MWR6TDPSAZQBQVVfeXFMTVlxUUZsa2RNT3lxSGd4YXdQNGF0dklXczRuTGxweTdZRTVxVDJHRXpZT1U4VE5zV25TQmFNX3pqMkZuY1U5UlN5b2VwclBqaW5uSDV4NWlQZkE5TjhlamxwNGFHallmcFdqWUpBNDdORWJpdVdpXzRVc2tZSlh6aEJ1RzFHdkF6SmtxTXlES0g1WEgtdw?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "add830affab",
-   "auto": 1,
-   "c": "अल्पसंख्यक",
-   "ts": "2026-12-19T23:20:00Z",
-   "l": [
-    "en"
-   ],
-   "t": "दमन की अनवरत लहर: भारत में अधिकारों का कैसे सफाया किया जा रहा है",
-   "s": "Counterview (अंग्रेज़ी) की रिपोर्ट के मुताबिक: दमन की अनवरत लहर: भारत में अधिकारों का कैसे सफाया किया जा रहा है। मूल शीर्षक: “The juggernaut of repression: How India's rights are being erased”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "दमन की अनवरत लहर: भारत में अधिकारों का…",
-   "en": "The juggernaut of repression: How India's rights are being erased",
-   "keys": [
-    "अल्पसंख्यक",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: दमन की अनवरत लहर: भारत में अधिकारों का कैसे सफाया किया जा…",
-    "अल्पसंख्यक से जुड़ी बड़ी ख़बर — दमन की अनवरत लहर: भारत में अधिकारों का कैसे सफाया किया जा…",
-    "दमन की अनवरत लहर: भारत में अधिकारों का कैसे सफाया किया जा… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Counterview: दमन की अनवरत लहर: भारत में अधिकारों का कैसे सफाया किया जा रहा है",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Minorities",
-    "#HumanRights",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "दमन की अनवरत लहर: भारत…",
-    "अल्पसंख्यक"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Counterview",
-     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVk1HZmdMc0N3YmVZdllMYUJXTy0xMEc2Z2JuWjNfYVdBMHZINXZEbzBYWXhKNk9ac3hBel9jVDA4dUZfem1ndGdFY2Q0UXFGXzlRNDR6akdxYXNWemQtZ0wwcGRIMUhpcXBxZXotUEpQdEUtVU1pNThmTXVDLVgxNmFpY1NwcjA?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "ad63a972f8f",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-19T23:05:13Z",
-   "l": [
-    "hi"
-   ],
-   "t": "आपको इस तरह बोलने देंगे तो बहस महीनेभर चलेगी: UPPSC आरक्षण विवाद पर हाईकोर्ट की टिप्पणी, कहा- दूसरा पक्ष भी...",
-   "s": "Dainik Bhaskar (हिंदी) की रिपोर्ट के मुताबिक: आपको इस तरह बोलने देंगे तो बहस महीनेभर चलेगी: UPPSC आरक्षण विवाद पर हाईकोर्ट की टिप्पणी, कहा- दूसरा पक्ष भी...। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "आपको इस तरह बोलने देंगे तो बहस महीनेभर…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: आपको इस तरह बोलने देंगे तो बहस महीनेभर चलेगी: UPPSC आरक्षण…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — आपको इस तरह बोलने देंगे तो बहस महीनेभर चलेगी: UPPSC आरक्षण…",
-    "आपको इस तरह बोलने देंगे तो बहस महीनेभर चलेगी: UPPSC आरक्षण… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Dainik Bhaskar: आपको इस तरह बोलने देंगे तो बहस महीनेभर चलेगी: UPPSC आरक्षण विवाद पर हाईकोर्ट की टिप्पणी, कहा- दूसरा पक्ष भी...",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "आपको इस तरह बोलने…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Dainik Bhaskar",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNE9vb0luWlNrWVRmMEc5alVPdktHc3BCUHRVZmp1MzZKYy1uOGRneEw5WEI5ajBZSjZaalctNTY2UmU4U3pUTVlONHpLTGprZGRzaG5nVGhSM1hKSnptaHFmRE9ZMUoxQzlKdEE0ZlhvdGNNa2JZWE8xMHRyT3MzT01GekdvZWNyQ2czWmNUdkJGTjM1MnZVb05ka19GY2VUZm5FM0E1MmpNa19oYjJJUFNYNjU0ODZlTVVuajgwSEplNHVocEIxemRqdGdNYWoxR3I40gHYAUFVX3lxTE9kWnNPYnFTUUNnXzhJcEt5N19HbXFIS3NVVDJVWkdhM2ZXb1dYWkx0dEFvWjhRTW9UX1NzOTlyZkUxaWhpQ3loRWpDb010WTNyYzhxdXpoQ2syN3lNcVFCb19VYkxobDVqMFRYZWlWeHV3NXpDQ2U0RzRNVGlENFdKdENNaXEzcV90dnBmdWhOcXpTSG9xakRKdEdRRFhzWnVMWFdOT0dxRWlpOGg2cG9QcDZMWklPNENybEpyRFRHVnJRcEpBamZ0ZkJjeHdWYnI5bFNERzdjZQ?oc=5",
-     "hi"
-    ]
-   ]
-  },
-  {
-   "id": "a06afaf780e",
-   "auto": 1,
-   "c": "छुआछूत",
-   "ts": "2026-12-19T23:00:00Z",
-   "l": [
-    "en"
-   ],
-   "t": "15 राज्यों के कार्यकर्ताओं और विशेषज्ञों ने साल 2027 तक मैन्युअल स्कैवेंजिंग को समाप्त करने के लिए राष्ट्रीय रणनीति तैयार की",
-   "s": "Counterview (अंग्रेज़ी) की रिपोर्ट के मुताबिक: 15 राज्यों के कार्यकर्ताओं और विशेषज्ञों ने साल 2027 तक मैन्युअल स्कैवेंजिंग को समाप्त करने के लिए राष्ट्रीय रणनीति तैयार की। मूल शीर्षक: “Activists and experts from 15 states forge national strategy to end manual scavenging by 2027”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "15 राज्यों के कार्यकर्ताओं और…",
-   "en": "Activists and experts from 15 states forge national strategy to end manual scave",
-   "keys": [
-    "छुआछूत",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 15 राज्यों के कार्यकर्ताओं और विशेषज्ञों ने साल 2027 तक…",
-    "छुआछूत से जुड़ी बड़ी ख़बर — 15 राज्यों के कार्यकर्ताओं और विशेषज्ञों ने साल 2027 तक…",
-    "15 राज्यों के कार्यकर्ताओं और विशेषज्ञों ने साल 2027 तक… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Counterview: 15 राज्यों के कार्यकर्ताओं और विशेषज्ञों ने साल 2027 तक मैन्युअल स्कैवेंजिंग को समाप्त करने के लिए राष्ट्रीय रणनीति तैयार की",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Untouchability",
-    "#CasteDiscrimination",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "15 राज्यों के…",
-    "छुआछूत"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "Counterview",
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc19SUjFvUmlrQnpLLWFhRmFjeFktazIyZ1pvMmhaRlgxb1IxZkJnMjZ1NUR2bVdHMHp5V0lRcy1HZDRsSHV5Y3FhNV81S3VpWXRwdXlsQUVpRkhaZndsaG1talVFMmR1MjJuSERqQU9LR2hyQWNiYzg0dDZ3UmFMVWk5WQ?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "ab925eb5ddf",
-   "auto": 1,
-   "c": "जातीय हिंसा",
-   "ts": "2026-12-19T22:43:47Z",
-   "l": [
-    "hi"
-   ],
-   "t": "बांग्लादेश: रहमान सरकार बोली- फांसी से अगर बचना है तो राष्ट्रपति से माफी मांगें हसीना, देश में फिर भड़की हिंसा",
-   "s": "Amar Ujala (हिंदी) की रिपोर्ट के मुताबिक: बांग्लादेश: रहमान सरकार बोली- फांसी से अगर बचना है तो राष्ट्रपति से माफी मांगें हसीना, देश में फिर भड़की हिंसा। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "बांग्लादेश: रहमान सरकार बोली- फांसी से…",
-   "en": "",
-   "keys": [
-    "जातीय हिंसा",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: बांग्लादेश: रहमान सरकार बोली- फांसी से अगर बचना है तो…",
-    "जातीय हिंसा से जुड़ी बड़ी ख़बर — बांग्लादेश: रहमान सरकार बोली- फांसी से अगर बचना है तो…",
-    "बांग्लादेश: रहमान सरकार बोली- फांसी से अगर बचना है तो… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Amar Ujala: बांग्लादेश: रहमान सरकार बोली- फांसी से अगर बचना है तो राष्ट्रपति से माफी मांगें हसीना, देश में फिर भड़की हिंसा",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#CasteViolence",
-    "#JusticeForDalits",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "बांग्लादेश: रहमान…",
-    "जातीय हिंसा"
-   ],
-   "fmt": "ग्राउंड-रिपोर्ट स्टाइल + क़ानूनी अधिकारों का ग्राफ़िक (पीड़ित की पहचान छिपाकर)",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPaE52YXBzNWNWWjE1eTdXWWRtM3IwWWk3T2VxVVMwRjBSZGFjQ0FzNC0tcm9XeWpOaXFpQlkxU2Izc21aYV9GQ3ptb0VLNWplX3p0SmdTakZsZjRSZTlxMDVxUnRuZFBlam9aNlJUSnBNUGJRUnAza0tBdkpWbDNvMUxwb0N0TXh0S1hZUm5PNTk1R3ZYTC1QMFE2VWtUcjVNMVVlSUx4alhEZlVQUzBDaW5OY09ScjFBMjE4LWhqRXNFNTIzcG9QTTJlRzJ3eXMwZ05xa2xTU2Y3bFU0TWs2X3R0OUlZTk9qb3hUUnZEcXY1c3kzZkE?oc=5",
-     "hi"
-    ]
-   ]
   }
  ],
  "tx": {
-  "307b38545842c77d": "सिर पर मंडराता मौत का खतरा: स्कूल क्षेत्रों में अंडरग्राउंड केबलिंग की मांग को लेकर हाईकोर्ट में याचिका दायर",
-  "e3c2ee8729e1f7f2": "‘सुखपाल खेहरा, वे निलंबित हैं...’, पंजाब विधानसभा में स्पीकर कुलतार संधू और विपक्ष के बीच तीखी बहस - punjabchandigarh punjab assembly session speaker kultar singh sandhwan heated argument with opposition over suk",
-  "4b6ea2254ba5c600": "अगर किसी पुरुष से बलात्कार किया जाता है, तो आरोपी को किस धारा के तहत सजा दी जाएगी?",
-  "bd38f92b526c74d0": "क्या कानून को पुरुषों के साथ होने वाले यौन उत्पीड़न का मुद्दा उठाना चाहिए? सुप्रीम कोर्ट ने खामी की ओर ध्यान दिलाया, केंद्र का पक्ष जानना चाहता है",
-  "9464ebf1f9793e01": "दिल्ली एसआईआर: सुप्रीम कोर्ट ने सूची से बाहर रह गए मतदाताओं के लिए नाम दर्ज कराने की डेडलाइन बढ़ाकर 31 दिसंबर कर दी",
-  "f37a3fb2fc6a70ef": "स्थानीय निकाय चुनावों में ईवीएम मतदान, जमानत राशि में वृद्धि! डीएमके अध्यक्ष एम.के. स्टालिन की निंदा",
-  "edb824bf2ff1aeba": "देश में तमिलनाडु के कॉलेज और विश्वविद्यालय पहले स्थान पर!",
-  "134d43212ee859e1": "अन्नाद्रमुक में नया विवाद फूटने वाला है? एसपी वेलुमणि अमित शाह से मिलने के लिए चालें चल रहे हैं! ईपीएस के लिए क्या चुनौती इंतज़ार कर रही है?",
-  "7d26239316390ad0": "भारत 7.29 लाख पेशेवरों के साथ ग्लोबल AI टैलेंट पूल में सबसे आगे, अमेरिका और चीन से भी आगे: रिपोर्ट",
-  "f6a9da9cc5965af3": "वायकम आंदोलन स्मारक: आरुकुट्टी (केरल) जेल स्मारक कार्य में देरी, क्यों? तमिलनाडु सरकार – मुख्यमंत्री के ध्यानार्थ",
-  "265685fa719190f5": "\"जब कोई पुरुष किसी पुरुष का बलात्कार करता है?\" सुप्रीम कोर्ट ने केंद्र से कानून से जुड़ा सवाल पूछा",
-  "460642f7afa153d6": "तमिलनाडु सरकार को इन घोषणाओं को वापस लेना चाहिए!",
-  "17074fbd380cf62b": "क्या पुरुषों के साथ होने वाले यौन उत्पीड़न से निपटने के लिए कानून में संशोधन किया जाना चाहिए? सुप्रीम कोर्ट ने केंद्र से पूछा",
   "625f87a2d135c46f": "सुप्रीम कोर्ट ने दिल्ली के उन मतदाताओं के लिए 31 दिसंबर की डेडलाइन तय की, जिनके नाम एसआईआर में शामिल नहीं हैं | इंडिया न्यूज़",
   "54539ed9133ba59d": "छत्तीसगढ़ विधानसभाः भाजपा-आरएसएस ने आदिवासियों को वनवासी कहा और...; छत्तीसगढ़ मामले पर राहुल गांधी आक्रामक",
   "3dabbf1b098a4a66": "मध्य प्रदेश में जंगल से लकड़ी लाने पर आदिवासी महिलाओं को मिली सजा, बीजेपी...",
@@ -6171,6 +6165,19 @@
   "9c70edc046dd7ef2": "प्रकाश विशेष: बहुजनों में अकेली 'बहन'",
   "f4d42b5c71082da9": "विधानसभाओं में महिलाओं के लिए 50 प्रतिशत आरक्षण होना चाहिएः कर्नाटक के पूर्व मुख्यमंत्री सिद्धारमैया",
   "6511f8c322cc0f96": "पांच राज्यों के चुनावों को ध्यान में रखकर बनाई गई रणनीति.. नितिन नवीन के नेतृत्व में पहली राष्ट्रीय कार्यकारिणी",
-  "2e5969270d282b20": "वेळु स्पेशल पेज: कभी न भूलने वाला आदिवासी विद्रोह"
+  "2e5969270d282b20": "वेळु स्पेशल पेज: कभी न भूलने वाला आदिवासी विद्रोह",
+  "9b208bff3b73d142": "महाराष्ट्र न्यूज़ लाइव अपडेट: मनोज जरांगे के आंदोलन का दूसरा दिन: तबीयत बिगड़ी, अपडेट पढ़ें",
+  "5006b58a21c846f1": "बंगाल की जीत को उदाहरण बनाकर आगे बढ़ने का संदेश दिया नितिन ने",
+  "2e0ce732ec852042": "भारत-पाक सीमा पर बीएसएफ को बड़ी सफलता, साढ़े बारह किलो हेरोइन और ड्रोन बरामद",
+  "ee8e618fd2652eb7": "होरमुज़ से गुजरते हुए दो तेल टैंकरों में विस्फोट, ईरानी सेना ने कहा-",
+  "8dcc6f6aff95ff35": "WHO की रिपोर्ट: तेलंगाना में निपाह के 7 मामले, 5 मौतें; सार्वजनिक स्वास्थ्य जोखिम को कम बताया",
+  "f87ea0fee3701bad": "सैयद सुहैल| CM कमल योजना पोर्टल: कमल योजना पर साइबर अटैक? | टॉप न्यूज़",
+  "b8c7a4acb8b2cf0d": "सैयद सुहैल | कमल योजना में आई गड़बड़ी?  पोर्टल के पीछे किसका हाथ है? सीएम कमल योजना पोर्टल | यूपी न्यूज़",
+  "c2980ab4c46ff255": "वैकुंठ एकादशी महोत्सव: श्रीरंगम रंगनाथ मंदिर में परमपद द्वार का उद्घाटन",
+  "5976a4f94d123b44": "कल्याण की बैठक से पहले सलीम की कार तोड़ी गई, हमला हुआ",
+  "51723973c941aadb": "महिलाओं के लिए आरक्षण से मिलेगा सच्चा सामाजिक न्याय - मोदी",
+  "82fbb231d66004c4": "‘दलितों और आदिवासियों के साथ विश्वासघात’: बिहार यूथ कांग्रेस ने परिसीमन पर बीजेपी का साथ देने के लिए तेजस्वी को ‘गद्दार’ करार दिया",
+  "9e3aba181235a373": "यूपी चुनाव से पहले कांग्रेस-सपा गठबंधन पर विवाद: इमरान मसूद के तीखे बोल",
+  "74480f38e2f8ddcc": "भारत की प्रकृति से गायब हुई पाँच दुर्लभ पक्षी प्रजातियों की खोज में विशेष अभियान"
  }
 }
