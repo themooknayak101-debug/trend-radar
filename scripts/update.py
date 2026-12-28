@@ -4,7 +4,7 @@
 
 हर रन में:
   1. Google News RSS से 12 भारतीय भाषाओं में दोनों मोड (मेरे अकाउंट / द मूकनायक) की ताज़ा ख़बरें।
-  2. (वैकल्पिक, मुफ़्त) YOUTUBE_API_KEY हो तो हर 2 घंटे में तेज़ चलते YouTube वीडियो।
+  2. (वैकल्पिक, मुफ़्त) YOUTUBE_API_KEY हो तो हर 2 घंटे में तेज़ चलते YouTube वीडियो (डैशबोर्ड पर अलग सूची)।
   3. एक जैसी ख़बरों को नियमों से एक विषय में जोड़ना (शब्द-मिलान), फिर स्कोर:
        कितने स्रोत + कितनी भाषाएँ + YouTube रफ़्तार + भावनात्मक शब्द + ताज़गी।
   4. चुने गए विषयों के शीर्षक का मुफ़्त हिंदी अनुवाद (MyMemory API, कैश के साथ)।
@@ -96,8 +96,10 @@ QUERIES = {
         ("or", "ଦଳିତ", "दलित"), ("or", "ଆଦିବାସୀ", "आदिवासी"),
     ],
 }
+# हर खोज ≈ 101 यूनिट; 6 खोज × दिन में 12 बार ≈ 7,300 (मुफ़्त सीमा 10,000/दिन)। बढ़ाएँ तो TR_YT_EVERY_HOURS भी बढ़ाएँ
 YT_QUERIES = {"p": [("hi", "न्यूज़", "राष्ट्रीय"), ("en", "India news", "राष्ट्रीय")],
-              "m": [("hi", "दलित", "दलित"), ("hi", "आरक्षण", "आरक्षण")]}
+              "m": [("hi", "दलित", "दलित"), ("hi", "आरक्षण", "आरक्षण"), ("hi", "आदिवासी", "आदिवासी"), ("hi", "अंबेडकर", "अंबेडकर")]}
+YT_SHOW = 12                                                 # डैशबोर्ड की YouTube सूची में हर अकाउंट के कितने वीडियो
 
 TAGS = {
     "दलित": ["#Dalit", "#दलित", "#DalitLivesMatter"], "आदिवासी": ["#Adivasi", "#आदिवासी", "#Tribal"],
@@ -382,25 +384,29 @@ def fact_checks():
     return [c for c in rows if re.search(r"fact.?check|फ़?ैक्ट|फैक्ट|दावा|fake|false|फर्जी", c["title"], re.I)]
 
 
-def youtube(q, lang, cat):
-    key = os.getenv("YOUTUBE_API_KEY")
-    if not key or NOW.hour % YT_EVERY_H or NOW.minute >= 30:
-        return []
+def yt_get(path, **params):
+    """YouTube API का जवाब; key/कोटा की गड़बड़ी चुपचाप नहीं छूटती। संदेश में URL नहीं जाता, क्योंकि उसमें key होती है।"""
     try:
-        s = requests.get("https://www.googleapis.com/youtube/v3/search", timeout=20, params={
-            "part": "snippet", "q": q, "type": "video", "regionCode": "IN", "relevanceLanguage": lang,
-            "publishedAfter": iso(NOW - dt.timedelta(hours=LOOKBACK_H)), "order": "viewCount",
-            "maxResults": 10, "key": key}).json()
-        ids = [i["id"]["videoId"] for i in s.get("items", []) if i.get("id", {}).get("videoId")]
-        if not ids:
-            return []
-        v = requests.get("https://www.googleapis.com/youtube/v3/videos", timeout=20, params={
-            "part": "snippet,statistics", "id": ",".join(ids), "key": key}).json()
+        r = requests.get("https://www.googleapis.com/youtube/v3/" + path, timeout=20,
+                         params={**params, "key": os.getenv("YOUTUBE_API_KEY", "").strip()})
+        j = r.json()
     except Exception as e:
-        print(f"  YouTube विफल: {e}", file=sys.stderr)
+        raise RuntimeError(type(e).__name__) from None
+    if r.status_code != 200 or "error" in j:
+        err = j.get("error") or {}
+        raise RuntimeError(((err.get("errors") or [{}])[0].get("reason")) or err.get("status") or f"HTTP {r.status_code}")
+    return j
+
+
+def youtube(q, lang, cat, news=False):
+    s = yt_get("search", part="snippet", q=q, type="video", regionCode="IN", relevanceLanguage=lang,
+               publishedAfter=iso(NOW - dt.timedelta(hours=LOOKBACK_H)), order="viewCount", maxResults=25,
+               **({"videoCategoryId": "25"} if news else {}))   # 25 = News & Politics
+    ids = [i["id"]["videoId"] for i in s.get("items", []) if i.get("id", {}).get("videoId")]
+    if not ids:
         return []
     out = []
-    for it in v.get("items", []):
+    for it in yt_get("videos", part="snippet,statistics", id=",".join(ids)).get("items", []):
         pub = parse_iso(it["snippet"]["publishedAt"])
         hrs = max(1.0, (NOW - pub).total_seconds() / 3600)
         views = int(it.get("statistics", {}).get("viewCount", 0))
@@ -410,19 +416,55 @@ def youtube(q, lang, cat):
         out.append({"title": title[:400],
                     "source": it["snippet"]["channelTitle"] + " (YouTube)",
                     "url": "https://www.youtube.com/watch?v=" + it["id"], "ts": iso(pub), "lang": lang,
-                    "type": "yt", "cat": cat, "vph": round(views / hrs)})
+                    "type": "yt", "cat": cat, "vph": round(views / hrs), "views": views})
     return out
 
 
-def collect(mode, trends=()):
+def youtube_all(prev):
+    """पिछली सफल जाँच को YT_EVERY_H घंटे हो गए हों तो सारे वीडियो लाओ।
+    घड़ी का घंटा नहीं देखा जाता: GitHub का शेड्यूल देर से चलता है और तय मिनट चूक जाता है।
+    लौटाता है: (विषय बनाने के लिए ताज़ा वीडियो, डैशबोर्ड की सूची व स्थिति)।"""
+    state = {"at": prev.get("at"), "err": "", "p": prev.get("p", []), "m": prev.get("m", [])}
+    if not os.getenv("YOUTUBE_API_KEY", "").strip():
+        print("YouTube: key नहीं मिली")
+        return {}, {**state, "err": "noKey"}
+    due = NOW - dt.timedelta(minutes=YT_EVERY_H * 60 - 10)
+    if state["at"] and parse_iso(state["at"]) > due:
+        print(f"YouTube: पिछली जाँच {state['at']} — अभी बारी नहीं")
+        return {}, state
+    got, errs, ok = {}, [], 0
+    for mode, qs in YT_QUERIES.items():
+        rows = {}
+        for lang, q, cat in qs:
+            try:
+                for c in youtube(q, lang, cat, news=mode == "p"):
+                    rows.setdefault(c["url"], c)
+                ok += 1
+            except Exception as e:
+                errs.append(str(e)[:60])
+                print(f"  YouTube विफल [{q}]: {errs[-1]}", file=sys.stderr)
+        got[mode] = list(rows.values())
+        show = [c for c in got[mode] if mode == "p" or m_cat(c["title"], c["title"], c["lang"])]
+        if show:
+            state[mode] = [{"t": c["title"], "ch": c["source"][:-len(" (YouTube)")], "u": c["url"], "ts": c["ts"], "v": c["views"], "vph": c["vph"]}
+                           for c in sorted(show, key=lambda c: -c["vph"])[:YT_SHOW]]
+        found = len(got[mode])
+        got[mode] = sorted(got[mode], key=lambda c: -c["vph"])[:20]   # विषय-सूची वीडियो से न भर जाए
+        print(f"YouTube [{mode}]: {found} वीडियो मिले, {len(show)} विषय के")
+    state["err"] = errs[0] if errs else ""
+    if ok:   # सब विफल हों तो समय न बदलो: अगले रन में फिर कोशिश होगी
+        state["at"] = iso(NOW)
+    return got, state
+
+
+def collect(mode, trends=(), videos=()):
     cands = searched(trends) if mode == "p" else []
     with ThreadPoolExecutor(5) as ex:
         jobs = [ex.submit(headlines, *h) for h in HEADS] if mode == "p" else []
         jobs += [ex.submit(gnews, q, lang, cat) for lang, q, cat in QUERIES[mode]]
         for j in jobs:
             cands += j.result()
-    for lang, q, cat in YT_QUERIES[mode]:
-        cands += youtube(q, lang, cat)
+    cands += videos
     strip_tails(cands)
     seen, uniq = set(), []
     for c in sorted(cands, key=lambda c: (c["ts"], c.get("top", 0)), reverse=True):
@@ -740,7 +782,8 @@ def main():
     tr = Translator(prev.get("tx", {}))
     trends, checks = google_trends(), fact_checks()
     print(f"Google Trends: {len(trends)} सर्च, फ़ैक्ट-चेक: {len(checks)}")
-    got = {m: collect(m, trends) for m in ("p", "m")}
+    videos, prev["yt"] = youtube_all(prev.get("yt") or {})
+    got = {m: collect(m, trends, videos.get(m, [])) for m in ("p", "m")}
     health = {"at": iso(NOW), "ok": FEED["ok"], "all": FEED["all"], "gt": len(trends)}
     print(f"फ़ीड: {FEED['ok']}/{FEED['all']} चलीं")
     if FEED["ok"] < 0.4 * FEED["all"]:

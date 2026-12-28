@@ -145,6 +145,13 @@ main :focus-visible,#ctl :focus-visible,.pb :focus-visible,#sheet :focus-visible
 .gt:hover span{text-decoration:underline;text-underline-offset:4px}.gt b{color:var(--acc);font-variant-numeric:tabular-nums}
 @media(max-width:900px){.pg{grid-template-columns:minmax(0,1fr)}}
 
+/* YouTube */
+.yts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,4.5vw,72px);margin-top:18px}
+.yv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;align-items:start}
+.yv h3{font-size:18px;font-weight:600;line-height:1.35;overflow-wrap:anywhere}.yv:hover h3{color:var(--acc)}
+.yv .meta{grid-column:1}.yv .sc{grid-row:1/3;grid-column:2}.yv .sc b{font-size:24px}
+@media(max-width:860px){.yts{grid-template-columns:minmax(0,1fr)}}
+
 /* फ़ीड */
 .list{margin-top:14px}
 .it{display:grid;grid-template-columns:120px minmax(0,1fr) 84px;gap:16px;align-items:start;background:none;border:0;border-top:1px solid var(--line);padding:16px 0;text-align:start;width:100%}
@@ -281,6 +288,14 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
  </div>
 </section>
 
+<section id="yt" class="band" hidden>
+ <div class="wrap">
+  <h2>YouTube पर तेज़ चल रहे वीडियो</h2>
+  <p class="lede" id="ytL"></p>
+  <div class="yts" id="yts"></div>
+ </div>
+</section>
+
 <section id="pulse" class="band">
  <div class="wrap">
   <h2>अभी चर्चा में</h2>
@@ -328,7 +343,7 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
     <ul>
      <li>Google News: 12 भाषाओं की मुख्य सुर्खियाँ और मुद्दों की खोज, हर विषय की दोबारा पुष्टि-खोज</li>
      <li>Google Trends India: लोग अभी क्या खोज रहे हैं</li>
-     <li>YouTube की रफ़्तार: सिर्फ़ तब, जब GitHub में YOUTUBE_API_KEY जोड़ी गई हो</li>
+     <li>YouTube: पिछले 24 घंटे के तेज़ चलते वीडियो, लगभग हर 2 घंटे में (GitHub में YOUTUBE_API_KEY जोड़ने पर)</li>
      <li>फ़ैक्ट-चेक: Google News पर पिछले 3 दिन के फ़ैक्ट-चेक से मिलान</li>
      <li>Facebook, X और Instagram के पोस्ट मुफ़्त में नहीं मिलते, इसलिए हर विषय में इनके सर्च-लिंक दिए हैं</li>
     </ul>
@@ -935,7 +950,7 @@ const ST=['आइडिया','स्क्रिप्ट','शूट','एड
 const cleanQ=q=>q&&q.id?{id:String(q.id).replace(/[^a-z0-9-]/gi,'').slice(0,40),s:ST.includes(q.s)?q.s:ST[0],at:+q.at||Date.now(),d:/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(q.d||'')?q.d:'',n:String(q.n||'').slice(0,500),it:clean(q.it)}:null;
 let queue=arr(ls.get('tr-queue-v1',[])).map(cleanQ).filter(Boolean),saved=arr(ls.get('tr-saved',[])).map(x=>clean(x)).filter(Boolean);
 let watch=arr(ls.get('tr-watch',[])).map(String),notify=ls.get('tr-notify','all'),scr=ls.get('tr-scr',{})||{};
-let GT=[],HL=null;
+let GT=[],HL=null,YT=null;
 let view='all',srt='t',lim=20;
 const saveQ=()=>ls.set('tr-queue-v1',queue),saveS=()=>ls.set('tr-saved',saved);
 const nz=v=>String(v).toLowerCase().replace(/\u093c/g,'').normalize('NFC');
@@ -1050,7 +1065,7 @@ function render(){
  const none={all:`पिछले ${wl} में इस श्रेणी का कोई नया सत्यापित अपडेट नहीं मिला। बड़ी समय-सीमा चुनें।`,sure:'इस समय-सीमा में किसी ख़बर को 3 प्रकाशनों ने नहीं छापा। बड़ी समय-सीमा चुनें।',rise:'अभी कोई ख़बर तेज़ी से नए स्रोतों में नहीं फैल रही। अगले स्कैन के बाद फिर देखें।',watch:watch.length?'आपके शब्दों पर अभी कोई ख़बर नहीं। बड़ी समय-सीमा चुनें या सेटिंग में शब्द बदलें।':'सेटिंग में अपने शब्द जोड़ें (जैसे “आरक्षण”, “लखनऊ”) — उन पर ख़बर आते ही यहाँ दिखेगी।',saved:'अभी कुछ सेव नहीं है। किसी विषय पर “सेव करें” दबाएँ।'};
  $('#list').innerHTML=L.length?L.slice(0,lim).map(it=>`<button class="it" data-open="${it.id}"><span class="t">${esc(age(it))}<br> <b>${esc(it.c)}</b></span><span><h3>${esc(it.t)}</h3><span class="meta">${badges(it)}${trust(it)}<span>${it.own?'':it.l.map(x=>LN[x]).join(', ')}</span>${facts2(it)}</span></span>${scB(it)}</button>`).join(''):`<div class="empty">${none[view]}</div>`;
  $('#more').hidden=L.length<=lim;$('#more').textContent=`और ${L.length-lim} विषय दिखाएँ`;
- pulse();shown=true;
+ tube();pulse();shown=true;
  renderQ();
 }
 
@@ -1071,6 +1086,14 @@ function words(L){
  let R=[...C.entries()].filter(x=>x[1].n>1).sort((a,b)=>b[1].n-a[1].n||b[0].length-a[0].length);
  const pair=R.filter(x=>x[0].includes(' '));
  return R.filter(x=>x[0].includes(' ')||!pair.some(p=>p[0].split(' ').includes(x[0])&&p[1].n>=x[1].n-1)).slice(0,16).map(x=>x[1]);
+}
+/* YouTube: पिछली जाँच के वीडियो, व्यूज़/घंटा के क्रम में; गड़बड़ी हो तो कारण साफ़ लिखा रहे */
+const YE={noKey:'GitHub में YOUTUBE_API_KEY नहीं मिली',quotaExceeded:'आज का मुफ़्त कोटा पूरा हो गया, कल फिर चलेगा',keyInvalid:'API key ग़लत है',badRequest:'API key ग़लत है या अनुरोध अस्वीकार हुआ',accessNotConfigured:'Google Cloud में “YouTube Data API v3” चालू नहीं है',ipRefererBlocked:'API key पर वेबसाइट/IP की पाबंदी लगी है',forbidden:'API key को अनुमति नहीं है'};
+function tube(){
+ $('#yt').hidden=!YT;if(!YT)return;
+ const L=arr(YT[mode]).filter(v=>v&&v.t&&/^https:\/\/www\.youtube\.com\//.test(v.u)&&!isNaN(Date.parse(v.ts))),n=x=>Math.max(0,+x||0).toLocaleString('en-IN');
+ $('#ytL').textContent=(YT.at?`आख़िरी जाँच ${age({ts:YT.at})}, लगभग हर 2 घंटे में।`:'अभी पहली जाँच बाक़ी है।')+(YT.err?` पिछली कोशिश में दिक़्क़त: ${YE[YT.err]||YT.err}।`:'');
+ $('#yts').innerHTML=L.map(v=>`<a class="yv" href="${esc(v.u)}" target="_blank" rel="noopener"><h3>${esc(v.t)}</h3><div class="meta"><span class="cat">${esc(v.ch)}</span><span>${esc(age(v))}</span><span>${n(v.v)} व्यूज़</span></div><div class="sc"><b>${n(v.vph)}</b><small>व्यूज़/घंटा</small></div></a>`).join('')||'<div class="empty">पिछले 24 घंटे में इस अकाउंट के विषयों का कोई वीडियो नहीं मिला।</div>';
 }
 function pulse(){
  let L=all().filter(i=>hrs(i)<=24),t='पिछले 24 घंटे';if(L.length<8){L=all();t='सभी मौजूदा विषय'}
@@ -1384,8 +1407,8 @@ async function pull(manual){
   if(!r.ok)throw new Error('http');
   offline=r.headers.get('x-tr-cache')==='1';const j=await r.json();
   if(!j||!Array.isArray(j.p)||!Array.isArray(j.m)||isNaN(Date.parse(j.scan)))throw new Error('bad');
-  live=true;HL=j.health&&j.health.all?j.health:null;
-  if(j.scan===SCAN&&booted){if(manual)toast('अभी कोई नया अपडेट नहीं');tick();return}
+  live=true;HL=j.health&&j.health.all?j.health:null;YT=j.yt&&typeof j.yt==='object'?j.yt:null;
+  if(j.scan===SCAN&&booted){if(shown)tube();if(manual)toast('अभी कोई नया अपडेट नहीं');tick();return}
   const seen=booted?new Set(D.p.concat(D.m).map(keyOf)):new Set(ls.get('tr-seen2',[]));
   D={p:j.p,m:j.m};SCAN=j.scan;norm(false);
   GT=arr(j.gt).filter(x=>x&&x.q&&x.n>0).map(x=>({q:String(x.q),n:+x.n,u:x.news&&x.news[0]&&/^https:\/\//.test(x.news[0][2])?String(x.news[0][2]):'https://www.google.com/search?q='+encodeURIComponent(x.q)}));
