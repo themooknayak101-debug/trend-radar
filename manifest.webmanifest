@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "ट्रेंड रडार",
+  "short_name": "ट्रेंड रडार",
+  "description": "भारत के ट्रेंडिंग विषय, स्कोर, कैप्शन, स्क्रिप्ट और पोस्टर — हिंदी कंटेंट क्रिएटर के लिए",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e4002b",
+  "theme_color": "#e4002b",
+  "categories": ["news", "productivity", "social"],
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "द मूकनायक", "url": "./#mooknayak", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "मेरे अकाउंट", "url": "./#personal", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "मेरी कतार", "url": "./#queue", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "अपना विषय जोड़ें", "url": "./#new", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {"title": "st", "text": "sx", "url": "su"}
+  }
+}
