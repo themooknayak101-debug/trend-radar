@@ -1,5 +1,5 @@
 {
- "scan": "2026-12-28T08:10:02Z",
+ "scan": "2026-12-28T08:17:52Z",
  "p": [
   {
    "id": "a82b14b9986",
@@ -14,6 +14,7 @@
    "n": 7,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 60,
    "f": 80,
    "q": 65,
@@ -123,6 +124,7 @@
    "n": 5,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 60,
    "f": 80,
    "q": 65,
@@ -206,6 +208,115 @@
    ]
   },
   {
+   "id": "afd6a0f8731",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-28T07:45:00Z",
+   "l": [
+    "en"
+   ],
+   "t": "US launches ‘precision strike’ against Cuba, Trump says",
+   "s": "The Guardian (अंग्रेज़ी) की रिपोर्ट के मुताबिक: US launches ‘precision strike’ against Cuba, Trump says। मूल शीर्षक: “US launches ‘precision strike’ against Cuba, Trump says”। 7 प्रकाशनों ने यह ख़बर दी।",
+   "n": 7,
+   "v": 0,
+   "top": 0,
+   "gt": 5000,
+   "m": 60,
+   "f": 80,
+   "q": 77,
+   "kw": "US launches ‘precision strike’ against…",
+   "en": "US launches ‘precision strike’ against Cuba, Trump says",
+   "keys": [
+    "राष्ट्रीय",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: US launches ‘precision strike’ against Cuba, Trump says",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — US launches ‘precision strike’ against Cuba, Trump says",
+    "US launches ‘precision strike’ against Cuba, Trump says — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "7 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "US launches ‘precision…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "The Guardian",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ3pObTVMUzJuYlZ6c0dZaVZPZ2FwTzhxQzYwdWRrOVAwcVZGeU9YTWdyR1o2YzRXVm9QUnlNbUpaTmVJQ3Z3X1FiVzJ2cEF6dUJXU1p2Z0txMWhTYjlxNUppazFGdUkyRmFNT3g0Y1VwdGphX3pkTUxlb3BhQk9LUUNnX2I?oc=5",
+     "en",
+     "US launches ‘precision strike’ against Cuba, Trump says"
+    ],
+    [
+     "news",
+     "MS NOW",
+     "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TMm1mbWdyZzlkMzZpMmdUdVBTRUVhYnljZWNuLTQ0aWJ2My1GSXQwN0RYSXBNTzJib3B6ZlJOVWg1X0tKNW9QVlBwSUM3QmJKamI0VlpuZmgwUE9qd1dWM0gzc0J5Rkl6X1AwTWFkQi1ScS14N2QyVWN6Yw?oc=5",
+     "en",
+     "U.S. launches military strike against Cuba"
+    ],
+    [
+     "news",
+     "Euronews.com",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcndEY3JCakViSmd5dGZpZWEyaUtkWGxCbkpkVnFwRmNCSTFCVlJneEhfdm51VEh5V3AtQkF6cWthVERzYld5QWt5YVBrMUpqbWc3VktySzZXTWVZczJ5LWZ2V2FrejBkdlhhNS11eEp6WkwzYmhIdm5PcWs3alhfWXljOTgyaVVzaFg5bVNVeHVSdw?oc=5",
+     "en",
+     "Breaking news. - Trump says US launched 'precision' strike against Cuba"
+    ],
+    [
+     "news",
+     "ANI News",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGFKRjNFdnU4R3J0QURzSzl5SWgtaEVnLTJRMmQzZ2daYzB6eTFxZkdGNFl4RG1Vc0pPdHQxeXIwRXI2Y2lHaHNKNGtsakFkLTJXdGc1TmV1bmRDRXZOQWp5YXJaNno3SF95WmJwVnpkSUJKeDRkYWU2R2ozLUxtYVM2UmM0Ul9pYWgxNVhxTC13eWNmTkJucm9wT1FvMTlfai03Qk0wUjZQc2RvQndEcXBPMWlOX0lRMTduWnFkVWJKOC1HS0NXdUNxWlBDWW5WaVE?oc=5",
+     "en",
+     "US launches strike on Cuba, Trump says Military facility and Naval Shipyard destroyed"
+    ],
+    [
+     "news",
+     "Financial Times",
+     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UUXNOc1dpeGxHY3c3V3hmaTd4Y2xFNGFtZEdyblZvWmZjTUVQcmNXMDZmOHBIMWU5RlI0SzZEV1pCc1Y0WV8xQW52VGFvcEpuTThIaThOT3FJQ1hyQ3g1cmJwWnpUY0NXdjNFMVpyTWw?oc=5",
+     "en",
+     "Donald Trump says US has launched ‘precision strike’ on Cuba"
+    ],
+    [
+     "news",
+     "The Indian Express",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcl9IV0lodW5vcEhKMGkzQV95TWJvcmlRazE1ZVFtZ2RYOThCcHFWWkNwT2dOZU5WMnhUREFIaUZYMHdOamVtbVl4aThKdVhHN3FTSUhJNUR4bng0T3N1QmJaQ0R1WWJwMVFUUllfVE9BREJuY2V4dEZ3STFjX216X0tfSmphRzlCbFJfeTdaQ0ZsOUlGLVd4bFhuLW5hS21EOG1QbEtUTF96SUJwNEHSAbQBQVVfeXFMTmZCdlM1ZmE4SnZYVVduQ0ZQUjBNcXRJdENPSGdNMFBKSTJFOFNlUmVvTlEyQmphVmlRbjl0N1NoeUFrVTFuUGV1eGFwa1A1OHNJNGpuWlI4NzA0SVE5eFRSTWJZYnh6RkZ4MGlIRDJPLUg5aks3bkxVSmpPa3cyREhpWkxmeXI2YVlYbDNLQ05Edmh0V1M3ZldtdnJ6NVhvU1NnYm42Qmh6cWpWSkZyRWNVTzl0?oc=5",
+     "en",
+     "Trump says US launches strike against Cuba: ‘All offensive weapons destroyed’"
+    ],
+    [
+     "news",
+     "Al Jazeera",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOakxLUVlZOGJZZXY1RUpBMERlQ0RYX3YtY2ZEcXJDczZvLWFHajg4aGtEd3RHWkpMc0pfVHBuMmhjM095ZUp6WHVnYmdmbmFSczZQbHNjWjZ1bjVjQnF3bGRCZEVoLXl0aXpYWFVXV0NjdlpZbW16Z0pnME5tSnVmTmVWVEtyUDN2bVZZRtIBkgFBVV95cUxQbWdUM3JrSVZxS3UwWkhhbTFrTmYxRjZudkdkQk45MWpFSUh1ZWFYZ3M5ZlhhZlVSRU8tZ3YtNVJyLVhVZHM2TW9qUmdQLVdkeHdBQWxMb0NtNGFfU3g5MTJaZkVtNnBpNHRMellPbUt5eHV2TzAwZlpfSTFUM3pIb1A2eVgzRTdSa1BFMkFpYW9kQQ?oc=5",
+     "en",
+     "Trump says US launched strike against Cuba"
+    ]
+   ],
+   "e": 97,
+   "sig": [
+    "7 प्रकाशनों में, 1 भाषा में",
+    "Google पर 5,000+ सर्च"
+   ],
+   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:17:52Z",
+     7
+    ]
+   ]
+  },
+  {
    "id": "ad4c50eb37b",
    "auto": 1,
    "c": "राष्ट्रीय",
@@ -218,6 +329,7 @@
    "n": 5,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 60,
    "f": 80,
    "q": 65,
@@ -310,9 +422,10 @@
    ],
    "t": "कांगो में इबोला के पुष्ट मामलों की संख्या 14,000 से भी ज़्यादा हो गई है, ऐसा सरकार का कहना है।",
    "s": "The Hindu (अंग्रेज़ी) की रिपोर्ट के मुताबिक: कांगो में इबोला के पुष्ट मामलों की संख्या 14,000 से भी ज़्यादा हो गई है, ऐसा सरकार का कहना है।। मूल शीर्षक: “Number of confirmed Ebola cases in Congo tops 14,000, government says”। 6 प्रकाशनों ने यह ख़बर दी।",
-   "n": 6,
+   "n": 7,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 60,
    "f": 80,
    "q": 65,
@@ -355,8 +468,8 @@
     ],
     [
      "news",
-     "Blue Mountains Gazette",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzZPQjlZVUVWZm1vV2JLYm5KUGQ1VDFJbWFael94cGpaZ2J3SEF5NG1VR0lIUVE1S29mczhiVTNqbHJiaEZ3NVBLSXhfc0hETE5SN25jdFVnaW1oeDA4S09LaUx1ODhGSDlKQ0NTUXdfOHY5VDdNZEpjTk9tWkRVSlJRU3R5YWpYYTB1TmlZb2ZFSEFHZjRxX2d3T1c?oc=5",
+     "inkl",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xSm5XMC0wWmJNWXFoUXRsMVZobGxMRWhtVUZkeEp5b0VEY2VJZTVYNzVFVkt5UXVBbU5NVzJGa3RYazY3RXBnVGxNVEhjMEh1NHVSV3RsVUE0OS02LWlrT1VtOWdVUE8zd0l2bHFHNkh6aEtOWC1B?oc=5",
      "en",
      "Ebola in Congo tops 14,000 confirmed cases"
     ],
@@ -387,18 +500,29 @@
      "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUDlnR1Q1SGN4WV9EN05VaDhHWkstLV9JTS0tc2RlSXllOXRtT045RUxfU1lCUEhJU2N2NnhleDFVTnhEV0V3enlMUHpOVlY1aWVFb0tDS3VkcFI1WFktNDhfbk5mN05IdVl2akhoZGJPU3JJakZOaElFY2pHdWlaWTlFYkRNeTZaU0FJdmlOVU5lUnVudGpPakFreVRjd2ppVU9ORw?oc=5",
      "en",
      "Ebola Deaths in DR Congo Reach 7,021, Confirmed Cases Cross 13,900"
+    ],
+    [
+     "news",
+     "Blue Mountains Gazette",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzZPQjlZVUVWZm1vV2JLYm5KUGQ1VDFJbWFael94cGpaZ2J3SEF5NG1VR0lIUVE1S29mczhiVTNqbHJiaEZ3NVBLSXhfc0hETE5SN25jdFVnaW1oeDA4S09LaUx1ODhGSDlKQ0NTUXdfOHY5VDdNZEpjTk9tWkRVSlJRU3R5YWpYYTB1TmlZb2ZFSEFHZjRxX2d3T1c?oc=5",
+     "en",
+     "Ebola in Congo tops 14,000 confirmed cases"
     ]
    ],
-   "e": 95,
+   "e": 98,
    "sig": [
-    "6 प्रकाशनों में, 1 भाषा में",
+    "7 प्रकाशनों में, 1 भाषा में",
     "Google News की मुख्य सुर्खी"
    ],
-   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2026-12-28T08:10:02Z",
      6
+    ],
+    [
+     "2026-12-28T08:17:52Z",
+     7
     ]
    ]
   },
@@ -415,6 +539,7 @@
    "n": 1,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 60,
    "f": 80,
    "q": 65,
@@ -577,6 +702,7 @@
    "n": 5,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 85,
    "f": 80,
    "q": 75,
@@ -660,64 +786,172 @@
    ]
   },
   {
-   "id": "ac0fc53aea5",
+   "id": "aa9b20d0b84",
    "auto": 1,
-   "c": "अर्थव्यवस्था",
-   "ts": "2026-12-28T06:56:15Z",
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-28T07:01:28Z",
    "l": [
-    "en"
+    "ml"
    ],
-   "t": "सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से ट्रांसफ़र करने का आरोप लगाया है",
-   "s": "Al Jazeera (अंग्रेज़ी) की रिपोर्ट के मुताबिक: सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से ट्रांसफ़र करने का आरोप लगाया है। मूल शीर्षक: “Singapore charges Megaspeed with illegally transferring Nvidia chips”। 6 प्रकाशनों ने यह ख़बर दी।",
+   "t": "कोल्लम में नवविवाहिता पति के घर में मृत पाई गई; परिवार ने लगाए आरोप, पति फरार | कोल्लम के पठानपुरम में नवविवाहिता मृत पाई गई; परिवार ने जताई आशंका | कोल्लम पठान",
+   "s": "Mathrubhumi (मलयालम) की रिपोर्ट के मुताबिक: कोल्लम में नवविवाहिता पति के घर में मृत पाई गई; परिवार ने लगाए आरोप, पति फरार | कोल्लम के पठानपुरम में नवविवाहिता मृत पाई गई; परिवार ने जताई आशंका | कोल्लम पठानपुरम समाचार: नवविवाहिता। मूल शीर्षक: “കൊല്ലത്ത് നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ; ആരോപണവുമായി കുടുംബം, ഭർത്താവ് ഒളിവിൽ | കൊല്ലം പത്തനാപുരത്ത് നവവധു മരിച്ച നിലയിൽ; ദുരൂഹത ആരോപിച്ച് കുടുംബം | Kollam Pathanapuram News: Newlywed”। 5 प्रकाशनों ने यह ख़बर दी।",
    "n": 6,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 60,
    "f": 80,
    "q": 65,
-   "kw": "सिंगापुर ने मेगास्पीड पर Nvidia चिप्स…",
-   "en": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+   "kw": "कोल्लम में नवविवाहिता पति के घर में…",
+   "en": "",
    "keys": [
-    "अर्थव्यवस्था",
-    "अंग्रेज़ी"
+    "राष्ट्रीय",
+    "मलयालम"
    ],
    "hooks": [
-    "ब्रेकिंग: सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से…",
-    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से…",
-    "सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से… — पूरा मामला क्या है?"
+    "ब्रेकिंग: कोल्लम में नवविवाहिता पति के घर में मृत पाई गई; परिवार ने…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — कोल्लम में नवविवाहिता पति के घर में मृत पाई गई; परिवार ने…",
+    "कोल्लम में नवविवाहिता पति के घर में मृत पाई गई; परिवार ने… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "Al Jazeera: सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से ट्रांसफ़र करने का आरोप लगाया है",
-    "Reuters: सिंगापुर के अभियोजकों ने Nvidia चिप्स से जुड़े मामले में Megaspeed पर आरोप लगाए हैं",
-    "BBC: सिंगापुर Nvidia चिप घोटाले में मेगास्पीड पर जुर्माना लगाने वाला पहला देश बना"
+    "Mathrubhumi: कोल्लम में नवविवाहिता पति के घर में मृत पाई गई; परिवार ने लगाए आरोप, पति फरार | कोल्लम के पठानपुरम में नवविवाहिता मृत पाई गई;…",
+    "Siraj Daily: एक महीने पहले हुई थी शादी, घर में मिली मृत अवस्था में",
+    "Express Kerala: नवाविवाहिता पति के घर में मृत पाई गई; पति फरार, परिवार ने लगाया घरेलू हिंसा का आरोप!"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
-    "#Economy",
-    "#Business",
+    "#India",
+    "#BreakingNews",
     "#HindiNews",
     "#Explained"
    ],
    "thumb": [
-    "सिंगापुर ने मेगास्पीड…",
-    "अर्थव्यवस्था"
+    "कोल्लम में नवविवाहिता…",
+    "राष्ट्रीय"
    ],
-   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
    "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
    "src": [
     [
      "news",
-     "Al Jazeera",
-     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkVPdEdoQzhHOW1BaFFSNXZvMnh0UFNZcVZ4SGF4cXJQNWFCN0ZwazVVX05ra3ozSGcweWJCS0YxSnoycjI5NEVPcDFSMVNjWGJSQ1FuT1FDSDNSNHJJam1CSnJkeElTRFctdVdleW5jTG91US1tdGJiNjEyZUVPS0d6eC1JMk4tRXh4WmZwZVFHUlUxejFyX3A1UHpabmtSUU90TGhaekRLMnVUWk4yX1FHZ9IBuAFBVV95cUxNa2RDOUFBVWRfVllpMi1ITXBFeVFOQkVBeHdIcUJrSjNsYXVLS0hBUVAyLTVsaHZESUlpS1hJNDhXU0h2ZVhPNkk1ZmNVN2hsbURFZlZITVhab1YycXdvWk9ja3J1VVpWWU9NR3JwSVdUVmFWMnVGRkRwdnNncFhJMzZSMW5YQVAyYlc4QklSZWtKN0RFeHc1bHVqRkk1LU4tS0FJcHExSlNkQTMxRlNvZ3p4SWRyWUtG?oc=5",
-     "en",
-     "Singapore charges Megaspeed with illegally transferring Nvidia chips"
+     "Mathrubhumi",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnBPdmloeDNuajRyRG1qaWpxeGEwOHF5cU16a2tObTlZd3ZJdTlFXy1aTWlnQm1xM1RLSEVUVWVuUWNXM3RmUFpWcmdnRWpvb0o4bTBTRFJoTjMyZkY1Y0VNYnM3Z1N3SmVQSjkyblN4TnlyVEcwcEtLdFpJX3dlRFZOcXNBMUZQdVB3cWhUTmZucEhLdW95a3hHMHc4eVFydEhwZGRJYXBlUUtiakRnX196MXTSAboBQVVfeXFMTXA5dXZIZjZDaW9SV1ZLQVpjYkpUUjZjemMxZlI3S2tSanpPbUFMaXQ1cW81dUpZYnNOeGdmeEtjOUxkUUJDTHJvczVRSFRpS3lEMGxhNUx2LUNaZkVtajlXcG4tenNNQVpJcHBLa2hHcDBLdjh2QVNGbnMxTVV6YWdqNHNob1VkTHNXY1RSV2FGMDRKSG9VMmJqZm51YjFpdUFKOTFaenNLdmNEa3VieDQzMHFsRDhCdXh3?oc=5",
+     "ml",
+     "കൊല്ലത്ത് നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ; ആരോപണവുമായി കുടുംബം, ഭർത്താവ് ഒളിവിൽ | കൊല്ലം പത്തനാപുരത്ത് നവവധു മരിച്ച നിലയിൽ; ദുരൂഹത ആരോപിച്ച്"
     ],
+    [
+     "news",
+     "Siraj Daily",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0ljT1Vld1ZNdmtLN3hfTHZKazZlS0h0ZXhpdmVuLXVCeFNONEY0OU5wZ0RfYUFkT0VwMWNWQ3F3dVA4UGpVUFFmV2N2em0yTFF4c0FhT1NSaTdLODRsRTBaV3N6M1lvdVl5cGpITE1wRGNoam5xT0ZyVkQtQ1lobTFHaW5UeUxKeDItUlZXc1NvVm9PdDNlVQ?oc=5",
+     "ml",
+     "ഒരു മാസം മുമ്പ് വിവാഹിതയായ യുവതി ഭര്‍തൃവീട്ടില്‍ മരിച്ച നിലയില്‍"
+    ],
+    [
+     "news",
+     "Express Kerala",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1dxSFpLTlJmT0laRTcxZVc5OWhleVBRZGNUZ05CQnNXNjZWb1Y5elY5OVhpS3RLWDJ0aE10TlFvdlozMmNKWGwxMk9aUHhLaGlkMy1xTVBlWVg4ZmNzLXh2Ymd6MzZOdkJhajVLOF9hX1liRXk1MGxKOHNucTR2SWJTRGhEWm5oNTU3dmQ1aUV5ZUhiOEZVc0RRUWM3YWJadnF6aEFBa1ZwLWFiSXduRUZsZU5kLUhmVk14UDEweWl0czlSWUxDT3pYMA?oc=5",
+     "ml",
+     "നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ; ഭർത്താവ് ഒളിവിൽ, ഗാർഹിക പീഡന ആരോപണവുമായി കുടുംബം!"
+    ],
+    [
+     "news",
+     "Brave India News",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMndwRGF0N0dQemNtZGphVFdHZkl5cXdSbDRDS3d1TGticUNLS0xsUTUxVHZCdkdhNWItczhHakI3OElUMURmNUdXYlk4UnVtMHZTYUU4aGU5bzdySVpDVHlqX0o4UFlsUXFrM0ZWVVVLVkNqMUV6dXp5cFJ4LXNzbXgtdkgwM3hWZS1qVHVneGtqcVVqX01kdEVULUNhOWF1YXRTWVRkTFBMWjdlV0E?oc=5",
+     "ml",
+     "കല്യാണം കഴിഞ്ഞിട്ട് വെറും ഒരു മാസം! കൊല്ലത്ത് നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ; ഹണിമൂണിൽ പോലും മദ്യലഹരി,ഭർത്താവ് ഒളിവിൽ"
+    ],
+    [
+     "news",
+     "Pathanamthitta Media",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVA3QUVSbUhuM1hFNG8taW56OUNITU1FUlRhZThYVDR6aTYzOGhrOEVIbkZkUzRMdnVua3hPN3VXMUlsWWY1ckoyRFowTVRQRV9kYVhsVjM2QlBjc1FMY1c1ZVlnbk8tM0k1Nlh0UHdScUllZEZDX1FsNW82RGc4dVFrY1czUmtoYlZ5VDlEcGo2eDBXUDlhZmdEQjR4eTJwQjlyN3BBT0N5ZDJVMjZz?oc=5",
+     "ml",
+     "പത്തനാപുരത്ത് നവവധുവിനെ ഭർതൃവീട്ടിൽ മരിച്ചനിലയിൽ കണ്ടെത്തി ; ഭർത്താവ് ഒളിവിൽ"
+    ],
+    [
+     "news",
+     "Media One",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT2ozOXNKQjdBQTVfWW5FTGJOWkZqRERxS2FMT21iYWRGNWtOYXNoNjBtVWUxQXVoNXpPN3F5OGxkUE56VllLMDI0VllHS0NPQVo3RzhPSldXbkVKczlUQ09jcUhxWE5NX2w5ZTVVLUcyMmhiXzhjdXJQTklDUnc2aE15eWpSZzZudWVWdG83dFZvZGM5WEdGN1A1ZU5fVTExbHctSTUtMA?oc=5",
+     "ml",
+     "പത്തനാപുരത്ത് നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ"
+    ]
+   ],
+   "e": 95,
+   "sig": [
+    "6 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:10:02Z",
+     5
+    ],
+    [
+     "2026-12-28T08:17:52Z",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "ac0fc53aea5",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-28T06:56:15Z",
+   "l": [
+    "en"
+   ],
+   "t": "सिंगापुर के अभियोजकों ने Nvidia चिप्स से जुड़े मामले में Megaspeed पर आरोप लगाए हैं",
+   "s": "Reuters (अंग्रेज़ी) की रिपोर्ट के मुताबिक: सिंगापुर के अभियोजकों ने Nvidia चिप्स से जुड़े मामले में Megaspeed पर आरोप लगाए हैं। मूल शीर्षक: “Singapore prosecutors charge Megaspeed in case linked to Nvidia chips”। 6 प्रकाशनों ने यह ख़बर दी।",
+   "n": 6,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "सिंगापुर के अभियोजकों ने Nvidia चिप्स…",
+   "en": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: सिंगापुर के अभियोजकों ने Nvidia चिप्स से जुड़े मामले में…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — सिंगापुर के अभियोजकों ने Nvidia चिप्स से जुड़े मामले में…",
+    "सिंगापुर के अभियोजकों ने Nvidia चिप्स से जुड़े मामले में… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Reuters: सिंगापुर के अभियोजकों ने Nvidia चिप्स से जुड़े मामले में Megaspeed पर आरोप लगाए हैं",
+    "Al Jazeera: सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से ट्रांसफ़र करने का आरोप लगाया है",
+    "BBC: सिंगापुर Nvidia चिप घोटाले में मेगास्पीड पर जुर्माना लगाने वाला पहला देश बना"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "सिंगापुर के अभियोजकों…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
     [
      "news",
      "Reuters",
      "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
      "en",
      "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
+    ],
+    [
+     "news",
+     "Al Jazeera",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkVPdEdoQzhHOW1BaFFSNXZvMnh0UFNZcVZ4SGF4cXJQNWFCN0ZwazVVX05ra3ozSGcweWJCS0YxSnoycjI5NEVPcDFSMVNjWGJSQ1FuT1FDSDNSNHJJam1CSnJkeElTRFctdVdleW5jTG91US1tdGJiNjEyZUVPS0d6eC1JMk4tRXh4WmZwZVFHUlUxejFyX3A1UHpabmtSUU90TGhaekRLMnVUWk4yX1FHZ9IBuAFBVV95cUxNa2RDOUFBVWRfVllpMi1ITXBFeVFOQkVBeHdIcUJrSjNsYXVLS0hBUVAyLTVsaHZESUlpS1hJNDhXU0h2ZVhPNkk1ZmNVN2hsbURFZlZITVhab1YycXdvWk9ja3J1VVpWWU9NR3JwSVdUVmFWMnVGRkRwdnNncFhJMzZSMW5YQVAyYlc4QklSZWtKN0RFeHc1bHVqRkk1LU4tS0FJcHExSlNkQTMxRlNvZ3p4SWRyWUtG?oc=5",
+     "en",
+     "Singapore charges Megaspeed with illegally transferring Nvidia chips"
     ],
     [
      "news",
@@ -876,6 +1110,7 @@
    "n": 5,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 60,
    "f": 80,
    "q": 65,
@@ -1705,6 +1940,7 @@
    "n": 5,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 85,
    "f": 80,
    "q": 75,
@@ -1895,6 +2131,7 @@
    "n": 5,
    "v": 0,
    "top": 1,
+   "gt": 0,
    "m": 60,
    "f": 80,
    "q": 65,
@@ -1911,8 +2148,8 @@
    ],
    "facts": [
     "Fratello Watches: हैंड्स-ऑन: सेइको एस्ट्रॉन HAA001 और HAB013 स्टारी स्काई लिमिटेड एडिशन",
-    "aBlogtoWatch: aBlogtoWatch Weekly Podcast #253: Seiko Unleashes Its Creativity, Rolex Gets Hacked, & the Illusion of Swiss Watch Scarcity",
-    "IFAB MEDIA: SEIKO Marks 145 Years Of Watchmaking With Special Showcase In Bengaluru"
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
@@ -2359,101 +2596,6 @@
    ]
   },
   {
-   "id": "aa9b20d0b84",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-28T05:39:46Z",
-   "l": [
-    "ml"
-   ],
-   "t": "पतनमथिट्टा में पति के घर में नवविवाहिता मृत पाई गई",
-   "s": "Media One (मलयालम) की रिपोर्ट के मुताबिक: पतनमथिट्टा में पति के घर में नवविवाहिता मृत पाई गई। मूल शीर्षक: “പത്തനാപുരത്ത് നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "पतनमथिट्टा में पति के घर में…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: पतनमथिट्टा में पति के घर में नवविवाहिता मृत पाई गई",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — पतनमथिट्टा में पति के घर में नवविवाहिता मृत पाई गई",
-    "पतनमथिट्टा में पति के घर में नवविवाहिता मृत पाई गई — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Media One: पतनमथिट्टा में पति के घर में नवविवाहिता मृत पाई गई",
-    "Siraj Daily: एक महीने पहले हुई थी शादी, घर में मिली मृत अवस्था में",
-    "Express Kerala: नवाविवाहिता पति के घर में मृत पाई गई; पति फरार, परिवार ने लगाया घरेलू हिंसा का आरोप!"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "पतनमथिट्टा में पति के…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Media One",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT2ozOXNKQjdBQTVfWW5FTGJOWkZqRERxS2FMT21iYWRGNWtOYXNoNjBtVWUxQXVoNXpPN3F5OGxkUE56VllLMDI0VllHS0NPQVo3RzhPSldXbkVKczlUQ09jcUhxWE5NX2w5ZTVVLUcyMmhiXzhjdXJQTklDUnc2aE15eWpSZzZudWVWdG83dFZvZGM5WEdGN1A1ZU5fVTExbHctSTUtMA?oc=5",
-     "ml",
-     "പത്തനാപുരത്ത് നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ"
-    ],
-    [
-     "news",
-     "Mathrubhumi",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdnBPdmloeDNuajRyRG1qaWpxeGEwOHF5cU16a2tObTlZd3ZJdTlFXy1aTWlnQm1xM1RLSEVUVWVuUWNXM3RmUFpWcmdnRWpvb0o4bTBTRFJoTjMyZkY1Y0VNYnM3Z1N3SmVQSjkyblN4TnlyVEcwcEtLdFpJX3dlRFZOcXNBMUZQdVB3cWhUTmZucEhLdW95a3hHMHc4eVFydEhwZGRJYXBlUUtiakRnX196MXTSAboBQVVfeXFMTXA5dXZIZjZDaW9SV1ZLQVpjYkpUUjZjemMxZlI3S2tSanpPbUFMaXQ1cW81dUpZYnNOeGdmeEtjOUxkUUJDTHJvczVRSFRpS3lEMGxhNUx2LUNaZkVtajlXcG4tenNNQVpJcHBLa2hHcDBLdjh2QVNGbnMxTVV6YWdqNHNob1VkTHNXY1RSV2FGMDRKSG9VMmJqZm51YjFpdUFKOTFaenNLdmNEa3VieDQzMHFsRDhCdXh3?oc=5",
-     "ml",
-     "കൊല്ലത്ത് നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ; ആരോപണവുമായി കുടുംബം, ഭർത്താവ് ഒളിവിൽ | കൊല്ലം പത്തനാപുരത്ത് നവവധു മരിച്ച നിലയിൽ; ദുരൂഹത ആരോപിച്ച്"
-    ],
-    [
-     "news",
-     "Siraj Daily",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0ljT1Vld1ZNdmtLN3hfTHZKazZlS0h0ZXhpdmVuLXVCeFNONEY0OU5wZ0RfYUFkT0VwMWNWQ3F3dVA4UGpVUFFmV2N2em0yTFF4c0FhT1NSaTdLODRsRTBaV3N6M1lvdVl5cGpITE1wRGNoam5xT0ZyVkQtQ1lobTFHaW5UeUxKeDItUlZXc1NvVm9PdDNlVQ?oc=5",
-     "ml",
-     "ഒരു മാസം മുമ്പ് വിവാഹിതയായ യുവതി ഭര്‍തൃവീട്ടില്‍ മരിച്ച നിലയില്‍"
-    ],
-    [
-     "news",
-     "Express Kerala",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQa1dxSFpLTlJmT0laRTcxZVc5OWhleVBRZGNUZ05CQnNXNjZWb1Y5elY5OVhpS3RLWDJ0aE10TlFvdlozMmNKWGwxMk9aUHhLaGlkMy1xTVBlWVg4ZmNzLXh2Ymd6MzZOdkJhajVLOF9hX1liRXk1MGxKOHNucTR2SWJTRGhEWm5oNTU3dmQ1aUV5ZUhiOEZVc0RRUWM3YWJadnF6aEFBa1ZwLWFiSXduRUZsZU5kLUhmVk14UDEweWl0czlSWUxDT3pYMA?oc=5",
-     "ml",
-     "നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ; ഭർത്താവ് ഒളിവിൽ, ഗാർഹിക പീഡന ആരോപണവുമായി കുടുംബം!"
-    ],
-    [
-     "news",
-     "Brave India News",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMndwRGF0N0dQemNtZGphVFdHZkl5cXdSbDRDS3d1TGticUNLS0xsUTUxVHZCdkdhNWItczhHakI3OElUMURmNUdXYlk4UnVtMHZTYUU4aGU5bzdySVpDVHlqX0o4UFlsUXFrM0ZWVVVLVkNqMUV6dXp5cFJ4LXNzbXgtdkgwM3hWZS1qVHVneGtqcVVqX01kdEVULUNhOWF1YXRTWVRkTFBMWjdlV0E?oc=5",
-     "ml",
-     "കല്യാണം കഴിഞ്ഞിട്ട് വെറും ഒരു മാസം! കൊല്ലത്ത് നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ; ഹണിമൂണിൽ പോലും മദ്യലഹരി,ഭർത്താവ് ഒളിവിൽ"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     5
-    ]
-   ]
-  },
-  {
    "id": "a65fb40c323",
    "auto": 1,
    "c": "राष्ट्रीय",
@@ -2788,133 +2930,6 @@
      "hi"
     ]
    ]
-  },
-  {
-   "id": "a998e30d51c",
-   "auto": 1,
-   "c": "न्यायपालिका",
-   "ts": "2026-12-28T05:29:25Z",
-   "l": [
-    "en"
-   ],
-   "t": "अमृतपाल सिंह की पैरोल: वारिस पंजाब दे हाई कोर्ट के आदेश के बाद सुप्रीम कोर्ट जाएगा, ऐसा अयाली ने कहा",
-   "s": "The Tribune (अंग्रेज़ी) की रिपोर्ट के मुताबिक: अमृतपाल सिंह की पैरोल: वारिस पंजाब दे हाई कोर्ट के आदेश के बाद सुप्रीम कोर्ट जाएगा, ऐसा अयाली ने कहा। मूल शीर्षक: “Amritpal Singh parole: Waris Punjab De to move Supreme Court after High Court order, says Ayali”। 7 प्रकाशनों ने यह ख़बर दी।",
-   "n": 8,
-   "v": 0,
-   "top": 1,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "अमृतपाल सिंह की पैरोल: वारिस पंजाब दे…",
-   "en": "Amritpal Singh parole: Waris Punjab De to move Supreme Court after High Court or",
-   "keys": [
-    "न्यायपालिका",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: अमृतपाल सिंह की पैरोल: वारिस पंजाब दे हाई कोर्ट के आदेश के…",
-    "न्यायपालिका से जुड़ी बड़ी ख़बर — अमृतपाल सिंह की पैरोल: वारिस पंजाब दे हाई कोर्ट के आदेश के…",
-    "अमृतपाल सिंह की पैरोल: वारिस पंजाब दे हाई कोर्ट के आदेश के… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Tribune: अमृतपाल सिंह की पैरोल: वारिस पंजाब दे हाई कोर्ट के आदेश के बाद सुप्रीम कोर्ट जाएगा, ऐसा अयाली ने कहा",
-    "Bar and Bench: पंजाब और हरियाणा उच्च न्यायालय ने सांसद अमृतपाल सिंह को संसद की कार्यवाही में हिस्सा लेने की इजाज़त देने के निचली अदालत के…",
-    "The Indian Express: पंजाब और हरियाणा हाईकोर्ट ने संसद सत्र के लिए अमृतपाल सिंह की पैरोल रद्द कर दी"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#SupremeCourt",
-    "#Law",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "अमृतपाल सिंह की पैरोल:…",
-    "न्यायपालिका"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "The Tribune",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa29iSGp5dzN4c19ya05TZmY2M3hqVHc5UG55UXB4b3F6UGZLUEd4dmRlN2E4R2tmLVZiQklWTk1oTGFBZ0JhckM3OE9Mb3BQdjF5ZnB6Q3pmMDdZZ195VTlaWVlKQzlrOVhiTThNcDZncDFieDgxTVBoT0E3dHUySlNjVk5lTFZFTFBzTG5HRHJkUWpqVHZNcU05VTBNck9xQkpOQjV6aVRnVHdkamdaZXN0SE1aX0thNW04VHBMRmt6Rmt5Z0pUM0VDV0hQQzVVRHhN0gHXAUFVX3lxTE5HUmU5R3QtZFZwOE5IOXk0SVRMaHFGSkZiNjlnQU9pQlFWejJCQ3ZfOTYyLWxULWlNSktMV1lDYlJCbFRLTzFsb08xcS1FS18zUmc1dUllczJhZTVsRTQ1M3BWLUZXbFZBRDdWcDljeGlkcjRCdmRaNzBVWmZmN1QxZHJwM0gzZ0l2N1ZLTjhxbzh2eEdDbFNoQktfWkxqWk1mbXpacmRvemlsOEZFNXNGaEFEalBPc1hpdzNJTEFNVk9kUU03SjQ2ZXpGUUZ5YWhzLUVicWtF?oc=5",
-     "en",
-     "Amritpal Singh parole: Waris Punjab De to move Supreme Court after High Court order, says Ayali"
-    ],
-    [
-     "news",
-     "Bar and Bench",
-     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOREFpSmlKc3FibG5ESlV2azNSTExoY25IZHVfX1BHXzQzRHRaZmIxdGI1Y3RFckdTLUQtOW9uQS03QmhMSGo4elhPcVdWZTk2YmhRb2pNSFBOaW5SNmVOR3V2alh3UFBvZ043UTZoXzNmLTJLWmozbGhoQkxibGRtc2xURlA2YkNiZG5JMzBvaGVKckUxZjdOLV9hQUNWczZzZlZ0ZWR1dllGWTFTUFpRVkVaNnhUTHhMcVMyY211N2IzT2JaOTJmbmNwM25hTDFld2fSAd8BQVVfeXFMTmpOcjBwTnBhaGtfeUtnLVRfTWtIc0tubndEN2pHLXA0OVFZdjdDR0YydGNRTlg2cTI5eld3c25zWHBjSjB3ZEJGWW1tZksxd3hYekxCZi1RTHBsWXE0NnB4ZW1rMDNHdkUwa0RHZExxT0NCaF9LRGQ4VE0zemw2aWhDNlhOekJ5VXVjQU1RSTRhZzVKUG04V1dQVnBwUzR4ME16VUZ0dHpiX2g1Nm85aExHN1JUc1doRGxMRFQyT1dDenZUck8wS2hpaE9TX1pGT05xU0cxUllIRXozZjNKQQ?oc=5",
-     "en",
-     "Punjab and Haryana High Court quashes trial court order allowing MP Amritpal Singh to attend parliament"
-    ],
-    [
-     "news",
-     "The Indian Express",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeks1eDkwbnVDRFVzSmV2alp0cWFUU1pONGpGaUF4bHJGbGRRM1R2QmRnSVVRVWM1MExwajl4LU5rWjF5RmE2X0tRRHZNWlpQcFgxY3ZyWnU1MnhBX3A3eFFfcExvTkE2Q19OM0M3SUJWQlNIeDg3VkRySXdMNktwQ3Z2d0k4ak5rbUwxYk1Za1V3RW9Fd1Z0NDJWcVhMQ3M1UTg1Qk1FVUlSTnJMd0wzWWpFVEpNdmZ5OHNFaC1GVU13S0lsYU5rSUpDNTM3aFhmVWhZNNIB2wFBVV95cUxOQTNNZHZVNzg3dlZXVFBsQVNIQWdkeTJ0TGZSQ2ZxdXU5dVFCTERkTk56QzN3OFdUVUR4RmVTQUVrbFY0d2RSVl8xRTloVmNnUnRKVkN6em9hbWpiUFNjQzlCQ1NVdzh4d3k3QS1PcmZpa2lleEFQYWZCNlk5anRjYmF4dlNzNTBMOXpiOVBjbGw3Y0ZSOUp3V2RMejVqTmdCdG5VSHdzbWFZRlRxSFFUeXlxU1ZsajluaWRHMlN1bTJhUWNvQWN5d2d2UnMtNlZhRmc5UVZhbkZZSk0?oc=5",
-     "en",
-     "Punjab and Haryana High Court quashes Amritpal Singh’s parole for Parliament session"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSE5RdTRFdWxneHAzOHp0RVpaY29vWHpJZVVRWlROZVZfdWo1dU41SUlSWExTN2RET1Mwdm1teDl1alBfeXp2V2JJMi1jSEthUGlJUkdCWExBMHRDOEZCd3dlLVlKaVplNnZoeGZZNDhBTkRKckotT2dNT3lHRllBZ0tOVlhkb2lrOE1vc0NfOXo5RnJCY2VTZEp3SmstdGt4YkFRQ2RCSlFkQVhoYzVESGJhbjNMY0NDdnNkZmhvZXpzRDVhTVp1MGJ1Y1lZaDQyNnpOUGs5NlcxZUJV0gHkAUFVX3lxTE9sSElKRFlWVnVnRkVhYzdCQUZOMDQ2WnYxUkkzaFhEVDJRdzhuRmhHaGtvd0U4d1Y3ZHV6aklXaTRFM0JsLU9jclB2cmR1Zzd2LWlxdnJXa1lnWklsc3cwbzZLek1aTDd4dzFDY2ptazN6cGtJVW9KaW52azhuTUlUdzNqS1AtajBRSFVtS3pLQmU2cE5Hel9hcUlqeV9QbF9CeDZtS1FwN1VUcHZyQU1WUDNxS3hIaUY1aFJiY1pad2dEZ052eEVVb283aVQ4aFN2NzlQOS1JZmt1U3ViTE44QlJOUA?oc=5",
-     "en",
-     "'Attending Parliament Not An Emergency': High Court Cancels Punjab MP Amritpal Singh's Parole Order"
-    ],
-    [
-     "news",
-     "Live Law",
-     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUVcwQmNDYmNBTG9kQk1OTkhOV3R1eU92bEJKcUhFN2ZfeDRCMkx3eEpqWW5OdkE4R2g0ZGs5cjIzR2JnNFF0THBkci1Ham5XeHlBZ0x2WHhORDBYazRHM0pJMER0a1c5d3JCTlpBazdvaVJfLXFyc2tBemJUTFJjX2JnSjJvXzhCLTRBSG1CN0NtREVIbTVIazhjc3Y5dlAtbHZqNHVTZzRJbXpMMXJRUi1IQTJjbzQ2anB2Q0xtR0hYY2ZSWkp5dTh2YmE2M1ZHa3NzU1dKZC1DbUV4Vl9oai1CVlV0c0V0V2hIVnhUYWRXRWdNdWtyY9IB_gFBVV95cUxQUTFJTDVqYU12Qk5zeDVXSldSdTVMeDBCU1hWU3NfbzdlQzhnRzhTY2U3R1l0REFfVjl2VnZRUi1DUU1lNzlUSGlQSWFLS3NqWE1YdTZFYzFzU0ZENS0tSmdZanhEWHVOZXJoUDI4WFh6aXNCeElNYlVUVlBZLTZiM3BmSUpmLW9QeVJKMkxWZ2ZZLW9wLVBNSXhwMkpCVmhYdGNEQ1hkLTBFdG9aN25DVzhmZXo3MFVPQ2l2V285VzJ3amZQalA2V1REU3I2X1NNMzB4RDBSNTZUSFVuWExQc3RvMmtuRzlEXzBTa3BEUjBwMzRvcERnNDJBNFRJZw?oc=5",
-     "en",
-     "'Attending Parliament No Emergency Circumstance' : Punjab & Haryana High Court Quashes Custody Parole Of."
-    ],
-    [
-     "news",
-     "The Hindu",
-     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSlI3bnJ1NFBLcHMzX2JjTkJWQTVuMExYMDVOREpLNFJWa0xuRngxek0yZDBkMlZFbW1EbWtwUTNReFVlOVpTazNKTTFiTVVuT0phZS04Q25iUW5yaFA1d3R3UTdzZXZ2bGlSalh5UkVXaFlXR2dEaHJ6dUNEWHZXTUFkbnBNd0hPdEl0RV9oLXNOYjYxbWo2bTNjbzBhWk1zS3UzaHpwNTBXdzJ0WUxmZFFFd1YyeVppeFQyZGRrNmNsczRzVUZwZl8yYVdSek1leEh5ZEUxc2Q3LVd5dENTUElKd0ZIRXlka3VCLThMQ2lNY1BrSWt6RGFsLV9tZw?oc=5",
-     "en",
-     "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order"
-    ],
-    [
-     "news",
-     "Telegraph India",
-     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc016NkpyTEg5d1dNUmo0cFR3TnVISkk2VHg2MVdreVAxZ1BSb240d1l3LVppaGFINVZTcXdicEdJb2RSWVlOTXMwaE9jYWM2UFN2TllZUnI1bndEVjRER1M0clp6cTBNYmVWbVNlcXQ5YWJHcVdQd3VjdUQtZ0pKT052UVlqSFdqel9mM2tYS0ZabGVIMGc3QURzV0dja05KS1JqbmVDSVJPbmRlVzNGd2d0U2c5NTRBd0NlYU5seGtERTFQblFoY2UxR3B6VlA2R3VPUzVYNWNrN3pzM2fSAeMBQVVfeXFMTkxwT2VMb2JtUTdJRG83dG5MdUZySmZ5cWxTWVNCZGgwb1ZDdWJ1b1QwQ29VX1JsLUhDUHdXWEFUMUxBS3hEb21jTkk2bzNJeUczU2d2S3Z4RGpaNTBLbEU4RmRWZWNCSlZUSjdmY1dsOEpicnJZTGNKa1lOY01zRVFhYUdfaHpvYmZhTGh6alcxQlBpUGFHUzlFcUZNNExWNHo4NnN1cm5abjFtNnlfeDJYdGFkVF9aRjBUT25TSGF6UWd5SEdrV1hPVjdvN1lHNVhyNHRSUERleEJIWG9vVUdSOG8?oc=5",
-     "en",
-     "Khalistan-linked jailed MP Amritpal Singh to attend Lok Sabha for first time since 2024 election"
-    ],
-    [
-     "news",
-     "The New Indian Express",
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTl9YTUZRNllZcVFUcHZQTE9TM3lpWDF4eDJKb3VQekFiaS1wOUJEQTRvV3pmMDBqQTZwVGdMcEUxWi16ZllkQjEyV19FMDNmM1E2WHRPTTc1OVpmMGJOUkV5OWktc0JpRk03NHpVM3U4blZLU0pPbzZyTGFYRDVmVVBDTENQV1VQOHpabjNPUHNzUG43Ri02SDZPYkljalpUU2JtbGRDZWRMSzRERGt1a3l0VVNzenVxTFg2MjhFTTNoMDRIb0xRRmtMbjFxak5kbm9BQXFLa9IB5AFBVV95cUxPeDZUb2l2VGRUQWlVMnBWU29WbWMwaENUa1FoclhVMU1PWERoZmFLSTN3MEZlMUJlSTFSblYxSk1NRDRKMkN0TFJsX05lX0p5VFNrcDkwY0ZHbjNfNEdQaEpUWjg4U2IxWElSeXhHaE0wYkkwd3A2T1dJZUl1cm42OEd0MUt2eVFzcjFCeXk1bjJDRHN4Qnl0cm1wZ2hxby1GOEh2Rm1vSFlIMnRtZ0J3aE5zZHRNMjgyOERjQzIydXJpeVhVa1NuUlRJa2h3alViOURWdU9Ma2dUdGN2a18tMnV5Zjc?oc=5",
-     "en",
-     "Plea challenging Amritpal Singh's custody parole reserved by Punjab and Haryana HC"
-    ],
-    [
-     "news",
-     "OpIndia",
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb19ZRFFZTl9jNEF4c3VZRXhncDhwWnRxR0I2dTg4NzFYXzV6UVRHSjR5YzBqaVdVbXdYNklsRUYyR3I4S0w3SW1BVlhZZGhFbmhNUjVhczZEYjlTRFhEXzJWTi1XQWwxTTRDYWt3bG9zVV9ILWNzYTlQU2dmSFIwVmhBSmxxRnNKNFNiZ0xSdWZheGVIY3ZRTUlmR1dPemVVZEVHT2tVZXAwZFVQRDJOTzltLXR6MjdGanl2QlR0dzVrWENLVHlVai1aM1hNLUs5NVlycGNNMkdTUQ?oc=5",
-     "en"
-    ]
-   ],
-   "e": 98,
-   "sig": [
-    "8 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "8 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T04:47:53Z",
-     2
-    ],
-    [
-     "2026-12-28T08:10:02Z",
-     8
-    ]
-   ],
-   "gt": 0
   }
  ],
  "m": [
@@ -3207,147 +3222,6 @@
    ]
   },
   {
-   "id": "a84ab3267b0",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-28T08:02:51Z",
-   "l": [
-    "te"
-   ],
-   "t": "Adilabad: ఆదిలాబాద్ కలెక్టరేట్ వద్ద ఆదివాసీల ఆందోళన. అసెంబ్లీ ముట్టడికి పిలుపు",
-   "s": "HMTV (तेलुगु) की रिपोर्ट के मुताबिक: Adilabad: ఆదిలాబాద్ కలెక్టరేట్ వద్ద ఆదివాసీల ఆందోళన. అసెంబ్లీ ముట్టడికి పిలుపు। मूल शीर्षक: “Adilabad: ఆదిలాబాద్ కలెక్టరేట్ వద్ద ఆదివాసీల ఆందోళన. అసెంబ్లీ ముట్టడికి పిలుపు”।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Adilabad: ఆదిలాబాద్ కలెక్టరేట్ వద్ద…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Adilabad: ఆదిలాబాద్ కలెక్టరేట్ వద్ద ఆదివాసీల ఆందోళన.…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — Adilabad: ఆదిలాబాద్ కలెక్టరేట్ వద్ద ఆదివాసీల ఆందోళన.…",
-    "Adilabad: ఆదిలాబాద్ కలెక్టరేట్ వద్ద ఆదివాసీల ఆందోళన.… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "HMTV: Adilabad: ఆదిలాబాద్ కలెక్టరేట్ వద్ద ఆదివాసీల ఆందోళన. అసెంబ్లీ ముట్టడికి పిలుపు",
-    "अभी सिर्फ़ HMTV की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Adilabad: ఆదిలాబాద్…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
-   "src": [
-    [
-     "news",
-     "HMTV",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkRfVE1VLV9Td1UzV1lXTTNIR0lPYk9Ecnp1VlVXTEhDbU5PSV9Ea2hEeDVybFd2ajdXdlJHMlp6RXlKSVNrNC1mSkdTeU11OVVES3dPMnlHaW55dnY5NlRpYWFuVktscTVYOGZVUlI0Yl9MdzRhS3F4NHJOdkZyOXk1ME1pWTRZM1U1dTUwNU1lNC1VM19EZnJDTEVMaDhoSWfSAacBQVVfeXFMT041bjUta3c4ODYyOThzbHVCd2d0d3Y5TF9LZ2RuNTc3eGFVWWxNVGROVldKbmtXUG9yUGYxNmNrakNGRHBzRU5GcThYUVVDTDRrTk82MEZiaHdaTlI5RFZpZlh6UDZQM0ZDVElYYnFBZHhQc05nTkw3aDA3cWx1ZTUyblFHSzlhanZmcExzUUpQRERsTnpLMjY5NklWVEdBMFVOMU9JLVU?oc=5",
-     "te",
-     "Adilabad: ఆదిలాబాద్ కలెక్టరేట్ వద్ద ఆదివాసీల ఆందోళన. అసెంబ్లీ ముట్టడికి పిలుపు"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "af3f5a24f45",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-28T07:42:10Z",
-   "l": [
-    "bn"
-   ],
-   "t": "Priyanka Gandhi : আদিবাসীদের জমি কেড়ে শিল্পপতি বন্ধুদের হাতে তুলে দিচ্ছে কেন্দ্র, তীব্র আক্রমণ প্রিয়াঙ্কার",
-   "s": "দুরন্ত বার্তা (बांग्ला) की रिपोर्ट के मुताबिक: Priyanka Gandhi : আদিবাসীদের জমি কেড়ে শিল্পপতি বন্ধুদের হাতে তুলে দিচ্ছে কেন্দ্র, তীব্র আক্রমণ প্রিয়াঙ্কার। मूल शीर्षक: “Priyanka Gandhi : আদিবাসীদের জমি কেড়ে শিল্পপতি বন্ধুদের হাতে তুলে দিচ্ছে কেন্দ্র, তীব্র আক্রমণ প্রিয়াঙ্কার”। 2 प्रकाशनों ने यह ख़बर दी।",
-   "n": 2,
-   "v": 0,
-   "top": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Priyanka Gandhi : আদিবাসীদের জমি কেড়ে…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: Priyanka Gandhi : আদিবাসীদের জমি কেড়ে শিল্পপতি বন্ধুদের…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — Priyanka Gandhi : আদিবাসীদের জমি কেড়ে শিল্পপতি বন্ধুদের…",
-    "Priyanka Gandhi : আদিবাসীদের জমি কেড়ে শিল্পপতি বন্ধুদের… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "দুরন্ত বার্তা: Priyanka Gandhi : আদিবাসীদের জমি কেড়ে শিল্পপতি বন্ধুদের হাতে তুলে দিচ্ছে কেন্দ্র, তীব্র আক্রমণ প্রিয়াঙ্কার",
-    "2 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Priyanka Gandhi :…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
-   "src": [
-    [
-     "news",
-     "দুরন্ত বার্তা",
-     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTVIwVS1peTBLdmJxUnB4eVFtM19FaE81VldZRS1OUm1PUlowUXQ5cEJDSEdHS0hHY2pvNW12WTRBMmZqVTczWVg3ck5ad0gxMGhlUW5IdzhXRGlmdVY3LU9RR0dkdEpXb1plU1loa1BTM2liaDA1VVJtYmVJenpyOVFqMGJHN2ZWVmtidXVFTHNmb1V5elI4SGl4YmtoelpxUmMtUTJyVmVMYjg?oc=5",
-     "bn",
-     "Priyanka Gandhi : আদিবাসীদের জমি কেড়ে শিল্পপতি বন্ধুদের হাতে তুলে দিচ্ছে কেন্দ্র, তীব্র আক্রমণ প্রিয়াঙ্কার"
-    ],
-    [
-     "news",
-     "हिन्दुस्थान समाचार",
-     "https://news.google.com/rss/articles/CBMijgFBVV95cUxObXBqMFdnbWJieVFFaWVPRWdjWl9mWHpERlYzYzR1Nmk1ejBMS2R6TWVXcVJBOW1ZNXRLeW5SNlJRT2Z1Y2ZnSHhlUGc3ekdMbVpVTjQ3aFVsQkc4TERZQi0tdGpJVGVDMEllWEpOOVRqSnQ4LVRDelJzT0lacVBtYUhfXzAtc1hLdExUTm53?oc=5",
-     "bn",
-     "আদিবাসীদের জমি কেড়ে শিল্পপতি বন্ধুদের হাতে তুলে দিচ্ছে কেন্দ্র, তীব্র আক্রমণ প্রিয়াঙ্কার"
-    ]
-   ],
-   "e": 57,
-   "sig": [
-    "2 प्रकाशनों में, 1 भाषा में"
-   ],
-   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     2
-    ]
-   ]
-  },
-  {
    "id": "a8823f09edd",
    "auto": 1,
    "c": "संविधान",
@@ -3421,140 +3295,6 @@
    ]
   },
   {
-   "id": "a0594247a83",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-28T07:17:27Z",
-   "l": [
-    "ta"
-   ],
-   "t": "இட ஒதுக்கீட்டை. டேட்டாவே இல்லாமல் தமிழக அரசியல் தலைவர்கள் தூக்கி கொடுத்தது உண்மைதானா? ஒரு ரீவைண்ட்",
-   "s": "Oneindia Tamil (तमिल) की रिपोर्ट के मुताबिक: இட ஒதுக்கீட்டை. டேட்டாவே இல்லாமல் தமிழக அரசியல் தலைவர்கள் தூக்கி கொடுத்தது உண்மைதானா? ஒரு ரீவைண்ட்। मूल शीर्षक: “இட ஒதுக்கீட்டை. டேட்டாவே இல்லாமல் தமிழக அரசியல் தலைவர்கள் தூக்கி கொடுத்தது உண்மைதானா? ஒரு ரீவைண்ட்”।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "இட ஒதுக்கீட்டை. டேட்டாவே இல்லாமல்…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "तमिल"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: இட ஒதுக்கீட்டை. டேட்டாவே இல்லாமல் தமிழக அரசியல் தலைவர்கள்…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — இட ஒதுக்கீட்டை. டேட்டாவே இல்லாமல் தமிழக அரசியல் தலைவர்கள்…",
-    "இட ஒதுக்கீட்டை. டேட்டாவே இல்லாமல் தமிழக அரசியல் தலைவர்கள்… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Oneindia Tamil: இட ஒதுக்கீட்டை. டேட்டாவே இல்லாமல் தமிழக அரசியல் தலைவர்கள் தூக்கி கொடுத்தது உண்மைதானா? ஒரு ரீவைண்ட்",
-    "अभी सिर्फ़ Oneindia Tamil की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: तमिल मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "இட ஒதுக்கீட்டை.…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
-   "src": [
-    [
-     "news",
-     "Oneindia Tamil",
-     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLXZyWUVISi1zSmlYb3kxSnQyS1hRc01fT0FzTFVDMXJrODJodm9xZjNTR2RZZ1lpSXRVQkZxVXBOcFFoX3lmWVlSd1JTaXFkbG15bUxJaXBielZvQWNTMi1WLXBaMjBwVjVlS2RweXZtVG51M05uSGZiMjZxaEkyRDlEeVhtSWFBa0JFT0FBeExxaWNUQ3JkaEd0V2IyeERNSmpzUHdFWkota01ZOW9LOUgzbXhrdHZRYVNDUkk3YWMyV19PQzdCZHl3VzhxN2tyb3pDSmpyWlUxNDZfZTFqRmlkX08?oc=5",
-     "ta",
-     "இட ஒதுக்கீட்டை. டேட்டாவே இல்லாமல் தமிழக அரசியல் தலைவர்கள் தூக்கி கொடுத்தது உண்மைதானா? ஒரு ரீவைண்ட்"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "af54b5a8613",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-28T07:14:45Z",
-   "l": [
-    "gu"
-   ],
-   "t": "Video: સંસદના મકર દ્વાર પર એનડીએના આદિવાસી સાંસદો સાથે કિરણ રિજિજુની હાજરી",
-   "s": "GSTV Gujarati news (गुजराती) की रिपोर्ट के मुताबिक: Video: સંસદના મકર દ્વાર પર એનડીએના આદિવાસી સાંસદો સાથે કિરણ રિજિજુની હાજરી। मूल शीर्षक: “Video: સંસદના મકર દ્વાર પર એનડીએના આદિવાસી સાંસદો સાથે કિરણ રિજિજુની હાજરી”।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Video: સંસદના મકર દ્વાર પર એનડીએના…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "गुजराती"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Video: સંસદના મકર દ્વાર પર એનડીએના આદિવાસી સાંસદો સાથે…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — Video: સંસદના મકર દ્વાર પર એનડીએના આદિવાસી સાંસદો સાથે…",
-    "Video: સંસદના મકર દ્વાર પર એનડીએના આદિવાસી સાંસદો સાથે… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "GSTV Gujarati news: Video: સંસદના મકર દ્વાર પર એનડીએના આદિવાસી સાંસદો સાથે કિરણ રિજિજુની હાજરી",
-    "अभी सिर्फ़ GSTV Gujarati news की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: गुजराती मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Video: સંસદના મકર…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
-   "src": [
-    [
-     "news",
-     "GSTV Gujarati news",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFfQVNEU1VlZjBBbDZvd3lUalQwQUhiVERwamhNUmk0a0JjWW94bWFpX25xSGRBSGNabmhRS09vV0I2Um95X1NINmN1UklkSU1NRTh6QUdYZmZFd3M0bWYwX0s4blFOTnVTU0k2c1BLcElIRW45eVI1RldDcjY4LS1aNnZnMWEwWGR3Mk9lRVpkclBOZmo1NWtqbGs2cmRBS0t6UWdFclJCaW5GMHZCQmFR?oc=5",
-     "gu",
-     "Video: સંસદના મકર દ્વાર પર એનડીએના આદિવાસી સાંસદો સાથે કિરણ રિજિજુની હાજરી"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     1
-    ]
-   ]
-  },
-  {
    "id": "ac285b75672",
    "auto": 1,
    "c": "दलित",
@@ -3567,6 +3307,7 @@
    "n": 1,
    "v": 4338,
    "top": 0,
+   "gt": 0,
    "m": 60,
    "f": 92,
    "q": 65,
@@ -3635,6 +3376,7 @@
    "n": 2,
    "v": 0,
    "top": 0,
+   "gt": 0,
    "m": 60,
    "f": 92,
    "q": 65,
@@ -3697,8 +3439,7 @@
      "2026-12-28T08:10:02Z",
      2
     ]
-   ],
-   "gt": 0
+   ]
   },
   {
    "id": "adb01ecbf98",
@@ -3882,6 +3623,7 @@
    "n": 2,
    "v": 0,
    "top": 0,
+   "gt": 0,
    "m": 85,
    "f": 92,
    "q": 75,
@@ -3899,7 +3641,7 @@
    "facts": [
     "Amar Ujala: देवबंद: केंद्रीय मंत्री चिराग पासवान के आगमन को लेकर कार्यकर्ताओं में उत्साह, आज अंबेडकर मेडिकल कॉलेज का करेंगे उद्घाटन",
     "Dainik Bhaskar: सहारनपुर के देवबंद में चिराग पासवान करेंगे जनसभा: अंबेडकर मेडिकल कॉलेज के कार्यक्रम के जरिए पश्चिमी यूपी मे.",
-    "Amar Ujala: देवबंद में आज चिराग पासवान: बाबा साहब मेडिकल कॉलेज का करेंगे उद्घाटन, सुरक्षा के लिए पुलिस बल तैनात"
+    "2 प्रकाशनों में यह ख़बर"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
    "tags": [
@@ -3933,16 +3675,16 @@
     [
      "news",
      "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR3l6ZWE0OW5EOVlLZExwUDhjQUdraWNjLXdoeHFic1BBYldROVVyVFFzOVdWcVQxOHJkYnpaZnNxT01tcThnMGRET0dTcFFDR05rREVCT1haM180bEgyLVVPNm1vUkxGY2ROUnRKcjNfck5EblhidTdva3pWNU1MdzBoMHFiRzhlOVNBbFMxNU5vcENYWDRqb3hIWmRTLVc1MDhKby1Xc3lSeTRHNzRkTGpWN3RGSnhZanRwaFU3UE5fNXZ3T2tlbEt0cmt4bnZHZkHSAdcBQVVfeXFMTVA4V1VEWE5JeDlrMWEzTk1WZEV5YnZGR1BmRkpMOWZlYnV0Y3lBcnhMNjBOa0hLRUctV2xYTkQ0ajVOTVJWUHJKVGJJajZwelp1RHR0S3VQRGZiLUliTVJwRERITm9Fd2tXRG1tY2t5M09fb2J4UE5MZ3dOTzZveWY2VHJ1MnVfSWRhUHpqcmJKS0FIUkJXc1RGaHBtNEN6UjlwOU8wQWNuVXRsbTVMSlJOVkN3c1YxNWtmQm9PT2pBeVJxZ0RJR0NkNzFlVnlqamR2V2Q0aVU?oc=5",
+     "https://news.google.com/rss/articles/CBMimwJBVV95cUxOX1hOMVRUVFphOE9fTzZUb0xlWkdQNWw2VllVSnpyVFZZNjRNaTY2Zzl6bTRUWlU4aXN1YUhrcXpGeFNSN2FMU2dZYUt5akRZQk1jWWw2XzJNbTJ4R1YwZVVwTXBvWFo3c2JPRzV1a0F3TDJMS1ViLTVFQVY2dGd5bmZjdGJHcnh6R2pCRE01T2QxelBZVGs1aWhfUndnYl9aM3BMUFVkaWt4ZlpYeTAzSS1TSWY5Q3RaQWF5bHpMV19jaEJJdEVUX3lhZXhROFREWF9hRVJOcHFPRXhTUGJhLURPLUhmeklfcHJRLTRrWHdOOVpPcG5GRVg0ZnpDTG5FbGNFczBFVFJrUjFYREhoZlVyZGNiTjVzRGNv0gGgAkFVX3lxTE82YVZVczFpSTlVcVhLOUh1b0ZucGxPMWdCQkd0QUhlVWJoY3d2UzIyZThmbk5UNkpDdGR5Yll6dkxScllEUTMwZ1RqMFdIQkFqdG1pTWVCQmlRdlBvXzQxYnFvaHVtWTgxMEtaaU9SdDNqV3M3TkhaTU9tSXI5cmpLbmJ5ODVBNk5qeXJrcmlUb1dtUFN1cHZObEJ1M3hZczN1WHVlWUwzLThDN3NNM2ZqRURFV0diQ3Jyak9UUW5mVXZEOUJiWFhrV2hzRlVid0E0Nm5EVGhqWnB4Wnc2d1oya0hHaTlPODFxRGRDS1Y5bGE3dkx0aXBpZWZiWDB5ejE1N2J1VEdpamhEcWIyRHU1X3NMMDJVUGxYd2pGZ3d3bQ?oc=5",
      "hi",
-     "देवबंद में आज चिराग पासवान: बाबा साहब मेडिकल कॉलेज का करेंगे उद्घाटन, सुरक्षा के लिए पुलिस बल तैनात"
+     "Saharanpur News: आज देवबंद आएंगे केंद्रीय मंत्री चिराग पासवान, मेडिकल कॉलेज का करेंगे उद्घाटन"
     ],
     [
      "news",
      "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMimwJBVV95cUxOX1hOMVRUVFphOE9fTzZUb0xlWkdQNWw2VllVSnpyVFZZNjRNaTY2Zzl6bTRUWlU4aXN1YUhrcXpGeFNSN2FMU2dZYUt5akRZQk1jWWw2XzJNbTJ4R1YwZVVwTXBvWFo3c2JPRzV1a0F3TDJMS1ViLTVFQVY2dGd5bmZjdGJHcnh6R2pCRE01T2QxelBZVGs1aWhfUndnYl9aM3BMUFVkaWt4ZlpYeTAzSS1TSWY5Q3RaQWF5bHpMV19jaEJJdEVUX3lhZXhROFREWF9hRVJOcHFPRXhTUGJhLURPLUhmeklfcHJRLTRrWHdOOVpPcG5GRVg0ZnpDTG5FbGNFczBFVFJrUjFYREhoZlVyZGNiTjVzRGNv0gGgAkFVX3lxTE82YVZVczFpSTlVcVhLOUh1b0ZucGxPMWdCQkd0QUhlVWJoY3d2UzIyZThmbk5UNkpDdGR5Yll6dkxScllEUTMwZ1RqMFdIQkFqdG1pTWVCQmlRdlBvXzQxYnFvaHVtWTgxMEtaaU9SdDNqV3M3TkhaTU9tSXI5cmpLbmJ5ODVBNk5qeXJrcmlUb1dtUFN1cHZObEJ1M3hZczN1WHVlWUwzLThDN3NNM2ZqRURFV0diQ3Jyak9UUW5mVXZEOUJiWFhrV2hzRlVid0E0Nm5EVGhqWnB4Wnc2d1oya0hHaTlPODFxRGRDS1Y5bGE3dkx0aXBpZWZiWDB5ejE1N2J1VEdpamhEcWIyRHU1X3NMMDJVUGxYd2pGZ3d3bQ?oc=5",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOR3l6ZWE0OW5EOVlLZExwUDhjQUdraWNjLXdoeHFic1BBYldROVVyVFFzOVdWcVQxOHJkYnpaZnNxT01tcThnMGRET0dTcFFDR05rREVCT1haM180bEgyLVVPNm1vUkxGY2ROUnRKcjNfck5EblhidTdva3pWNU1MdzBoMHFiRzhlOVNBbFMxNU5vcENYWDRqb3hIWmRTLVc1MDhKby1Xc3lSeTRHNzRkTGpWN3RGSnhZanRwaFU3UE5fNXZ3T2tlbEt0cmt4bnZHZkHSAdcBQVVfeXFMTVA4V1VEWE5JeDlrMWEzTk1WZEV5YnZGR1BmRkpMOWZlYnV0Y3lBcnhMNjBOa0hLRUctV2xYTkQ0ajVOTVJWUHJKVGJJajZwelp1RHR0S3VQRGZiLUliTVJwRERITm9Fd2tXRG1tY2t5M09fb2J4UE5MZ3dOTzZveWY2VHJ1MnVfSWRhUHpqcmJKS0FIUkJXc1RGaHBtNEN6UjlwOU8wQWNuVXRsbTVMSlJOVkN3c1YxNWtmQm9PT2pBeVJxZ0RJR0NkNzFlVnlqamR2V2Q0aVU?oc=5",
      "hi",
-     "Saharanpur News: आज देवबंद आएंगे केंद्रीय मंत्री चिराग पासवान, मेडिकल कॉलेज का करेंगे उद्घाटन"
+     "देवबंद में आज चिराग पासवान: बाबा साहब मेडिकल कॉलेज का करेंगे उद्घाटन, सुरक्षा के लिए पुलिस बल तैनात"
     ]
    ],
    "e": 57,
@@ -3959,8 +3701,7 @@
      "2026-12-28T08:10:02Z",
      2
     ]
-   ],
-   "gt": 0
+   ]
   },
   {
    "id": "aa139863083",
@@ -4834,6 +4575,7 @@
    "n": 1,
    "v": 0,
    "top": 0,
+   "gt": 0,
    "m": 60,
    "f": 92,
    "q": 65,
@@ -4886,8 +4628,7 @@
      "2026-12-28T04:24:33Z",
      1
     ]
-   ],
-   "gt": 0
+   ]
   },
   {
    "id": "a35d69b2343",
@@ -5016,6 +4757,7 @@
    "n": 4,
    "v": 0,
    "top": 0,
+   "gt": 0,
    "m": 60,
    "f": 92,
    "q": 65,
@@ -5166,8 +4908,9 @@
    "t": "Why Did the Dalit Panthers Fall Apart in Just 5 Years? | Alif Laila 285",
    "s": "Khabargaon (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Why Did the Dalit Panthers Fall Apart in Just 5 Years? | Alif Laila 285।",
    "n": 1,
-   "v": 9401,
+   "v": 9318,
    "top": 0,
+   "gt": 0,
    "m": 60,
    "f": 92,
    "q": 65,
@@ -5213,87 +4956,13 @@
    "e": 64,
    "sig": [
     "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~9,401 व्यूज़/घंटा"
+    "YouTube: ~9,318 व्यूज़/घंटा"
    ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~9,401 व्यूज़/घंटा।",
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~9,318 व्यूज़/घंटा।",
    "hist": [
     [
-     "2026-12-28T08:10:02Z",
+     "2026-12-28T08:17:52Z",
      1
-    ]
-   ]
-  },
-  {
-   "id": "aa5734f1cbb",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-28T02:57:06Z",
-   "l": [
-    "ml"
-   ],
-   "t": "ക്രിസ്മസ് അവധിക്ക് ശേഷം ഇന്ന് പാര്‍ലമെന്റ് സമ്മേളിക്കും; ആദിവാസി വിഷയങ്ങൾ ചര്‍ച്ചയ്ക്ക്‌",
-   "s": "Reporter Tv (मलयालम) की रिपोर्ट के मुताबिक: ക്രിസ്മസ് അവധിക്ക് ശേഷം ഇന്ന് പാര്‍ലമെന്റ് സമ്മേളിക്കും; ആദിവാസി വിഷയങ്ങൾ ചര്‍ച്ചയ്ക്ക്‌। मूल शीर्षक: “ക്രിസ്മസ് അവധിക്ക് ശേഷം ഇന്ന് പാര്‍ലമെന്റ് സമ്മേളിക്കും; ആദിവാസി വിഷയങ്ങൾ ചര്‍ച്ചയ്ക്ക്‌”। 2 प्रकाशनों ने यह ख़बर दी।",
-   "n": 2,
-   "v": 0,
-   "top": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "ക്രിസ്മസ് അവധിക്ക് ശേഷം ഇന്ന്…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "मलयालम"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: ക്രിസ്മസ് അവധിക്ക് ശേഷം ഇന്ന് പാര്‍ലമെന്റ് സമ്മേളിക്കും;…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — ക്രിസ്മസ് അവധിക്ക് ശേഷം ഇന്ന് പാര്‍ലമെന്റ് സമ്മേളിക്കും;…",
-    "ക്രിസ്മസ് അവധിക്ക് ശേഷം ഇന്ന് പാര്‍ലമെന്റ് സമ്മേളിക്കും;… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Reporter Tv: ക്രിസ്മസ് അവധിക്ക് ശേഷം ഇന്ന് പാര്‍ലമെന്റ് സമ്മേളിക്കും; ആദിവാസി വിഷയങ്ങൾ ചര്‍ച്ചയ്ക്ക്‌",
-    "Thejas News: आज संसद में आदिवासी मुद्दों पर चर्चा होगी",
-    "2 प्रकाशनों में यह ख़बर"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "ക്രിസ്മസ് അവധിക്ക്…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
-   "src": [
-    [
-     "news",
-     "Reporter Tv",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVG9VV3JTcy1nX20wQ1RtVGNGd2h4VGRacUJjRnlFQTdoeUt0OXRSYmtzcmxUNGNHcm11VkZ3VlJ6WFUyR3otU2h2S2VnRmtxV1FDOVBoSFdrY0tKOTFrNTNoOVpsZ3BrSWdmNkFlR24yaXVIVU9NdDZ4azJ0Q0l2cGRUTW9SbDhRV3h3VExiRGZkdWduUzJsMXR4bTczRF9ncW94T1lZaDQtNmtzRi04YVBiakRFbEN4ZGRBQVlrT1jSAcYBQVVfeXFMUDVFZ09LeW9INWQ2cnBqeUdncVZOY05IWFM4VmphYzNEOExncE0xdTVWalNDNUJkMTFaSlRSWDdjX1JwbmNaaVRIXzY1OWZHUy1FcDJvTmQ4eWRSS3A1MjF0VXJ1YWlBWUVBQzhKVnJOeHdfV1JYUDdiWVpxOU9rY2pQMWNFelE5T0ZURVhEWUttamxDMUM3TFVPVURROUo0dHVyaWRvYlgzbG9XNUQ2MmUwSElXN2RNaGFFUEtaTlA0NnRDMll3?oc=5",
-     "ml",
-     "ക്രിസ്മസ് അവധിക്ക് ശേഷം ഇന്ന് പാര്‍ലമെന്റ് സമ്മേളിക്കും; ആദിവാസി വിഷയങ്ങൾ ചര്‍ച്ചയ്ക്ക്‌"
-    ],
-    [
-     "news",
-     "Thejas News",
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM2FrVGluZnUwOXEtVVFZMGVLbDVaQmtBMXcxYklMVklobER2U3lhRDdURjVRcXhHT1FEVk5EUmNUN2pVUmVNQ1VyX2hrRlRSeWhkLTRicTRHQnE2SUpXV0dobVg1eWhsZlRrQVFlTjhmUnF2VjNiV01HNmhKbXZQeHRETWd1QlY3bkRjdUZtcHpkWWhZUmJETkdCT3JMQzVpT3lZYUNpTkN1bnRTZ2VKOThnWUt3X3R6Wi1IVDdyWmFkalNPZzl4OFhEczFCWjlZY0Q5Nk9LRkFpUDhROWJiVdIB5gFBVV95cUxNcmdxWFdfZzhJbmhTdGhuT3ItZTR4MFNaZ2JWLTJSX2cwYUozazU3MndQdGlhZWYwQ0JPRGhUWWpXVjVLNldiNXp2aVJtUDRvT0pIeFZYTlY1SHVlUldDRWZRMkxOSVNkdlQxY0JJX0plY2YtdmpvMV9PazkzMG5lM0RmUjFfdUttcjU3M3dvTUFNN1lnem5sNkZ0TVlSMm51YVlNNGJNWjNlbElMcFRLMzgwSFJhZ3p1dmp2Z1RBREViamhPTjNBVmNIeXlZa24xQi1iT0xNVjR5UG8yX2NwZDRHQXNGZw?oc=5",
-     "ml",
-     "ആദിവാസി പ്രശ്‌നങ്ങള്‍ ഇന്ന് പാര്‍ലമെന്റില്‍ ചര്‍ച്ചയ്ക്ക്"
-    ]
-   ],
-   "e": 57,
-   "sig": [
-    "2 प्रकाशनों में, 1 भाषा में"
-   ],
-   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     2
     ]
    ]
   },
@@ -5310,6 +4979,7 @@
    "n": 7,
    "v": 0,
    "top": 0,
+   "gt": 0,
    "m": 60,
    "f": 92,
    "q": 65,
@@ -5493,6 +5163,7 @@
    "n": 1,
    "v": 1405,
    "top": 0,
+   "gt": 0,
    "m": 85,
    "f": 92,
    "q": 75,
@@ -5544,6 +5215,294 @@
    "hist": [
     [
      "2026-12-28T08:10:02Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "ab27557a62b",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-28T02:37:00Z",
+   "l": [
+    "ml"
+   ],
+   "t": "आदिवासी मुद्दों पर आज संसद में तीखी बहस; राहुल गांधी बोल सकते हैं, विपक्ष की एकता के लिए भी अहम दिन",
+   "s": "SouthLive (मलयालम) की रिपोर्ट के मुताबिक: आदिवासी मुद्दों पर आज संसद में तीखी बहस; राहुल गांधी बोल सकते हैं, विपक्ष की एकता के लिए भी अहम दिन। मूल शीर्षक: “ആദിവാസി പ്രശ്നങ്ങളിൽ പാർലമെന്റിൽ ഇന്ന് ചൂടേറിയ ചർച്ച; രാഹുൽ ഗാന്ധി സംസാരിച്ചേക്കും, പ്രതിപക്ഷ ഐക്യത്തിലും നിർണായക ദിനം”। 2 प्रकाशनों ने यह ख़बर दी।",
+   "n": 2,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आदिवासी मुद्दों पर आज संसद में तीखी…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "मलयालम"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: आदिवासी मुद्दों पर आज संसद में तीखी बहस; राहुल गांधी बोल…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी मुद्दों पर आज संसद में तीखी बहस; राहुल गांधी बोल…",
+    "आदिवासी मुद्दों पर आज संसद में तीखी बहस; राहुल गांधी बोल… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "SouthLive: आदिवासी मुद्दों पर आज संसद में तीखी बहस; राहुल गांधी बोल सकते हैं, विपक्ष की एकता के लिए भी अहम दिन",
+    "2 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: मलयालम मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासी मुद्दों पर आज…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "SouthLive",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRExvUVR5RUJNc3g0NFRrNXNGSVZFUnV5T3ZwNjJOX2E4TGtDMURJaHMtMFZBclNOaE8zOEVxYVEtMTduWFVETnh2ZFcySHVUeDlXSXlNb05Wa3VYS3hUbGFYVWlwR3hFbGxnYkdHdTJ3QWItVURmbHFmX1NfbTJPamIxWEtCeTNYLUJ5aE1MOHJiRGJFSzFXVWlhSXo3NmN3M0phN1pB?oc=5",
+     "ml",
+     "ആദിവാസി പ്രശ്നങ്ങളിൽ പാർലമെന്റിൽ ഇന്ന് ചൂടേറിയ ചർച്ച; രാഹുൽ ഗാന്ധി സംസാരിച്ചേക്കും, പ്രതിപക്ഷ ഐക്യത്തിലും നിർണായക ദിനം"
+    ],
+    [
+     "news",
+     "Jaihind News",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOEdQR3VmdmhlS29MSk1kVGs4SXF1VHF6Y1hDeWdHWjRXbE0wc2Y5NThIXzlidWRscENZb3FvY0dvcDh5eG1PRFdlaXZrdlhiZHQ2YWtjUEh4WTN0T1AyQzRVUFpqNjI3MkZ5MFZGT256UktVdlo4SWpxVlhRSW1DUmlFRWF6dFExdW8yYkxB?oc=5",
+     "ml",
+     "ആദിവാസി പ്രശ്നങ്ങളിൽ പാർലമെന്റിൽ ഇന്ന് ചർച്ച; രാഹുൽ ഗാന്ധി സംസാരിച്ചേക്കും, എംപിമാർക്ക് വിപ്പ് നൽകി ബിജെപിയും കോൺഗ്രസും"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "2 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:17:52Z",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "afbacc5c602",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-28T01:11:12Z",
+   "l": [
+    "bn"
+   ],
+   "t": "लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने जारी किया सख्त व्हिप",
+   "s": "Puber Kalom (बांग्ला) की रिपोर्ट के मुताबिक: लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने जारी किया सख्त व्हिप। मूल शीर्षक: “আজ লোকসভায় আদিবাসী ইস্যুতে আলোচনা, কংগ্রেস-বিজেপির কড়া হুইপ জারি”। 2 प्रकाशनों ने यह ख़बर दी।",
+   "n": 2,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "लोकसभा में आज आदिवासी मुद्दों पर…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने…",
+    "लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Puber Kalom: लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने जारी किया सख्त व्हिप",
+    "2 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "लोकसभा में आज आदिवासी…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Puber Kalom",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEdE05YnNLY1BOU2MxaWlvVWVHd2pFSmpkQ1h6YmFWcUF5ZG95Smd1akloWGRabldRRkR1emFTa29QbXp6ZzNnZU01a3QyT0drU0o5algweVFZTkJ1MjRPVGc3RWtIcGNpbFgwMk42R0xYR3c?oc=5",
+     "bn",
+     "আজ লোকসভায় আদিবাসী ইস্যুতে আলোচনা, কংগ্রেস-বিজেপির কড়া হুইপ জারি"
+    ],
+    [
+     "news",
+     "Bartaman Patrika",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjhBcjZIdjZBUkc4anNobDFGVmhhOVZVR2g5eThId2FYZDVXLUdtUE51elF6dGZDenlBcFBnZVA1eUNvSW9GNXV5R2ZKdnNqR1RRTE1ROXdaMjRxZDBlMmxaczVtUlR4azdqSksyV2FSVUFXMm00M3BrVEo4cW8wZS1HMjB0ZHlMOWZwRnJOUWZ2WkVIbjJUTXVlaXdBMnNiOUp6ZnNySE9ZVkpn?oc=5",
+     "bn",
+     "আজ লোকসভায় আদিবাসী ইস্যুতে আলোচনা, হুইপ কংগ্রেস-বিজেপির"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "2 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:17:52Z",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "a237ce4b2fd",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-27T11:45:14Z",
+   "l": [
+    "hi"
+   ],
+   "t": "Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़",
+   "s": "Ajit Anjum (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़।",
+   "n": 1,
+   "v": 12548,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "Sanjay Singh ने आरक्षण पर Yogi…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे…",
+    "Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Ajit Anjum (YouTube): Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़",
+    "अभी सिर्फ़ Ajit Anjum (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "Sanjay Singh ने आरक्षण…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Ajit Anjum (YouTube)",
+     "https://www.youtube.com/watch?v=GFaAK4fHgMM",
+     "hi",
+     "Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~12,548 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~12,548 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2026-12-28T08:17:52Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "abdee423743",
+   "auto": 1,
+   "c": "दलित",
+   "ts": "2026-12-27T11:30:10Z",
+   "l": [
+    "hi"
+   ],
+   "t": "दलित-ब्राह्मण-मुसलमान हुए एक, UP में कांग्रेस की ‘बल्ले-बल्ले’ | Congress | Rahul | Akhilesh | UP",
+   "s": "Nayi Parakh (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: दलित-ब्राह्मण-मुसलमान हुए एक, UP में कांग्रेस की ‘बल्ले-बल्ले’ | Congress | Rahul | Akhilesh | UP।",
+   "n": 1,
+   "v": 11636,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "दलित-ब्राह्मण-मुसलमान हुए एक, UP में…",
+   "en": "",
+   "keys": [
+    "दलित",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: दलित-ब्राह्मण-मुसलमान हुए एक, UP में कांग्रेस की…",
+    "दलित से जुड़ी बड़ी ख़बर — दलित-ब्राह्मण-मुसलमान हुए एक, UP में कांग्रेस की…",
+    "दलित-ब्राह्मण-मुसलमान हुए एक, UP में कांग्रेस की… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Nayi Parakh (YouTube): दलित-ब्राह्मण-मुसलमान हुए एक, UP में कांग्रेस की ‘बल्ले-बल्ले’ | Congress | Rahul | Akhilesh | UP",
+    "अभी सिर्फ़ Nayi Parakh (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Dalit",
+    "#दलित",
+    "#DalitLivesMatter",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "दलित-ब्राह्मण-मुसलमान…",
+    "दलित"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
+   "src": [
+    [
+     "yt",
+     "Nayi Parakh (YouTube)",
+     "https://www.youtube.com/watch?v=1y10WJ1gti8",
+     "hi",
+     "दलित-ब्राह्मण-मुसलमान हुए एक, UP में कांग्रेस की ‘बल्ले-बल्ले’ | Congress | Rahul | Akhilesh | UP"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~11,636 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~11,636 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2026-12-28T08:17:52Z",
      1
     ]
    ]
@@ -7057,19 +7016,19 @@
    "n": 5000,
    "news": [
     [
-     "Live updates: US launches strike on Cuba",
-     "CNN",
-     "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
+     "U.S. hit military targets in Cuba, says Trump",
+     "The Hindu",
+     "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
     ],
     [
-     "Trump says US launched ‘precision strike’ against Cuba – live updates",
+     "US launches ‘precision strike’ against Cuba, Trump says",
      "The Guardian",
-     "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates"
+     "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration"
     ],
     [
-     "LIVE: Trump says US launched strike against Cuba",
-     "Al Jazeera",
-     "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+     "Air Force tankers land in Florida as Trump weighs military action against Cuba",
+     "Miami Herald",
+     "https://www.miamiherald.com/news/nation-world/world/americas/cuba/article318737474.html"
     ]
    ]
   },
@@ -7078,40 +7037,19 @@
    "n": 2000,
    "news": [
     [
-     "Shafali Verma, Richa Ghosh power India to 1-0",
-     "Cricinfo",
-     "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-report"
-    ],
-    [
      "Shafali Verma, bowlers give India early series lead",
      "Cricbuzz",
      "https://www.cricbuzz.com/cricket-news/141440/shafali-verma-bowlers-give-india-women-early-series-lead-vs-south-africa-cricbuzzcom"
     ],
     [
-     "Richa Ghosh: Diehard Dhoni fan second youngest Indian to reach 100 T20Is",
-     "National Herald",
-     "https://www.nationalheraldindia.com/cricket/richa-ghosh-diehard-dhoni-fan-second-youngest-indian-to-reach-100-t20is"
-    ]
-   ]
-  },
-  {
-   "q": "scorpio horoscope today",
-   "n": 500,
-   "news": [
-    [
-     "Horoscope Today: December 28, 2026",
-     "Vogue India",
-     "https://www.vogue.in/content/horoscope-today-december-28-2026"
+     "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
+     "Cricinfo",
+     "https://www.cricinfo.com/story/richa-ghosh-becomes-second-youngest-indian-woman-to-100-t20is-in-series-opener-against-south-africa-in-benoni-1568396"
     ],
     [
-     "Today’s Daily Horoscope For All 12 Zodiac Signs – December 28, 2026",
-     "iDiva",
-     "https://www.idiva.com/lifestyle/astro/daily-horoscope-for-all-zodiac-signs-for-28-december-2026/18099406"
-    ],
-    [
-     "Horoscope today, December 28: Check astrological predictions for all zodiac signs",
-     "Mid-Day",
-     "https://www.mid-day.com/mumbai/mumbai-news/article/horoscope-today-december-28-check-astrological-predictions-for-all-zodiac-signs-23665784"
+     "Wolvaardt says India were 'very good' as South Africa lose ODI series 3-0 by 80, 130 and 154 runs",
+     "懂球帝",
+     "https://m.dongqiudi.com/en/news/530878"
     ]
    ]
   },
@@ -7137,23 +7075,44 @@
    ]
   },
   {
-   "q": "ಆಹಾರ",
-   "n": 500,
+   "q": "शाहिद कपूर",
+   "n": 200,
    "news": [
     [
-     "ಮಕ್ಕಳ ಆಹಾರ ಪೂರೈಕೆಗೆ BIS ಹೊಸ ನಿಯಮ; ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಕೆ ನಿಷೇಧ",
-     "Vishwavani TV News",
-     "https://vishwavani.news/politics/ban-on-the-use-of-plastic-in-supplying-food-and-drinks-for-kids-97909.html"
+     "क्या शाहिद कपूर ने सलमान खान के बर्थडे लुक का उड़ाया मजाक? वायरल रील रीपोस्ट से गरमाया मामला",
+     "Jagran",
+     "https://www.jagran.com/entertainment/bollywood-did-shahid-kapoor-take-a-dig-at-salman-khan-viral-birthday-look-in-black-ganji-repost-video-40483344.html"
     ],
     [
-     "CONSUMER SAFETY : ಮಕ್ಕಳ ಆಹಾರ ಪಾತ್ರೆಗಳಲ್ಲಿ BPA, PVC ಬಳಕೆಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರ ನಿಷೇಧ: ಹೊಸ ಸುರಕ್ಷತಾ ಮಾನದಂಡ ಜಾರಿ",
-     "Kannada News Now",
-     "https://kannadanewsnow.com/news.php?title=central-government-bans-use-of-bpa-pvc-in-baby-food-containers-new-safety-standards-enforced"
+     "सलमान खान के बर्थडे लुक का क्या शाहिद कपूर ने बनाया मजाक? वायरल हो रहा ये पोस्ट",
+     "Hindustan",
+     "https://www.livehindustan.com/entertainment/bollywood/did-shahid-kapoor-take-a-dig-at-salman-khan-over-his-ganji-look-on-61st-birthday-201798421968901.html"
     ],
     [
-     "ಮಕ್ಕಳ ಆಹಾರ ಪೂರೈಕೆಗೆ ಹೊಸ ನಿಯಮ: ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಕೆ ನಿಷೇಧ",
-     "Vartha Bharati",
-     "https://www.varthabharati.in/national/new-rules-for-food-supply-for-children-ban-on-the-use-of-plastic-2301732"
+     "Salman Khan के बर्थडे लुक वाली रील रीपोस्ट कर चर्चा में आए Shahid Kapoor, क्या है पूरा मामला?",
+     "Zoom TV",
+     "https://www.zoomtventertainment.com/hindi/bollywood-news/shahid-kapoor-reposts-salman-khan-birthday-look-reel-sparks-debate-article-156731290"
+    ]
+   ]
+  },
+  {
+   "q": "क्यूबा",
+   "n": 200,
+   "news": [
+    [
+     "अमेरिका का क्यूबा पर बड़ा हमला, आधी रात को किया ड्रोन सेंटर-वेपन डिपो तबाह",
+     "AajTak",
+     "https://www.aajtak.in/defence-news/story/trump-cuba-attack-claim-havana-military-base-naval-shipyard-us-tensions-dskc-2733044-2026-12-28"
+    ],
+    [
+     "क्यूबा पर अमेरिका का हमला, नौसेना का शिपयार्ड तबाह, राष्ट्रपति ट्रंप ने की पुष्टि",
+     "India TV Hindi",
+     "https://www.indiatv.in/world/us/us-military-launched-precision-strike-against-cuba-destroyed-military-facility-naval-shipyard-trump-2026-12-28-1261919"
+    ],
+    [
+     "अमेरिका ने क्यूबा पर हमला किया: ट्रम्प बोले- ड्रोन और मिसाइल कार्यक्रम खत्म करने के लिए कार्रवाई की",
+     "Dainik Bhaskar",
+     "https://www.bhaskar.com/international/news/donald-trump-cuba-precision-strike-drone-missile-program-attack-140123267.html"
     ]
    ]
   },
@@ -7204,19 +7163,19 @@
    "n": 200,
    "news": [
     [
-     "Colder air to return to UK this week with chances for snow",
+     "'Mothers at risk' overnight and 'Guards cut at military bases'",
      "BBC",
-     "https://www.bbc.com/weather/articles/cm788w68y0vdo"
+     "https://www.bbc.com/news/articles/ck877d4jv8rxo"
     ],
     [
-     "Cold end to 2026 expected in UK with snow possible in some areas | UK weather",
-     "The Guardian",
-     "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible"
+     "Mothers at risk from lack of NHS night staff",
+     "The Telegraph",
+     "https://www.telegraph.co.uk/news/2026/12/27/nhs-maternity-care-mothers-at-risk-lack-night-staff/"
     ],
     [
-     "Met Office forecasts abrupt end to mild 12C spell with rain, hail and snow heading to the South West",
-     "Devon Live",
-     "https://www.devonlive.com/news/devon-news/met-office-forecasts-abrupt-end-11294267"
+     "Vast majority of NHS trusts do not require a single maternity consultant to be on site overnight",
+     "GB News",
+     "https://www.gbnews.com/health/nhs-vast-majority-trusts-maternity-consultant"
     ]
    ]
   },
@@ -7240,33 +7199,12 @@
      "https://www.91mobiles.com/hub/vivo-tease-new-pro-max-phone-y600-pro-max/"
     ]
    ]
-  },
-  {
-   "q": "சென்னை உயர் நீதிமன்றம்",
-   "n": 200,
-   "news": [
-    [
-     "விசாரணை நிலை குறித்து புகாா்தாரா்களுக்கு 90 நாள்களுக்குள் தகவல்! உயா்நீதிமன்றம் உத்தரவு",
-     "DinaMani",
-     "https://www.dinamani.com/tamilnadu/2026/Dec/26/high-court-orders-complainants-to-be-informed-about-the-status-of-the-investigation-within-90-days"
-    ],
-    [
-     "வழக்கின் நிலை என்ன? 90 நாளில் புகார்தாரருக்குச் சொல்லுங்க: சென்னை ஐகோர்ட் அதிரடி",
-     "Maalai Malar",
-     "https://www.maalaimalar.com/news/tamilnadu/madras-hc-order-what-is-the-status-of-the-case-inform-the-complainant-within-90-days"
-    ],
-    [
-     "வழக்கு விசாரணை விவரங்கள்; 90 நாளில் புகார்தாரருக்கு தெரிவிக்க ஐகோர்ட் கெடு",
-     "Dinamalar",
-     "https://www.dinamalar.com/news/tamil-nadu-news/details-of-the-trial-high-court-to-inform-the-complainant-in-90-days/4413828"
-    ]
-   ]
   }
  ],
  "health": {
-  "at": "2026-12-28T08:10:02Z",
-  "ok": 97,
-  "all": 98,
-  "gt": 10
+  "at": "2026-12-28T08:17:52Z",
+  "ok": 106,
+  "all": 107,
+  "gt": 9
  }
 }
