@@ -9,7 +9,13 @@
        कितने स्रोत + कितनी भाषाएँ + YouTube रफ़्तार + भावनात्मक शब्द + ताज़गी।
   4. चुने गए विषयों के शीर्षक का मुफ़्त हिंदी अनुवाद (MyMemory API, कैश के साथ)।
   5. हिंदी टेम्पलेट से हुक, तथ्य, सवाल, हैशटैग, थंबनेल टेक्स्ट।
-  6. data.json में मिलाना — वही ख़बर अगले रन में नए स्रोतों से आए तो पुराने विषय में ही जुड़ती है
+  6. सटीकता की जाँचें (सब मुफ़्त):
+       • Google News की मुख्य सुर्खियाँ और उनके साथ दिए गए दूसरे प्रकाशन
+       • हर चुने विषय की दोबारा खोज — कितने स्वतंत्र प्रकाशनों ने छापा (एक समूह के कई संस्करण = एक)
+       • Google Trends India — लोग सच में क्या खोज रहे हैं (अनुमान की जगह असली सर्च-संख्या)
+       • शीर्षक श्रेणी से मेल न खाए या ख़बर विदेश की हो तो छँटनी; मिलता-जुलता फ़ैक्ट-चेक हो तो निशान
+       • ज़्यादातर फ़ीड विफल हों तो पुराना डेटा सुरक्षित रहता है
+  7. data.json में मिलाना — वही ख़बर अगले रन में नए स्रोतों से आए तो पुराने विषय में ही जुड़ती है
      और hist में दर्ज होता है कि कवरेज कब कितने स्रोतों तक पहुँची (डैशबोर्ड का “बढ़ रहा है” संकेत)।
      Claude ऐप में बनाए गए (क्यूरेटेड) विषय सुरक्षित रहते हैं।
 
@@ -23,7 +29,9 @@ import math
 import os
 import re
 import sys
+import xml.etree.ElementTree as ET
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote
 
@@ -123,10 +131,13 @@ SENSITIVE = {"जातीय हिंसा", "महिलाएँ", "दल
 CAT_RULES = [
     ("मौसम", ["मौसम", "बारिश", "कोहरा", "कोहरे", "शीतलहर", "ठंड का", "ठंड की", "तापमान", "चक्रवात", "मानसून", "भूकंप", "पारा "]),
     ("खेल", ["क्रिकेट", "टी20", "वनडे", "आईपीएल", "फ़ुटबॉल", "फुटबॉल", "ओलंपिक", "कबड्डी", "खिलाड़ी"]),
-    ("अर्थव्यवस्था", ["सोने की कीमत", "सोने के दाम", "चांदी", "शेयर बाज़ार", "शेयर बाजार", "सेंसेक्स", "जीएसटी", "महंगाई", "आरबीआई"]),
+    ("अर्थव्यवस्था", ["सोने की कीमत", "सोने के दाम", "चांदी", "शेयर बाज़ार", "शेयर बाजार", "सेंसेक्स", "जीएसटी", "महंगाई", "आरबीआई", "rbi", "अर्थव्यवस्था", "बैंक", "रुपये", "रुपया", "निवेश", "जीडीपी", "economy"]),
     ("न्यायपालिका", ["सुप्रीम कोर्ट", "हाईकोर्ट", "हाई कोर्ट", "उच्च न्यायालय"]),
     ("मनोरंजन", ["फ़िल्म", "फिल्म", "बॉलीवुड", "ओटीटी", "बॉक्स ऑफिस"]),
-    ("राजनीति", ["चुनाव", "विधानसभा", "भाजपा", "कांग्रेस", "मुख्यमंत्री", "सांसद", "विधायक"]),
+    ("विज्ञान", ["इसरो", "isro", "गगनयान", "उपग्रह", "सैटेलाइट", "अंतरिक्ष", "वैज्ञानिक", "नासा"]),
+    ("स्वास्थ्य", ["स्वास्थ्य", "वायरस", "डेंगू", "बीमारी", "अस्पताल", "डॉक्टर", "कैंसर", "संक्रमण", "टीका", "इबोला", "health"]),
+    ("टेक्नोलॉजी", ["एआई", " ai ", "ai ", "टेक्नोलॉजी", "स्मार्टफोन", "चिप", "सॉफ्टवेयर", "साइबर", "आर्टिफिशियल", "nvidia", "phone"]),
+    ("राजनीति", ["संसद", "लोकसभा", "राज्यसभा", "चुनाव", "विधानसभा", "भाजपा", "कांग्रेस", "मुख्यमंत्री", "सांसद", "विधायक"]),
 ]
 # विषय नहीं, सिर्फ़ बुलेटिन/ई-पेपर/लाइव-स्ट्रीम वाले शीर्षक
 JUNK = re.compile(
@@ -134,6 +145,41 @@ JUNK = re.compile(
     r"|(दोपहर|सुबह|शाम|रात|आज|दिन भर) की (\d+ )?(बड़ी|मुख्य|प्रमुख|ताज़ा|ताजा|टॉप)[^।|]{0,12}(ख़बर|खबर|न्यूज़|समाचार|सुर्खियाँ|सुर्खियां)"
     r"|राशिफल|horoscope|लाइव स्कोर|live score|लाइव मैच|live cricket|न्यूज़ बुलेटिन|समाचार बुलेटिन)", re.I)
 SKIP_SOURCES = {"vietnam.vn"}
+
+# Google News की संपादित सुर्खियाँ (खोज से ज़्यादा भरोसेमंद): (भाषा, सेक्शन, श्रेणी)
+HEADS = [(x, "", "राष्ट्रीय") for x in LANGS] + [
+    (x, sec, cat) for x in ("hi", "en") for sec, cat in (
+        ("NATION", "राष्ट्रीय"), ("BUSINESS", "अर्थव्यवस्था"), ("SCIENCE", "विज्ञान"), ("HEALTH", "स्वास्थ्य"), ("TECHNOLOGY", "टेक्नोलॉजी"))]
+VERIFY_MAX = int(os.getenv("TR_VERIFY", "18"))               # हर मोड में कितने विषयों की दोबारा पुष्टि-खोज
+FEED = Counter()                                             # ok / all: कितनी फ़ीड चलीं
+
+# द मूकनायक: शीर्षक में मुद्दे का शब्द होना ज़रूरी; वही शब्द सही श्रेणी भी तय करता है
+M_RULES = [
+    ("अंबेडकर", "अंबेडकर आंबेडकर अम्बेडकर ambedkar जय_भीम समता_सैनिक buddhis बौद्ध"),
+    ("पेरियार", "पेरियार periyar"),
+    ("ट्रांसजेंडर", "ट्रांसजेंडर ट्रांस किन्नर transgender"),
+    ("छुआछूत", "छुआछूत अस्पृश्य मैला सीवर सफाईकर्मी सफाई_कर्मचारी untouchab scaveng sewer"),
+    ("जाति जनगणना", "जाति_जनगणना जातिगत_जनगणना जातीय_जनगणना जातिवार जनगणना caste_census census"),
+    ("आरक्षण", "आरक्षण कोटा reservation quota"),
+    ("OBC", "ओबीसी पिछड़ obc backward_class"),
+    ("आदिवासी", "आदिवासी जनजाति अनुसूचित_जनजाति पेसा वनाधिकार एसटी adivasi tribal tribe"),
+    ("दलित", "दलित अनुसूचित_जाति एससी बहुजन मायावती बसपा dalit bahujan scheduled_caste sc/st"),
+    ("जातीय हिंसा", "जातिगत जातीय जातिवाद जातिसूचक caste"),
+    ("अल्पसंख्यक", "अल्पसंख्यक मुस्लिम मुसलमान ईसाई वक्फ मदरसा मस्जिद चर्च समान_नागरिक minorit muslim christian waqf"),
+    ("संविधान", "संविधान constitution"),
+]
+FOREIGN = "बांग्लादेश ढाका हसीना पाकिस्तान वियतनाम चीन चीनी नेपाल काठमांडू म्यांमार श्रीलंका इजराइल गाजा ईरान रूस यूक्रेन ब्रिटेन अमेरिका अमेरिकी ट्रंप राउलिंग bangladesh dhaka hasina pakistan vietnam china nepal myanmar israel gaza iran russia ukraine britain u.s. trump rowling"
+HOME = "भारत भारतीय इंडिया india indian"
+# एक ही समूह के अलग संस्करण/भाषाएँ एक प्रकाशन गिने जाएँ
+FAMILY = [("news18", "news18|news 18|cnn-news18"), ("etv", r"etv"), ("abp", r"\babp\b"), ("zee", r"\bzee|wion|dna india"), ("tv9", "tv9"),
+          ("indiatoday", "aaj ?tak|आज ?तक|india today|lallantop|लल्लनटॉप|business today"), ("jagran", "jagran|जागरण|naidunia"),
+          ("bhaskar", "bhaskar|भास्कर|divya marathi"), ("ujala", "amar ujala|अमर उजाला"), ("ndtv", "ndtv"), ("bbc", "bbc"),
+          ("toi", "times of india|navbharat ?times|नवभारत टाइम्स|maharashtra times|ei samay|samayam|economic times|times now"),
+          ("ht", "hindustan times|live ?hindustan|हिन्दुस्तान|livemint|^mint$"), ("ie", "indian express|jansatta|जनसत्ता|loksatta|financial express"),
+          ("hindu", "the hindu|businessline"), ("manorama", "manorama|the week"), ("mathrubhumi", "mathrubhumi"), ("oneindia", "oneindia"),
+          ("asianet", "asianet"), ("lokmat", "lokmat"), ("patrika", "patrika|पत्रिका"), ("dd", "dd news|doordarshan|akashvani|newsonair")]
+FAMILY = [(k, re.compile(v, re.I)) for k, v in FAMILY]
+SOCIAL = re.compile(r"facebook|youtube|instagram|twitter|x\.com|reddit|sharechat|threads", re.I)
 STOP = set("""और का के की को से में पर है हैं था थे थी ने कि यह वह इस उस एक भी तो ही या लिए साथ बाद पहले अब आज कल क्या
 क्यों कैसे कहा बोले लेकर गया गई गए हुआ हुई हुए होगा होगी होंगे रहा रही रहे कर करने किया करते नहीं न हो जा जाने वाले वाली वाला
 तक जो जब दो तीन अपने अपनी उनके उनकी इसके बीच खिलाफ लाइव समाचार खबर न्यूज वीडियो बड़ी
@@ -191,29 +237,77 @@ def strip_tails(cands):
     return cands
 
 
-def better_cat(cat, title):
-    if cat != "राष्ट्रीय":
+def lex(words):
+    """शब्द-सूची → regex; शब्द की शुरुआत पर ही मेल (ताकि “प्रजाति” में “जाति” न पकड़े)।"""
+    ws = [re.escape(w.replace("\u093c", "").replace("_", " ")) for w in words.split()]
+    return re.compile(r"(?<![\w\u0900-\u097F])(" + "|".join(ws) + ")", re.I)
+
+
+M_LEX = [(c, lex(w)) for c, w in M_RULES]
+FOREIGN_RE, HOME_RE = lex(FOREIGN), lex(HOME)
+NATIVE = {}   # द मूकनायक के मूल-भाषा वाले खोज-शब्द: शीर्षक में हों तो विषय से मेल पक्का
+for _l, _q, _c in QUERIES["m"]:
+    NATIVE.setdefault(_l, []).append((_q.split()[0].lower(), _c))
+
+
+def better_cat(cat, title, trusted=False):
+    low = " " + title.lower().replace("\u093c", "") + " "
+    fits = [c for c, ws in CAT_RULES if any(w.replace("\u093c", "") in low for w in ws)]
+    if cat in fits or trusted and cat != "राष्ट्रीय":
         return cat
-    low = title.lower()
-    return next((c for c, ws in CAT_RULES if any(w in low for w in ws)), cat)
+    return fits[0] if fits else "राष्ट्रीय"
+
+
+def m_cat(hi, orig, lang):
+    """द मूकनायक के मुद्दे से शीर्षक का मेल: सही श्रेणी, या None (विषय से बाहर/विदेश की ख़बर)।"""
+    t = (hi + " " + orig).replace("\u093c", "")
+    if FOREIGN_RE.search(t) and not HOME_RE.search(t):
+        return None
+    for c, rx in M_LEX:
+        if rx.search(t):
+            return c
+    if lang not in ("hi", "en"):
+        for w, c in NATIVE.get(lang, []):
+            if w in orig.lower() and not hi:   # अनुवाद न हो तभी सिर्फ़ मूल शब्द पर भरोसा
+                return c
+    return None
+
+
+def family(src):
+    return next((k for k, rx in FAMILY if rx.search(src)), re.sub(r"\W|\.(com|in|co|org|news)$", "", src.lower()))
+
+
+def outlets(rows):
+    """rows: (type, source) — कितने स्वतंत्र प्रकाशन; सोशल मीडिया/YouTube पुष्टि नहीं गिने जाते।"""
+    return max(1, len({family(n) for t, n in rows if t == "news" and not SOCIAL.search(n)}))
 
 
 # ---------- ख़बरें जुटाना ----------
-def gnews(q, lang, cat):
-    url = f"https://news.google.com/rss/search?q={quote(q + ' when:1d')}&hl={lang}&gl=IN&ceid=IN:{lang}"
-    try:
-        r = requests.get(url, headers=UA, timeout=20)
-        r.raise_for_status()
-    except Exception as e:
-        print(f"  RSS विफल [{lang}] {q}: {e}", file=sys.stderr)
-        return []
+def fetch(url, what):
+    FEED["all"] += 1
+    for attempt in (1, 2):
+        try:
+            r = requests.get(url, headers=UA, timeout=20)
+            r.raise_for_status()
+            FEED["ok"] += 1
+            return r.content
+        except Exception as e:
+            err = e
+    print(f"  फ़ीड विफल {what}: {str(err)[:120]}", file=sys.stderr)
+    return None
+
+
+REL = re.compile(r'<a href="(https://[^"]+)"[^>]*>(.*?)</a>(?:&nbsp;|\s|\xa0)*<font[^>]*>(.*?)</font>', re.S)
+
+
+def parse_feed(content, lang, cat, top=0, limit=15, hours=LOOKBACK_H):
     out = []
-    for e in feedparser.parse(r.content).entries[:15]:
+    for e in feedparser.parse(content or b"").entries[:limit]:
         pp, link = e.get("published_parsed"), e.get("link", "")
         if not pp or not link.startswith("https://"):
             continue
         ts = dt.datetime(*pp[:6], tzinfo=dt.timezone.utc)
-        if NOW - ts > dt.timedelta(hours=LOOKBACK_H) or ts > NOW + dt.timedelta(hours=1):
+        if NOW - ts > dt.timedelta(hours=hours) or ts > NOW + dt.timedelta(hours=1):
             continue
         try:
             src = e.source.title  # type: ignore[attr-defined]
@@ -223,10 +317,51 @@ def gnews(q, lang, cat):
         if src and title.endswith(" - " + src):
             title = title[: -len(src) - 3]
         title = clean_title(title)
-        if title and not JUNK.search(title) and src.lower() not in SKIP_SOURCES:
-            out.append({"title": title[:220], "source": src or "समाचार", "url": link, "ts": iso(ts),
-                        "lang": lang, "type": "news", "cat": cat})
+        if not title or JUNK.search(title) or src.lower() in SKIP_SOURCES:
+            continue
+        c = {"title": title[:220], "source": src or "समाचार", "url": link, "ts": iso(ts), "lang": lang, "type": "news", "cat": cat}
+        if top:   # सुर्खी के साथ Google जो “पूरी कवरेज” देता है, वही ख़बर दूसरे प्रकाशनों में
+            c["top"] = 1
+            c["rel"] = [{"title": clean_title(html.unescape(re.sub("<[^>]+>", "", t)))[:220], "source": html.unescape(re.sub("<[^>]+>", "", n)).strip(),
+                         "url": html.unescape(u), "ts": c["ts"], "lang": lang, "type": "news", "cat": cat}
+                        for u, t, n in REL.findall(e.get("summary", "")) if html.unescape(u) != link][:8]
+        out.append(c)
     return out
+
+
+def gnews(q, lang, cat, when="1d", hours=LOOKBACK_H):
+    url = f"https://news.google.com/rss/search?q={quote(q + ' when:' + when)}&hl={lang}&gl=IN&ceid=IN:{lang}"
+    return parse_feed(fetch(url, f"[{lang}] {q}"), lang, cat, hours=hours)
+
+
+def headlines(lang, sec, cat):
+    path = f"/headlines/section/topic/{sec}" if sec else ""
+    url = f"https://news.google.com/rss{path}?hl={lang}&gl=IN&ceid=IN:{lang}"
+    return parse_feed(fetch(url, f"सुर्खियाँ [{lang}] {sec}"), lang, cat, top=1, limit=20)
+
+
+def google_trends():
+    """Google Trends India: अभी सबसे ज़्यादा क्या खोजा जा रहा है।"""
+    raw = fetch("https://trends.google.com/trending/rss?geo=IN", "Google Trends")
+    out = []
+    try:
+        ns = "{https://trends.google.com/trending/rss}"
+        for it in ET.fromstring(raw).iter("item") if raw else []:
+            m = re.search(r"([\d.,]+)\s*([KMkm]?)", it.findtext(ns + "approx_traffic") or "")
+            n = float(m[1].replace(",", "")) * {"k": 1e3, "m": 1e6}.get(m[2].lower(), 1) if m else 0
+            news = [[(x.findtext(ns + "news_item_title") or "")[:160], x.findtext(ns + "news_item_source") or "", x.findtext(ns + "news_item_url") or ""]
+                    for x in it.iter(ns + "news_item")]
+            q = (it.findtext("title") or "").strip()
+            if q and n:
+                out.append({"q": q[:80], "n": int(n), "news": [x for x in news if x[2].startswith("https://")][:3]})
+    except Exception as e:
+        print(f"  Google Trends पढ़ा नहीं गया: {e}", file=sys.stderr)
+    return sorted(out, key=lambda x: -x["n"])[:25]
+
+
+def fact_checks():
+    rows = gnews("फैक्ट चेक", "hi", "", "3d", 72) + gnews("fact check", "en", "", "3d", 72)
+    return [c for c in rows if re.search(r"fact.?check|फ़?ैक्ट|फैक्ट|दावा|fake|false|फर्जी", c["title"], re.I)]
 
 
 def youtube(q, lang, cat):
@@ -263,19 +398,31 @@ def youtube(q, lang, cat):
 
 def collect(mode):
     cands = []
-    for lang, q, cat in QUERIES[mode]:
-        cands += gnews(q, lang, cat)
+    with ThreadPoolExecutor(8) as ex:
+        jobs = [ex.submit(headlines, *h) for h in HEADS] if mode == "p" else []
+        jobs += [ex.submit(gnews, q, lang, cat) for lang, q, cat in QUERIES[mode]]
+        for j in jobs:
+            cands += j.result()
     for lang, q, cat in YT_QUERIES[mode]:
         cands += youtube(q, lang, cat)
     strip_tails(cands)
     seen, uniq = set(), []
-    for c in sorted(cands, key=lambda c: c["ts"], reverse=True):
+    for c in sorted(cands, key=lambda c: (c["ts"], c.get("top", 0)), reverse=True):
         k = c["source"] + "|" + re.sub(r"\W+", "", c["title"].lower())[:80]  # एजेंसी की एक ही हेडलाइन अलग स्रोतों में गिनी जाए
         if k in seen or c["url"] in seen:
             continue
         seen.update({k, c["url"]})
+        # हिंदी/अंग्रेज़ी में मेल अभी जाँच लो; बाक़ी भाषाओं में अनुवाद के बाद
+        if mode == "m" and c["lang"] in ("hi", "en") and not m_cat(c["title"] if c["lang"] == "hi" else "", c["title"], c["lang"]):
+            continue
         uniq.append(c)
     return uniq
+
+
+def readable(t):
+    """अनुवाद सच में हिंदी है? दूसरी लिपि बची हो या देवनागरी कम हो तो नहीं।"""
+    let = [ch for ch in t if ch.isalpha()]
+    return not re.search(r"[\u0600-\u06FF\u0980-\u0DFF]", t) and sum("\u0900" <= ch <= "\u097F" for ch in let) >= 0.35 * max(1, len(let))
 
 
 # ---------- अनुवाद (मुफ़्त, कैश के साथ) ----------
@@ -288,7 +435,7 @@ class Translator:
             return text
         key = hashlib.md5((src + "|" + text).encode()).hexdigest()[:16]
         if key in self.cache:
-            return self.cache[key]
+            return self.cache[key] if readable(self.cache[key]) else None
         if not TRANSLATE or self.down or self.budget <= 0:
             return None
         params = {"q": text[:450], "langpair": f"{src}|hi"}
@@ -305,7 +452,7 @@ class Translator:
             return None
         self.budget -= 1
         self.cache[key] = t
-        return t
+        return t if readable(t) else None
 
 
 # ---------- विषय बनाना ----------
@@ -319,14 +466,43 @@ def clusters_of(cands):
                 break
         else:
             cls.append({"lang": c["lang"], "tk": tk, "items": [c]})
+    for cl in cls:
+        have = {c["url"] for c in cl["items"]}
+        for c in list(cl["items"]):
+            for x in c.pop("rel", []):
+                # Google का समूह कभी अलग पहलू भी जोड़ देता है: कम-से-कम एक ख़ास शब्द साझा हो
+                if x["url"] not in have and x["title"] and x["source"] and toks(x["title"]) & cl["tk"]:
+                    have.add(x["url"])
+                    cl["items"].append(x)
     return cls
 
 
+def verify(chosen, cands):
+    """हर चुने विषय को उसके सबसे ख़ास शब्दों से दोबारा खोजो: और किसने छापा?"""
+    same = Same([c["title"] for c in cands])
+    todo = [cl for cl in chosen if outlets([(c["type"], c["source"]) for c in cl["items"]]) < 4][:VERIFY_MAX]
+
+    def one(cl):
+        head = cl["items"][0]
+        rare = sorted(cl["tk"], key=lambda w: -same.w([w]))[:4]
+        words = [w for w in SPLIT.split(head["title"]) if w.lower().replace("\u093c", "") in rare][:4]
+        return gnews(" ".join(words), head["lang"], head["cat"]) if len(words) >= 2 else []
+
+    with ThreadPoolExecutor(8) as ex:
+        for cl, found in zip(todo, ex.map(one, todo)):
+            have = {c["url"] for c in cl["items"]} | {(c["source"], c["title"]) for c in cl["items"]}
+            for c in found:
+                if c["url"] not in have and (c["source"], c["title"]) not in have and same(toks(c["title"]), cl["tk"]):
+                    cl["items"].append(c)
+    return chosen
+
+
 def rank(cl):
-    n = len({c["source"] for c in cl["items"]})
+    n = outlets([(c["type"], c["source"]) for c in cl["items"]])
+    top = any(c.get("top") for c in cl["items"])
     vph = max([c.get("vph", 0) for c in cl["items"]] + [0])
     hrs = (NOW - parse_iso(max(c["ts"] for c in cl["items"]))).total_seconds() / 3600
-    return 12 * n + (25 if vph > 5000 else 12 if vph > 1000 else 0) + max(0, 24 - hrs)
+    return 12 * min(n, 8) + (15 if top else 0) + (25 if vph > 5000 else 12 if vph > 1000 else 0) + max(0, 24 - hrs)
 
 
 def pick(cls):
@@ -352,12 +528,14 @@ def short(t, n=60):
 
 def growth(it):
     """स्रोत, भाषा और YouTube रफ़्तार से अंक व संकेत; स्रोत बढ़ें तो hist में दर्ज।"""
-    nsrc, nl, vph = it["n"], len(it["l"]), it.get("v", 0)
-    it["e"] = min(98, 35 + 8 * nsrc + 6 * nl + (15 if vph > 5000 else 8 if vph > 1000 else 0))
-    srcs, lgs = f"{nsrc} स्रोत" + ("ों" if nsrc > 1 else ""), f"{nl} भाषा" + ("ओं" if nl > 1 else "")
-    it["sig"] = [f"{srcs} में, {lgs} में"] + ([f"YouTube: ~{vph:,} व्यूज़/घंटा"] if vph else [])
+    nsrc, nl, vph, gt = it["n"], len(it["l"]), it.get("v", 0), it.get("gt", 0)
+    it["e"] = min(98, 35 + 8 * nsrc + 6 * nl + (15 if vph > 5000 else 8 if vph > 1000 else 0) + (6 if it.get("top") else 0))
+    if gt:   # असली सर्च-संख्या: 1 हज़ार ≈ 70, 1 लाख ≈ 90, 10 लाख ≈ 100
+        it["q"] = min(100, round(40 + 10 * math.log10(max(10, gt))))
+    srcs, lgs = f"{nsrc} प्रकाशन" + ("ों" if nsrc > 1 else ""), f"{nl} भाषा" + ("ओं" if nl > 1 else "")
+    it["sig"] = [f"{srcs} में, {lgs} में"] + ([f"Google पर {gt:,}+ सर्च"] if gt else []) + (["Google News की मुख्य सुर्खी"] if it.get("top") else []) + ([f"YouTube: ~{vph:,} व्यूज़/घंटा"] if vph else [])
     it["w"] = ((f"{srcs} ने यह ख़बर दी, {lgs} में — कई जगह कवर हो रही है।" if nsrc > 1 else
-                "अभी सिर्फ़ एक स्रोत में — जल्दी पकड़ने का मौक़ा, पर दूसरा स्रोत मिलने तक पुष्टि करें।")
+                "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।")
                + (f" YouTube पर ~{vph:,} व्यूज़/घंटा।" if vph else ""))
     hist = it.setdefault("hist", [])
     if not hist or hist[-1][1] < nsrc:
@@ -388,28 +566,35 @@ def build(mode, chosen, tr):
         if JUNK.search(cl["hi"] or ""):  # अनुवाद के बाद पता चला कि यह सिर्फ़ बुलेटिन है
             continue
         langs = sorted({c["lang"] for c in items}, key=LANGS.index)
-        nsrc = len({c["source"] for c in items})
+        nsrc = outlets([(c["type"], c["source"]) for c in items])
+        top = int(any(c.get("top") for c in items))
         vph = max([c.get("vph", 0) for c in items] + [0])
         title = clean_title(cl["hi"] or head["title"])
-        cat = better_cat(head["cat"], title)
+        cat = m_cat(cl["hi"] or "", head["title"], head["lang"]) if mode == "m" else better_cat(head["cat"], title, top)
+        if not cat:
+            continue
         tagged = not cl["hi"] and head["lang"] not in ("hi",)
         strong = any(w in (title + " " + head["title"]).lower() for w in STRONG)
         s = (f"{head['source']} ({LN[head['lang']]}) की रिपोर्ट के मुताबिक: {title}।"
              + (f" मूल शीर्षक: “{head['title']}”।" if head["lang"] != "hi" else "")
-             + (f" {nsrc} स्रोतों ने यह ख़बर दी" + (f", {len(langs)} भाषाओं में" if len(langs) > 1 else "") + "।" if nsrc > 1 else ""))
-        facts = []
+             + (f" {nsrc} प्रकाशनों ने यह ख़बर दी" + (f", {len(langs)} भाषाओं में" if len(langs) > 1 else "") + "।" if nsrc > 1 else ""))
+        facts, told = [], []
         for c in items:
             if len(facts) >= 3:
                 break
-            f = f"{c['source']}: {c['title'] if c['lang'] in ('hi',) else (tr(c['title'], c['lang']) or c['title'])}"
-            if f not in facts:
-                facts.append(short(f, 140))
+            ft = c["title"] if c["lang"] == "hi" else (tr(c["title"], c["lang"]) or c["title"])
+            tk = toks(ft)
+            if any(len(tk & o) >= 0.7 * max(1, min(len(tk), len(o))) for o in told):
+                continue   # वही शीर्षक दूसरे शब्दों में — नया तथ्य नहीं
+            told.append(tk)
+            facts.append(short(f"{c['source']}: {ft}", 140))
         if len(facts) < 3:
-            facts.append(f"{nsrc} स्रोतों में ख़बर" + (f", {len(langs)} भाषाओं में" if len(langs) > 1 else "") if nsrc > 1
+            facts.append(f"{nsrc} प्रकाशनों में यह ख़बर" + (f", {len(langs)} भाषाओं में" if len(langs) > 1 else "") if nsrc > 1
                          else f"अभी सिर्फ़ {head['source']} की रिपोर्ट — दूसरे स्रोत से पुष्टि करें")
         if len(facts) < 3:
             facts.append(f"ताज़ा अपडेट: {LN[head['lang']]} मीडिया")
         sh = short(title)
+        hot = NOW - parse_iso(max(c["ts"] for c in items)) < dt.timedelta(hours=3) and nsrc > 1
         risk = "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।"
         if cat in SENSITIVE or any(w in title for w in ("बलात्कार", "दुष्कर्म", "रेप")):
             risk += " पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।"
@@ -418,9 +603,9 @@ def build(mode, chosen, tr):
         out.append(growth({
             "id": "a" + hashlib.md5(head["url"].encode()).hexdigest()[:10], "auto": 1, "c": cat,
             "ts": max(c["ts"] for c in items), "l": langs, "t": title[:160], "s": s[:700],
-            "n": nsrc, "v": vph, "m": 85 if strong else 60, "f": 92 if mode == "m" else 80, "q": 75 if strong else 65,
+            "n": nsrc, "v": vph, "top": top, "m": 85 if strong else 60, "f": 92 if mode == "m" else 80, "q": 75 if strong else 65,
             "kw": short(title, 40), "en": head["title"][:80] if head["lang"] == "en" else "", "keys": [cat, LN[head["lang"]]],
-            "hooks": [f"ब्रेकिंग: {sh}", f"{cat} से जुड़ी बड़ी ख़बर — {sh}", f"{sh} — पूरा मामला क्या है?"],
+            "hooks": [f"{'ब्रेकिंग' if hot else 'बड़ी ख़बर'}: {sh}", f"{cat} से जुड़ी बड़ी ख़बर — {sh}", f"{sh} — पूरा मामला क्या है?"],
             "facts": facts, "ask": ASK[mode],
             "tags": (TAGS.get(cat, []) + MODE_TAGS[mode])[:8], "thumb": [short(title, 24), cat],
             "fmt": FMT.get(cat, "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ"), "risk": risk,
@@ -431,25 +616,55 @@ def build(mode, chosen, tr):
 
 def absorb(new, old):
     """पुराने स्वचालित विषय को नए में मिलाओ: id वही रहे (सेव/कतार/लिंक न टूटें), स्रोत जुड़ें, इतिहास बचे।"""
-    names = {s[1] for s in new["src"]}
     seen = {s[2] for s in new["src"]}
     extra = [s for s in old.get("src", []) if s[2] not in seen]
-    more = {s[1] for s in extra} - names
-    new["n"] = max(new["n"] + len(more), old.get("n", 0))
+    new["n"] = max(outlets([(s[0], s[1]) for s in new["src"] + extra]), old.get("n", 0))
+    new["gt"], new["top"] = max(new.get("gt", 0), old.get("gt", 0)), max(new.get("top", 0), old.get("top", 0))
+    if old.get("fc"):
+        new["fc"] = old["fc"]
     new["src"] = new["src"] + extra
     new["l"] = sorted(set(new["l"]) | {x for x in old.get("l", []) if x in LN}, key=LANGS.index)
     new["v"] = max(new.get("v", 0), old.get("v", 0))
-    new["hist"] = old.get("hist") or [[old.get("ts"), old.get("n") or len({s[1] for s in old.get("src", [])}) or 1]]
+    new["hist"] = old.get("hist") or [[old.get("ts"), old.get("n") or outlets([(s[0], s[1]) for s in old.get("src", [])])]]
     new["id"], new["ts"] = old["id"], max(new["ts"], old.get("ts", ""))
     return growth(new)
 
 
-def merge(old, new, corpus=()):
+def off_topic(it, mode):
+    s0 = (it.get("src") or [["", "", "", "hi"]])[0]
+    return mode == "m" and not m_cat(it["t"], s0[4] if len(s0) > 4 else "", s0[3])
+
+
+def enrich(items, trends, checks):
+    """Google Trends की असली सर्च-संख्या और फ़ैक्ट-चेक का निशान।"""
+    texts = {i["id"]: [i["t"]] + [s[4] for s in i["src"] if len(s) > 4] for i in items}
+    same = Same([t for ts in texts.values() for t in ts] + [n[0] for t in trends for n in t["news"]] + [c["title"] for c in checks])
+    noise = toks("fact check फैक्ट चेक factcheck दावा वायरल claim viral false fake")
+    for it in items:
+        if not it.get("auto"):
+            continue
+        tks = [toks(t) for t in texts[it["id"]]]
+        best = 0
+        for t in trends:
+            q = toks(t["q"])
+            if (len(q) >= 2 and any(q <= k for k in tks)) or any(same(toks(n[0]), k) for n in t["news"] for k in tks):
+                best = max(best, t["n"])
+        if best > it.get("gt", 0):
+            it["gt"] = best
+        for c in checks:
+            if any(same(toks(c["title"]) - noise, k) for k in tks):
+                it["fc"] = [c["title"], c["source"], c["url"]]
+                break
+        if "n" in it:
+            growth(it)
+
+
+def merge(old, new, corpus=(), mode="p"):
     keep = {}
     for it in old:
         age = NOW - parse_iso(it.get("ts"))
         limit = dt.timedelta(hours=KEEP_AUTO_H) if it.get("auto") else dt.timedelta(days=KEEP_DAYS)
-        if it.get("auto") and JUNK.search(it.get("t", "")):
+        if it.get("auto") and (JUNK.search(it.get("t", "")) or all(x[1].lower() in SKIP_SOURCES for x in it.get("src", [])) or off_topic(it, mode)):
             continue
         if it.get("ever") or age < limit:
             keep[it["id"]] = it
@@ -471,28 +686,57 @@ def merge(old, new, corpus=()):
     return cur + auto[: max(0, MAX_ITEMS - len(cur))]
 
 
+def sound(d):
+    """लिखने से पहले आख़िरी जाँच: डैशबोर्ड जिस ढाँचे पर टिका है वह पूरा है।"""
+    for m in ("p", "m"):
+        ids = [i["id"] for i in d[m]]
+        assert len(ids) == len(set(ids)), "दोहराए गए id"
+        for i in d[m]:
+            assert i["t"] and i["src"] and parse_iso(i["ts"]) <= NOW + dt.timedelta(hours=2), i["id"]
+            assert all(s[2].startswith("https://") for s in i["src"]), i["id"]
+
+
+def save(d):
+    sound(d)
+    tmp = DATA.with_suffix(".tmp")
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp.replace(DATA)
+
+
 def main():
     prev = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {"p": [], "m": []}
     tr = Translator(prev.get("tx", {}))
+    trends, checks = google_trends(), fact_checks()
+    print(f"Google Trends: {len(trends)} सर्च, फ़ैक्ट-चेक: {len(checks)}")
+    got = {m: collect(m) for m in ("p", "m")}
+    health = {"at": iso(NOW), "ok": FEED["ok"], "all": FEED["all"], "gt": len(trends)}
+    print(f"फ़ीड: {FEED['ok']}/{FEED['all']} चलीं")
+    if FEED["ok"] < 0.4 * FEED["all"]:
+        prev["health"] = health
+        save(prev)
+        print("ज़्यादातर फ़ीड विफल — पुराने विषय जस के तस रखे गए")
+        return 0
     changed = False
     for mode in ("p", "m"):
-        print(f"[{mode}] ख़बरें जुटाई जा रही हैं…")
-        cands = collect(mode)
+        cands = got[mode]
         print(f"[{mode}] {len(cands)} ख़बरें, {len({c['lang'] for c in cands})} भाषाएँ")
-        if not cands:
-            continue
-        new = build(mode, pick(clusters_of(cands)), tr)
-        merged = merge(prev.get(mode, []), new, tr.cache.values())
+        new = build(mode, verify(pick(clusters_of(cands)), cands), tr) if cands else []
+        merged = merge(prev.get(mode, []), new, tr.cache.values(), mode)
+        enrich(merged, trends, checks)
         if json.dumps(merged, sort_keys=True, ensure_ascii=False) != json.dumps(prev.get(mode, []), sort_keys=True, ensure_ascii=False):
-            prev[mode] = merged
             changed = True
-        print(f"[{mode}] {len(new)} स्वचालित विषय")
+        prev[mode] = merged
+        print(f"[{mode}] {len(new)} नए/ताज़ा विषय; 3+ प्रकाशन: {sum(i.get('n', 0) >= 3 for i in merged)}; सर्च-मेल: {sum(bool(i.get('gt')) for i in merged)}; फ़ैक्ट-चेक: {sum('fc' in i for i in merged)}")
+        for i in new[:12]:
+            print(f"    {i['n']:>2} · {i['c']} · {i['t'][:90]}")
     prev["tx"] = dict(list(tr.cache.items())[-1500:])
-    if changed:
+    prev["gt"] = trends or prev.get("gt", [])
+    prev["health"] = health
+    if changed or not prev.get("scan"):
         prev["scan"] = iso(NOW)
     prev.pop("h", None)
-    DATA.write_text(json.dumps(prev, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("बदलाव सहेजे:" if changed else "कोई बदलाव नहीं", prev.get("scan"), f"(नए अनुवाद: {MAX_TRANSLATE - tr.budget})")
+    save(prev)
+    print("बदलाव सहेजे:" if changed else "कोई नई ख़बर नहीं", prev.get("scan"), f"(नए अनुवाद: {MAX_TRANSLATE - tr.budget})")
     return 0
 
 
