@@ -974,9 +974,9 @@ function tick(){
  const m=Math.max(0,Math.round((now-Date.parse(SCAN))/6e4));
  const st=$('#stale');$('#off').style.display=offline?'block':'none';
  if(live&&m>360){st.style.display='block';st.textContent='पिछले '+Math.round(m/60)+' घंटे से कोई नया ट्रेंड नहीं जुड़ा — अगर यह लंबे समय तक रहे तो GitHub के Actions टैब में अपडेट-जॉब देखें।'}
- else if(!live&&m>180){st.style.display='block';st.textContent='डेटा '+Math.round(m/60)+' घंटे पुराना है — नए ट्रेंड के लिए Claude से कहें: “ट्रेंड रडार रिफ्रेश करो”।'}else if(HL&&HL.ok<HL.all*.7){st.style.display='block';st.textContent='पिछले स्कैन में कई फ़ीड नहीं मिलीं, इसलिए कुछ नई ख़बरें छूटी हो सकती हैं।'}else st.style.display='none';
+ else if(booted&&!live&&m>180){st.style.display='block';st.textContent='डेटा '+Math.round(m/60)+' घंटे पुराना है — नए ट्रेंड के लिए Claude से कहें: “ट्रेंड रडार रिफ्रेश करो”।'}else if(HL&&HL.ok<HL.all*.7){st.style.display='block';st.textContent='पिछले स्कैन में कई फ़ीड नहीं मिलीं, इसलिए कुछ नई ख़बरें छूटी हो सकती हैं।'}else st.style.display='none';
  const ck=HL?Math.max(0,Math.round((now-Date.parse(HL.at))/6e4)):m,ag=x=>x<1?'अभी-अभी':x<60?x+' मिनट पहले':Math.round(x/60)+' घंटे पहले';
- $('#arS').textContent=live?`आख़िरी स्कैन ${ag(ck)}`+(HL?`: ${HL.all} में से ${HL.ok} फ़ीड मिलीं${HL.gt?', Google Trends भी':', Google Trends नहीं मिला'}`:'')+'। यह पेज हर 2 मिनट ख़ुद जाँचता है।':'लाइव डेटा नहीं मिला। दिखाया गया डेटा '+fmtT(new Date(SCAN))+' का है।';
+ $('#arS').textContent=!booted&&!live?'ताज़ा ख़बरें लोड हो रही हैं…':live?`आख़िरी स्कैन ${ag(ck)}`+(HL?`: ${HL.all} में से ${HL.ok} फ़ीड मिलीं${HL.gt?', Google Trends भी':', Google Trends नहीं मिला'}`:'')+'। यह पेज हर 2 मिनट ख़ुद जाँचता है।':'लाइव डेटा नहीं मिला। दिखाया गया डेटा '+fmtT(new Date(SCAN))+' का है।';
 }
 function wins(){
  const p=pool();
