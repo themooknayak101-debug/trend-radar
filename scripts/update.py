@@ -110,7 +110,7 @@ TAGS = {
     "राजनीति": ["#IndianPolitics", "#Politics"], "अर्थव्यवस्था": ["#Economy", "#Business"],
     "विज्ञान": ["#Science", "#ISRO"], "स्वास्थ्य": ["#Health", "#HealthAlert"], "टेक्नोलॉजी": ["#Tech", "#AI"],
     "न्यायपालिका": ["#SupremeCourt", "#Law"], "मौसम": ["#Weather", "#मौसम", "#IMD"],
-    "खेल": ["#Sports", "#Cricket", "#खेल"], "मनोरंजन": ["#Entertainment", "#Bollywood"],
+    "खेल": ["#Sports", "#Cricket", "#खेल"], "विदेश": ["#WorldNews", "#विदेश"], "मनोरंजन": ["#Entertainment", "#Bollywood"],
 }
 MODE_TAGS = {"p": ["#HindiNews", "#Explained"], "m": ["#TheMooknayak", "#HindiNews"]}
 FMT = {
@@ -169,7 +169,7 @@ M_RULES = [
     ("अल्पसंख्यक", "अल्पसंख्यक मुस्लिम मुसलमान ईसाई वक्फ मदरसा मस्जिद चर्च समान_नागरिक minorit muslim christian waqf"),
     ("संविधान", "संविधान constitution"),
 ]
-FOREIGN = "बांग्लादेश ढाका हसीना पाकिस्तान वियतनाम चीन चीनी नेपाल काठमांडू म्यांमार श्रीलंका इजराइल गाजा ईरान रूस यूक्रेन ब्रिटेन अमेरिका अमेरिकी ट्रंप राउलिंग bangladesh dhaka hasina pakistan vietnam china nepal myanmar israel gaza iran russia ukraine britain u.s. trump rowling"
+FOREIGN = "बांग्लादेश ढाका हसीना पाकिस्तान वियतनाम चीन चीनी नेपाल काठमांडू म्यांमार श्रीलंका इजराइल गाजा ईरान रूस यूक्रेन ब्रिटेन अमेरिका अमेरिकी ट्रंप राउलिंग क्यूबा कांगो सिंगापुर इजरायल तेल_अवीव ऑस्ट्रेलिया कनाडा अफगानिस्तान cuba congo singapore us_launches bangladesh dhaka hasina pakistan vietnam china nepal myanmar israel gaza iran russia ukraine britain u.s. trump rowling"
 HOME = "भारत भारतीय इंडिया india indian"
 # एक ही समूह के अलग संस्करण/भाषाएँ एक प्रकाशन गिने जाएँ
 FAMILY = [("news18", "news18|news 18|cnn-news18"), ("etv", r"etv"), ("abp", r"\babp\b"), ("zee", r"\bzee|wion|dna india"), ("tv9", "tv9"),
@@ -252,6 +252,8 @@ for _l, _q, _c in QUERIES["m"]:
 
 
 def better_cat(cat, title, trusted=False):
+    if FOREIGN_RE.search(title.replace("\u093c", "")) and not HOME_RE.search(title):
+        return "विदेश"
     low = " " + title.lower().replace("\u093c", "") + " "
     fits = [c for c, ws in CAT_RULES if any(w.replace("\u093c", "") in low for w in ws)]
     if cat in fits or trusted and cat != "राष्ट्रीय":
@@ -676,6 +678,8 @@ def enrich(items, trends, checks):
             if any(same(toks(c["title"]) - noise, k) for k in tks):
                 it["fc"] = [c["title"], c["source"], c["url"]]
                 break
+        if it["c"] in ("राष्ट्रीय", "विदेश", "मेरा विषय") and it.get("f") != 92:
+            it["c"] = better_cat("राष्ट्रीय", it["t"])
         if "n" in it:
             growth(it)
 
