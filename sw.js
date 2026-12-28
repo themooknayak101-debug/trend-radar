@@ -1,7 +1,9 @@
 /* ट्रेंड रडार — सर्विस वर्कर: ऑफ़लाइन चलना + (Android Chrome में) बंद ऐप में भी समय-समय पर जाँच */
-const V = 'tr-v1';                 // इस फ़ाइल का कैश-ढाँचा बदलें तो संख्या बढ़ाएँ
+const V = 'tr-v2';                 // इस फ़ाइल का कैश-ढाँचा बदलें तो संख्या बढ़ाएँ
 const DATA = 'tr-data';            // data.json और सूचना-सेटिंग; संस्करण बदलने पर भी बचा रहता है
-const SHELL = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon.svg'];
+const SHELL = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon.svg',
+  'fonts/anek-disp-devanagari.woff2', 'fonts/anek-body-devanagari.woff2', 'fonts/anek-bold-devanagari.woff2',
+  'fonts/anek-disp-latin.woff2', 'fonts/anek-body-latin.woff2', 'fonts/anek-bold-latin.woff2'];
 const url = p => new URL(p, self.registration.scope).href;
 
 self.addEventListener('install', e => {
@@ -9,7 +11,7 @@ self.addEventListener('install', e => {
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(ks => Promise.all(ks.filter(k => k.startsWith('tr-') && k !== V && k !== DATA && k !== 'tr-font').map(k => caches.delete(k))))
+    .then(ks => Promise.all(ks.filter(k => k.startsWith('tr-') && k !== V && k !== DATA).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -31,13 +33,9 @@ async function netFirst(req, store, key, ms) {
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== 'GET') return;
-  if (u.hostname === 'fonts.googleapis.com' || u.hostname === 'fonts.gstatic.com') {
-    e.respondWith(caches.open('tr-font').then(async c => (await c.match(r)) ||
-      fetch(r).then(x => { if (x.ok) c.put(r, x.clone()); return x; })));
-    return;
-  }
   if (u.origin !== location.origin || !u.href.startsWith(self.registration.scope)) return;
   if (u.pathname.endsWith('/data.json')) e.respondWith(netFirst(r, DATA, url('data.json'), 8000));
+  else if (u.pathname.includes('/fonts/')) e.respondWith(caches.match(r).then(m => m || fetch(r)));
   else if (r.mode === 'navigate') e.respondWith(netFirst(r, V, url('./'), 4000));
   else e.respondWith(netFirst(r, V, u.origin + u.pathname, 4000));
 });

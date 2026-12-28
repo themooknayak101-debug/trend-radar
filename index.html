@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#e4002b">
+<meta name="theme-color" content="#c20d2a">
 <meta name="description" content="भारत के ट्रेंडिंग विषय, वायरल-संभावना स्कोर, कैप्शन, स्क्रिप्ट और पोस्टर — हिंदी कंटेंट क्रिएटर के लिए।">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
@@ -13,85 +13,246 @@
 <script>try{const t=JSON.parse(localStorage.getItem('tr-theme')||'""');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>ट्रेंड रडार</title>
 <meta name="claude:search" content="हिंदी में बना कंटेंट-क्रिएटर डैशबोर्ड जो भारत के ट्रेंडिंग विषयों को वायरल-संभावना स्कोर के साथ दिखाता है। ऊपर दो मोड हैं: निजी अकाउंट और मीडिया ग्रुप। समय-विंडो और स्रोत-भाषा फ़िल्टर, कई भारतीय भाषाओं के स्रोतों से अनुवादित विषय, हर विषय के स्रोत लिंक, SEO कैप्शन जनरेटर, हुक, 30 सेकंड की स्क्रिप्ट और कंटेंट कतार। न्यूज़रूम कंट्रोल-रूम जैसा लुक, बड़े रैंक नंबर और लाल या नीले रंग की पट्टियाँ।">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/anek-disp-devanagari.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f11);--ink:light-dark(#121214,#f1f1f3);--mute:light-dark(#5d5d64,#a3a3ab);--line:light-dark(#e5e5e8,#26262c);--card:light-dark(#f5f5f6,#17171b);--acc:#e4002b;--acc2:light-dark(#fde8ec,#3a0d16);--on:#fff;--good:light-dark(#0a7a45,#43d18b);--warn:light-dark(#9a5b00,#ffb547)}
+@font-face{font-family:Anek;font-weight:400;font-display:swap;ascent-override:104%;descent-override:36%;line-gap-override:0%;src:url(fonts/anek-body-devanagari.woff2) format("woff2");unicode-range:U+900-97F,U+200B-200D,U+20B9,U+25CC,U+A8E0-A8FF}
+@font-face{font-family:Anek;font-weight:400;font-display:swap;ascent-override:104%;descent-override:36%;line-gap-override:0%;src:url(fonts/anek-body-latin.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2000-200A,U+2010-206F,U+20AC,U+2212}
+@font-face{font-family:Anek;font-weight:600 900;font-display:swap;ascent-override:104%;descent-override:36%;line-gap-override:0%;src:url(fonts/anek-bold-devanagari.woff2) format("woff2");unicode-range:U+900-97F,U+200B-200D,U+20B9,U+25CC,U+A8E0-A8FF}
+@font-face{font-family:Anek;font-weight:600 900;font-display:swap;ascent-override:104%;descent-override:36%;line-gap-override:0%;src:url(fonts/anek-bold-latin.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2000-200A,U+2010-206F,U+20AC,U+2212}
+@font-face{font-family:"Anek Headline";font-weight:800;font-display:swap;ascent-override:104%;descent-override:36%;line-gap-override:0%;src:url(fonts/anek-disp-devanagari.woff2) format("woff2");unicode-range:U+900-97F,U+200B-200D,U+20B9,U+25CC,U+A8E0-A8FF}
+@font-face{font-family:"Anek Headline";font-weight:800;font-display:swap;ascent-override:104%;descent-override:36%;line-gap-override:0%;src:url(fonts/anek-disp-latin.woff2) format("woff2");unicode-range:U+0-FF,U+131,U+152-153,U+2000-200A,U+2010-206F,U+20AC,U+2212}
+:root{color-scheme:light dark;--bg:light-dark(#f3f5fa,#121828);--card:light-dark(#fff,#1a2237);--ink:light-dark(#17203a,#edf1fa);--mute:light-dark(#55607b,#a4aec6);--line:light-dark(#cdd5e4,#2f3a58);
+--field:#c20d2a;--fill:#d3122e;--acc:light-dark(#c20d2a,#ff6b7d);--wash:light-dark(#fbe6e9,#3a1a29);--on:#fff;--sun:#ffc21a;--good:light-dark(#0a7350,#4fd3a0);--warn:light-dark(#8f4d00,#ffbe5c);
+--hd:"Anek Headline",Anek,"Noto Sans Devanagari","Nirmala UI",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-body[data-mode=m]{--acc:light-dark(#1d4ed8,#4f7dff);--acc2:light-dark(#e6edff,#111d3f)}
+body[data-mode=m]{--field:#17349f;--fill:#1f45c8;--acc:light-dark(#1b3fbf,#8ea8ff);--wash:light-dark(#e3eafc,#1c2a55)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Mukta,"Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.12;margin:0}
-a{color:inherit}
-button,select,input,textarea{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.band{padding-block:clamp(22px,3.4vw,48px);padding-inline:max(4vw,16px)}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Anek,"Noto Sans Devanagari","Nirmala UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.2;text-wrap:balance}
+h1,h2{font-family:var(--hd);font-weight:800}
+h2{font-size:clamp(30px,3.6vw,42px);line-height:1.1}
+a{color:inherit}button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+main :focus-visible,#ctl :focus-visible,.pb :focus-visible,#sheet :focus-visible{outline-color:var(--acc)}
+.band{padding-block:clamp(32px,4.6vw,68px);padding-inline:max(4vw,16px)}
 .wrap{max-width:1240px;margin-inline:auto}
-.scroll{overflow-x:auto}
+.scroll{overflow-x:auto;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
+.lede{color:var(--mute);margin:6px 0 0;max-width:68ch}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ऊपर: अकाउंट का रंग और रडार */
+#top{background:var(--field);color:#fff;transition:background .35s;padding-block:18px 0;overflow:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center}
+.brand{font-family:var(--hd);font-weight:800;font-size:28px;line-height:1;margin-inline-end:auto}
+.modes{display:flex;border:1px solid rgba(255,255,255,.5);border-radius:6px;overflow:hidden}
+.mode{border:0;background:transparent;color:#fff;min-height:44px;padding:4px 16px;font-weight:600}
+.mode span{display:none}
+.mode[aria-pressed=true]{background:#fff;color:var(--field)}
+.live{font-variant-numeric:tabular-nums}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(16px,2vw,32px);align-items:end;margin-top:20px}
+.hero h1{font-size:clamp(44px,5.8vw,78px);line-height:1.08}
+.hero .txt{align-self:center;padding-block:12px 40px}
+.hero p{margin:14px 0 0;font-size:18px;max-width:50ch}
+.m2{border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:6px;min-height:44px;padding:4px 14px}
+.m2:hover{background:rgba(255,255,255,.14)}
+.ar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:20px}
+#arS{flex-basis:100%;font-size:15px}
+.stale{margin-top:12px;font-size:16px;background:rgba(0,0,0,.25);border-radius:6px;padding:8px 12px;display:none}
+#rad{position:relative}
+#rad svg{display:block;width:100%;height:auto;overflow:visible}
+#rad text{fill:#fff;font-size:14px;font-family:Anek,"Noto Sans Devanagari",sans-serif}
+.rg{fill:none;stroke:#fff;stroke-width:1.5;opacity:.38}.rs{stroke:#fff;opacity:.2}
+.bl{cursor:pointer;outline:none}.bl circle.d{stroke:#fff;stroke-width:2;fill:#fff}
+.bl.one circle.d{fill:var(--field)}.bl.hot circle.d{fill:var(--sun);stroke:var(--sun)}
+#rad .bl text{fill:var(--field);font-family:var(--hd);font-weight:800;font-size:17px;text-anchor:middle}
+#rad .bl.one text{fill:#fff}#rad .bl.hot text{fill:#17203a}
+.bl:hover .d,.bl:focus-visible .d{stroke:var(--sun);stroke-width:5}
+.sw{fill:url(#swg);opacity:0;transform-origin:var(--cx) var(--cy)}
+.sw.go{animation:sw 1.5s linear 1}
+@keyframes sw{0%{opacity:.75;transform:rotate(-40deg)}85%{opacity:.75}100%{opacity:0;transform:rotate(180deg)}}
+#radT{min-height:50px;font-size:16px;line-height:1.35;padding:6px 0 10px;text-align:center}
+#radT b{font-weight:600}
+
+/* छँटाई पट्टी */
+#ctl{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);padding-block:10px}
+#ctl .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 20px;align-items:center}
+.chips{display:flex;gap:6px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:6px 12px;min-height:44px;white-space:nowrap}
+.chip em{font-style:normal;font-weight:700;margin-inline-start:6px;color:var(--acc);font-variant-numeric:tabular-nums}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chip[aria-pressed=true] em{color:inherit}
+#wins .chip{border-color:transparent;padding-inline:10px}#wins .chip[aria-pressed=true]{border-color:var(--ink)}
+.row2{display:flex;flex-wrap:wrap;gap:8px}
+.row2 select,.row2 input{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:6px 10px;min-height:44px;font-size:16px}
+.row2 input{flex:1 1 200px}.row2 select{max-width:190px}
+@media(min-width:1101px){#ctl .row2{flex-wrap:nowrap}#ctl .row2 select{max-width:132px}#ctl .row2 input{flex:1 1 90px}#wins{gap:0}#wins .chip{padding-inline:8px}}
+#feed .row2{margin-top:16px;justify-content:space-between}
+@media(max-width:1100px){#ctl .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* टॉप 5: पहला बड़ा, बाक़ी क्रम में */
+.t5h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px}
+.grid5{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 clamp(28px,4.5vw,72px);margin-top:28px;align-items:start}
+.lead{background:var(--card);border-top:8px solid var(--fill);padding:clamp(18px,2.4vw,34px);display:grid;gap:16px;align-content:start}
+.lead h3{font-family:var(--hd);font-weight:800;font-size:clamp(34px,4.2vw,56px);line-height:1.08;text-wrap:pretty;overflow-wrap:anywhere}
+.lead ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.lead li{border-inline-start:3px solid var(--line);padding-inline-start:12px}
+.rest{display:grid}
+.rk{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:4px 14px;padding:18px 0;border-top:1px solid var(--line)}
+.rk:first-child{border-top:0;padding-top:0}
+.rk .no{font-family:var(--hd);font-weight:800;font-size:48px;line-height:.95;color:var(--acc);grid-row:span 3}
+.rk h3{font-size:21px;font-weight:650;line-height:1.3;text-wrap:pretty;overflow-wrap:anywhere}
+.rk h3 button{border:0;background:none;padding:0;text-align:start;font:inherit;line-height:inherit}
+.rk h3 button:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.rk .meta,.rk .acts,.rk .out{grid-column:2/-1}
+.sc{text-align:end;line-height:1}
+.sc b{font-family:var(--hd);font-weight:800;font-size:30px;color:var(--acc);font-variant-numeric:tabular-nums}
+.sc small{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.lead .sc{display:flex;align-items:baseline;gap:10px;text-align:start}.lead .sc b{font-size:58px}.lead .sc small{font-size:17px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:15px;color:var(--mute);align-items:center}
+.meta .cat{color:var(--acc);font-weight:600}
+.tr{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.tr i{display:inline-block;width:5px;height:14px;background:var(--line);margin-inline-end:-3px}.tr i:nth-of-type(3){margin-inline-end:0}
+.tr[data-n="1"] i:nth-of-type(-n+1){background:var(--warn)}.tr[data-n="2"] i:nth-of-type(-n+2),.tr[data-n="3"] i{background:var(--good)}
+.up,.al,.nu{display:inline-block;border-radius:4px;padding:0 8px;font-size:15px;font-weight:600}
+.up{background:var(--sun);color:#17203a}.al{box-shadow:inset 0 0 0 1px var(--warn);color:var(--warn)}.nu{background:var(--fill);color:#fff}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:0 8px;font-size:15px}
+.track{height:10px;background:var(--line)}.track i{display:block;height:100%;background:var(--fill)}
+.acts{display:flex;flex-wrap:wrap;gap:8px}.rk .acts{margin-top:6px}
+.btn{border:0;border-radius:6px;padding:8px 18px;min-height:46px;font-weight:600;background:var(--fill);color:#fff}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);font-weight:400}.btn.ghost:hover{box-shadow:inset 0 0 0 1px var(--ink);filter:none}
+.lk{border:0;background:none;padding:0 2px;min-height:44px;color:var(--mute);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;margin-inline-end:12px}.lk:hover,.lk[aria-pressed=true]{color:var(--ink);text-decoration-color:var(--acc)}
+.out{font-size:15px;color:var(--warn)}
+.sk{background:var(--card);min-height:110px;animation:sk 1.2s ease-in-out infinite alternate;margin-bottom:14px}.sk.big{min-height:420px}
+@keyframes sk{to{opacity:.4}}
+@media(max-width:860px){.hero,.grid5{grid-template-columns:minmax(0,1fr)}.grid5{gap:26px}.hero .txt{padding-block:0}.hero{gap:18px}}
+@media(max-width:760px){#top{padding-top:calc(14px + env(safe-area-inset-top))}.bar{gap:12px}#lcount,#set,#scan{display:none}.modes{order:3;flex-basis:100%}.mode{flex:1}.hero h1{font-size:46px}#rad{margin-inline:-14px}.hero p{font-size:17px;margin-top:8px}#ctl{position:static}.rk{grid-template-columns:38px minmax(0,1fr) auto}.rk .no{font-size:40px}.rk h3{font-size:19px}.lead{margin-inline:-16px;padding-inline:16px}}
+
+/* चर्चा */
+#pulse{background:var(--card);border-block:1px solid var(--line)}
+.pg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:32px clamp(24px,4vw,56px);margin-top:24px}
+.pg h3{font-size:18px;font-weight:650;margin-bottom:12px}
+.wd{display:flex;flex-wrap:wrap;gap:6px}
+.cb{display:grid;grid-template-columns:112px minmax(0,1fr) 28px;gap:10px;align-items:center;width:100%;border:0;background:none;text-align:start;padding:0;min-height:40px}
+.cb[aria-pressed=true] span,.cb:hover span{color:var(--acc);font-weight:650}.cb b{text-align:end;font-variant-numeric:tabular-nums}
+.gt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;min-height:44px;align-items:center;overflow-wrap:anywhere}
+.gt:hover span{text-decoration:underline;text-underline-offset:4px}.gt b{color:var(--acc);font-variant-numeric:tabular-nums}
+@media(max-width:900px){.pg{grid-template-columns:minmax(0,1fr)}}
+
+/* फ़ीड */
+.list{margin-top:14px}
+.it{display:grid;grid-template-columns:120px minmax(0,1fr) 84px;gap:16px;align-items:start;background:none;border:0;border-top:1px solid var(--line);padding:16px 0;text-align:start;width:100%}
+.it:hover h3{color:var(--acc)}
+.it .t{font-size:15px;color:var(--mute);line-height:1.4}.it .t b{color:var(--acc);font-weight:600}
+.it h3{font-size:19px;font-weight:600;line-height:1.35;overflow-wrap:anywhere;text-wrap:pretty}
+.it .meta{margin-top:4px}
+.empty{border-inline-start:4px solid var(--line);padding:10px 16px;color:var(--mute)}
+@media(max-width:560px){.it{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.it .t{grid-column:1/-1}.it .t br{display:none}.it h3{font-size:18px}.it .sc b{font-size:26px}}
+
+/* कतार */
+#plan{background:var(--card);border-top:1px solid var(--line)}
+.qrow{display:grid;grid-template-columns:minmax(0,1fr) 160px 220px 44px;gap:10px;align-items:center;border-top:1px solid var(--line);padding:14px 0}
+.qrow .l{border:0;background:none;text-align:start;padding:0;font-weight:600;font-size:18px;line-height:1.35}
+.qrow input,.qrow select{border:1px solid var(--line);background:var(--bg);border-radius:6px;min-height:44px;padding:6px 10px;font-size:16px;width:100%}
+.qrow .nt{grid-column:1/-1}.late{color:var(--warn)}.qrow .x{border:1px solid var(--line);background:none;border-radius:6px;min-height:44px}
+.steps{display:flex;flex-wrap:wrap;gap:4px 20px;margin:14px 0;color:var(--mute)}
+@media(max-width:760px){.qrow{grid-template-columns:minmax(0,1fr) 44px}.qrow .l{grid-column:1}.qrow .x{grid-row:1;grid-column:2}.qrow select,.qrow .dt{grid-column:1/-1}}
+
+/* स्कोर */
+#how{background:#17203a;color:#edf1fa}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin-top:20px}
+.cols h3{font-size:20px;margin:0 0 8px}.cols p,.cols li{font-size:16px;margin:0 0 10px}.cols ul{margin:0;padding-inline-start:18px}
+.w{display:grid;grid-template-columns:120px minmax(0,1fr) 40px;gap:10px;align-items:center;margin:6px 0}
+#how .w i{display:block;height:8px;background:var(--sun)}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+
+/* विषय का पैनल */
+#dr{position:fixed;inset:0;z-index:20;display:none}#dr.on{display:block}
+#dr .sh{position:absolute;inset:0;background:rgba(10,15,32,.6)}
+#dr .pn{position:absolute;inset:0 0 0 auto;width:min(780px,100%);background:var(--bg);overflow-y:auto;overscroll-behavior:contain;animation:in .22s ease-out}
+@keyframes in{from{transform:translateX(40px)}}
+.ph{background:var(--field);color:#fff;padding:18px max(20px,3vw) 0}
+.ph .meta{color:#fff;padding-inline-end:56px}.ph .tag{border-color:rgba(255,255,255,.5)}
+.ph h2{font-size:clamp(28px,3.6vw,40px);margin-top:8px;text-wrap:pretty;overflow-wrap:anywhere}
+.ph .cl{position:absolute;top:12px;right:14px;border:0;background:rgba(0,0,0,.25);color:#fff;border-radius:6px;min-width:44px;min-height:44px;font-size:20px;z-index:3}
+.da{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.da button{border:1px solid rgba(255,255,255,.55);background:none;color:#fff;border-radius:6px;min-height:44px;padding:4px 14px}.da button:hover{background:rgba(255,255,255,.14)}
+.tabs{display:flex;gap:2px;margin:16px -8px 0}
+.tab{flex:none;border:0;background:none;color:#fff;font-weight:600;padding:8px 14px;min-height:48px;border-radius:6px 6px 0 0}
+.tab[aria-selected=true]{background:var(--bg);color:var(--ink)}
+.pb{padding:20px max(20px,3vw) calc(44px + env(safe-area-inset-bottom))}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.seg button{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:6px 14px;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lab{font-size:15px;color:var(--mute);margin-top:6px}
+textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:14px;font-size:17px;line-height:1.6;resize:vertical}
+#scT{min-height:220px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}.tools small{color:var(--mute);font-size:15px}
+.blk{border-top:1px solid var(--line);padding:18px 0}.blk:first-child{border-top:0;padding-top:0}
+.blk h3{font-size:20px;font-weight:650;margin-bottom:8px}.blk p{margin:0 0 6px}
+.hk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 0}
+.mini{border:1px solid var(--line);background:var(--card);border-radius:6px;min-height:44px;padding:4px 14px}
+.tl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px;padding:6px 0}.tl b{color:var(--acc);font-weight:600}
+.src{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);align-items:start}.src a{font-weight:600;overflow-wrap:anywhere}
+.src .k{font-size:14px;font-weight:600;border-radius:4px;padding:1px 8px;background:var(--wash);color:var(--acc)}
+.links{display:flex;flex-wrap:wrap;gap:8px}.links a{border:1px solid var(--line);border-radius:6px;padding:8px 14px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;background:var(--card)}
+.note{border-inline-start:4px solid var(--warn);padding:8px 14px;margin-top:14px;font-size:16px}
+.fld{display:grid;gap:4px;margin-bottom:14px}.fld label{font-size:16px;color:var(--mute)}
+.fld input,.fld textarea,.fld select{width:100%;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:8px 12px;min-height:46px;font-size:16px}.fld textarea{min-height:90px}
+#pc{display:block;max-width:100%;max-height:62vh;margin:0 auto}
+.hs{display:flex;align-items:flex-end;gap:4px;height:100px;margin-top:8px}.hs i{flex:1 1 0;max-width:56px;background:var(--fill);min-height:6px}
+.hl{display:flex;justify-content:space-between;gap:16px;font-size:15px;color:var(--mute);margin-top:6px}
+
+/* शीट, प्रॉम्प्टर, नीचे की पट्टी */
+#sheet{position:fixed;inset:0;z-index:40;display:none;background:rgba(10,15,32,.6);align-items:flex-end;justify-content:center}#sheet.on{display:flex}
+#sheet .in{background:var(--bg);width:min(640px,100%);max-height:92vh;overflow-y:auto;border-radius:12px 12px 0 0;padding:20px 22px calc(24px + env(safe-area-inset-bottom))}
+@media(min-width:761px){#sheet{align-items:center}#sheet .in{border-radius:12px}}
+.shh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.shh h2{font-size:32px}
+.sg{border-top:1px solid var(--line);padding:16px 0}.sg h3{font-size:19px;font-weight:650;margin-bottom:4px}.sg p{margin:0 0 8px;color:var(--mute);font-size:16px}
+#tp{position:fixed;inset:0;z-index:50;display:none;background:#000;color:#fff;flex-direction:column}#tp.on{display:flex}
+#tpv{flex:1;overflow:hidden;position:relative}
+#tpx{padding:38vh max(6vw,24px) 90vh;font-weight:650;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere;max-width:1100px;margin:0 auto}
+#tpv::after{content:"";position:absolute;left:0;top:38vh;border:14px solid transparent;border-left-color:var(--sun)}
+#tpc{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#17203a;font-size:16px}
+#tpc label{display:flex;align-items:center;gap:8px}#tpc input[type=range]{width:120px;accent-color:var(--sun);min-height:44px}
+#tpc .mini{background:none;border-color:#5a6788;color:#fff}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:6px;font-weight:600;z-index:60;opacity:0;pointer-events:none;transition:opacity .2s;width:max-content;max-width:90vw}#toast.on{opacity:1}
+#nb{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:25;border:0;border-radius:6px;padding:10px 22px;min-height:46px;font-weight:600;background:var(--sun);color:#17203a;box-shadow:0 6px 24px rgba(10,15,32,.35);width:max-content;max-width:92vw}
+#bn{display:none}
+@media(max-width:760px){body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
+#bn{position:fixed;inset-inline:0;bottom:0;z-index:15;display:grid;grid-template-columns:repeat(5,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+#bn button{border:0;background:none;min-height:60px;font-size:14px;color:var(--mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.2}
+#bn button[aria-current=true]{color:var(--acc);font-weight:600;box-shadow:inset 0 3px var(--fill)}
+#bn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#toast{bottom:calc(76px + env(safe-area-inset-bottom))}}
 </style>
 </head>
 <body data-mode="p">
 
-<style>
-#top{background:var(--acc);color:var(--on);transition:background .35s}
-.bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;font-size:15px}
-.brand{font-weight:800;font-size:20px;letter-spacing:.2px}
-.live{display:inline-flex;align-items:center;gap:8px;opacity:.95}
-.dot{width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 0 rgba(255,255,255,.7);animation:pulse 1.8s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}70%{box-shadow:0 0 0 10px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
-.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);align-items:end;margin-top:clamp(18px,3vw,34px)}
-.hero h1{font-size:clamp(32px,5.2vw,52px);font-weight:800;line-height:1.05}
-.hero p{margin:10px 0 0;font-size:17px;max-width:60ch;opacity:.93}
-.modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:rgba(0,0,0,.18);padding:6px;border-radius:16px}
-.mode{border:0;border-radius:12px;padding:12px 14px;text-align:start;background:transparent;color:var(--on);min-height:64px}
-.mode b{display:block;font-size:18px;font-weight:800;line-height:1.2}
-.mode span{font-size:14px;opacity:.85}
-.mode[aria-pressed=true]{background:#fff;color:#111}
-.stale{margin-top:14px;font-size:15px;background:rgba(0,0,0,.22);border-radius:10px;padding:8px 12px;display:none}
-@media(max-width:760px){.hero{grid-template-columns:1fr}#lcount,#set{display:none}.bar{gap:2px 18px}#top{padding-top:calc(14px + env(safe-area-inset-top))}}
-.ar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:14px;font-size:15px}
-.m2{border:1px solid rgba(255,255,255,.6);background:transparent;color:var(--on);border-radius:10px;min-height:40px;padding:4px 12px}
-#nb{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:25;border:0;border-radius:999px;padding:12px 22px;min-height:44px;font-weight:800;background:var(--ink);color:var(--bg);box-shadow:0 10px 30px rgba(0,0,0,.3)}
-</style>
 <header id="top" class="band">
  <div class="wrap">
   <div class="bar">
    <div class="brand">ट्रेंड रडार</div>
-   <div class="live"><i class="dot"></i><span id="clock">—</span></div>
+   <div class="live" id="clock">—</div>
    <div id="lcount"></div>
-   <div id="scan">आख़िरी स्कैन: —</div>
+   <div class="modes" role="group" aria-label="अकाउंट चुनें">
+    <button class="mode" id="mP" aria-pressed="true">मेरे अकाउंट</button>
+    <button class="mode" id="mM" aria-pressed="false">द मूकनायक</button>
+   </div>
   </div>
   <div class="hero">
-   <div>
+   <div class="txt">
     <h1 id="ttl">आज किस विषय पर रील बनाएँ</h1>
-    <p id="sub">समाचार, X, YouTube से जुटाए गए ट्रेंड, वायरल-संभावना के हिसाब से क्रम में।</p>
+    <p id="sub"></p>
+    <div class="stale" id="stale"></div>
+    <div class="stale" id="off" role="status">ऑफ़लाइन — आख़िरी बार सहेजे गए ट्रेंड दिख रहे हैं। कतार, स्क्रिप्ट और पोस्टर बिना इंटरनेट के भी चलेंगे।</div>
+    <div class="ar"><button id="chk" class="m2">अभी जाँचें</button><button id="ntf" class="m2" hidden>सूचना चालू करें</button><button id="ins" class="m2" hidden>ऐप इंस्टॉल करें</button><button id="new" class="m2">अपना विषय जोड़ें</button><button id="set" class="m2">सेटिंग</button><a id="cl" class="m2" hidden href="https://claude.ai/artifact/HdWYu1BCimcFTrXXY9gLag" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Claude ऐप में खोलें</a><span id="scan"></span><span id="arS">ऑटो-रिफ्रेश: जाँच हो रही है…</span></div>
    </div>
-   <div class="modes" role="group" aria-label="अकाउंट चुनें">
-    <button class="mode" id="mP" aria-pressed="true"><b>मेरे अकाउंट</b><span>@editorrajan_ · FB editorrajan</span></button>
-    <button class="mode" id="mM" aria-pressed="false"><b>द मूकनायक</b><span>@the_mooknayak · सभी हैंडल</span></button>
-   </div>
+   <div id="rad"><div id="radS"></div><div id="radT"></div></div>
   </div>
-  <div class="stale" id="stale"></div>
-  <div class="stale" id="off" role="status">ऑफ़लाइन — आख़िरी बार सहेजे गए ट्रेंड दिख रहे हैं। कतार, स्क्रिप्ट और पोस्टर बिना इंटरनेट के भी चलेंगे।</div>
-  <div class="ar"><a id="cl" class="m2" hidden href="https://claude.ai/artifact/HdWYu1BCimcFTrXXY9gLag" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">AI कैप्शन व गहरे विश्लेषण के लिए Claude ऐप में खोलें</a><span id="arS">ऑटो-रिफ्रेश: जाँच हो रही है…</span><button id="chk" class="m2">अभी जाँचें</button><button id="ntf" class="m2" hidden>सूचना चालू करें</button><button id="ins" class="m2" hidden>ऐप इंस्टॉल करें</button><button id="new" class="m2">अपना विषय जोड़ें</button><button id="set" class="m2">सेटिंग</button></div>
  </div>
 </header>
 
-<style>
-#ctl{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;background:var(--bg);padding-block:12px}
-.chips{display:flex;gap:8px;flex-wrap:nowrap}
-.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 14px;min-height:44px;font-size:15px;white-space:nowrap}
-.chip em{font-style:normal;font-weight:800;margin-inline-start:6px;color:var(--acc)}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip[aria-pressed=true] em{color:inherit}
-.row2{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.row2 select,.row2 input{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 12px;min-height:44px;font-size:16px}
-.row2 input{flex:1 1 220px}
-</style>
 <nav id="ctl" class="band" aria-label="फ़िल्टर">
  <div class="wrap">
   <div class="chips scroll" id="wins" role="group" aria-label="समय-सीमा"></div>
@@ -103,105 +264,35 @@ button{cursor:pointer}
  </div>
 </nav>
 
-<style>
-#best h2{font-size:clamp(24px,3vw,32px);font-weight:800}
-.lede{color:var(--mute);margin:6px 0 0}
-.grid5{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
-.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
-.card.big{grid-column:span 2;grid-row:span 2;background:var(--acc2)}
-.rk{font-size:56px;font-weight:800;line-height:.9;color:var(--acc)}
-.big .rk{font-size:88px}
-.meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:14px;color:var(--mute)}
-.tag{display:inline-block;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:1px 10px;font-size:14px;color:var(--ink)}
-.card h3{font-size:20px;font-weight:800}
-.big h3{font-size:clamp(24px,3vw,34px)}
-.card p{margin:0;font-size:15.5px;color:var(--mute);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.big p{-webkit-line-clamp:6;font-size:17px;color:var(--ink)}
-.vir{display:grid;gap:4px}
-.vir .l{display:flex;justify-content:space-between;font-size:14px}
-.vir .l b{font-size:22px;color:var(--acc)}
-.big .vir .l b{font-size:34px}
-.track{height:10px;background:var(--line);border-radius:99px;overflow:hidden}
-.track i{display:block;height:100%;background:var(--acc);border-radius:99px}
-.sig{display:flex;flex-wrap:wrap;gap:6px}
-.sig span{font-size:13.5px;border-radius:8px;padding:2px 8px;background:var(--bg);border:1px solid var(--line)}
-.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
-.btn{border:0;border-radius:12px;padding:10px 16px;min-height:44px;font-weight:600;background:var(--acc);color:var(--on)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.out{font-size:13.5px;color:var(--warn)}
-.tag.lg{background:var(--acc);color:var(--on);border-color:var(--acc)}
-@media(max-width:900px){.grid5{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.grid5{grid-template-columns:1fr}.card.big{grid-column:auto;grid-row:auto}.big .rk{font-size:64px}}
-</style>
 <main>
 <section id="best" class="band">
  <div class="wrap">
-  <h2 id="bestH">अभी के टॉप 5 विषय</h2>
+  <div class="t5h"><div><h2 id="bestH">अभी के टॉप 5 विषय</h2>
   <p class="lede" id="bestL">किसी भी विषय पर क्लिक करें — कैप्शन, हुक, स्क्रिप्ट और स्रोत खुल जाएँगे।</p>
-  <div class="tools"><button class="btn ghost" id="brf">टॉप 5 का ब्रीफ़ भेजें</button><button class="btn ghost" id="brl" aria-pressed="false">टॉप 5 सुनें</button></div>
+  </div><div class="tools" style="margin:0"><button class="btn ghost" id="brf">टॉप 5 का ब्रीफ़ भेजें</button><button class="btn ghost" id="brl" aria-pressed="false">टॉप 5 सुनें</button></div>
+  </div>
   <div class="grid5" id="top5"></div>
  </div>
 </section>
 
-<style>
-#pulse{border-top:1px solid var(--line)}
-#pulse h2{font-size:clamp(22px,2.6vw,28px);font-weight:800}
-.pg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:16px}
-.pg h3{font-size:16px;font-weight:600;color:var(--mute);margin-bottom:10px}
-.wd{display:flex;flex-wrap:wrap;gap:8px}
-.cb{display:grid;grid-template-columns:110px minmax(0,1fr) 28px;gap:10px;align-items:center;width:100%;border:0;background:none;text-align:start;padding:0;min-height:36px;font-size:15px}
-.cb[aria-pressed=true] span{font-weight:800;color:var(--acc)}
-.cb b{text-align:end}
-.up{display:inline-block;background:var(--good);color:var(--bg);border-radius:999px;padding:1px 10px;font-size:14px;font-weight:600}
-.al{display:inline-block;border:1px solid var(--warn);color:var(--warn);border-radius:999px;padding:1px 10px;font-size:14px;font-weight:600}
-.sk{background:var(--card);border:1px solid var(--line);border-radius:18px;min-height:220px;animation:sk 1.2s ease-in-out infinite alternate}
-@keyframes sk{to{opacity:.45}}
-@media(max-width:760px){.pg{grid-template-columns:1fr}}
-</style>
 <section id="pulse" class="band">
  <div class="wrap">
   <h2>अभी चर्चा में</h2>
   <p class="lede" id="pulL"></p>
-  <div class="pg"><div><h3>कई विषयों में आ रहे शब्द</h3><div class="wd" id="words"></div></div><div><h3>श्रेणियाँ</h3><div id="cbars"></div></div></div>
+  <div class="pg"><div><h3>कई विषयों में आ रहे शब्द</h3><div class="wd" id="words"></div></div><div><h3>श्रेणियाँ</h3><div id="cbars"></div></div><div id="gtB"><h3>Google पर अभी सबसे ज़्यादा सर्च (भारत)</h3><div id="gts"></div></div></div>
  </div>
 </section>
 
-<style>
-#feed{background:var(--card);border-block:1px solid var(--line)}
-#feed h2{font-size:clamp(22px,2.6vw,28px);font-weight:800}
-.list{margin-top:14px;display:grid;gap:8px}
-.it{display:grid;grid-template-columns:110px minmax(0,1fr) 92px;gap:12px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-align:start;width:100%}
-.it .t{font-size:14px;color:var(--mute);line-height:1.3}
-.it h3{font-size:17px;font-weight:600}
-.it .c{font-size:13.5px;color:var(--mute)}
-.pill{justify-self:end;font-weight:800;font-size:18px;color:var(--acc);text-align:end;line-height:1.1}
-.pill small{display:block;font-weight:400;font-size:12.5px;color:var(--mute)}
-.empty{background:var(--bg);border:1px dashed var(--line);border-radius:14px;padding:18px;color:var(--mute)}
-@media(max-width:560px){.it{grid-template-columns:minmax(0,1fr) 70px}.it .t{grid-column:1/-1}}
-</style>
 <section id="feed" class="band">
  <div class="wrap">
   <h2 id="feedH">लाइव फ़ीड</h2>
   <p class="lede" id="feedL"></p>
-  <div class="row2"><div class="chips scroll" id="views" role="group" aria-label="फ़ीड"></div><select id="srt" aria-label="क्रम"><option value="t">ताज़ा पहले</option><option value="s">ज़्यादा स्कोर पहले</option><option value="n">ज़्यादा स्रोत पहले</option></select></div>
+  <div class="row2"><div class="chips scroll" id="views" role="group" aria-label="फ़ीड"></div><select id="srt" aria-label="क्रम"><option value="t">ताज़ा पहले</option><option value="s">ज़्यादा स्कोर पहले</option><option value="n">ज़्यादा प्रकाशन पहले</option></select></div>
   <div class="list" id="list"></div>
   <div class="tools"><button class="btn ghost" id="more" hidden></button></div>
  </div>
 </section>
 
-<style>
-#plan h2{font-size:clamp(22px,2.6vw,28px);font-weight:800}
-.qrow{display:grid;grid-template-columns:minmax(0,1fr) 150px 210px 44px;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
-.qrow button.l{border:0;background:none;text-align:start;padding:0;font-weight:600;font-size:16px}
-.qrow input{border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px;padding:6px 8px;font-size:16px;width:100%}
-.qrow .nt{grid-column:1/-1}
-.late{color:var(--warn)}
-@media(max-width:760px){.qrow{grid-template-columns:minmax(0,1fr) 44px}.qrow .l{grid-column:1}.qrow .x{grid-row:1;grid-column:2}.qrow select,.qrow .dt{grid-column:1/-1}}
-.qrow select{border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px;padding:6px 8px;font-size:16px}
-.qrow .x{border:1px solid var(--line);background:var(--card);border-radius:10px;min-height:44px}
-.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.steps span{font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
-</style>
 <section id="plan" class="band">
  <div class="wrap">
   <h2>मेरी कंटेंट कतार</h2>
@@ -212,17 +303,6 @@ button{cursor:pointer}
  </div>
 </section>
 
-<style>
-#how{background:var(--ink);color:var(--bg)}
-#how h2{font-size:clamp(22px,2.6vw,28px);font-weight:800}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:16px}
-.cols h3{font-size:18px;font-weight:800;margin-bottom:6px}
-.cols p,.cols li{font-size:15.5px;opacity:.9;margin:0 0 6px}
-.cols ul{margin:0;padding-inline-start:18px}
-.w{display:grid;grid-template-columns:120px minmax(0,1fr) 40px;gap:8px;align-items:center;font-size:14.5px;margin:4px 0}
-.w i{display:block;height:8px;border-radius:9px;background:var(--acc)}
-@media(max-width:820px){.cols{grid-template-columns:1fr}}
-</style>
 <section id="how" class="band">
  <div class="wrap">
   <h2>स्कोर कैसे बनता है, और इसकी सीमाएँ</h2>
@@ -234,6 +314,7 @@ button{cursor:pointer}
     <div class="w"><span>भावनात्मक असर</span><i style="width:50%"></i><b>15%</b></div>
     <div class="w"><span>दर्शक-मेल</span><i style="width:50%"></i><b>15%</b></div>
     <div class="w"><span>सर्च रुचि</span><i style="width:33%"></i><b>10%</b></div>
+    <p>सर्च रुचि Google Trends India की असली संख्या से बनती है; मेल न मिले तो औसत मानी जाती है।</p>
     <p>ताज़गी हर मिनट अपने-आप घटती है, इसलिए क्रम घड़ी के साथ बदलता है। जुड़ाव में X के व्यूज़/एंगेजमेंट और YouTube शॉर्ट्स के व्यूज़-प्रति-घंटा जैसे असली आँकड़े गिने गए हैं।</p>
    </div>
    <div>
@@ -247,6 +328,8 @@ button{cursor:pointer}
     </ul>
    </div>
    <div>
+    <h3>कितनी पक्की है</h3>
+    <p>हर विषय के साथ लिखा है कि कितने स्वतंत्र प्रकाशनों ने वह ख़बर छापी। एक समूह के कई संस्करण एक गिने जाते हैं, सोशल मीडिया नहीं गिना जाता। ज़्यादा प्रकाशन का मतलब व्यापक कवरेज है, सच की गारंटी नहीं।</p>
     <h3>“बढ़ रहा है” और सूचनाएँ</h3>
     <p>“बढ़ रहा है” तब दिखता है जब पिछले 6 घंटे में किसी ख़बर के स्रोत कम-से-कम 2 बढ़े हों। सूचना ऐप खुला रहने पर मिलती है; ऐप बंद हो तो सिर्फ़ Android Chrome में इंस्टॉल किए ऐप पर, और वह भी जब ब्राउज़र जाँच चलाए।</p>
     <h3>ईमानदार चेतावनी</h3>
@@ -258,51 +341,6 @@ button{cursor:pointer}
 </section>
 </main>
 
-<style>
-#dr{position:fixed;inset:0;z-index:20;display:none}
-#dr.on{display:block}
-#dr .sh{position:absolute;inset:0;background:rgba(0,0,0,.5)}
-#dr .pn{position:absolute;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--bg);overflow-y:auto;box-shadow:-20px 0 60px rgba(0,0,0,.3)}
-.ph{background:var(--acc);color:var(--on);padding:18px max(20px,4vw) 14px;position:sticky;top:0;z-index:2}
-.ph h2{font-size:clamp(22px,3vw,30px);font-weight:800;margin-top:6px}
-.ph .cl{position:absolute;top:10px;right:12px;border:0;background:rgba(0,0,0,.2);color:#fff;border-radius:10px;min-width:44px;min-height:44px;font-size:20px}
-.tabs{display:flex;gap:6px;margin-top:12px}
-.tab{flex:none;border:0;border-radius:10px;padding:8px 14px;min-height:44px;background:rgba(0,0,0,.2);color:#fff;font-weight:600}
-.tab[aria-selected=true]{background:#fff;color:#111}
-.pb{padding:18px max(20px,4vw) calc(40px + env(safe-area-inset-bottom))}
-.da{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.da button{border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:10px;min-height:44px;padding:4px 12px;font-size:15px}
-#scT{min-height:220px}
-.fld{display:grid;gap:4px;margin-bottom:12px}
-.fld label{font-size:14px;color:var(--mute)}
-.fld input,.fld textarea,.fld select{width:100%;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 12px;min-height:44px;font-size:16px}
-.fld textarea{min-height:90px}
-#pc{display:block;max-width:100%;max-height:62vh;margin:0 auto;border-radius:10px;border:1px solid var(--line)}
-.hs{display:flex;align-items:flex-end;gap:6px;height:90px;margin-top:8px}
-.hs i{flex:1 1 0;max-width:56px;background:var(--acc);border-radius:6px 6px 0 0;min-height:6px}
-.hl{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin-top:4px}
-.seg{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}
-.seg button{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 12px;min-height:44px}
-.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.lab{font-size:14px;color:var(--mute);margin-top:6px}
-textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px;font-size:16px;line-height:1.6;resize:vertical}
-.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
-.tools small{color:var(--mute)}
-.blk{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;background:var(--card)}
-.blk h3{font-size:17px;font-weight:800;margin-bottom:6px}
-.blk p{margin:0 0 6px}
-.hk{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
-.hk:last-child{border:0}
-.mini{border:1px solid var(--line);background:var(--bg);border-radius:10px;min-height:40px;padding:4px 12px;font-size:14px}
-.tl{display:grid;grid-template-columns:86px minmax(0,1fr);gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}
-.tl b{color:var(--acc)}
-.src{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
-.src a{font-weight:600;overflow-wrap:anywhere}
-.src .k{font-size:12.5px;font-weight:800;border-radius:6px;padding:2px 8px;background:var(--acc);color:var(--on)}
-.links{display:flex;flex-wrap:wrap;gap:8px}
-.links a{border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;background:var(--bg)}
-.note{border-inline-start:4px solid var(--warn);padding:8px 12px;background:var(--card);border-radius:8px;font-size:15px}
-</style>
 <div id="dr" aria-hidden="true">
  <div class="sh" id="shade"></div>
  <div class="pn" role="dialog" aria-modal="true" aria-labelledby="dT">
@@ -323,35 +361,6 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
  </div>
 </div>
 
-<style>
-#sheet{position:fixed;inset:0;z-index:40;display:none;background:rgba(0,0,0,.5);align-items:flex-end;justify-content:center}
-#sheet.on{display:flex}
-#sheet .in{background:var(--bg);width:min(640px,100%);max-height:92vh;overflow-y:auto;border-radius:20px 20px 0 0;padding:18px 20px calc(24px + env(safe-area-inset-bottom))}
-@media(min-width:761px){#sheet{align-items:center}#sheet .in{border-radius:20px}}
-.shh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
-.shh h2{font-size:24px;font-weight:800}
-.sg{border-top:1px solid var(--line);padding:14px 0}
-.sg h3{font-size:17px;font-weight:800;margin-bottom:4px}
-.sg p{margin:0 0 8px;font-size:15px;color:var(--mute)}
-#tp{position:fixed;inset:0;z-index:50;display:none;background:#000;color:#fff;flex-direction:column}
-#tp.on{display:flex}
-#tpv{flex:1;overflow:hidden;position:relative}
-#tpx{padding:38vh max(6vw,20px) 90vh;font-weight:800;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere;max-width:1100px;margin:0 auto}
-#tpv::after{content:"";position:absolute;left:0;top:36vh;border:14px solid transparent;border-left-color:#e4002b}
-#tpc{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#17171b;font-size:15px}
-#tpc label{display:flex;align-items:center;gap:8px}#tpc input[type=range]{width:120px;accent-color:#e4002b;min-height:44px}
-#tpc .mini{background:#26262c;border-color:#3a3a42;color:#fff;min-height:44px}
-#bn{display:none}
-.it .up,.it .al{margin-inline-end:6px;font-size:13px}
-@media(max-width:760px){#ctl{position:static}#nb{width:max-content;max-width:92vw}body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
-#bn{position:fixed;inset-inline:0;bottom:0;z-index:15;display:grid;grid-template-columns:repeat(5,1fr);background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-#bn button{border:0;background:none;min-height:60px;font-size:13px;color:var(--mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.2}
-#bn button[aria-current=true]{color:var(--acc);font-weight:800}
-#bn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-#toast{bottom:calc(76px + env(safe-area-inset-bottom))!important;width:max-content;max-width:90vw}}
-#toast{z-index:60!important;position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-weight:600;z-index:30;opacity:0;pointer-events:none;transition:opacity .2s}
-#toast.on{opacity:1}
-</style>
 <div id="toast" role="status" aria-live="polite"></div>
 <button id="nb" hidden aria-live="polite"></button>
 <nav id="bn" aria-label="ऐप">
@@ -900,6 +909,7 @@ function clean(it,local){
  if(isNaN(Date.parse(it.ts)))it.ts=new Date().toISOString();if(it.ev&&isNaN(Date.parse(it.ev)))delete it.ev;
  it.hist=(Array.isArray(it.hist)?it.hist:[]).filter(h=>Array.isArray(h)&&!isNaN(Date.parse(h[0]))&&h[1]>0).map(h=>[String(h[0]),Math.round(+h[1])]);
  it.n=Math.max(+it.n||0,new Set(it.src.map(x=>x[1])).size);
+ it.gt=Math.max(0,Math.round(+it.gt||0));it.fc=Array.isArray(it.fc)&&/^https:\/\//.test(String(it.fc[2]||''))?it.fc.slice(0,3).map(String):undefined;
  if(it.mm!=='m')it.mm='p';
  return it.src.length||it.own?it:null}
 function norm(local){for(const k of ['p','m'])D[k]=(Array.isArray(D[k])?D[k]:[]).map(it=>{if(it)it.mm=k;return clean(it,local)}).filter(Boolean)}
@@ -919,6 +929,7 @@ const ST=['आइडिया','स्क्रिप्ट','शूट','एड
 const cleanQ=q=>q&&q.id?{id:String(q.id).replace(/[^a-z0-9-]/gi,'').slice(0,40),s:ST.includes(q.s)?q.s:ST[0],at:+q.at||Date.now(),d:/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(q.d||'')?q.d:'',n:String(q.n||'').slice(0,500),it:clean(q.it)}:null;
 let queue=arr(ls.get('tr-queue-v1',[])).map(cleanQ).filter(Boolean),saved=arr(ls.get('tr-saved',[])).map(x=>clean(x)).filter(Boolean);
 let watch=arr(ls.get('tr-watch',[])).map(String),notify=ls.get('tr-notify','all'),scr=ls.get('tr-scr',{})||{};
+let GT=[],HL=null;
 let view='all',srt='t',lim=20;
 const saveQ=()=>ls.set('tr-queue-v1',queue),saveS=()=>ls.set('tr-saved',saved);
 const nz=v=>String(v).toLowerCase().replace(/\u093c/g,'').normalize('NFC');
@@ -926,7 +937,9 @@ const hay=it=>nz([it.t,it.s,it.c,it.kw,it.en].join(' '));
 const hits=it=>{const h=hay(it);return watch.filter(w=>h.includes(nz(w)))};
 function rise(it){const h=it.hist;if(!h||h.length<2)return 0;const c=Date.now()-6*36e5;let base=h[0];for(const x of h)if(Date.parse(x[0])<=c)base=x;return h[h.length-1][1]-base[1]}
 const rising=it=>rise(it)>=2;
-const badges=it=>(rising(it)?`<span class="up">बढ़ रहा है · +${rise(it)} स्रोत</span>`:'')+hits(it).slice(0,2).map(w=>`<span class="al">अलर्ट: ${esc(w)}</span>`).join('');
+const trust=it=>it.own?'<span>आपका जोड़ा विषय</span>':`<span class="tr" data-n="${Math.min(3,it.n)}"><i></i><i></i><i></i> ${it.n===1?'सिर्फ़ 1 प्रकाशन':it.n+' प्रकाशन'}</span>`;
+const facts2=it=>(it.gt?`<span>Google पर ${it.gt.toLocaleString('en-IN')}+ सर्च</span>`:'')+(it.fc?'<span class="al">मिलता-जुलता फ़ैक्ट-चेक</span>':'');
+const badges=it=>(it.nu?'<span class="nu">नया</span>':'')+(rising(it)?`<span class="up">बढ़ रहा है: +${rise(it)} प्रकाशन</span>`:'')+hits(it).slice(0,2).map(w=>`<span class="al">अलर्ट: ${esc(w)}</span>`).join('');
 
 const hrs=it=>(Date.now()-Date.parse(it.ts))/36e5;
 function fresh(it){let h=Math.max(0,hrs(it)),f=100*Math.exp(-h/36);if(it.ever)f=Math.max(f,45);if(it.ev){const u=(Date.parse(it.ev)-Date.now())/36e5;if(u>-12&&u<84)f=Math.max(f,90)}return f}
@@ -942,7 +955,7 @@ function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clea
 async function copy(txt){try{await navigator.clipboard.writeText(txt);toast('कॉपी हो गया')}catch(e){toast('कॉपी नहीं हो सका — टेक्स्ट चुनकर कॉपी करें')}}
 
 function head(){
- document.body.dataset.mode=mode;document.querySelector('meta[name=theme-color]').content=mode==='m'?'#1d4ed8':'#e4002b';
+ document.body.dataset.mode=mode;document.querySelector('meta[name=theme-color]').content=mode==='m'?'#17349f':'#e4002b';
  $('#ttl').textContent=H[mode].ttl;$('#sub').textContent=H[mode].sub;
  $('#mP').setAttribute('aria-pressed',mode==='p');$('#mM').setAttribute('aria-pressed',mode==='m');
  const cats=[...new Set(all().map(i=>i.c))];
@@ -955,47 +968,80 @@ function head(){
 }
 function tick(){
  const now=new Date();
- $('#clock').textContent='लाइव · '+new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit',second:'2-digit'}).format(now)+' IST';
+ $('#clock').textContent=new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).format(now);
  const m=Math.max(0,Math.round((now-Date.parse(SCAN))/6e4));
- $('#scan').textContent='आख़िरी स्कैन: '+fmtT(new Date(SCAN))+' · '+(m<60?m+' मिनट पहले':Math.round(m/60)+' घंटे पहले');
  const st=$('#stale');$('#off').style.display=offline?'block':'none';
  if(live&&m>360){st.style.display='block';st.textContent='पिछले '+Math.round(m/60)+' घंटे से कोई नया ट्रेंड नहीं जुड़ा — अगर यह लंबे समय तक रहे तो GitHub के Actions टैब में अपडेट-जॉब देखें।'}
- else if(!live&&m>180){st.style.display='block';st.textContent='डेटा '+Math.round(m/60)+' घंटे पुराना है — नए ट्रेंड के लिए Claude से कहें: “ट्रेंड रडार रिफ्रेश करो”।'}else st.style.display='none';
- const nx=Math.max(0,Math.round((nextAt-Date.now())/1000));
- $('#arS').textContent=live?`ऑटो-रिफ्रेश चालू · हर 2 मिनट नई जानकारी की जाँच · अगली जाँच ${nx} सेकंड में`:'ऑटो-रिफ्रेश: इस जगह पर लाइव डेटा-फ़ाइल नहीं मिली — दिखाया गया डेटा आख़िरी स्कैन का है';
+ else if(!live&&m>180){st.style.display='block';st.textContent='डेटा '+Math.round(m/60)+' घंटे पुराना है — नए ट्रेंड के लिए Claude से कहें: “ट्रेंड रडार रिफ्रेश करो”।'}else if(HL&&HL.ok<HL.all*.7){st.style.display='block';st.textContent='पिछले स्कैन में कई फ़ीड नहीं मिलीं, इसलिए कुछ नई ख़बरें छूटी हो सकती हैं।'}else st.style.display='none';
+ const ck=HL?Math.max(0,Math.round((now-Date.parse(HL.at))/6e4)):m,ag=x=>x<1?'अभी-अभी':x<60?x+' मिनट पहले':Math.round(x/60)+' घंटे पहले';
+ $('#arS').textContent=live?`आख़िरी स्कैन ${ag(ck)}`+(HL?`: ${HL.all} में से ${HL.ok} फ़ीड मिलीं${HL.gt?', Google Trends भी':', Google Trends नहीं मिला'}`:'')+'. यह पेज हर 2 मिनट ख़ुद जाँचता है।':'लाइव डेटा नहीं मिला। दिखाया गया डेटा '+fmtT(new Date(SCAN))+' का है।';
 }
 function wins(){
  const p=pool();
  $('#wins').innerHTML=W.map(w=>`<button class="chip" data-w="${w[0]}" aria-pressed="${w[0]===win}">${w[1]}<em>${p.filter(i=>inWin(i,w[0])).length}</em></button>`).join('');
 }
+const metaL=it=>`<div class="meta">${badges(it)}<span class="cat">${esc(it.c)}</span><span>${esc(age(it))}</span>${trust(it)}${reg(it).length?`<span>${reg(it).map(x=>LN[x]).join(', ')} से</span>`:''}${facts2(it)}</div>`;
+const scB=it=>{const s=score(it);return `<div class="sc"><b>${s}%</b><small>${lab(s)}</small></div>`};
 function card(it,i,out){
- const s=score(it);
- return `<article class="card${i===0?' big':''}">
- <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div class="rk">${i+1}</div><div class="meta" style="justify-content:flex-end">${it.nu?'<span class="tag lg">नया</span>':''}${it.auto?'<span class="tag">स्वचालित</span>':''}${badges(it)}<span class="tag">${esc(it.c)}</span>${reg(it).map(x=>`<span class="tag lg">${LN[x]} से</span>`).join('')}<span>${esc(age(it))}</span></div></div>
- <h3>${esc(it.t)}</h3><p>${esc(it.s)}</p>
- <div class="vir"><div class="l"><span>वायरल-संभावना: ${lab(s)}</span><b>${s}%</b></div><div class="track"><i style="width:${s}%"></i></div></div>
- <div class="sig">${it.sig.map(x=>`<span>${esc(x)}</span>`).join('')}${it.auto?'':`<span>${it.src.length} स्रोत</span>`}</div>
- ${out?`<div class="out">चुनी गई समय-सीमा से बाहर — ${esc(age(it))}</div>`:''}
- <div class="acts"><button class="btn" data-open="${it.id}">कैप्शन + स्क्रिप्ट</button><button class="btn ghost" data-add="${it.id}">${queue.some(q=>q.id===it.id)?'कतार में है':'कतार में जोड़ें'}</button><button class="btn ghost" data-sv="${it.id}" aria-pressed="${isSv(it.id)}">${isSv(it.id)?'सेव है':'सेव करें'}</button></div>
- </article>`;
+ const o=out?`<div class="out">चुनी गई समय-सीमा से बाहर की ख़बर</div>`:'',q=queue.some(x=>x.id===it.id)?'कतार में है':'कतार में जोड़ें',v=isSv(it.id)?'सेव है':'सेव करें';
+ if(i===0){const F=[...new Set(it.facts)].filter(f=>nz(f)!==nz(it.t)).slice(0,3);
+  return `<article class="lead">${metaL(it)}<h3>${esc(it.t)}</h3>${scB(it)}${F.length?`<ul>${F.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}${o}<div class="acts"><button class="btn" data-open="${it.id}">कैप्शन और स्क्रिप्ट खोलें</button><button class="btn ghost" data-add="${it.id}">${q}</button><button class="btn ghost" data-sv="${it.id}" aria-pressed="${isSv(it.id)}">${v}</button></div></article>`}
+ return `<article class="rk"><div class="no">${i+1}</div><h3><button data-open="${it.id}">${esc(it.t)}</button></h3>${scB(it)}${metaL(it)}${o}<div class="acts"><button class="lk" data-open="${it.id}">खोलें</button><button class="lk" data-add="${it.id}">${q}</button><button class="lk" data-sv="${it.id}" aria-pressed="${isSv(it.id)}">${v}</button></div></article>`;
 }
+/* रडार: कोण = श्रेणी, केंद्र से दूरी = उम्र, आकार = स्कोर, भरा = 2+ प्रकाशन, पीला = बढ़ रहा */
+function radar(top){
+ const box=$('#radS'),W=Math.round(box.clientWidth)||360,sm=W<480,mx=sm?66:92,R=Math.min(W/2-mx,430),cx=W/2,cy=R+30,H0=cy+26,far=Math.log(25);
+ const rad=h=>R*(.14+.84*Math.pow(Math.min(1,Math.log(1+Math.max(0,h))/far),.8)),pt=(a,q)=>[cx-Math.cos(a)*q,cy-Math.sin(a)*q];
+ const rank=new Map(top.map((x,i)=>[x[0].id,i+1]));
+ const L=[...pool()].filter(i=>inWin(i,win)||rank.has(i.id)).sort((a,b)=>(rank.get(a.id)||99)-(rank.get(b.id)||99)||score(b)-score(a)).slice(0,sm?20:34);
+ const cn={};L.forEach(i=>cn[i.c]=(cn[i.c]||0)+1);
+ const names=Object.keys(cn).sort((a,b)=>cn[b]-cn[a]),K=names.slice(0,names.length>(sm?5:7)?(sm?4:6):7);if(names.length>K.length)K.push('अन्य');
+ /* बड़ी श्रेणियाँ बीच में, छोटी किनारों पर; चौड़ाई विषयों की संख्या से */
+ const ord=[];K.forEach((k,i)=>i%2?ord.push(k):ord.unshift(k));
+ const num=k=>k==='अन्य'?L.filter(i=>!K.includes(i.c)).length+(cn[k]||0):cn[k],wt=ord.map(k=>1.6+Math.sqrt(num(k))),tot=wt.reduce((a,b)=>a+b,0)||1;
+ let at=0;const S={};ord.forEach((k,i)=>{const w=wt[i]/tot*Math.PI;S[k]=[at,at+w];at+=w});
+ const arc=q=>`M${cx-q} ${cy}A${q} ${q} 0 0 1 ${cx+q} ${cy}`;
+ let g=[1,6].map(h=>`<path class="rg" d="${arc(rad(h))}"/>`).join('')+`<path class="rg" d="${arc(R)}"/><path class="rg" d="M${cx-R} ${cy}H${cx+R}"/>`;
+ g+=[[1,'1 घंटा'],[6,'6 घंटे'],[24,'1 दिन+']].map(([h,t])=>`<text x="${cx+(h===24?R:rad(h))}" y="${cy+19}" text-anchor="middle">${t}</text>`).join('')+`<text x="${cx}" y="${cy+19}" text-anchor="middle">अभी</text>`;
+ for(const k of ord){const [a,b]=S[k],m=(a+b)/2,[x,y]=pt(m,R+12),c=Math.cos(m);if(a>0){const p=pt(a,R*.17),q=pt(a,R);g+=`<path class="rs" d="M${p}L${q}"/>`}g+=`<text x="${x}" y="${y+(Math.abs(c)<.35?-2:4)}" text-anchor="${c>.35?'end':c<-.35?'start':'middle'}">${esc(k)}</text>`}
+ const P=[];let bl='';
+ for(const it of L){
+  const n=rank.get(it.id),rr=n?14:4+Math.max(0,score(it)-50)/9,[a,b]=S[K.includes(it.c)?it.c:'अन्य']||[0,Math.PI],q0=Math.max(R*.1,rad(hrs(it)));
+  let best=null;
+  for(let t=0;t<90;t++){const f=.5+(t%2?1:-1)*Math.ceil((t%15)/2)/16,q=Math.min(R-rr,Math.max(rr,q0+Math.floor(t/15)*(t%30<15?1:-1)*7)),[x,y]=pt(a+(b-a)*Math.min(.94,Math.max(.06,f)),q),yy=Math.min(y,cy-rr-2),d=Math.min(99,...P.map(p=>Math.hypot(p[0]-x,p[1]-yy)-p[2]-rr));if(!best||d>best[2])best=[x,yy,d];if(d>4)break}
+  P.push([best[0],best[1],rr]);
+  bl+=`<g class="bl${it.n<2&&!it.own?' one':''}${rising(it)?' hot':''}" data-open="${it.id}" data-tt="${esc(it.t)}" role="button" tabindex="${n?0:-1}" aria-label="${n?n+'. ':''}${esc(it.t)}, स्कोर ${score(it)}"><circle cx="${best[0]}" cy="${best[1]}" r="${Math.max(rr,15)}" fill="transparent"/><circle class="d" cx="${best[0]}" cy="${best[1]}" r="${rr}"/>${n?`<text x="${best[0]}" y="${best[1]+6}">${n}</text>`:''}</g>`;
+ }
+ const e=pt(0,R),f=pt(.6,R);
+ box.innerHTML=`<svg viewBox="0 0 ${W} ${H0}" style="--cx:${cx}px;--cy:${cy}px" role="group" aria-label="रडार: ${L.length} विषय"><defs><linearGradient id="swg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient><clipPath id="hc"><rect x="0" y="0" width="${W}" height="${cy}"/></clipPath></defs>${g}<g clip-path="url(#hc)"><path class="sw" d="M${cx} ${cy}L${e}A${R} ${R} 0 0 1 ${f}Z"/></g>${bl}</svg>`;
+ $('#radT').innerHTML=RT;
+}
+const RT='बीच के जितना पास, उतनी ताज़ा ख़बर। भरा बिंदु: 2 या ज़्यादा प्रकाशन। पीला: तेज़ी से बढ़ रही।';
+const sweep=()=>{const w=$('.sw');if(w){w.classList.remove('go');void w.getBoundingClientRect();w.classList.add('go')}};
+for(const ev of ['mouseover','focusin'])$('#radS').addEventListener(ev,e=>{const b=e.target.closest('.bl');if(b){$('#radT').innerHTML='<b></b>';$('#radT b').textContent=b.dataset.tt}});
+$('#radS').addEventListener('mouseleave',()=>{$('#radT').innerHTML=RT});
+$('#radS').addEventListener('click',e=>{const b=e.target.closest('.bl');if(b)open(b.dataset.open)});
+$('#radS').addEventListener('keydown',e=>{const b=e.target.closest('.bl');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(b.dataset.open)}});
+let rw=0;window.addEventListener('resize',()=>{clearTimeout(rw);rw=setTimeout(()=>{if(shown&&!layers.length)render()},200)});
+
 function render(){
  head();wins();
  const p=pool(),inw=p.filter(i=>inWin(i,win)).sort((a,b)=>score(b)-score(a));
  let top=inw.slice(0,5).map(i=>[i,0]);
  if(top.length<5){const rest=p.filter(i=>!inw.includes(i)).sort((a,b)=>score(b)-score(a));top=top.concat(rest.slice(0,5-top.length).map(i=>[i,1]))}
  const wl=W.find(w=>w[0]===win)[1];
- $('#bestH').textContent=(win==='all'?'अभी के टॉप 5 विषय':'पिछले '+wl+' के टॉप 5')+' · '+H[mode].name;
+ $('#bestH').textContent=(win==='all'?'अभी के टॉप 5':'पिछले '+wl+' के टॉप 5');
  $('#bestL').textContent=inw.length<5&&win!=='all'?`इस समय-सीमा में ${inw.length} सत्यापित अपडेट मिले; बाक़ी जगहें सबसे क़रीबी ट्रेंड से भरी हैं।`:'किसी भी विषय पर क्लिक करें — कैप्शन, हुक, स्क्रिप्ट और स्रोत खुल जाएँगे।';
- $('#top5').innerHTML=top.length?top.map(([it,o],i)=>card(it,i,o)).join(''):'<div class="empty">इस खोज/श्रेणी में कोई विषय नहीं मिला।</div>';
- const sv=saved.filter(i=>!qq||hay(i).includes(qq)),V={all:inw,rise:inw.filter(rising),watch:inw.filter(i=>hits(i).length),saved:sv};
- $('#views').innerHTML=[['all','सभी'],['rise','बढ़ रहे'],['watch','मेरे शब्द'],['saved','सेव किए']].map(v=>`<button class="chip" data-v="${v[0]}" aria-pressed="${v[0]===view}">${v[1]}<em>${V[v[0]].length}</em></button>`).join('');
- $('#feedH').textContent=view==='saved'?'सेव किए विषय':'लाइव फ़ीड · '+wl;
- $('#feedL').textContent=view==='saved'?'दोनों अकाउंट के सेव विषय — साइट से हटने के बाद भी यहाँ रहते हैं।':`${V[view].length} विषय · स्कोर हर मिनट अपडेट होता है`;
+ $('#top5').innerHTML=top.length?card(top[0][0],0,top[0][1])+'<div class="rest">'+top.slice(1).map(([it,o],i)=>card(it,i+1,o)).join('')+'</div>':'<div class="empty">इस खोज या श्रेणी में कोई विषय नहीं मिला। फ़िल्टर हटाकर देखें।</div>';
+ radar(top);
+ const sv=saved.filter(i=>!qq||hay(i).includes(qq)),V={all:inw,rise:inw.filter(rising),sure:inw.filter(i=>i.n>=3),watch:inw.filter(i=>hits(i).length),saved:sv};
+ $('#views').innerHTML=[['all','सभी'],['sure','3+ प्रकाशन'],['rise','बढ़ रहे'],['watch','मेरे शब्द'],['saved','सेव किए']].map(v=>`<button class="chip" data-v="${v[0]}" aria-pressed="${v[0]===view}">${v[1]}<em>${V[v[0]].length}</em></button>`).join('');
+ $('#feedH').textContent=view==='saved'?'सेव किए विषय':win==='all'?'पूरी फ़ीड':'पिछले '+wl+' की फ़ीड';
+ $('#feedL').textContent=view==='saved'?'दोनों अकाउंट के सेव विषय — साइट से हटने के बाद भी यहाँ रहते हैं।':`${V[view].length} विषय। स्कोर हर मिनट बदलता है।`;
  const by={t:(a,b)=>Date.parse(b.ts)-Date.parse(a.ts),s:(a,b)=>score(b)-score(a),n:(a,b)=>b.n-a.n||Date.parse(b.ts)-Date.parse(a.ts)}[srt];
  const L=[...V[view]].sort(by);
- const none={all:`पिछले ${wl} में इस श्रेणी का कोई नया सत्यापित अपडेट नहीं मिला। बड़ी समय-सीमा चुनें।`,rise:'अभी कोई ख़बर तेज़ी से नए स्रोतों में नहीं फैल रही। अगले स्कैन के बाद फिर देखें।',watch:watch.length?'आपके शब्दों पर अभी कोई ख़बर नहीं। बड़ी समय-सीमा चुनें या सेटिंग में शब्द बदलें।':'सेटिंग में अपने शब्द जोड़ें (जैसे “आरक्षण”, “लखनऊ”) — उन पर ख़बर आते ही यहाँ दिखेगी।',saved:'अभी कुछ सेव नहीं है। किसी विषय पर “सेव करें” दबाएँ।'};
- $('#list').innerHTML=L.length?L.slice(0,lim).map(it=>{const s=score(it);return `<button class="it" data-open="${it.id}"><span class="t">${it.nu?'<b style="color:var(--acc)">नया · </b>':''}${esc(age(it))}<br>${esc(it.c)}</span><span><h3>${esc(it.t)}</h3><span class="c">${badges(it)} ${it.own?'आपका जोड़ा विषय':it.l.map(x=>LN[x]).join(', ')+' · '+it.n+' स्रोत'}</span></span><span class="pill">${s}%<small>${lab(s)}</small></span></button>`}).join(''):`<div class="empty">${none[view]}</div>`;
+ const none={all:`पिछले ${wl} में इस श्रेणी का कोई नया सत्यापित अपडेट नहीं मिला। बड़ी समय-सीमा चुनें।`,sure:'इस समय-सीमा में किसी ख़बर को 3 प्रकाशनों ने नहीं छापा। बड़ी समय-सीमा चुनें।',rise:'अभी कोई ख़बर तेज़ी से नए स्रोतों में नहीं फैल रही। अगले स्कैन के बाद फिर देखें।',watch:watch.length?'आपके शब्दों पर अभी कोई ख़बर नहीं। बड़ी समय-सीमा चुनें या सेटिंग में शब्द बदलें।':'सेटिंग में अपने शब्द जोड़ें (जैसे “आरक्षण”, “लखनऊ”) — उन पर ख़बर आते ही यहाँ दिखेगी।',saved:'अभी कुछ सेव नहीं है। किसी विषय पर “सेव करें” दबाएँ।'};
+ $('#list').innerHTML=L.length?L.slice(0,lim).map(it=>`<button class="it" data-open="${it.id}"><span class="t">${esc(age(it))}<br> <b>${esc(it.c)}</b></span><span><h3>${esc(it.t)}</h3><span class="meta">${badges(it)}${trust(it)}<span>${it.own?'':it.l.map(x=>LN[x]).join(', ')}</span>${facts2(it)}</span></span>${scB(it)}</button>`).join(''):`<div class="empty">${none[view]}</div>`;
  $('#more').hidden=L.length<=lim;$('#more').textContent=`और ${L.length-lim} विषय दिखाएँ`;
  pulse();shown=true;
  renderQ();
@@ -1021,9 +1067,10 @@ function words(L){
 }
 function pulse(){
  let L=all().filter(i=>hrs(i)<=24),t='पिछले 24 घंटे';if(L.length<8){L=all();t='सभी मौजूदा विषय'}
- $('#pulL').textContent=`${t} · ${L.length} विषय · किसी शब्द या श्रेणी पर दबाएँ, फ़ीड उसी पर सिमट जाएगी।`;
+ $('#pulL').textContent=`${t} के ${L.length} विषयों से। किसी शब्द या श्रेणी पर दबाएँ, फ़ीड में वही दिखेगा।`;
  $('#words').innerHTML=words(L).map(w=>`<button class="chip" data-k="${esc(w.g)}" aria-pressed="${qq===nz(w.g)}">${esc(w.g)}<em>${w.n}</em></button>`).join('')||'<span class="lede">अभी कोई शब्द दो विषयों में एक साथ नहीं आ रहा।</span>';
  const c={};L.forEach(i=>c[i.c]=(c[i.c]||0)+1);const E=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,7),mx=E.length?E[0][1]:1;
+ $('#gtB').hidden=!GT.length;$('#gts').innerHTML=GT.slice(0,7).map(x=>`<a class="gt" href="${esc(x.u)}" target="_blank" rel="noopener"><span>${esc(x.q)}</span><b>${x.n.toLocaleString('en-IN')}+</b></a>`).join('');
  $('#cbars').innerHTML=E.map(([k,n])=>`<button class="cb" data-cb="${esc(k)}" aria-pressed="${k===cat}"><span>${esc(k)}</span><div class="track"><i style="width:${Math.round(n/mx*100)}%"></i></div><b>${n}</b></button>`).join('');
 }
 
@@ -1053,7 +1100,7 @@ function body(){
   <textarea id="capT" aria-label="कैप्शन">${esc(txt)}</textarea>
   <div class="tools"><button class="btn" id="cpy">कैप्शन कॉपी करें</button><button class="btn ghost" id="ai" style="display:${sample?'inline-block':'none'}">Claude से नया कैप्शन लिखवाएँ</button><small id="cnt">${txt.length} अक्षर</small></div>
   <p class="lab" id="aiS"></p>
-  <div class="note" style="margin-top:10px">${esc(it.risk)}</div>`;
+  <div class="note">${it.fc?`मिलता-जुलता फ़ैक्ट-चेक मौजूद है, पहले पढ़ें: <a href="${esc(it.fc[2])}" target="_blank" rel="noopener">${esc(it.fc[1])}</a>। `:""}${esc(it.risk)}</div>`;
  }else if(tab==='scr'){
   $('#dB').innerHTML=`<div class="blk"><h3>3 हुक (पहले 3 सेकंड)</h3>${it.hooks.map(h=>`<div class="hk"><span>${esc(h)}</span><button class="mini" data-c="${esc(h)}">कॉपी</button></div>`).join('')}</div>
   <div class="blk"><h3>मेरी स्क्रिप्ट</h3><textarea id="scT" aria-label="मेरी स्क्रिप्ट">${esc(myScr(it))}</textarea><div class="tools"><button class="btn" id="tpO">टेलीप्रॉम्प्टर खोलें</button><button class="mini" id="scL">सुनें</button><button class="mini" id="scC">कॉपी</button><button class="mini" id="scR">मूल स्क्रिप्ट लौटाएँ</button><small id="scN">${dur(myScr(it))}</small></div></div>
@@ -1063,13 +1110,15 @@ function body(){
   <div class="blk"><h3>हैशटैग और SEO कीवर्ड</h3><p>${esc(it.tags.join(' '))}</p><p class="lab">${esc([it.kw,it.en].concat(it.keys).filter(Boolean).join(' · '))}</p><div class="tools"><button class="mini" data-c="${esc(it.tags.join(' '))}">हैशटैग कॉपी करें</button></div></div>`;
  }else if(tab==='pos'){posterTab();
  }else if(tab==='src'){
-  $('#dB').innerHTML=`<div class="blk"><h3>मूल स्रोत — वीडियो बनाने से पहले पढ़ें</h3>${it.src.map(x=>`<div class="src"><span class="k">${K[x[0]]}</span><span><a href="${esc(x[2])}" target="_blank" rel="noopener">${esc(x[1])}</a>${x[4]?`<br>${esc(x[4])}`:''}${x[3]?`<br><small class="lab">भाषा: ${LN[x[3]]}${x[3]!=='hi'?' — ब्राउज़र के अनुवाद से पढ़ें':''}</small>`:''}</span></div>`).join('')}</div>
+  const pub=[...new Set(it.src.filter(x=>x[0]==='news').map(x=>x[1]))];
+  $('#dB').innerHTML=`<div class="blk"><h3>कितनी पक्की है</h3><p>${it.own?'यह विषय आपने जोड़ा है। तथ्य ख़ुद जाँचें।':it.n>=3?`${it.n} स्वतंत्र प्रकाशनों ने छापी। व्यापक कवरेज है, फिर भी आँकड़े मूल ख़बर से मिलाएँ।`:it.n===2?'2 स्वतंत्र प्रकाशनों ने छापी। पोस्ट से पहले दोनों पढ़ें।':'अभी सिर्फ़ 1 प्रकाशन में मिली। दूसरा स्रोत मिलने तक रुकना बेहतर है।'}</p>${pub.length?`<p class="lab">${esc(pub.join(', '))}</p>`:''}${it.gt?`<p>इस विषय से जुड़ी Google सर्च: ${it.gt.toLocaleString('en-IN')}+</p>`:''}${it.fc?`<div class="note">मिलता-जुलता फ़ैक्ट-चेक: <a href="${esc(it.fc[2])}" target="_blank" rel="noopener">${esc(it.fc[0])}</a> (${esc(it.fc[1])})</div>`:''}</div>
+  <div class="blk"><h3>मूल स्रोत — वीडियो बनाने से पहले पढ़ें</h3>${it.src.map(x=>`<div class="src"><span class="k">${K[x[0]]}</span><span><a href="${esc(x[2])}" target="_blank" rel="noopener">${esc(x[1])}</a>${x[4]?`<br>${esc(x[4])}`:''}${x[3]?`<br><small class="lab">भाषा: ${LN[x[3]]}${x[3]!=='hi'?' — ब्राउज़र के अनुवाद से पढ़ें':''}</small>`:''}</span></div>`).join('')}</div>
   <div class="blk"><h3>हर प्लेटफ़ॉर्म पर ताज़ा चर्चा खोजें</h3><div class="links">${links(it).map(l=>`<a href="${esc(l[1])}" target="_blank" rel="noopener">${l[0]}</a>`).join('')}</div><p class="lab">Facebook की सार्वजनिक पोस्टें इस स्कैन में सीधे नहीं निकाली जा सकीं — ऊपर का लिंक Facebook पर यही विषय खोलता है।</p></div>`;
  }else{
   const bars=[['ताज़गी (लाइव)',Math.round(fresh(it))],['जुड़ाव संकेत',it.e],['भावनात्मक असर',it.m],['दर्शक-मेल',it.f],['सर्च रुचि',it.q]];
   const h=hrs(it),when=h<6?'अभी — अगले 1–2 घंटे में पोस्ट करें':it.ev?'घटना से एक दिन पहले और उसी दिन सुबह':'आज शाम 7–10 बजे (IST) — सामान्य अनुमान, अपने Insights से मिलाएँ';
   $('#dB').innerHTML=`<div class="blk"><h3>वायरल-संभावना ${s}% · ${lab(s)}</h3>${bars.map(b=>`<div class="w" style="grid-template-columns:130px minmax(0,1fr) 40px"><span>${b[0]}</span><div class="track"><i style="width:${b[1]}%"></i></div><b>${b[1]}</b></div>`).join('')}</div>
-  ${it.hist.length>1?`<div class="blk"><h3>कवरेज कैसे बढ़ी</h3><div class="hs" role="img" aria-label="स्रोत ${it.hist[0][1]} से ${it.hist[it.hist.length-1][1]} हुए">${it.hist.map(x=>`<i style="height:${Math.round(x[1]/it.hist[it.hist.length-1][1]*100)}%" title="${x[1]} स्रोत · ${esc(fmtT(new Date(x[0])))}"></i>`).join('')}</div><div class="hl"><span>${it.hist[0][1]} स्रोत · ${esc(fmtT(new Date(it.hist[0][0])))}</span><span>${it.hist[it.hist.length-1][1]} स्रोत · ${esc(fmtT(new Date(it.hist[it.hist.length-1][0])))}</span></div></div>`:''}
+  ${it.hist.length>1?`<div class="blk"><h3>कवरेज कैसे बढ़ी</h3><div class="hs" role="img" aria-label="स्रोत ${it.hist[0][1]} से ${it.hist[it.hist.length-1][1]} हुए">${it.hist.map(x=>`<i style="height:${Math.round(x[1]/it.hist[it.hist.length-1][1]*100)}%" title="${x[1]} प्रकाशन, ${esc(fmtT(new Date(x[0])))}"></i>`).join('')}</div><div class="hl"><span>${it.hist[0][1]} प्रकाशन, ${esc(fmtT(new Date(it.hist[0][0])))}</span><span>${it.hist[it.hist.length-1][1]} प्रकाशन, ${esc(fmtT(new Date(it.hist[it.hist.length-1][0])))}</span></div></div>`:''}
   <div class="blk"><h3>क्यों चलेगा</h3><p>${esc(it.w)}</p></div>
   <div class="blk"><h3>पोस्ट करने का सही समय</h3><p>${esc(when)}</p></div>
   <div class="blk"><h3>तथ्य-जाँच और जोखिम</h3><p>${esc(it.risk)}</p></div>
@@ -1088,7 +1137,7 @@ function dAct(){$('#dSv').textContent=isSv(cur.id)?'सेव है':'सेव
 function open(id){
  const it=find(id);if(!it){toast('यह विषय अब साइट से हट चुका है');return}
  cur=it;tab='cap';hush();
- $('#dM').innerHTML=`<span class="tag" style="background:rgba(255,255,255,.18);color:#fff;border-color:transparent">${esc(cur.c)}</span><span>${esc(age(cur))}</span><span>वायरल-संभावना ${score(cur)}%</span>${rising(cur)?`<span>बढ़ रहा है · +${rise(cur)} स्रोत</span>`:''}`;
+ $('#dM').innerHTML=`<span class="tag">${esc(cur.c)}</span><span>${esc(age(cur))}</span><span>स्कोर ${score(cur)}%</span><span>${cur.own?'आपका जोड़ा विषय':cur.n===1?'सिर्फ़ 1 प्रकाशन':cur.n+' प्रकाशन'}</span>${rising(cur)?`<span class="up">बढ़ रहा है: +${rise(cur)} प्रकाशन</span>`:''}`;
  $('#dT').textContent=cur.t;dAct();body();$('#dr .pn').scrollTop=0;
  const d=$('#dr');if(d.classList.contains('on'))return;
  push('dr',()=>{d.classList.remove('on');d.setAttribute('aria-hidden','true');hush();render()});
@@ -1112,7 +1161,7 @@ const appUrl=id=>location.href.split(/[?#]/)[0]+(id?'#t='+id:'');
 const shareTxt=it=>it.t+(it.src[0]?'\n\nस्रोत: '+it.src[0][1]+'\n'+it.src[0][2]:'')+(it.own?'':'\n\nट्रेंड रडार पर: '+appUrl(it.id));
 async function share(text){if(navigator.share)try{await navigator.share({text});return}catch(e){if(e.name==='AbortError')return}await copy(text)}
 function brief(){return [...pool()].filter(i=>inWin(i,win)).sort((a,b)=>score(b)-score(a)).slice(0,5)}
-function briefTxt(){return `टॉप 5 विषय · ${H[mode].name} · ${fmtT(new Date())}\n\n`+brief().map((i,n)=>`${n+1}. ${i.t}\n   संभावना ${score(i)}% · ${i.n} स्रोत${i.src[0]?'\n   '+i.src[0][2]:''}`).join('\n\n')+'\n\nपोस्ट से पहले मूल ख़बर से तथ्य जाँचें।'}
+function briefTxt(){return `टॉप 5 विषय · ${H[mode].name} · ${fmtT(new Date())}\n\n`+brief().map((i,n)=>`${n+1}. ${i.t}\n   संभावना ${score(i)}% · ${i.n} प्रकाशन${i.src[0]?'\n   '+i.src[0][2]:''}`).join('\n\n')+'\n\nपोस्ट से पहले मूल ख़बर से तथ्य जाँचें।'}
 let talking=null;
 function hush(){try{speechSynthesis.cancel()}catch(e){}if(talking){talking.textContent=talking.dataset.o;talking.setAttribute('aria-pressed','false');talking=null}}
 function say(btn,text){
@@ -1155,9 +1204,9 @@ function posterTab(){
 function wrap(g,t,w){const o=[];for(const p of t.split('\n')){let l='';for(const x of p.split(/\s+/)){const n=l?l+' '+x:x;if(l&&g.measureText(n).width>w){o.push(l);l=x}else l=n}if(l)o.push(l)}return o}
 async function draw(){
  const c=$('#pc');if(!c)return;
- try{await Promise.all([document.fonts.load('800 80px Mukta','कA'),document.fonts.load('600 40px Mukta','कA')])}catch(e){}
+ try{await Promise.all([document.fonts.load('800 80px "Anek Headline"','कA'),document.fonts.load('600 40px Anek','कA')])}catch(e){}
  if(!c.isConnected)return;
- const [,w,h]=SZ[po.f],g=c.getContext('2d'),A=md(cur)==='m'?'#1d4ed8':'#e4002b',ff=' Mukta,"Noto Sans Devanagari","Nirmala UI",sans-serif';
+ const [,w,h]=SZ[po.f],g=c.getContext('2d'),A=md(cur)==='m'?'#17349f':'#c20d2a',ff=' "Anek Headline",Anek,"Noto Sans Devanagari","Nirmala UI",sans-serif';
  c.width=w;c.height=h;
  const img=po.img,bg=po.st==='acc'?A:po.st==='dark'?'#0f0f11':'#ffffff',lite=po.st==='lite'&&!img,ink=lite?'#121214':'#fff',P=Math.round(w*.075);
  g.fillStyle=bg;g.fillRect(0,0,w,h);
@@ -1168,13 +1217,13 @@ async function draw(){
  const ts=Math.round(w*(po.f==='yt'?.03:.038));g.font='800 '+ts+'px'+ff;const tw=g.measureText(cur.c).width,th=ts*1.75;
  g.fillStyle=po.st==='acc'&&!img?'#fff':A;g.fillRect(P,top,tw+ts*1.2,th);g.fillStyle=po.st==='acc'&&!img?A:'#fff';g.fillText(cur.c,P+ts*.6,top+th*.54);
  g.font='800 '+ts+'px'+ff;g.fillStyle=ink;g.fillText(H[md(cur)].ig,P,bot-ts*.6);
- g.textAlign='right';g.font='600 '+ts+'px'+ff;g.fillText(new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'long',year:'numeric'}).format(new Date()),w-P,bot-ts*.6);g.textAlign='left';
+ g.textAlign='right';g.font='600 '+ts+'px'+ff.replace('"Anek Headline",','');g.fillText(new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'long',year:'numeric'}).format(new Date()),w-P,bot-ts*.6);g.textAlign='left';
  g.fillRect(P,bot-ts*1.9,w-2*P,Math.max(2,w*.003));
  let y=bot-ts*2.6;
- if(po.sub.trim()){g.font='600 '+ts+'px'+ff;const L=wrap(g,po.sub.trim(),w-2*P).slice(0,2);y-=L.length*ts*1.4;L.forEach((l,i)=>g.fillText(l,P,y+ts*1.4*(i+.5)));y-=ts*.5}
+ if(po.sub.trim()){g.font='600 '+ts+'px'+ff.replace('"Anek Headline",','');const L=wrap(g,po.sub.trim(),w-2*P).slice(0,2);y-=L.length*ts*1.4;L.forEach((l,i)=>g.fillText(l,P,y+ts*1.4*(i+.5)));y-=ts*.5}
  const room=y-(top+th+ts*.8);let z=Math.round(w*(po.f==='yt'?.115:.15)),L;
- for(;z>24;z-=2){g.font='800 '+z+'px'+ff;L=wrap(g,po.h.trim()||cur.t,w-2*P);if(L.length*z*1.28<=room&&L.every(l=>g.measureText(l).width<=w-2*P))break}
- y-=L.length*z*1.28;L.forEach((l,i)=>g.fillText(l,P,y+z*1.28*(i+.5)));
+ for(;z>24;z-=2){g.font='800 '+z+'px'+ff;L=wrap(g,po.h.trim()||cur.t,w-2*P);if(L.length*z*1.16<=room&&L.every(l=>g.measureText(l).width<=w-2*P))break}
+ y-=L.length*z*1.16;L.forEach((l,i)=>g.fillText(l,P,y+z*1.16*(i+.5)));
 }
 const poBlob=()=>new Promise(r=>$('#pc').toBlob(r,'image/png'));
 async function poShare(){const f=new File([await poBlob()],'trend-radar.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]}))try{await navigator.share({files:[f]});return}catch(e){if(e.name==='AbortError')return}dl(f.name,f);toast('यहाँ सीधे शेयर नहीं हो सकता — PNG डाउनलोड किया')}
@@ -1325,15 +1374,16 @@ async function pull(manual){
   if(!r.ok)throw new Error('http');
   offline=r.headers.get('x-tr-cache')==='1';const j=await r.json();
   if(!j||!Array.isArray(j.p)||!Array.isArray(j.m)||isNaN(Date.parse(j.scan)))throw new Error('bad');
-  live=true;
+  live=true;HL=j.health&&j.health.all?j.health:null;
   if(j.scan===SCAN&&booted){if(manual)toast('अभी कोई नया अपडेट नहीं');tick();return}
   const seen=booted?new Set(D.p.concat(D.m).map(keyOf)):new Set(ls.get('tr-seen2',[]));
   D={p:j.p,m:j.m};SCAN=j.scan;norm(false);
+  GT=arr(j.gt).filter(x=>x&&x.q&&x.n>0).map(x=>({q:String(x.q),n:+x.n,u:x.news&&x.news[0]&&/^https:\/\//.test(x.news[0][2])?String(x.news[0][2]):'https://www.google.com/search?q='+encodeURIComponent(x.q)}));
   let n=0;const nm={p:0,m:0};
   for(const k of ['p','m'])for(const it of D[k]){it.nu=seen.size>0&&!seen.has(keyOf(it));if(it.nu){n++;nm[k]++}}
   ls.set('tr-seen2',D.p.concat(D.m).map(keyOf));swCfg();
   if(n)alertNew(n,nm);
-  if(!layers.length)render();
+  if(!layers.length){render();sweep()}
  }catch(e){offline=live&&!navigator.onLine;if(!booted)live=false;if(manual)toast(live?'जाँच नहीं हो सकी — थोड़ी देर बाद फिर कोशिश होगी':'यहाँ लाइव डेटा-फ़ाइल उपलब्ध नहीं है')}
  if(!shown)render();
  if(!booted){booted=true;entry()}tick();
@@ -1350,7 +1400,7 @@ $('#chk').addEventListener('click',()=>pull(true));
 try{if(window.Notification&&Notification.permission==='default')$('#ntf').hidden=false}catch(e){}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()>nextAt-POLL+30000)pull(false)});
 /* लाइव साइट पर ताज़ा डेटा आने तक ढाँचा दिखाओ, पुराना अंदरूनी डेटा नहीं */
-if(/^http/.test(location.protocol)&&!window.claude){head();$('#top5').innerHTML='<div class="sk card big"></div>'+'<div class="sk"></div>'.repeat(4);renderQ()}else render();
+if(/^http/.test(location.protocol)&&!window.claude){head();$('#top5').innerHTML='<div class="sk big"></div><div>'+'<div class="sk"></div>'.repeat(4)+'</div>';renderQ()}else render();
 tick();
 if('serviceWorker' in navigator&&!window.claude&&window.top===window){navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{reg0=r;swCfg()}).catch(()=>{});navigator.serviceWorker.addEventListener('message',e=>{if(e.data&&e.data.open&&find(e.data.open))open(e.data.open);else pull(false)})}
 window.addEventListener('online',()=>pull(false));window.addEventListener('offline',()=>{offline=true;tick()});

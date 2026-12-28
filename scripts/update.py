@@ -29,6 +29,7 @@ import math
 import os
 import re
 import sys
+import time
 import xml.etree.ElementTree as ET
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
@@ -47,7 +48,7 @@ KEEP_AUTO_H = int(os.getenv("TR_KEEP_AUTO_HOURS", "48"))     # स्वचा�
 KEEP_DAYS = int(os.getenv("TR_KEEP_DAYS", "7"))              # क्यूरेटेड विषय कितने दिन रहें
 AUTO_PER_MODE = int(os.getenv("TR_AUTO_PER_MODE", "18"))     # हर रन में कितने स्वचालित विषय
 MAX_ITEMS = int(os.getenv("TR_MAX_ITEMS", "40"))
-MAX_TRANSLATE = int(os.getenv("TR_MAX_TRANSLATE", "40"))     # हर रन में अधिकतम नए अनुवाद
+MAX_TRANSLATE = int(os.getenv("TR_MAX_TRANSLATE", "60"))     # हर रन में अधिकतम नए अनुवाद
 YT_EVERY_H = int(os.getenv("TR_YT_EVERY_HOURS", "2"))        # YouTube का मुफ़्त कोटा बचाने के लिए
 TRANSLATE = os.getenv("TR_TRANSLATE", "on") != "off"
 EMAIL = os.getenv("MYMEMORY_EMAIL", "").strip()
@@ -293,6 +294,7 @@ def fetch(url, what):
             return r.content
         except Exception as e:
             err = e
+            time.sleep(3 * attempt)   # 429/अस्थायी रुकावट: थोड़ा रुककर एक बार और
     print(f"  फ़ीड विफल {what}: {str(err)[:120]}", file=sys.stderr)
     return None
 
@@ -352,11 +354,25 @@ def google_trends():
             news = [[(x.findtext(ns + "news_item_title") or "")[:160], x.findtext(ns + "news_item_source") or "", x.findtext(ns + "news_item_url") or ""]
                     for x in it.iter(ns + "news_item")]
             q = (it.findtext("title") or "").strip()
-            if q and n:
+            if q and n and not JUNK.search(q):
                 out.append({"q": q[:80], "n": int(n), "news": [x for x in news if x[2].startswith("https://")][:3]})
     except Exception as e:
         print(f"  Google Trends पढ़ा नहीं गया: {e}", file=sys.stderr)
     return sorted(out, key=lambda x: -x["n"])[:25]
+
+
+def searched(trends):
+    """जो अभी सबसे ज़्यादा खोजा जा रहा है उसकी ख़बरें; खोजे गए सारे शब्द शीर्षक में हों तभी।"""
+    top = trends[:12]
+    out = []
+    with ThreadPoolExecutor(5) as ex:
+        for t, rows in zip(top, ex.map(lambda t: gnews(t["q"], "en" if t["q"].isascii() else "hi", "राष्ट्रीय"), top)):
+            q = toks(t["q"])
+            for c in rows:
+                if q and q <= toks(c["title"]):
+                    c["gt"] = t["n"]
+                    out.append(c)
+    return out
 
 
 def fact_checks():
@@ -396,9 +412,9 @@ def youtube(q, lang, cat):
     return out
 
 
-def collect(mode):
-    cands = []
-    with ThreadPoolExecutor(8) as ex:
+def collect(mode, trends=()):
+    cands = searched(trends) if mode == "p" else []
+    with ThreadPoolExecutor(5) as ex:
         jobs = [ex.submit(headlines, *h) for h in HEADS] if mode == "p" else []
         jobs += [ex.submit(gnews, q, lang, cat) for lang, q, cat in QUERIES[mode]]
         for j in jobs:
@@ -428,15 +444,15 @@ def readable(t):
 # ---------- अनुवाद (मुफ़्त, कैश के साथ) ----------
 class Translator:
     def __init__(self, cache):
-        self.cache, self.budget, self.down = cache, MAX_TRANSLATE, False
+        self.cache, self.budget, self.used, self.down = cache, MAX_TRANSLATE, 0, False
 
-    def __call__(self, text, src):
+    def __call__(self, text, src, peek=False):
         if src == "hi":
             return text
         key = hashlib.md5((src + "|" + text).encode()).hexdigest()[:16]
         if key in self.cache:
             return self.cache[key] if readable(self.cache[key]) else None
-        if not TRANSLATE or self.down or self.budget <= 0:
+        if peek or not TRANSLATE or self.down or self.budget <= 0:
             return None
         params = {"q": text[:450], "langpair": f"{src}|hi"}
         if EMAIL:
@@ -451,6 +467,7 @@ class Translator:
             print(f"  अनुवाद विफल: {e}", file=sys.stderr)
             return None
         self.budget -= 1
+        self.used += 1
         self.cache[key] = t
         return t if readable(t) else None
 
@@ -488,7 +505,7 @@ def verify(chosen, cands):
         words = [w for w in SPLIT.split(head["title"]) if w.lower().replace("\u093c", "") in rare][:4]
         return gnews(" ".join(words), head["lang"], head["cat"]) if len(words) >= 2 else []
 
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(5) as ex:
         for cl, found in zip(todo, ex.map(one, todo)):
             have = {c["url"] for c in cl["items"]} | {(c["source"], c["title"]) for c in cl["items"]}
             for c in found:
@@ -502,7 +519,7 @@ def rank(cl):
     top = any(c.get("top") for c in cl["items"])
     vph = max([c.get("vph", 0) for c in cl["items"]] + [0])
     hrs = (NOW - parse_iso(max(c["ts"] for c in cl["items"]))).total_seconds() / 3600
-    return 12 * min(n, 8) + (15 if top else 0) + (25 if vph > 5000 else 12 if vph > 1000 else 0) + max(0, 24 - hrs)
+    return 12 * min(n, 8) + (15 if top else 0) + (15 if any(c.get("gt") for c in cl["items"]) else 0) + (25 if vph > 5000 else 12 if vph > 1000 else 0) + max(0, 24 - hrs)
 
 
 def pick(cls):
@@ -563,6 +580,8 @@ def build(mode, chosen, tr):
     for cl in merged:
         items = cl["items"]
         head = items[0]
+        if not cl["hi"] and head["lang"] != "en":  # अनुवाद नहीं मिला: जाँचे बिना न दिखाओ, अगले रन में फिर मौक़ा
+            continue
         if JUNK.search(cl["hi"] or ""):  # अनुवाद के बाद पता चला कि यह सिर्फ़ बुलेटिन है
             continue
         langs = sorted({c["lang"] for c in items}, key=LANGS.index)
@@ -582,7 +601,9 @@ def build(mode, chosen, tr):
         for c in items:
             if len(facts) >= 3:
                 break
-            ft = c["title"] if c["lang"] == "hi" else (tr(c["title"], c["lang"]) or c["title"])
+            ft = c["title"] if c["lang"] == "hi" else cl["hi"] if c is head else tr(c["title"], c["lang"], peek=True)
+            if not ft:   # अनुवाद-कोटा शीर्षकों के लिए बचाओ
+                continue
             tk = toks(ft)
             if any(len(tk & o) >= 0.7 * max(1, min(len(tk), len(o))) for o in told):
                 continue   # वही शीर्षक दूसरे शब्दों में — नया तथ्य नहीं
@@ -603,7 +624,7 @@ def build(mode, chosen, tr):
         out.append(growth({
             "id": "a" + hashlib.md5(head["url"].encode()).hexdigest()[:10], "auto": 1, "c": cat,
             "ts": max(c["ts"] for c in items), "l": langs, "t": title[:160], "s": s[:700],
-            "n": nsrc, "v": vph, "top": top, "m": 85 if strong else 60, "f": 92 if mode == "m" else 80, "q": 75 if strong else 65,
+            "n": nsrc, "v": vph, "top": top, "gt": max(c.get("gt", 0) for c in items), "m": 85 if strong else 60, "f": 92 if mode == "m" else 80, "q": 75 if strong else 65,
             "kw": short(title, 40), "en": head["title"][:80] if head["lang"] == "en" else "", "keys": [cat, LN[head["lang"]]],
             "hooks": [f"{'ब्रेकिंग' if hot else 'बड़ी ख़बर'}: {sh}", f"{cat} से जुड़ी बड़ी ख़बर — {sh}", f"{sh} — पूरा मामला क्या है?"],
             "facts": facts, "ask": ASK[mode],
@@ -664,7 +685,7 @@ def merge(old, new, corpus=(), mode="p"):
     for it in old:
         age = NOW - parse_iso(it.get("ts"))
         limit = dt.timedelta(hours=KEEP_AUTO_H) if it.get("auto") else dt.timedelta(days=KEEP_DAYS)
-        if it.get("auto") and (JUNK.search(it.get("t", "")) or all(x[1].lower() in SKIP_SOURCES for x in it.get("src", [])) or off_topic(it, mode)):
+        if it.get("auto") and (JUNK.search(it.get("t", "")) or all(x[1].lower() in SKIP_SOURCES for x in it.get("src", [])) or off_topic(it, mode) or not (readable(it["t"]) or it.get("l") == ["en"])):
             continue
         if it.get("ever") or age < limit:
             keep[it["id"]] = it
@@ -708,7 +729,7 @@ def main():
     tr = Translator(prev.get("tx", {}))
     trends, checks = google_trends(), fact_checks()
     print(f"Google Trends: {len(trends)} सर्च, फ़ैक्ट-चेक: {len(checks)}")
-    got = {m: collect(m) for m in ("p", "m")}
+    got = {m: collect(m, trends) for m in ("p", "m")}
     health = {"at": iso(NOW), "ok": FEED["ok"], "all": FEED["all"], "gt": len(trends)}
     print(f"फ़ीड: {FEED['ok']}/{FEED['all']} चलीं")
     if FEED["ok"] < 0.4 * FEED["all"]:
@@ -719,6 +740,7 @@ def main():
     changed = False
     for mode in ("p", "m"):
         cands = got[mode]
+        tr.budget = MAX_TRANSLATE // 2   # दोनों अकाउंट को बराबर अनुवाद
         print(f"[{mode}] {len(cands)} ख़बरें, {len({c['lang'] for c in cands})} भाषाएँ")
         new = build(mode, verify(pick(clusters_of(cands)), cands), tr) if cands else []
         merged = merge(prev.get(mode, []), new, tr.cache.values(), mode)
@@ -736,7 +758,7 @@ def main():
         prev["scan"] = iso(NOW)
     prev.pop("h", None)
     save(prev)
-    print("बदलाव सहेजे:" if changed else "कोई नई ख़बर नहीं", prev.get("scan"), f"(नए अनुवाद: {MAX_TRANSLATE - tr.budget})")
+    print("बदलाव सहेजे:" if changed else "कोई नई ख़बर नहीं", prev.get("scan"), f"(नए अनुवाद: {tr.used})")
     return 0
 
 
