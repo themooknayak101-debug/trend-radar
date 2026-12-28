@@ -1,120 +1,17 @@
 {
- "scan": "2026-12-28T08:24:39Z",
+ "scan": "2026-12-28T08:56:34Z",
  "p": [
-  {
-   "id": "a54eef0f433",
-   "auto": 1,
-   "c": "विदेश",
-   "ts": "2026-12-28T08:13:16Z",
-   "l": [
-    "hi"
-   ],
-   "t": "जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके गए पत्थर",
-   "s": "AajTak (हिंदी) की रिपोर्ट के मुताबिक: जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके गए पत्थर। 6 प्रकाशनों ने यह ख़बर दी।",
-   "n": 6,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "जीरो लाइन से लौटीं शेख हसीना,…",
-   "en": "",
-   "keys": [
-    "विदेश",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके…",
-    "विदेश से जुड़ी बड़ी ख़बर — जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके…",
-    "जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "AajTak: जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके गए पत्थर",
-    "First India News: बांग्लादेश सीमा से वापस भारत लौटीं शेख हसीना",
-    "BBC: शेख़ हसीना पेट्रापोल बॉर्डर पहुँचीं, कहा- चाहे जो हो, मैं अपने वतन वापस जाऊंगी"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#WorldNews",
-    "#विदेश",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "जीरो लाइन से लौटीं शेख…",
-    "विदेश"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVUZCOC1rVWRzVWRvLTF3cWZlaXFaOVhtQ0psb0dVWkd5TmwwLWE3ekRzeVYwOUEzT3B6RnViUWpReVFxNUdDV0NkYW80Q0I4MjJJQWJoMGdhcWpWenp5cmZHX2FfNEVXNjhDUWk1N1Bhdm9veUJxVnVaUXVqVmFxXzZxcEdVS0I1R2xRVDNEWFN3NzE2TWVGbGZDOWFaLTlJVktacGFLUmN2Rks5ZDdGVXhTSkM4LWxCMFZ3?oc=5",
-     "hi",
-     "जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके गए पत्थर"
-    ],
-    [
-     "news",
-     "First India News",
-     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GR2FrSkVqMXc2NVRMRFY4TlZraURkcWhxdnlfNUpfWW1UdlhPN1pQRHBYVVVVSEVTUjBzSm5UYWQ3YzNIdlozNTVKR3NaQ0FycFlSMHpQREQ?oc=5",
-     "hi",
-     "बांग्लादेश सीमा से वापस भारत लौटीं शेख हसीना"
-    ],
-    [
-     "news",
-     "BBC",
-     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hbzFwNkJfd0JKcGFqbVpueUNmeU9JVlhhNXc3cnpDdUdSMThlWWp6WnZ3aWUyczRrbFVQa2lLb2VQd0tRejg2RUJETkZ1Yi1lcTMtdjdOYXhiZDh1?oc=5",
-     "hi",
-     "शेख़ हसीना पेट्रापोल बॉर्डर पहुँचीं, कहा- चाहे जो हो, मैं अपने वतन वापस जाऊंगी"
-    ],
-    [
-     "news",
-     "ThePrint Hindi",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmdtSm5Ydmt1V2U0Y0p6d0UtMGZCSVhQeldDRmEzb3lZbWZiVU5rOWVXR0FvdHYwR0wwM21fWHFWaVlWcFBNblNQbHZXS3ptT2wyTC1leUdlU2poOXU1Z3pMVzNnZTFMaG5WQkl0Nl83UEpTMHBWMlpGN0JmSThlVlg5c1pmWFJFM0RvUTdqRWNCZEhMVmxOeWFHaEptLUV0OTBxUnRnNWd2dWxlLVE2OXNKWDJLUdIBuwFBVV95cUxPNzFxbjQteGtheXhNb256UlB4RmJYODlYZERqWDM0NzlrUVNSSlMzWDFEVHREekhRN0dXNWUwNDFEOEx6dzdWNTRaVUNNdnNpTmR4a0tPZ0NSN2d2RU5tZVVlQXFrOFpmWGY5a2s2Y3hNUEc2ekFFVDEwUnBWdURNZXlHWHNlaGVlVVZnTGdkTHlTYmk2ZkJpM2RGY2tXckFVeGcxRGotaUhSOUFNaDBMTjAtemhKcnU5cVJv?oc=5",
-     "hi",
-     "मुझे अपने देश में प्रवेश नहीं करने दिया गया : बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना"
-    ],
-    [
-     "news",
-     "Jagran",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWVNNF9IU2dBZVg1ZHdVNTloN1JJSlRZb2t1ZTNoRTRuQjA0MDNGdTFST0JfTVprTFY1bnJOa181Zjg4N3N6eHVHSmFxbG92a2d4Y1dnU29QR0ZvMUplbk9CNkVSa1UwY09TaFJvTWJEZ0plQUhWUVNMM3J4RlNZY3RzbV9rRzEtaW1aMGttUUo4b0RFSFBTb3JuMEU5eEJYODhfVEdiZENBT1NiMEJZN1d3SkY?oc=5",
-     "hi",
-     "अवामी लीग को रोकने के लिए बांग्लादेश सरकार ने सेना को दी पूरी छूट, बेनापोल बॉर्डर पर पसरा सन्नाटा"
-    ],
-    [
-     "news",
-     "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcUJ5U2pwUUYyLVdhMUw4b01PMHhiRjh2d0p6aFpib2xRNDRxQm9aUUU2VlphRkhGVDJKaGdKVHplVzFJNDFCaUxHM25JS2tUTlJxYXdlbVFydWdJb3MzOGxzNG9TckVQXzlndGVEalNRenpHSHNWTGJDT2JZTkNVdVN2QXFHc0FRZGoxa3V0NElYSnlFLWJfaW4yYXF4ZW45UUNWUHgxM3E0NW1HZkc3YlJLQWRsbHZpcldWcmNKYnBjTGxFMkc2RU9VN2NqN1I5TnlaS2lSWGF3UFB0X1JhUDd1ZUk5ZTAzZXhJ?oc=5",
-     "hi",
-     "बांग्लादेश के हालात नाजुक: भारतीयों को सलाह- प्रदर्शन वाले इलाकों में जाने से बचें, कैंपस में ही रहें छात्र"
-    ]
-   ],
-   "e": 95,
-   "sig": [
-    "6 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:24:39Z",
-     6
-    ]
-   ]
-  },
   {
    "id": "a82b14b9986",
    "auto": 1,
    "c": "राजनीति",
-   "ts": "2026-12-28T08:10:51Z",
+   "ts": "2026-12-28T08:48:16Z",
    "l": [
     "en"
    ],
-   "t": "संसद का शीतकालीन सत्र, पाँचवाँ दिन LIVE: बीजेपी ने विपक्ष पर 'आदिवासियों की उपेक्षा' का आरोप लगाया; अनुसूचित जनजाति समुदायों के लिए मोदी की कोशिशों पर प्रकाश डा",
+   "t": "संसद का शीतकालीन सत्र, पाँचवाँ दिन LIVE: बीजेपी ने विपक्ष पर 'आदिवासियों की उपेक्षा' का आरोप लगाया; अनुसूचित जनजाति समुदायों के लिए मोदी की कोशिशों पर प्रकाश डाला",
    "s": "The Hindu (अंग्रेज़ी) की रिपोर्ट के मुताबिक: संसद का शीतकालीन सत्र, पाँचवाँ दिन LIVE: बीजेपी ने विपक्ष पर 'आदिवासियों की उपेक्षा' का आरोप लगाया; अनुसूचित जनजाति समुदायों के लिए मोदी की कोशिशों पर प्रकाश डाला। मूल शीर्षक: “Winter Session of Parliament Day 5 LIVE: BJP accuses Opposition of 'ignoring tribals'; highlights Modi's outreach to Scheduled Tribes communities”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 8,
+   "n": 10,
    "v": 0,
    "top": 1,
    "gt": 0,
@@ -134,8 +31,8 @@
    ],
    "facts": [
     "The Hindu: संसद का शीतकालीन सत्र, पाँचवाँ दिन LIVE: बीजेपी ने विपक्ष पर 'आदिवासियों की उपेक्षा' का आरोप लगाया; अनुसूचित जनजाति समुदायों के…",
-    "NDTV: भाजपा सोमवार को होने वाली आदिवासी बहस में संभवतः सिर्फ़ आदिवासी सांसदों को उतारेगी",
-    "5 प्रकाशनों में यह ख़बर"
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
@@ -160,10 +57,24 @@
     ],
     [
      "news",
+     "News On AIR",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdHd6ODlQSG5vdHp0X3hXYUlWM1NuTW9HU0d3UjhQQU5Iek9hTkFzUEkwb3VvUUZ5bnRiSGh4aFJUQmI5cjJ0RmhFdDFVeHA5SXNUd2ZrT3FMT3l6M25xYVlUTGJBVXlyR2FpQzFIY0hyYjFTSnhhSGdYRnJycTZLSGo1NzlHQ0lrLTMwZUYtdEMzdkROQU0xc2tMUVVsYWxjcTc4MDBHZUpzWU9lZHBVT3dYaHplYkZncWd2TFdkVERwc0t3WktETlBjdnlKWnM?oc=5",
+     "en",
+     "Lok Sabha takes up discussion on ensuring dignity, opportunities and inclusive development of tribals"
+    ],
+    [
+     "news",
      "The New Indian Express",
      "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN0VxZXhTbElTaGxYUTVKSXlYeVZCRnY2LVd3czRjTmVwVElPWUZ6LXFzbXNFYm1iT1pZUlNGVFhmRXRFeFVSMFAwWklaWWg0VzZKd1lmeGthNl8ybFhfVG1CYkRiQTF3M1NJX3Jja01RLU05dVpvaEw5WWZuenlPaUtiajFkeklJeEFGR2RRcHlvd0FyLUZfMU4xbkpTanV3ZllrdExnQ0otRDJvMm9sOTRR0gG_AUFVX3lxTE9Hakl0c0VtTmhjWVV1cmhoY1huNkYzN3ozNUVhWEN5RFlBZFFGX0JYMWc2N0JONGkxUFQ4R0JKM19iM24zVXVWY3VmRWF6Z0VEQ0xXd2NBeV9xU1lvMTJPZ3k4em5hVnBVd1R5SkJ0U2p0RldlQWFLdmVyUU93SkJfZ29xY29hSGd1MUctWkZtNkY1NWZkZ01Rc0RNTndOdDhZdmRXODlaREVJY0w3SDBEMl9NcmwweDhheENwaF9R?oc=5",
      "en",
      "Lok Sabha gears up for full-day debate on tribal rights today"
+    ],
+    [
+     "news",
+     "ThePrint",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNFBlUTc2elNRZTdSYmU1MnpKQzY0VnlzQ0R6R3RROFhDUHRtWW4zZ3RpVGRySV95ZVpnZmtCSHVtQTQxVndGMEVOZUNDdEY5QjdlRm5RRlJxSzBqUnVPNFJpOHVvU0I4U0x1OXRUUjFPbEpubXE3UFNoMkl4amFLSS1aZDIyZ0ZuYzRDZGNoMDVqY05XQWYtRGZXQXUwVTRmSUtlME9JSlNTQ0RSa1VlRk9MN0Fxb0IwcmRhb0NLeHnSAcYBQVVfeXFMUFlndkVWUnVaWkZlRzRLdzgyZ0VwdmNQRC1oTG1YZHBlZWJwMWtxbGlwM2UtZHB3SEFTc2FpTjJFNnhHVjhNYXF6ckFxdFVPWTJXYkNaM2RjNGpodzBXMUM1a2VpRnlia0dXRTEyek50TG5URE9kOVRYcG1uekZiM1l1cjdZVWhzLURyQmg5MFBjTjVPbE1JSjVhUmZ0QWZZOGRkX2tCS3BKa2NVX3RpZG9WUjF1Nk5yLWktbnJHREhweUtjNGdB?oc=5",
+     "en",
+     "Nabin meets BJP’s tribal MPs, party says Congress politicising Chhattisgarh Assembly siege"
     ],
     [
      "news",
@@ -210,10 +121,10 @@
    ],
    "e": 98,
    "sig": [
-    "8 प्रकाशनों में, 1 भाषा में",
+    "10 प्रकाशनों में, 1 भाषा में",
     "Google News की मुख्य सुर्खी"
    ],
-   "w": "8 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "10 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2026-12-28T08:10:02Z",
@@ -222,6 +133,594 @@
     [
      "2026-12-28T08:22:02Z",
      8
+    ],
+    [
+     "2026-12-28T08:56:34Z",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "a54eef0f433",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-28T08:42:25Z",
+   "l": [
+    "hi"
+   ],
+   "t": "LIVE: शेख हसीना को बांग्लादेश जाने से रोका गया, भारत की तरफ वापस लौटीं, ढाका में बिगड़े हालात, कई के मारे ज",
+   "s": "India TV Hindi (हिंदी) की रिपोर्ट के मुताबिक: LIVE: शेख हसीना को बांग्लादेश जाने से रोका गया, भारत की तरफ वापस लौटीं, ढाका में बिगड़े हालात, कई के मारे ज। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 7,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "LIVE: शेख हसीना को बांग्लादेश जाने से…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: LIVE: शेख हसीना को बांग्लादेश जाने से रोका गया, भारत की…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — LIVE: शेख हसीना को बांग्लादेश जाने से रोका गया, भारत की…",
+    "LIVE: शेख हसीना को बांग्लादेश जाने से रोका गया, भारत की… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "India TV Hindi: LIVE: शेख हसीना को बांग्लादेश जाने से रोका गया, भारत की तरफ वापस लौटीं, ढाका में बिगड़े हालात, कई के मारे ज",
+    "BBC: शेख़ हसीना पेट्रापोल बॉर्डर पहुँचीं, कहा- चाहे जो हो, मैं अपने वतन वापस जाऊंगी",
+    "Amar Ujala: बांग्लादेश के हालात नाजुक: भारतीयों को सलाह- प्रदर्शन वाले इलाकों में जाने से बचें, कैंपस में ही रहें छात्र"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "LIVE: शेख हसीना को…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "India TV Hindi",
+     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVk9YaHc3QnlSdlNaV201M25LQVJmTTB0b2lwbjlMVTBZWVhZSzNUcVgxSldkSm1sb21iYUkwUkdEUlVfZzdzOXlNbWtmUUJ6S1E5ZDFyMk9xUi1xaXFoVUtkV3VRMjdxNVJqcS12SnlvU1Z2dDJ3RVBUNGt4NGtqWE5LVTFIWG1rMTE3cVFXVzktYjEyRkxRVkRDdHc5eEhlSmstS2ZaQmcxOVpRSmJybS1ScVhILXRzRGZpOEhnLTVoSEdPTEt2UlozRHdhVkNvS2dmbC04OHI1UmhaLWJBU3R5UkNuT0tZb0dQeVBB?oc=5",
+     "hi",
+     "LIVE: शेख हसीना को बांग्लादेश जाने से रोका गया, भारत की तरफ वापस लौटीं, ढाका में बिगड़े हालात, कई के मारे ज"
+    ],
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hbzFwNkJfd0JKcGFqbVpueUNmeU9JVlhhNXc3cnpDdUdSMThlWWp6WnZ3aWUyczRrbFVQa2lLb2VQd0tRejg2RUJETkZ1Yi1lcTMtdjdOYXhiZDh1?oc=5",
+     "hi",
+     "शेख़ हसीना पेट्रापोल बॉर्डर पहुँचीं, कहा- चाहे जो हो, मैं अपने वतन वापस जाऊंगी"
+    ],
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcUJ5U2pwUUYyLVdhMUw4b01PMHhiRjh2d0p6aFpib2xRNDRxQm9aUUU2VlphRkhGVDJKaGdKVHplVzFJNDFCaUxHM25JS2tUTlJxYXdlbVFydWdJb3MzOGxzNG9TckVQXzlndGVEalNRenpHSHNWTGJDT2JZTkNVdVN2QXFHc0FRZGoxa3V0NElYSnlFLWJfaW4yYXF4ZW45UUNWUHgxM3E0NW1HZkc3YlJLQWRsbHZpcldWcmNKYnBjTGxFMkc2RU9VN2NqN1I5TnlaS2lSWGF3UFB0X1JhUDd1ZUk5ZTAzZXhJ?oc=5",
+     "hi",
+     "बांग्लादेश के हालात नाजुक: भारतीयों को सलाह- प्रदर्शन वाले इलाकों में जाने से बचें, कैंपस में ही रहें छात्र"
+    ],
+    [
+     "news",
+     "ThePrint Hindi",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmdtSm5Ydmt1V2U0Y0p6d0UtMGZCSVhQeldDRmEzb3lZbWZiVU5rOWVXR0FvdHYwR0wwM21fWHFWaVlWcFBNblNQbHZXS3ptT2wyTC1leUdlU2poOXU1Z3pMVzNnZTFMaG5WQkl0Nl83UEpTMHBWMlpGN0JmSThlVlg5c1pmWFJFM0RvUTdqRWNCZEhMVmxOeWFHaEptLUV0OTBxUnRnNWd2dWxlLVE2OXNKWDJLUdIBuwFBVV95cUxPNzFxbjQteGtheXhNb256UlB4RmJYODlYZERqWDM0NzlrUVNSSlMzWDFEVHREekhRN0dXNWUwNDFEOEx6dzdWNTRaVUNNdnNpTmR4a0tPZ0NSN2d2RU5tZVVlQXFrOFpmWGY5a2s2Y3hNUEc2ekFFVDEwUnBWdURNZXlHWHNlaGVlVVZnTGdkTHlTYmk2ZkJpM2RGY2tXckFVeGcxRGotaUhSOUFNaDBMTjAtemhKcnU5cVJv?oc=5",
+     "hi",
+     "मुझे अपने देश में प्रवेश नहीं करने दिया गया : बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZlF3bWhDWGZUV1dHMmdXUmpUenVkN0tjdE5NYjVVSThzTTgtNWYzQTVUNXY3U3ZrVGFaSVNzaEVrX1JieVpkTHV1WGJaVW10R243RVRtRE1tZUEtUGxWcVY1N2xsNVcyV2ZhWF9JaW5UbnhERXFJQXFQTGN4TXJJSWM1QWpTT2p5SU5HZ0VfWnJndEtXWVFiUVVySW05cHFIc2xlNU9JY1hLVXBhMGtQcXJuMU1xOXV0NzBoZUxib2pWM0U?oc=5",
+     "hi",
+     "हरीश रावत ने शेख हसीना को दी बधाई, मतदाता सूची पर भाजपा को घेरा"
+    ],
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVUZCOC1rVWRzVWRvLTF3cWZlaXFaOVhtQ0psb0dVWkd5TmwwLWE3ekRzeVYwOUEzT3B6RnViUWpReVFxNUdDV0NkYW80Q0I4MjJJQWJoMGdhcWpWenp5cmZHX2FfNEVXNjhDUWk1N1Bhdm9veUJxVnVaUXVqVmFxXzZxcEdVS0I1R2xRVDNEWFN3NzE2TWVGbGZDOWFaLTlJVktacGFLUmN2Rks5ZDdGVXhTSkM4LWxCMFZ3?oc=5",
+     "hi",
+     "जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके गए पत्थर"
+    ],
+    [
+     "news",
+     "First India News",
+     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GR2FrSkVqMXc2NVRMRFY4TlZraURkcWhxdnlfNUpfWW1UdlhPN1pQRHBYVVVVSEVTUjBzSm5UYWQ3YzNIdlozNTVKR3NaQ0FycFlSMHpQREQ?oc=5",
+     "hi",
+     "बांग्लादेश सीमा से वापस भारत लौटीं शेख हसीना"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWVNNF9IU2dBZVg1ZHdVNTloN1JJSlRZb2t1ZTNoRTRuQjA0MDNGdTFST0JfTVprTFY1bnJOa181Zjg4N3N6eHVHSmFxbG92a2d4Y1dnU29QR0ZvMUplbk9CNkVSa1UwY09TaFJvTWJEZ0plQUhWUVNMM3J4RlNZY3RzbV9rRzEtaW1aMGttUUo4b0RFSFBTb3JuMEU5eEJYODhfVEdiZENBT1NiMEJZN1d3SkY?oc=5",
+     "hi",
+     "अवामी लीग को रोकने के लिए बांग्लादेश सरकार ने सेना को दी पूरी छूट, बेनापोल बॉर्डर पर पसरा सन्नाटा"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "7 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:24:39Z",
+     6
+    ],
+    [
+     "2026-12-28T08:56:34Z",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ad4c50eb37b",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2026-12-28T08:35:06Z",
+   "l": [
+    "ta"
+   ],
+   "t": "राष्ट्रपति ट्रम्प ने क्यूबा पर अमेरिकी हमले की घोषणा की।",
+   "s": "Polimer News (तमिल) की रिपोर्ट के मुताबिक: राष्ट्रपति ट्रम्प ने क्यूबा पर अमेरिकी हमले की घोषणा की।। मूल शीर्षक: “கியூபா மீது அமெரிக்கா தாக்குதல் நடத்தியதாக அதிபர் டிரம்ப் அறிவிப்பு.”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 7,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "राष्ट्रपति ट्रम्प ने क्यूबा पर अमेरिकी…",
+   "en": "",
+   "keys": [
+    "विदेश",
+    "तमिल"
+   ],
+   "hooks": [
+    "ब्रेकिंग: राष्ट्रपति ट्रम्प ने क्यूबा पर अमेरिकी हमले की घोषणा की।",
+    "विदेश से जुड़ी बड़ी ख़बर — राष्ट्रपति ट्रम्प ने क्यूबा पर अमेरिकी हमले की घोषणा की।",
+    "राष्ट्रपति ट्रम्प ने क्यूबा पर अमेरिकी हमले की घोषणा की। — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Polimer News: राष्ट्रपति ट्रम्प ने क्यूबा पर अमेरिकी हमले की घोषणा की।",
+    "Hindu Tamil Thisai: क्यूबा के तट पर अमेरिकी युद्धपोत: क्या ट्रंप अगली लड़ाई की तैयारी कर रहे हैं?",
+    "5 प्रकाशनों में यह ख़बर"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "राष्ट्रपति ट्रम्प ने…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Polimer News",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxONXhkeEtvWUZLZHB1clEwNEowWjVJSVhsY2s0NUpITkFmeVNHNVlrS0N6VWdlRTJEd2ZvSnU2MWVRUlR6OUJHYnhwSnY2Q25LR0lpMFFiUUUxNTh2WnlITUtJcVVKWUJQTUNpRW5fanhoMmNmM2FENDJ4cGVfMDNqZkFkVlJqM3dyVjFtQ2tWRDVIN0w1?oc=5",
+     "ta",
+     "கியூபா மீது அமெரிக்கா தாக்குதல் நடத்தியதாக அதிபர் டிரம்ப் அறிவிப்பு."
+    ],
+    [
+     "news",
+     "DinaMani",
+     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBud0ZXOGMyMm9WWEZ1OWZ0aTlTeGZ0TnBPQXI1TDRHRXZBUWh2ZXhwZUV2NDcwbWVxR0w3UXA5b0RNajNrMUFDUXgteDlUUkExcU5wTzBOQWNtVkxPZzQtdnJXLUtvR29EZTlnVNIBekFVX3lxTE9Oanl0dTJqSkgzb05ISlVHQlhMQkVfcVZxblBWeTd2ZkFHQ2ZzYWgzZDY3QzBKcUZkaHl2UG85SVpmUW9uOEFGWE1pMjU3N3FHM3dvdGRKZ056a3YwTi1WTldJX0lreUtudDE4WkEtQmhMb3dJZGVwOXln?oc=5",
+     "ta",
+     "கியூபா மீது அமெரிக்கா தாக்குதல்!"
+    ],
+    [
+     "news",
+     "Hindu Tamil Thisai",
+     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFFhaFBHVzNzWVlQUE5kVWUwcEpyUkg1Wm5rS1AySmRJUU1DRjRrT0xGdWozS0ZzaUxiUVk5cWRYS1Q0RnpuYXJfWnlJWUhPUlhCbzJpakl1S2pkZ040UDZUZm90MDN5a2JkYU1tcW5nSWh1N2w2V1pkM3UxbEhTTmNYalRad2o4dDlkZ1E5Q2MwTlhoVko3ekN0akY3YmRa0gGuAUFVX3lxTE83TjFYUk8yWl9rWFdZSXdrc0traVYtSVYtMm5EcVFoM3RuM2QyLS1ud2tEU0dRVHJFaGNsUUNQTU5wTmZqM0tfV0wyeXo0SzJaZ2JCdjRFS0x4eHpQWm1XMXV0OVQ3WFVaMnFCSmFEMkdmWlhUNmVvRlRXSmFndW9EQ3hLSzllLXlZdDFzSnZFVHJWQmQydEJCbkkyei1hNEJlNW9USnIzWXlqQ2FEQQ?oc=5",
+     "ta",
+     "கியூபா கடல் பகுதியில் அமெரிக்க போர்க் கப்பல்: அடுத்த போருக்கு தயாராகும் ட்ரம்ப்?"
+    ],
+    [
+     "news",
+     "Dinamalar",
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdkNiUEZxVWZyN25SNkF4bGxPQUZFdVRuZE56YVpPekNDUkVCMC16QkxhVTBCOVNFcTRyM1RzOW5kZUxBRG1OUExvMW50SkU5aDZneVBOODZJYUYyY1doeVZBekVjZXJPNUJ4RTg3WUhPYTU3ak5GRWY2Y1RvS1NFN1FZVXJkNEdjMkFLOElMZmhIZjFJM3pJNVNKejQyNmdfN2xoSlprRzlTdFhnT05uZERvcmxEN0xFLS1weUVrb2ZyVDgzcmFsNW43S0lhSnZ6cU5fWjFLNEdGeWJuWnJaMw?oc=5",
+     "ta",
+     "அமெரிக்கா - கியூபா இடையே அதிகரிக்கும் பதற்றம்; அதிபர் டிரம்ப் சொல்வது இதுதான்!"
+    ],
+    [
+     "news",
+     "Vikatan",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVXNxQkFWQWZaQWJXUVdvOXlIdVFKMklEWGZObnlkSURZWVFGQ3FYZWtrdUlSSjM2S3FCc19GVDhCRmFOUDc4dWEyMm9wVEo0YktHY3dZX2dEXzRkaXF1M2staVdsai1XbWNROHpJX0NNZS1BVUdyU29Rd2FSNjFSWWRzUkpzQ0JkZG1CTm9BaklvZzd2SUdROEMyWjlNbFpGeDc3MGZ30gGzAUFVX3lxTE5pX0k4YmFrWTNYOENfLTdlOFNlaXcxOXBRSm92Qkd4VzdaNXAtbWNqWVNLNDRQdzBUMFVyMERncVAySHVyWTdBbDV0WjY3eGJWVjNra0VpVFloc05GT25SVmRicWFHc1JvTkZyTW9CLTZpSTdya043NmQ1bzlvQ2pmWVF1c3hENnBnOWFLZmxxZDB5MTJJeXZBRHozaFFPLTYxOHpKNm1CenFkcjhIV3FIN2Zz?oc=5",
+     "ta",
+     "Cuba: கியூபா மீது பயங்கர தாக்குதல்: \"அமெரிக்காவுக்கு எதிரான நடவடிக்கையில் ஈடுபட்டால். !\" - ட்ரம்ப்"
+    ],
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01MVFYTzBLMHJ2Sko2Q3paWk5RbzFwbkVfQ3duQ0dpWElHaHVHbzhsUkRKTzFNdUU2U29YSzdYYlRPZFR2eFp0SURMeUlPbjNFdjZQc2lCak1MZUR0?oc=5",
+     "ta",
+     "கியூபா மீது அமெரிக்கா ராணுவத் தாக்குதல் நடத்தியதாக டிரம்ப் அறிவிப்பு"
+    ],
+    [
+     "news",
+     "DinaMani",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM0J6cTFMYVlDTkdLWGotUWFnQTlULXJ5QklrdVJJaWY0RE1WaVFiXzJfRGw3YlVFMlJCMEk3OGlmM3lnOWVNR3FLUjhZOTR0c01KMmp0VXJneDJuZWFMdXZ5LVRZTnU3VW9yV0xXemw5WjA4RjluMU1JRmdVeGpPUUtmQXZSRWhtN0N2UzVQYXBjWHNyU0NkMjJEdGhZT3V5WUpmeTktN0U5eGp0YmNBYXFYbi1pVDhzZ2FFeGNwVWxRQWJn0gHSAUFVX3lxTE5PZ0hHSGtocXpfLUtjZW5VOUVWVVd3MHZCRGFEc1pFSmswcXdRdXF2cFN1eGdJMDNlQS1SQzB3UmRIbU1sNVR5NmhQSllVZXlOY19meVFrMjVzMEpES01DOVROcXNicGt2NS1DdDFvR2Y5WGtQYmRUcXVNM3hTRXBBaTR6YnEtVUxfcmo2and1VWxTYmhzODE1NllBYlhDcUNGczN6ZGt6SzBDNF9SYU11VWRvV3RZcEc4UTQ2LUZCQ3kyMU5Mb2U0aXNOWkRUUDA0QQ?oc=5",
+     "ta",
+     "அமெரிக்கா - கியூபா இடையிலான போர்ப் பதற்றம்: மத்தியஸ்தம் செய்யும் பணியில் கரீபியன் குழு"
+    ],
+    [
+     "news",
+     "News 7 Tamil",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFc1alpUb24xQldFUEF3ODlCWnhmcXFickNPc1ZtWUJtVkQzQjA0SVlSWE1GVVVmSGFoelFKQjJzRy1ackNCOTZQTGRDb2ZRMjhhVExRSThvSUtYYW1lS3RfYzhwSVkwNjZtdXBBcnBBWVZNRDRITXBKLUE0eEZVYWV4QUtVUEF4bjFSeS1xR2NJRG96anBac1hYV3J0V3VhOXVuUnVFdl9xZ0Z4NGQxdGNXR3VYX1NVWmdQSVZ3?oc=5",
+     "ta",
+     "“கியூபா மீது அமெரிக்கா தாக்குதல் நடத்தியது; ராணுவத் தளம், கடற்படை கப்பல் கட்டும் தளம் அழிப்பு!” – டிரம்ப்"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "7 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:10:02Z",
+     5
+    ],
+    [
+     "2026-12-28T08:22:02Z",
+     6
+    ],
+    [
+     "2026-12-28T08:56:34Z",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "ab4ba706469",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-28T08:34:01Z",
+   "l": [
+    "en"
+   ],
+   "t": "Nothing Phone (4c) की कीमत लॉन्च से पहले ही 23,999 रुपये बताई गई",
+   "s": "shattered.io (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Nothing Phone (4c) की कीमत लॉन्च से पहले ही 23,999 रुपये बताई गई। मूल शीर्षक: “Nothing Phone (4c) Listed at INR 23,999 Before Launch”। 10 प्रकाशनों ने यह ख़बर दी।",
+   "n": 10,
+   "v": 0,
+   "top": 1,
+   "gt": 2000,
+   "m": 60,
+   "f": 80,
+   "q": 73,
+   "kw": "Nothing Phone (4c) की कीमत लॉन्च से…",
+   "en": "Nothing Phone (4c) Listed at INR 23,999 Before Launch",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Nothing Phone (4c) की कीमत लॉन्च से पहले ही 23,999 रुपये…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Nothing Phone (4c) की कीमत लॉन्च से पहले ही 23,999 रुपये…",
+    "Nothing Phone (4c) की कीमत लॉन्च से पहले ही 23,999 रुपये… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "shattered.io: Nothing Phone (4c) की कीमत लॉन्च से पहले ही 23,999 रुपये बताई गई",
+    "10 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Nothing Phone (4c) की…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "shattered.io",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSjlWRmdmY25FUXZXbDNqLVUyY2VMQmlES28td2lOSDRqcVQxZzkteFp3T0hULXZrNHhiMVBiMjNLOGlMMWM0akxNOEdibDl1SlE4VW1PQ1VZUHZyX2U4aGtFa2s1RnRKdldkUHJaRXFPU01DNXJ5TERQMmxNTDlNcVdxTkQ0ZUNyQ3hsOEx3?oc=5",
+     "en",
+     "Nothing Phone (4c) Listed at INR 23,999 Before Launch"
+    ],
+    [
+     "news",
+     "91Mobiles",
+     "https://news.google.com/rss/articles/CBMiigFBVV95cUxQemlhLXNHUU5ReF9mQUJtNUxWcG5LSDNmWHBzWkU4bjBOQmduM3NIQjRHNDZpdW5VZ1NLRjBuRFhRdlJNcll1SmRXTWRSblE4OENvaXlrNVdXWWVvNFFDTWExOEd1S1Fzd0RqSHo4TlZIdXhrNWJRRWd1eVhfX1ZXTWhaVUFyLWVyaEHSAY8BQVVfeXFMTVU2VUFkRW1HVHVhVVE2bHNvQkdXR25Ndm9zbkc5azMwWWtNNldqQ2IzSmFWWGc2VF93Ym5zcV9sZ3NWNHBFcWtRMzM4ZlZid2loRFF2RVo4MUtfY213WjZFQUprLVROZGRfb2tpWS11OS1nOUtrTjFtSUVnVzZmRC1Jc1oxV1Z2SVlnbmM4N3c?oc=5",
+     "en",
+     "Nothing Phone (4c) listed on Flipkart ahead of India launch"
+    ],
+    [
+     "news",
+     "GSMArena.com",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPakxoTWFmWVRQU2I4dDFmTVlZdjc3cXMzVWZWa3BSWUl4c0ZOcTF3dmRSUzN3aXRsX3o3Y2xidEQ0bWx0Y3lyZkUyQ0JyS3BGUW1GWWhfVnZvMFN2Tk1tQV91Y29IcUc2WTFxcUJUc1o5aTMxMW92V3MtNnlwS3h3cHhjMHJnSk1PUXU3Rzd5Q29Pd1lV0gGQAUFVX3lxTE1RaUdvdXc0U2lDWEhGT1Rrb2lyQkFMNWZjdnlnX2FJalRadDRkNWc4RnFLczh5S2I5UFFkS3hULWRfUnFWU2lCYmNVbWJvNXpUeVdQX1owWVd4UUd4NXJ6VjU4dHdvUzhjUlZzSk4tMVZ3cWRmcDBhSTN2bzE3dGQzbENVNUl5SVVaX2RBY1JkTw?oc=5",
+     "en",
+     "Nothing Phone (4c) to launch next week, design teased - GSMArena.com news"
+    ],
+    [
+     "news",
+     "The Hindu",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzQwRHdsaEJrSDJmX2I1Q0t2ZnFRaHItSWN5YjVGYmpCQWh1M3oxZ0xMR0FmM3pMTXhGRElBSW9yTmNaZHJ4Z2ZwQnRLYktBWEJ4SzNtbzNhN3p6Y1FmUDRXVW5kLXJ6ajNQdE5hdFF5V0xvRmNzdUlmQU1YRGIzck41UU0tR185U3NaRlBfeGFOMXRJRmM5cmo5MklzS3JIeTQ3Mm9DSDl5SVdvRS1IYUs1aE9TTUlUWFctNnU1QnY1Q2RTYVE00gHOAUFVX3lxTE8zNWw0Y3FGY3FRakU4cjhxQ1BKOTFDbGlwcHdUVWJRekJOMkxTQ2tfVS1VTEpoUGhJRG9HTHdVOWp1Z2lCQzRsUWltX1hFUEpQX2djRTlWWUZjQi1TU1ZjX3ZXX1ZCN1d6LUJDOGZUbUEwY3RJWThIdXAtWFkzeDZ4QTZnc1A4Y1dSeE5NWmRMTVBtUnJ2N3B0QkF0dnk0VW05aWtfY3F3aVRpeHRXY1hyR3VJMFlpOGRSc0ZodnZLTWlKTmc0TEdHVm5SYWVB?oc=5",
+     "en",
+     "Nothing Phone 4c launched for under ₹25K buyers in India"
+    ],
+    [
+     "news",
+     "FoneArena.com",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVm5FRnZ1NWNXNldlUUNPOFRDQzBiYUxicl9XeDlONW9GSlJaN0g4QUhtcmcwT0RaUHpWSF9XZE9sSXo0OHFMS3doUE0tVDl1WlZOUWc4a3Uxa0JwdExWWjNPWHJ4VW1ObUNSTTdXVS1CMzloNWRKTjV2LWZqTmMtaTlOUC1BdEtOdjVUVU5rd9IBlAFBVV95cUxOS09VMERRS09uRXdoRDF2YnJsbWE5ZXdPaGZTbzhiUHZXNVRkaXRJTVg1dVM2Mmk1b3dBSzZvOVkycFpQaXppc1pMczdNaDI4SGcwVkpERDZ3TFFydzItZWdDbDVobC1fSEUtSmVqOTdSUENzWGtIMHc0SXlWRkpoNVY1eUhlSUkxTUtFVmZmZjF0bVBJ?oc=5",
+     "en",
+     "Nothing Phone (4c) with 6.67″ 120Hz display, 5200mAh battery launched in India"
+    ],
+    [
+     "news",
+     "Zee Business",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZFF1Nmpqdkl3VHdhTGlQdkRWb1UwcDZ3bTEyNm9aUkVrRWJsVExIS2QxemNWMFQtb09EdzJCVWZPa044V2JrTjMtenNLbUtFZjBtaEFDMmhxWi1uWnpBRGZpLUI5bTdrVkRUbFlSaF9hZkF0dnNFQXA5eEFIc1dheFdXeXBZUHJEcVkzX1lNOEdydjJCd0Q2R2ZodVdMNjJkWHpLM1JKZ2U5SWxUYzBrTU92Z0plQ0NMOUtVM2R0SVFtcWtyN0t0dE5ENA?oc=5",
+     "en",
+     "Nothing Phone (4c) Launched in India: Check price, features, camera, battery, sale date & more"
+    ],
+    [
+     "news",
+     "Mashable India",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVG9ub2ZjNVpsYUcxanUtbHBNeHlWcjBJTzRpMnFka2wyeUZqY3FGcTBtQWxmVERWZk9nb0ZWazhnaGswSkJkV3o1aERDVEtod1NuR3cwNUpJWkdOS2tfWXQ0R3NzRUpldFg2ZXl5TWRrRFpQaWFtLU15aWhMaXhnaDJvWWxETUVqaEx3dkNRTlhWaDVxM1hrZ2xsb3dEb0JsLWVUYVFIOGZFT0VtRU4tVXhkWVhyVlRGanVrZnR2THpnaEpmdFprT0FGcWFzUQ?oc=5",
+     "en",
+     "Nothing Phone (4c) Launched in India With 50MP Camera, 5,200mAh Battery And Google Gemini At Rs 23,999"
+    ],
+    [
+     "news",
+     "TelecomTalk",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MVW00ZkpDUGdPWHp0U3ZJNi1PSHlCb3MwNXQ0UElkMlV5UkhoMWFDbl92VFV6dkZRRE1QamVqNTVhYmFfcnBFMWJMdndMRXl3eXQxQ3A4YmNEWXU0eHg0UzRXZloyYno1V0R1cTZJOFE5V3JxVkpJ?oc=5",
+     "en",
+     "Nothing Phone (4c) Launched in India: Specifications and Price"
+    ],
+    [
+     "news",
+     "Livemint",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRkpkdDY1X01lLWlTb1laVE1CVUJFN2FIWjlHeGYxWWQzZDJjV3dVMzg1bDdTakZGWENneUlnelpZTDlxT2lPQlFOZEs5WlhIY0ItSmFpZnQxQVlseEpmQmtCci11UDlBZi1xU21Pc0I2RUdhazlmSUNpMk40RlRaQl9ZVjBjMWRrRWpGZG9EQmhZZUFnTXl0TkE4TDNRb3hlSkZPLWdlb19CSHVWb2owalpBVUtTUkh2SW5PZFhLRlNJdEtNNnN5YjQwZEEtR29Uc2h5amtZX3hSWFJUQTdLNUNhUEFPcm95NEVr?oc=5",
+     "en",
+     "Nothing Phone (4c) with Google Gemini, 50MP camera launched in India: Check price and sale date"
+    ],
+    [
+     "news",
+     "Smartprix",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcENhRG14Uk05NlRoSTZ3TDdHWjJjZUxCMkRVeDBIby1sS3VjaXk0YzU4RUxMSmtaOGJGY3NDeGRHNlMwLXVBZmZMQUdQcHdxTHE0RGowQjQyVHBpN25yU0NYeHNiM19xbEpuRVVxU1dqbmRZUFlEeDYxU25WR3ZaOXZfQTN2R1lpQkx0Z0xVMktPSmhIWE1kUGloTDlhcGtMXzRCWHhMWk4wWm9UeWFzQ1pKLUxyTEdtWnJ3NUE3aVlNR3M?oc=5",
+     "en",
+     "Nothing Phone (4c) Launched in India at ₹23,999 With Dimensity 6300 and 5,200mAh Battery"
+    ],
+    [
+     "news",
+     "FoneArena.com",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVm5FRnZ1NWNXNldlUUNPOFRDQzBiYUxicl9XeDlONW9GSlJaN0g4QUhtcmcwT0RaUHpWSF9XZE9sSXo0OHFMS3doUE0tVDl1WlZOUWc4a3Uxa0JwdExWWjNPWHJ4VW1ObUNSTTdXVS1CMzloNWRKTjV2LWZqTmMtaTlOUC1BdEtOdjVUVU5rd9IBlAFBVV95cUxOS09VMERRS09uRXdoRDF2YnJsbWE5ZXdPaGZTbzhiUHZXNVRkaXRJTVg1dVM2Mmk1b3dBSzZvOVkycFpQaXppc1pMczdNaDI4SGcwVkpERDZ3TFFydzItZWdDbDVobC1fSEUtSmVqOTdSUENzWGtIMHc0SXlWRkpoNVY1eUhlSUkxTUtFVmZmZjF0bVBJ?oc=5",
+     "en",
+     "Nothing Phone (4c) with 6.67″ 120Hz display, 5200mAh battery launched in India"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "10 प्रकाशनों में, 1 भाषा में",
+    "Google पर 2,000+ सर्च",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "10 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:56:34Z",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "a7b1f3cadbb",
+   "auto": 1,
+   "c": "राजनीति",
+   "ts": "2026-12-28T08:25:22Z",
+   "l": [
+    "hi"
+   ],
+   "t": "OPS: पुरानी पेंशन योजना बहाल होगी या नहीं? सरकार ने संसद में किया साफ",
+   "s": "ABP News (हिंदी) की रिपोर्ट के मुताबिक: OPS: पुरानी पेंशन योजना बहाल होगी या नहीं? सरकार ने संसद में किया साफ। 6 प्रकाशनों ने यह ख़बर दी।",
+   "n": 6,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "OPS: पुरानी पेंशन योजना बहाल होगी या…",
+   "en": "",
+   "keys": [
+    "राजनीति",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: OPS: पुरानी पेंशन योजना बहाल होगी या नहीं? सरकार ने संसद…",
+    "राजनीति से जुड़ी बड़ी ख़बर — OPS: पुरानी पेंशन योजना बहाल होगी या नहीं? सरकार ने संसद…",
+    "OPS: पुरानी पेंशन योजना बहाल होगी या नहीं? सरकार ने संसद… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "ABP News: OPS: पुरानी पेंशन योजना बहाल होगी या नहीं? सरकार ने संसद में किया साफ",
+    "Dainik Bhaskar: राज्य कर्मचारियों ने आंदोलन का कार्यक्रम तय किया: 1 से 15 जनवरी तक विरोध, गेट मीटिंग और धरना; पुरानी पेंशन .",
+    "Amar Ujala: Almora News: अल्मोड़ा में पुरानी पेंशन बहाली की मांग तेज, वोट फॉर ओपीएस अभियान का एलान"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#IndianPolitics",
+    "#Politics",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "OPS: पुरानी पेंशन…",
+    "राजनीति"
+   ],
+   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "ABP News",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdllYbWxFOUtlVkNVNU5sWGxMR254UE9BYWt3NXNxLVFwMUNpUkVvS3lpam1xT29EWXpVd01HOGZkZ0s0YjB2ai12LXZtb09CYTRTNjdjWkRFZmVrRlVDaFhjWC1BcEZUTDJpMkVvRF9sbXl5SkNTczlUdkpUeVRFQ0t1WmFxWkVUOEZ5b29BbXVucTBFbk1WS1pwdnZZVThVVWVibUhRaUIwNkdsRkR1Q3NqNUhDV3JTRDVkQlBZUW4zMEg4aWVDWGtDZVXSAdIBQVVfeXFMUE5aTTRkTFJYM1hlbVNwb2ozWnA1WUJ5ZDZSZ19mNVAweTJ3VjRyOXEwV3k4SUZnTmwyUWdrMEtndkQtUGlQc0E2M2xFZ0JWVG9yd3lKdGZwc3gxOGliYWIxS3hjQjlZM2puSVdWcmFIVnpTb09jdmpRS3dibmVDQ2VVOWpvdVo2Ti1YeEZFT3d1Nm84WnZLalZLbF9NWUpHMVA2MFRoSjNFOGF0RFFGZEQwS3FnaWVtVzhXQ1kyYWs5U29TVkE4NnZENVZ1dE52QS1R?oc=5",
+     "hi",
+     "OPS: पुरानी पेंशन योजना बहाल होगी या नहीं? सरकार ने संसद में किया साफ"
+    ],
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vdkhtSEFxcy1ZckZxd0xpQmp6aFdvVXdzQUI2aFcxbEt1Q2JPVUVVX1RyZVhIWUZKUmJrX2tuTldFYm14YlZyTU9OdWJnZElhTVBnSzY1Yw?oc=5",
+     "hi",
+     "पुरानी पेंशन योजना को लेकर सरकार ने संसद में क्या बताया?"
+    ],
+    [
+     "news",
+     "Dainik Bhaskar",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ0lVR3RTTFQzNFpZUEZKZDhGbWdnZUt6RW8zUEc3VnZsZEdvRnRxdFBsN1ZwUHYxNFg5bEFxX2dLNzRFSFI1UW0tTzdmekhrZWhyeUVPenVtZkJWTjhfalpLMUx3SzNYR2NZMFRMeHJGSE8xbG1UOFMwWHBUeDhqUkJFVXRPc1d6NGJGcV93d2NMMEhManpWSXUxbVcwMWI2bHozR2dtV3hoYzYteGhHQkVfd0xVLVU2SUFPRWcxYm44UEtWOG5VY2lhbVFkYzTSAdQBQVVfeXFMTkdSb1FQSmFfbElUSDFFRy1MTlNWV2xyNDVYRjM2NjJ4bzlqYTlqMERBSTEtWUFxZ09Pb0RJVHFja3hjRU9QZ2RXMldHbGM3cUo3TjVPV3hkdVk3RjFMcXlheFFTbmFQRUQ4OVp6VDRCZGl1UUJncm1sLVFUb2Z0MnlyS1EwTGNFeVBxeVA4cmR1UUhWMU5vcHZONjhuNW5nLUI5X1lWU05IQ1NsN0wzeC1aemRkaFpaTFRLZTQ4anhFb004U3BkT1ljOUNHdE50OUIxODU?oc=5",
+     "hi",
+     "राज्य कर्मचारियों ने आंदोलन का कार्यक्रम तय किया: 1 से 15 जनवरी तक विरोध, गेट मीटिंग और धरना; पुरानी पेंशन ."
+    ],
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMingJBVV95cUxPejNOUXZ3NmU1QlBDYXBCYUFlQWFtMFQ3bGduQU9yYVctQjFTa1ZrTXVLQjY2RlQwUHlqRjVFaVRBV3hpcHJhT3VxOUwwVWcwRDNydlhSQWsyd1VRcEJuYXVnV3dSS19XZ2hHY2ltQjVDMDQtb204aUFVT1RRSjNHZUQyNXQzYVo3Y1pqVk1ocTA4M19BRm5NUXNGMHJLUTRuNW82OE95NzJ3Zlhucm8zWjZiZXN0bmdfaGRESFJ3aDAwaVZjNWM1V19PWjYwWF9zVUZNTWNGNVNtRkRJUXN3blp2YU9pUG12LUk0eGg3WGNKMUNUVzhHRGk1ZkNYSlRaQmNDSFppM0w3eHR5Y1dHVHU1YVdXamk3SWxTQW9R0gGjAkFVX3lxTE5hMlY5cTJUOTR0N1dvc21LbXIzN1FCNDVpY3V3bHZ3Tks5cnVSVl85MzhwdmdSR05Sc0VaOG0wS25MWFVYNUFnMXktekdIWmdfWTdienNub0hhMnJKSTI1cWc1dmMyNDVVRmdKYm9ydEk4SWd6VEJZR0RlS0dzYmdFS05Mb0g0a0ZSUTNlYXJueEFfY0tUMUlqVXpTNDBTUTdhMldVVDAtSVU2YW9US3FVaGZNWi1fNUxBZU8yOXhOV3MxSnhyZ3FyTU1oZFNLSE1NYVFJdkp2YW42OEhBWFZuQ0xkTk02MDlvV2kzNzdib0VwZ3dHS3NTdU1aYXliV21Ib3pXMXFLSlNFeU41N3dGYWxCVkhoLVJ3Y0pGZjU2dkFSaw?oc=5",
+     "hi",
+     "Almora News: अल्मोड़ा में पुरानी पेंशन बहाली की मांग तेज, वोट फॉर ओपीएस अभियान का एलान"
+    ],
+    [
+     "news",
+     "Zee Business",
+     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTDJJX0k5MXREVkk5dG0xc2o4ZXE0SjduUDZJXzZkSE1SNzBvWGUzaEhZRV9mbzlaM0t5alpNYjZoSFNLdEVTS1BpSGI5ZmRjV1FSY0RxTlhBbEZNTUVkVkpqbVZfbjRwR3RMRnk1MzJMS1NXbHJ3cS02eW51a1F3ZDM0Q3VBYTJRS2xrdmxqY05LRjZkckJKQ0FVWk40b09Helg1clJGRlRhTlRkSHlROHVuTk1uXzMwYTFPcjhyMzhTM1NhUENyU3hqbVhielEzTW1DdTMwMVNXNHlLTzdFcWdabUNMYU5RZjNMRGZlWVN2WDZy?oc=5",
+     "hi",
+     "23 साल बाद Old Pension Scheme की वापसी? साल खत्म होने से पहले केंद्रीय कर्मचारियों को मिला जवाब! सरकार साफ किया रुख"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU3kyYmkzWWg5LXlpSHB5c1gwRmh1YzBqU2pkeWE1ak9Td2RYbmpuZnRFcmpSbjlhSXh4YVBuVkdtbWlZd3IwaHlaQWp5WDZtSE11RWxYdHhFQlJQTEpJZE4zN1hWZTdBdTNjYXhVM1lGRVNIX1pNaUVxMkl2dU1WNl9DaVBFMENodXRoTzZHanRZaGVFZ2hJNmhjZkRZNXVqa1FBVGR4ejJWZUpGODVQVHpDMHpIcW5z?oc=5",
+     "hi",
+     "उत्तराखंड में पुरानी पेंशन को आर-पार की तैयारी, देहरादून में जुटेंगे प्रदेशभर के कार्मिक"
+    ]
+   ],
+   "e": 95,
+   "sig": [
+    "6 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:56:34Z",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "a8704f82afe",
+   "auto": 1,
+   "c": "अर्थव्यवस्था",
+   "ts": "2026-12-28T08:13:47Z",
+   "l": [
+    "en"
+   ],
+   "t": "नए 7-सीटर मॉडल 2027 में लॉन्च होंगे - महिंद्रा, टाटा, मारुति, रेनॉल्ट",
+   "s": "RushLane (अंग्रेज़ी) की रिपोर्ट के मुताबिक: नए 7-सीटर मॉडल 2027 में लॉन्च होंगे - महिंद्रा, टाटा, मारुति, रेनॉल्ट। मूल शीर्षक: “New 7 Seater Launches 2027 - Mahindra, Tata, Maruti, Renault”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "नए 7-सीटर मॉडल 2027 में लॉन्च होंगे -…",
+   "en": "New 7 Seater Launches 2027 - Mahindra, Tata, Maruti, Renault",
+   "keys": [
+    "अर्थव्यवस्था",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: नए 7-सीटर मॉडल 2027 में लॉन्च होंगे - महिंद्रा, टाटा,…",
+    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — नए 7-सीटर मॉडल 2027 में लॉन्च होंगे - महिंद्रा, टाटा,…",
+    "नए 7-सीटर मॉडल 2027 में लॉन्च होंगे - महिंद्रा, टाटा,… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "RushLane: नए 7-सीटर मॉडल 2027 में लॉन्च होंगे - महिंद्रा, टाटा, मारुति, रेनॉल्ट",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Economy",
+    "#Business",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "नए 7-सीटर मॉडल 2027…",
+    "अर्थव्यवस्था"
+   ],
+   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "RushLane",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbE5qSlhldHhsQ3RXOFNvUXc3WXZhRlpfYThkQnN4dFVyOXhLeVpRb2FReWdSSWtucHBydHB5Wm1vbmF6enZrOWtyblFPYzRubzZpV05oMERsWkg3U0lOcFRsZDVXTUhmLVNJa3dVNmlEbnkyei1kcS1HZ2Q4Tm5OOFFvWDdpajlBMXhkT1QycUFwWHBQLTlOR19B0gGaAUFVX3lxTFBsTmpKWGV0eGxDdFc4U29RdzdZdmFGWl9hOGRCc3h0VXI5eEt5WlFvYVF5Z1JJa25wcHJ0cHlabW9uYXp6dms5a3JuUU9jNG5vNmlXTmgwRGxaSDdTSU5wVGxkNVdNSGYtU0lrd1U2aURueTJ6LWRxLUdnZDhObk44UW9YN2lqOUExeGRPVDJxQXBYcFAtOU5HX0E?oc=5",
+     "en",
+     "New 7 Seater Launches 2027 - Mahindra, Tata, Maruti, Renault"
+    ],
+    [
+     "news",
+     "Gaadiwaadi.com",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLW95N2V6d3gtSmtITXRNTHVjUkpIWVNsUXh1WHpWeXk4TnFlNkdmdE9RQXo4SV9SaDNjckFFeWQ1bWdQLXM2ZTJrTS0xVWZSVDRkdUxtNHdmWVBlUkZLYWh0VVRTcGlDMjZoLXZoUVF4LU1sc2hhVzJrUjVDS1FVdEFR0gGCAUFVX3lxTE4tb3k3ZXp3eC1Ka0hNdE1MdWNSSkhZU2xReHVYelZ5eThOcWU2R2Z0T1FBejhJX1JoM2NyQUV5ZDVtZ1AtczZlMmtNLTFVZlJUNGR1TG00d2ZZUGVSRkthaHRVVFNwaUMyNmgtdmhRUXgtTWxzaGFXMmtSNUNLUVV0QVE?oc=5",
+     "en",
+     "Top 10 Car Launches To Watch Out For In The New Year"
+    ],
+    [
+     "news",
+     "Cartoq",
+     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa3A0Yk40dzViMl9RWGY5akhSc2lYNUN6aVdPY0dwMWJhQnFzSERVeGczVXljdl81Z2FiQ3dhaExCbHc0ZTZ5bUNBTWlBY29fcUR6c1VNb0UtOUtvd0hXbXJoR2hGVnZZeDliN1EyRGEwVWpFYjZWM2tIeDBPLTNlQ2tDcjBpVVFEdGc?oc=5",
+     "en",
+     "5 New Electric Cars Confirmed For The First 2 Months Of 2027: Hyundai IONIQ P To Mahindra Beacon"
+    ],
+    [
+     "news",
+     "NewsBytes",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWFhiWjFYazJCRjkzcVpzSEUwRWNhb1dTdTJrU1pJb1VJbTU2Qy11QXFfNnljU1RBNGdOc0FRenZRcUhrOG9WUldFdVhUVUFBNjhZdVFQTDVVTFpKNTRPcjJwWUVMQjhsYkpuS3ltbVkzMV84NDg4azUzTXF1TU5neXBIbVdFTUgtQ3IwTEY0dlVWZ0ZlUnBQOE5ycnhQTjRBRzNr?oc=5",
+     "en",
+     "Mahindra and Hyundai line up electric SUV debuts in India"
+    ],
+    [
+     "news",
+     "Livemint",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWFhKU0RSZTIwS2MwVmdDb09YN21nUWZxcTJPWk5ScEFoVjVrRmo5TFd5QU9VR2FYM0QtVC1vWWNXRlpBOTB3U1RDR09oaDhibXlfS044b2xVendNYVZERUllWEFvY25PVWNoQlhvQ1ZRX1lYcjE0UlVfa1NoVlRvSmtZTXd5VUxwRjVVSjJHdDZ3cXpCdHBzNlpUNGp1bzFZdDlUTFVEM1QzcmJkNjJEa0lmOUIwSU9TNEhvN0lUemQyVzk2eDZXSVpsdzhOZnRHVWNOMUR6bm9wNE0?oc=5",
+     "en",
+     "Planning to buy an electric car in 2027? 5 new models from Mahindra, Tata, Hyundai and more"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:56:34Z",
+     5
     ]
    ]
   },
@@ -385,6 +884,102 @@
    "hist": [
     [
      "2026-12-28T08:22:02Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a3e8f76b109",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-28T08:00:38Z",
+   "l": [
+    "mr"
+   ],
+   "t": "कपल स्वैपिंग रैकेट का खुलासाः दो मंजिला घर, 50 लोग और पार्टी में पत्नी की अदला-बदली",
+   "s": "ABP Majha (मराठी) की रिपोर्ट के मुताबिक: कपल स्वैपिंग रैकेट का खुलासाः दो मंजिला घर, 50 लोग और पार्टी में पत्नी की अदला-बदली। मूल शीर्षक: “Couple Swapping Racket Exposed: दोन मजली घर, 50 जण आणि पार्टीत पत्नीची अदलाबदली कपल स्वॅपिंग पाहून”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "कपल स्वैपिंग रैकेट का खुलासाः दो…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "मराठी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: कपल स्वैपिंग रैकेट का खुलासाः दो मंजिला घर, 50 लोग और…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — कपल स्वैपिंग रैकेट का खुलासाः दो मंजिला घर, 50 लोग और…",
+    "कपल स्वैपिंग रैकेट का खुलासाः दो मंजिला घर, 50 लोग और… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "ABP Majha: कपल स्वैपिंग रैकेट का खुलासाः दो मंजिला घर, 50 लोग और पार्टी में पत्नी की अदला-बदली",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: मराठी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "कपल स्वैपिंग रैकेट का…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "ABP Majha",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDl6cDN1SUtLS1Q4dDBXM3R1V3lGOUtXbXVpRmNOdFMyODRELW9pakJNdk9sLUlReGtHQzBlbDdFV2Q2SUlOcFAwZXRFU1pac2s0VE5MQndZbnVGX2dHTWNQMjJBUkFsQUpBN0l3eS1XMGhRaWRyS3pJLTZWT1p1bUhqRVZJQWZGQlh0NFNheDLSAZYBQVVfeXFMTlctdGt1VGphVkIxMFMtZXI5dHN6OFNHYXVPbkZoNkIzbFd4SlBlY1I5ODR6N2hMbjRyR09MenFGNGNYRU1fNnZLdU1yajV4UUNabWRxVEZ4azBmNlVBUllQYzdhNUVPSG9icmgwcEswN05NXzJJb0dLN2EzdnFGcWNNajh5WXRLbkkzakhmYklkVXd3alhn?oc=5",
+     "mr",
+     "Couple Swapping Racket Exposed: दोन मजली घर, 50 जण आणि पार्टीत पत्नीची अदलाबदली कपल स्वॅपिंग पाहून"
+    ],
+    [
+     "news",
+     "News18 Marathi",
+     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT1Q1dmdLNVBRTVJ5YWNaVUU5aHY3Y25GbHFFYnFXYjgzOFY5d0JVTVJ5eEVtS3lYSnpYZk1MUi11NXNrUDM3X05GZm5zdkY4N0YzWTlkeUY1UUpVQWx3T2VjX2tqUmJNT29INEUzdlpKeVpkOTV4Vk1tTEh1aFBNeThaVEg0Uzl0SUt6dEY3TnlVY0FnYTlGczc3OGxVYVJoNnpVdnphVVhHY3dmSDd2WW42d1pHZm9IMVY1ckhFdG5pSFJPd2FaSjN6X202dHhFWm9GRkNmd2Faa3UxRnVSdFNmcmJwb3FWMTFVQ3pR?oc=5",
+     "mr",
+     "'वाइफ स्वॅपिंग'चा धक्कादायक प्रकार! 338 जणांचा ग्रुप अन् घाणेरडा खेळ! पोलिसांनी छापा टाकताच आतलं दृश्य पाहून उडाली खळबळ"
+    ],
+    [
+     "news",
+     "Hindusthan Post",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQmFoQ1hUQ2M4NnJTU1Z6dXVHenRUdzducU1HZFMtblRpRWR4QTd5Tk1VX0h3eTBmQW41aDNibFFhZ21HOTJUWVFqd1NZUHVkdndRSGxQR0NXVzlRUkZsbGhGVkVidXJEai1xSElINTN1MGtiTXRLMjF0a0tpcTJJREFJZW9nRnBO?oc=5",
+     "mr",
+     "ख्रिसमसच्या पार्टीत कपल स्वॅपिंग रॅकेटचा पर्दाफाश"
+    ],
+    [
+     "news",
+     "Loksatta",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQakkxS21YRWRkZk1hZm9hcGpZSVlVQnZiclNLcWpidWhOVDVnbENSY3NsTHZxZXBNTTV3bWhGencxOWRGdGxtc2p2bGxnUWlhdEJ2Vk0zaDY2bjM1SmpaRHZLMmZwRnAwU29sTHJOdnN0ekNqYkJVQjRfeTY2NVB0dW1iUUZhOE1qSGZHUm0zOGEzYWpja0c2QkxwVEVWVXROT2pqcXRMLXhhWVJaUTJ1VGxBTjhsdFE?oc=5",
+     "mr",
+     "Couple Swapping Racket: रात्री अडीच वाजता 'फॅन्टसी वर्ल्ड'चा पर्दाफाश, ४ जणांना अटक"
+    ],
+    [
+     "news",
+     "Prahaar.in",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE40TnZ3Q0NhaEROeFlzSjdxa05EdWF3YzU0YVY2cjNVVGhKN2pRUi05QjlSdDdUVF9Uc3BOdFltQVlIWVU1ZGQzbzBBUlI1LU1WaE9PZkZfRk9yRUFKUE1ycHpGLUw2eDJuOWNkWndjT0FOZWM?oc=5",
+     "mr",
+     "Wife Swapping Racket : धक्कादायक! याची बायको त्याला, त्याची बायको. ; गेट-टुगेदरच्या नावाखाली 338 जणांचा काळा धंदा उघड"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:56:34Z",
      5
     ]
    ]
@@ -582,6 +1177,102 @@
    ]
   },
   {
+   "id": "a548082c340",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2026-12-28T07:51:16Z",
+   "l": [
+    "bn"
+   ],
+   "t": "क्यूबा के हवाना बंदरगाह पर अमेरिका का हमला! ट्रंप का दावा है कि ड्रोन और मिसाइल बनाने वाले ठिकानों को नष्ट कर दिया गया है",
+   "s": "Anandabazar Patrika (बांग्ला) की रिपोर्ट के मुताबिक: क्यूबा के हवाना बंदरगाह पर अमेरिका का हमला! ट्रंप का दावा है कि ड्रोन और मिसाइल बनाने वाले ठिकानों को नष्ट कर दिया गया है। मूल शीर्षक: “কিউবার হাভানা বন্দরে হামলা আমেরিকার! ড্রোন, ক্ষেপণাস্ত্র তৈরির ঘাঁটি ধ্বংসের দাবি ট্রাম্পের”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "क्यूबा के हवाना बंदरगाह पर अमेरिका का…",
+   "en": "",
+   "keys": [
+    "विदेश",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "ब्रेकिंग: क्यूबा के हवाना बंदरगाह पर अमेरिका का हमला! ट्रंप का दावा…",
+    "विदेश से जुड़ी बड़ी ख़बर — क्यूबा के हवाना बंदरगाह पर अमेरिका का हमला! ट्रंप का दावा…",
+    "क्यूबा के हवाना बंदरगाह पर अमेरिका का हमला! ट्रंप का दावा… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Anandabazar Patrika: क्यूबा के हवाना बंदरगाह पर अमेरिका का हमला! ट्रंप का दावा है कि ड्रोन और मिसाइल बनाने वाले ठिकानों को नष्ट कर दिया…",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "क्यूबा के हवाना…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Anandabazar Patrika",
+     "https://news.google.com/rss/articles/CBMiggJBVV95cUxQY25XTE94UHdSaU5JUks2cjVlM19hNThleEhfNFZJVll4WTZOdHUzejI4cF9Ua2puWUEyY043eWZCTlYtR1Q3OGhoQlVfYUtscXZiMmgtRkFpajBXQUtCc1dqX3V6MGpRR3F0SnNMWVZFNThfVlhzNERjQWtBOTZfY1duTVhMNE5IN0FpZ3BIWFIzYzUzNGNETTRQS3pReWZ4M0R0VFo2MkduVzdHNklFQmZ2Z0tpWG0yMU9SRTQxNVNuMGZfYjhXMzhERTc0T1lwQy1oWkhLNVl2WklNYlhkalJnZmFOQlA5dl9MbnFRMFRSSnNEUkpHLUZfQTd4QVUzRHfSAYcCQVVfeXFMTzh0VnV0cmFXZFRva21McDJ5WXUyODdIUmQ2cXEzZl9pOXJYZlBqWXdXN0pDZ3k3ZE1GUVh1VURhYnVMc1I0WVdLM2ZIV3J6T0xRcG96UVd0T0pTajVySHBKSXR3WE1ybTNJTGRzR3pJckpNOFRBN1ctZFpUNE9fSl9hd0RwSWp5TmlWN3c5c3BFU1RFSnNDZFdTY2dNRUJrQnRMYXFKeXZrdzlwa0xxYW1BakZfaG5jbnlvS2tlRUNVZV9iT0ZVODhWcUxqRlltUW9HM0ZhUUpqRTF3UUd5Zm5qN0oxc0YzZ3lERlluS3JES2hyQXNhM1l4eTM3ZGhJam9IOVhwMkk?oc=5",
+     "bn",
+     "কিউবার হাভানা বন্দরে হামলা আমেরিকার! ড্রোন, ক্ষেপণাস্ত্র তৈরির ঘাঁটি ধ্বংসের দাবি ট্রাম্পের"
+    ],
+    [
+     "news",
+     "TheWall",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjhWQ0U5aTQ4QkdNRGtmSDlHSnRUSUtWT01jNUhBUzhqNjcxVkFOZ3VVSUtab3F6WXVHSVpQWEY1aHF5amNxMFZLZlFVdXZfOGtGeFlVNzV0U1FlQkdCYW5nVmJsV3g5Zk9ranVmenBzTllZV0FzOWRYZjBoVGJBT3J3V0l2TUd1cFB5d3JCclNRNWY4ZDZBMWhObWhxVmRUZWlaSzM4Zk9iXzJI0gGyAUFVX3lxTE9DVlBsQ2pMM1lEN0l1SHZFb0NpcEhaSUdpOHdhMTZUSlV6eWo5Qi1neWRVMlgyRmh5VndmSlZ3a3dLUjlOYTB0NGpOLUdFR3JHcUx2cGtxX1lHMUdTSG5YVG1nX3R5N2hjTzQ5OVRZR2pFLWxqd3NybHM2TEhtbHFWN1JCdnNLUi1SMG93RXZqWWZQZExaLUpldXNLdTYzem5tSUpkNFRvMHMwZ3ZfVmFDSUE?oc=5",
+     "bn",
+     "হাভানায় মার্কিন সামরিক হামলা, কিউবাকে কড়া হুঁশিয়ারি ট্রাম্পের; কী বললেন মার্কিন প্রেসিডেন্ট?"
+    ],
+    [
+     "news",
+     "Puber Kalom",
+     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DT3VEX3ZfYkx3TXRvTzRaRm5PZU9zek9QTEQ1ckhSUnVMMmstZWl6UXBnX2NsOC1BVGxETHh2amc5VHMzbzk0VExyRm9xVzhBaVVkTjUzeEwwSHprTjctV0phS3ppaW9qbnFR?oc=5",
+     "bn",
+     "কিউবার দোরগোড়ায় ২২টি মার্কিন ট্যাঙ্কার বিমান ও রণতরী"
+    ],
+    [
+     "news",
+     "Aajkaal",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOczlvLW5tMEFTNHlsbzZtY2ExbTlyVDA0Ylo1UkZjdTQtb2ZlY0MwMV9qNk1RYXo0Z3FkUmJDQW93V1JfZUl5WjFDVWtOVE1EanNOWndZQ19pcFlOUVluWDgxaXFoMW5zLWNIRjZHa19hdzhnOU4xWXJ4anJaRlRScUdpWFBEMDF5MU9TMmVvT3FuS0dyZU90dEVyUldCc3hhWmlfcllJaXloakFwcXVhTkM2UQ?oc=5",
+     "bn",
+     "\"কিউবায় হামলা হলে রাজপথে নামুন!\"—ট্রাম্প প্রশাসনকে তুলোধোনা করে মার্কিন নাগরিকদের আহ্বান বামপন্থীদের"
+    ],
+    [
+     "news",
+     "The Business Standard",
+     "https://news.google.com/rss/articles/CBMickFVX3lxTE9PeVNJOEZhM0RQaTBUNS1UWEVjV0FUZUpxc3NRazhUb3JiLXhtR3pDVEJ6NDBNbVA0X0pDWHphVXdIT3h5OXYyaFJBSVF1RG96czFabGFWT21QWmh5aW9aWnlMMGpwN0xidTJsbl9XYU94dw?oc=5",
+     "bn",
+     "কিউবায় হামলা চালাল যুক্তরাষ্ট্র"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:56:34Z",
+     5
+    ]
+   ]
+  },
+  {
    "id": "afd6a0f8731",
    "auto": 1,
    "c": "विदेश",
@@ -692,109 +1383,98 @@
    ]
   },
   {
-   "id": "ad4c50eb37b",
+   "id": "a695054bbb8",
    "auto": 1,
-   "c": "विदेश",
-   "ts": "2026-12-28T07:41:15Z",
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-28T07:44:00Z",
    "l": [
-    "ta"
+    "ml"
    ],
-   "t": "ट्रंप ने क्यूबा पर अमेरिकी सैन्य हमले की घोषणा की",
-   "s": "BBC (तमिल) की रिपोर्ट के मुताबिक: ट्रंप ने क्यूबा पर अमेरिकी सैन्य हमले की घोषणा की। मूल शीर्षक: “கியூபா மீது அமெரிக்கா ராணுவத் தாக்குதல் நடத்தியதாக டிரம்ப் அறிவிப்பு”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 6,
+   "t": "'जिस दिमाग ने भारतीय सेना पर हमला करने की सोची, उसे अब सूरज नहीं देखना चाहिए'; जयसूर्या की 'ऑपरेशन त्राल' का ट्रेलर आया",
+   "s": "Jaihind News (मलयालम) की रिपोर्ट के मुताबिक: 'जिस दिमाग ने भारतीय सेना पर हमला करने की सोची, उसे अब सूरज नहीं देखना चाहिए'; जयसूर्या की 'ऑपरेशन त्राल' का ट्रेलर आया। मूल शीर्षक: “'ഇന്ത്യൻ ആർമിയെ അറ്റാക്ക് ചെയ്യാൻ ചിന്തിച്ച തലച്ചോർ ഇനി സൂര്യനെ കാണരുത്'; ജയസൂര്യയുടെ 'ഓപ്പറേഷൻ ത്രാൾ' ട്രയിലർ എത്തി”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
    "v": 0,
    "top": 1,
    "gt": 0,
-   "m": 60,
+   "m": 85,
    "f": 80,
-   "q": 65,
-   "kw": "ट्रंप ने क्यूबा पर अमेरिकी सैन्य हमले…",
+   "q": 75,
+   "kw": "'जिस दिमाग ने भारतीय सेना पर हमला करने…",
    "en": "",
    "keys": [
-    "विदेश",
-    "तमिल"
+    "राष्ट्रीय",
+    "मलयालम"
    ],
    "hooks": [
-    "ब्रेकिंग: ट्रंप ने क्यूबा पर अमेरिकी सैन्य हमले की घोषणा की",
-    "विदेश से जुड़ी बड़ी ख़बर — ट्रंप ने क्यूबा पर अमेरिकी सैन्य हमले की घोषणा की",
-    "ट्रंप ने क्यूबा पर अमेरिकी सैन्य हमले की घोषणा की — पूरा मामला क्या है?"
+    "ब्रेकिंग: 'जिस दिमाग ने भारतीय सेना पर हमला करने की सोची, उसे अब…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 'जिस दिमाग ने भारतीय सेना पर हमला करने की सोची, उसे अब…",
+    "'जिस दिमाग ने भारतीय सेना पर हमला करने की सोची, उसे अब… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "BBC: ट्रंप ने क्यूबा पर अमेरिकी सैन्य हमले की घोषणा की",
-    "DinaMani: अमेरिका-क्यूबा के बीच युद्ध का तनाव: मध्यस्थता के लिए कैरिबियन समूह",
-    "Hindu Tamil Thisai: क्यूबा के तट पर अमेरिकी युद्धपोत: क्या ट्रंप अगली लड़ाई की तैयारी कर रहे हैं?"
+    "Jaihind News: 'जिस दिमाग ने भारतीय सेना पर हमला करने की सोची, उसे अब सूरज नहीं देखना चाहिए'; जयसूर्या की 'ऑपरेशन त्राल' का ट्रेलर आया",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: मलयालम मीडिया"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
-    "#WorldNews",
-    "#विदेश",
+    "#India",
+    "#BreakingNews",
     "#HindiNews",
     "#Explained"
    ],
    "thumb": [
-    "ट्रंप ने क्यूबा पर…",
-    "विदेश"
+    "'जिस दिमाग ने भारतीय…",
+    "राष्ट्रीय"
    ],
    "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
    "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
    "src": [
     [
      "news",
-     "BBC",
-     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE01MVFYTzBLMHJ2Sko2Q3paWk5RbzFwbkVfQ3duQ0dpWElHaHVHbzhsUkRKTzFNdUU2U29YSzdYYlRPZFR2eFp0SURMeUlPbjNFdjZQc2lCak1MZUR0?oc=5",
-     "ta",
-     "கியூபா மீது அமெரிக்கா ராணுவத் தாக்குதல் நடத்தியதாக டிரம்ப் அறிவிப்பு"
+     "Jaihind News",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdk5QdkFoOENoRHpCdHpDMlIwV1lPSVVTRlM1Y3NhN2djcUZBQjFCN0dKeVdwNWtEVG1OeDVTWjFSdFRHTlNLbjh4bTh2cWhuY0hvcXZZc1FudE9LcWJVN2tXNVRNU3VtTWNGanY3cjF6emVjVkJONm5GQ0R2U2FUNVNKWFBzQzdfMjgwVFJabFhGYjA3Y0p1ZzJhZHZCRTd4N2ltbXhGME8?oc=5",
+     "ml",
+     "'ഇന്ത്യൻ ആർമിയെ അറ്റാക്ക് ചെയ്യാൻ ചിന്തിച്ച തലച്ചോർ ഇനി സൂര്യനെ കാണരുത്'; ജയസൂര്യയുടെ 'ഓപ്പറേഷൻ ത്രാൾ' ട്രയിലർ എത്തി"
     ],
     [
      "news",
-     "DinaMani",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM0J6cTFMYVlDTkdLWGotUWFnQTlULXJ5QklrdVJJaWY0RE1WaVFiXzJfRGw3YlVFMlJCMEk3OGlmM3lnOWVNR3FLUjhZOTR0c01KMmp0VXJneDJuZWFMdXZ5LVRZTnU3VW9yV0xXemw5WjA4RjluMU1JRmdVeGpPUUtmQXZSRWhtN0N2UzVQYXBjWHNyU0NkMjJEdGhZT3V5WUpmeTktN0U5eGp0YmNBYXFYbi1pVDhzZ2FFeGNwVWxRQWJn0gHSAUFVX3lxTE5PZ0hHSGtocXpfLUtjZW5VOUVWVVd3MHZCRGFEc1pFSmswcXdRdXF2cFN1eGdJMDNlQS1SQzB3UmRIbU1sNVR5NmhQSllVZXlOY19meVFrMjVzMEpES01DOVROcXNicGt2NS1DdDFvR2Y5WGtQYmRUcXVNM3hTRXBBaTR6YnEtVUxfcmo2and1VWxTYmhzODE1NllBYlhDcUNGczN6ZGt6SzBDNF9SYU11VWRvV3RZcEc4UTQ2LUZCQ3kyMU5Mb2U0aXNOWkRUUDA0QQ?oc=5",
-     "ta",
-     "அமெரிக்கா - கியூபா இடையிலான போர்ப் பதற்றம்: மத்தியஸ்தம் செய்யும் பணியில் கரீபியன் குழு"
+     "Asianet News Malayalam",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzlCdDFTdE80ZkI5ajNLaXRKMEdMeno1SzQ0N1lFSXV0N0RqMC1DanBVYlhFZ3pLZVFDYVV5dUszOUxaOWdyT0JOc00xSnpZQ2JacDF1Y2UxbVlOSFJVTExGXzZTQlpjaTVlNkgzYUgzdFdyRS1FaW41TXYxenJEdUZ3TjNwbVdReDlxa1dLTUZEeW95ZkxSbTlldHdJVWFwUjE4cjFfc25vU09tdnk4SjRsWdIBuAFBVV95cUxNRUJSZVRjelRzOGxUNEo5UFZFY09yaWVjTTlDUlQ2MGp4Q2YxUlZzNWVZcGJOcEkwSktLNmRvbTJYZWdmQm9VSm1KYm5kNkVsWV9pSE0tNXczd0N6UEE5dVZjVjVpUTNCMUVCUkY1UDQwamRaNEJsYS1XUElHX0VOWWZ1dnlHY0R2OGk5c0Rab2xRT2NQLV9VV0NEejRLU1Z2TkJDd204aURPdzg0MjdZbXhUVnByUFF6?oc=5",
+     "ml",
+     "ആവേശം കൊള്ളിച്ച് 'ഓപ്പറേഷൻ ത്രാൾ' ട്രെയിലർ; ചിത്രം 2027 ജനുവരി 22ന് തിയേറ്ററുകളിലേക്ക്"
     ],
     [
      "news",
-     "Hindu Tamil Thisai",
-     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFFhaFBHVzNzWVlQUE5kVWUwcEpyUkg1Wm5rS1AySmRJUU1DRjRrT0xGdWozS0ZzaUxiUVk5cWRYS1Q0RnpuYXJfWnlJWUhPUlhCbzJpakl1S2pkZ040UDZUZm90MDN5a2JkYU1tcW5nSWh1N2w2V1pkM3UxbEhTTmNYalRad2o4dDlkZ1E5Q2MwTlhoVko3ekN0akY3YmRa0gGuAUFVX3lxTE83TjFYUk8yWl9rWFdZSXdrc0traVYtSVYtMm5EcVFoM3RuM2QyLS1ud2tEU0dRVHJFaGNsUUNQTU5wTmZqM0tfV0wyeXo0SzJaZ2JCdjRFS0x4eHpQWm1XMXV0OVQ3WFVaMnFCSmFEMkdmWlhUNmVvRlRXSmFndW9EQ3hLSzllLXlZdDFzSnZFVHJWQmQydEJCbkkyei1hNEJlNW9USnIzWXlqQ2FEQQ?oc=5",
-     "ta",
-     "கியூபா கடல் பகுதியில் அமெரிக்க போர்க் கப்பல்: அடுத்த போருக்கு தயாராகும் ட்ரம்ப்?"
+     "Express Kerala",
+     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNzM5enlxQXF5YVNydENJc3hrOE0yUTY4VDhfX1g0bFFLTGxER08wV3IzSE5YZGlfcVVWYnFubDVaLWlpeVNmZGE3ZlNRUW44bjE3bEwzV09zdFg1Y2dHU09TUy1TQUxNajFYOXZKQ2hBclc4WGdfblhpeVB3b09ScXBQUWxzWVdPYi1fdE13UThxekx1MzJjVzM2QktXeE5ma1ZRV3VPZ21LS1dsc0s3TWhZUWxSc0ZpQl9pN2YzT0FhWjV1cFp4NkJVMnF1czhMX0R6ZktEWXlscUswNzNOM3NMSVJqWEpm?oc=5",
+     "ml",
+     "‘ഓപ്പറേഷൻ ത്രാൾ’ ട്രെയിലർ പുറത്ത്; കശ്മീർ പോരാട്ടങ്ങളുടെ കഥയുമായി ജയസൂര്യ, റിലീസ് ജനുവരി 22-ന്"
     ],
     [
      "news",
-     "Dinamalar",
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdkNiUEZxVWZyN25SNkF4bGxPQUZFdVRuZE56YVpPekNDUkVCMC16QkxhVTBCOVNFcTRyM1RzOW5kZUxBRG1OUExvMW50SkU5aDZneVBOODZJYUYyY1doeVZBekVjZXJPNUJ4RTg3WUhPYTU3ak5GRWY2Y1RvS1NFN1FZVXJkNEdjMkFLOElMZmhIZjFJM3pJNVNKejQyNmdfN2xoSlprRzlTdFhnT05uZERvcmxEN0xFLS1weUVrb2ZyVDgzcmFsNW43S0lhSnZ6cU5fWjFLNEdGeWJuWnJaMw?oc=5",
-     "ta",
-     "அமெரிக்கா - கியூபா இடையே அதிகரிக்கும் பதற்றம்; அதிபர் டிரம்ப் சொல்வது இதுதான்!"
+     "Mathrubhumi",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFN1ZDR0VTlidVFuUG1iSV9DS3ZERE9KZ1FFcEpHeHo3ZkliOWJ5cVpadnM5bkZCMkU5MVdTN1NBM1VfTnhxQ0t5Qi1vS3oxdjBVdzkzRkw0TTlib2gzVE8yOFpneUdqODBWOUVCTWxobjVJbTZoQ25YYnFUcXh3aW9WWUhLa2lLWlpWMHNYYTFrVU1uMmfSAZsBQVVfeXFMUEJhWFJtS3kxS3JtczkzWGY5ZGVWMnluYmViQURLY0poMDNlcWpJdXB6SGlKT051a1JkNUVhbnAxenJkSXpXaWI1N21wS1RCRGtHb2J0MElVVk4teS1WcUtDbFllQV82R0dnLVYxbWlCUjhVSThjbHZoem9HWDJISGpPQmdaODN0R3R3bUM4eFYyeVVMRktZSzRRSzA?oc=5",
+     "ml",
+     "'അതിർത്തിയിൽ സോൾജിയർ വെടിയേറ്റ് വീണാൽ വെടിവെച്ചവനെ ദൈവം എന്ന് പറഞ്ഞ് ആരാധിക്കാൻ പറ്റുവോ'; 'ഓപ്പറേഷൻ ത്രാൾ' ട്രെയ്‌ലർ | Operation Tral Jayasu"
     ],
     [
      "news",
-     "Vikatan",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVXNxQkFWQWZaQWJXUVdvOXlIdVFKMklEWGZObnlkSURZWVFGQ3FYZWtrdUlSSjM2S3FCc19GVDhCRmFOUDc4dWEyMm9wVEo0YktHY3dZX2dEXzRkaXF1M2staVdsai1XbWNROHpJX0NNZS1BVUdyU29Rd2FSNjFSWWRzUkpzQ0JkZG1CTm9BaklvZzd2SUdROEMyWjlNbFpGeDc3MGZ30gGzAUFVX3lxTE5pX0k4YmFrWTNYOENfLTdlOFNlaXcxOXBRSm92Qkd4VzdaNXAtbWNqWVNLNDRQdzBUMFVyMERncVAySHVyWTdBbDV0WjY3eGJWVjNra0VpVFloc05GT25SVmRicWFHc1JvTkZyTW9CLTZpSTdya043NmQ1bzlvQ2pmWVF1c3hENnBnOWFLZmxxZDB5MTJJeXZBRHozaFFPLTYxOHpKNm1CenFkcjhIV3FIN2Zz?oc=5",
-     "ta",
-     "Cuba: கியூபா மீது பயங்கர தாக்குதல்: \"அமெரிக்காவுக்கு எதிரான நடவடிக்கையில் ஈடுபட்டால். !\" - ட்ரம்ப்"
-    ],
-    [
-     "news",
-     "News 7 Tamil",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaFc1alpUb24xQldFUEF3ODlCWnhmcXFickNPc1ZtWUJtVkQzQjA0SVlSWE1GVVVmSGFoelFKQjJzRy1ackNCOTZQTGRDb2ZRMjhhVExRSThvSUtYYW1lS3RfYzhwSVkwNjZtdXBBcnBBWVZNRDRITXBKLUE0eEZVYWV4QUtVUEF4bjFSeS1xR2NJRG96anBac1hYV3J0V3VhOXVuUnVFdl9xZ0Z4NGQxdGNXR3VYX1NVWmdQSVZ3?oc=5",
-     "ta",
-     "“கியூபா மீது அமெரிக்கா தாக்குதல் நடத்தியது; ராணுவத் தளம், கடற்படை கப்பல் கட்டும் தளம் அழிப்பு!” – டிரம்ப்"
+     "Madhyamam",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxONVNkUW45ZF9hVmxRcEhPdGJzTGVNTFZkdzM3TG9ITzQ5S0lweGhaRGhIdWREcVQwZVktak1xazE1c1IzNTFnelk2amtMeEhHSFRYRF9oMXYyek8zdzNuYksxQVFaUlFGZnA0MzNPU1NXaTFHWnhSb3RCWHM1djNXcW5PSmtzRGxZcE0wNW9n0gGTAUFVX3lxTE8tcG1RMkRiNUdmNGh6azU5MVM3dWhDdG1kZjJ6ZnMwTi04THpNdTlXaUJpR0QycXJFOGx3TEh5cmNrc0dtNG1zSU1ob3oxNVh1dGNsT2RDMlNWdEhNVmNlcDNJbTZaWWZWbUxtWmZTalFCRGNEd2hpSDF0T2RyQk5GMFVWa3FFaFA2SWoxWmVMdk9zUQ?oc=5",
+     "ml",
+     "‘അതിർത്തിയിൽ സോൾജിയർ വീണാൽ വെടിവെച്ചവനെ ദൈവമായി ആരാധിക്കുമോ?’; ആവേശമായി 'ഓപ്പറേഷൻ ത്രാൾ' ട്രെയിലർ |."
     ]
    ],
-   "e": 95,
+   "e": 87,
    "sig": [
-    "6 प्रकाशनों में, 1 भाषा में",
+    "5 प्रकाशनों में, 1 भाषा में",
     "Google News की मुख्य सुर्खी"
    ],
-   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
-     "2026-12-28T08:10:02Z",
+     "2026-12-28T08:56:34Z",
      5
-    ],
-    [
-     "2026-12-28T08:22:02Z",
-     6
     ]
    ]
   },
@@ -909,6 +1589,102 @@
     [
      "2026-12-28T08:17:52Z",
      7
+    ]
+   ]
+  },
+  {
+   "id": "abdde58883e",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2026-12-28T07:23:49Z",
+   "l": [
+    "te"
+   ],
+   "t": "अजित डोभाल: शेख हसीना की बांग्लादेश वापसी की यात्रा। अजित डोभाल की निगरानी में सुरक्षित",
+   "s": "ABP Desam (तेलुगु) की रिपोर्ट के मुताबिक: अजित डोभाल: शेख हसीना की बांग्लादेश वापसी की यात्रा। अजित डोभाल की निगरानी में सुरक्षित। मूल शीर्षक: “Ajit Doval: బంగ్లాదేశ్‌కు షేక్ హసీనా తిరుగు ప్రయాణం. అజిత్ దోవల్ నిఘాలోనే సురక్షితంగా”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "अजित डोभाल: शेख हसीना की बांग्लादेश…",
+   "en": "",
+   "keys": [
+    "विदेश",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "ब्रेकिंग: अजित डोभाल: शेख हसीना की बांग्लादेश वापसी की यात्रा। अजित…",
+    "विदेश से जुड़ी बड़ी ख़बर — अजित डोभाल: शेख हसीना की बांग्लादेश वापसी की यात्रा। अजित…",
+    "अजित डोभाल: शेख हसीना की बांग्लादेश वापसी की यात्रा। अजित… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "ABP Desam: अजित डोभाल: शेख हसीना की बांग्लादेश वापसी की यात्रा। अजित डोभाल की निगरानी में सुरक्षित",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "अजित डोभाल: शेख हसीना…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "ABP Desam",
+     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVmN5UWNkcVFnc0Y5bGY5VlkwOEVVZ0YzWGpKTmlNSGdiYzRZNTI2VmRSSnhFYUVkRXNWRVN0dDZhYU1EbG02ZTVsSDlReVNKMjE1dE5jRDROOEdURGZ0NXhSRElPd1ZvUDBEMERlRExEY1N1RkRxQ2k1TkJiLTBCUXdhQWxwLTlwTTJVOThKdnFTTVNDQy1samY0a0tkYXJPczZpVTlQa2pXQTAwYWxGUkdoQ3d4Ql9PazZVZGRKSXBqOGlVR0HSAcsBQVVfeXFMTjNMTF84NG9qalNnSnRiOW5ERUdzSUdJZ2ptV2FtU2Z6dFVHOUJOR2N3MmpheVFDQ0I4QWRyN2IxZFhGTEgwQlBJVU5RNnRhZjE5V1gyazJPSmNrcWtnYmp4SklxMHg0R3p5NlRSOEl1bkhjaEZ5MXBBZnFPNk9McU91ZUpwSGI1NzJIZ1ZWV3lNTkoxNmFvRHpOMS1BeEhqSjRXLXYyblQyWTJhQXVuVk0zVjNIMDFMNEVqakZaeWl3SGRUZFlYNDBFUlU?oc=5",
+     "te",
+     "Ajit Doval: బంగ్లాదేశ్‌కు షేక్ హసీనా తిరుగు ప్రయాణం. అజిత్ దోవల్ నిఘాలోనే సురక్షితంగా"
+    ],
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KclBEdzluRUZ5cW5CRU9ONlhHUHlBLVZqenM3b3laQVczejRNclh5NzBPLXEybmd5aE9XUFJjb2RPRnQ4OGM2WXdscThDOTNXMGZrNUozcXo4X2x3elHSAWNBVV95cUxOLW1Gakc5akhSRlRJRXQ5SWF6NGJrVVY1TkR4aTB5eHdpS256cXIwZS1ZS003bzgtd19tbjVQTkNEb0wwb2xIWHd5bE9LVGd5MmFtNk9KT3AtX0tvd2VGZFFia1k?oc=5",
+     "te",
+     "షేక్ హసీనా: 'నా దేశం నాకు మరణశిక్ష విధించిందని తెలుసు. అయినా నేను వెళ్తాను. కానీ, నన్ను రానిచ్చేలా కనిపించడం లేదు'"
+    ],
+    [
+     "news",
+     "Oneindia Telugu",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZFAxYXAzUXNPVWJ6RElPOVNSZXJHMFFlQVB1cHNSSlc1YzlCN1A5NkNOS21qb3g1eXIzaVhpYm40WWRzbS1TS3B2RXZ0NEpteTViMTc1emU1NDRlTkV0cWN4YkkxcHRISEtVdGFjTFpFVE5ZbU1TYXItNVlVbWpXZnVUTVJaODFTWWlfZkIwRzd5MmNQcG9kdVBqTWxaYTU5ckFBY2p2N3N3Qk5rUm1RTVJTd3NKNTlRX1NnOEU4UzZETl83RXVOMzIwcHh5cjVZbllmbllLbDNUczFvc3J5RXhlSmxRQ0ZJbTE0?oc=5",
+     "te",
+     "షేక్ హసీనా మద్దతుదారులపై బుల్లెట్ల వర్షం"
+    ],
+    [
+     "news",
+     "Hindustan Times",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYnItcEJNdVdreWdsb1U5Q2pmc282THd3U1dzYi1GOE1yRUFweUpZNlo4ZUZGMFBlTnY4Wm1UVzdhZWtvczNDaExKSVlZYmZzUURIbEVfTEtRLWR1MjFkdExDazVnbF9ZNUd3UVJzdlpxX2hWWWJ3RmUxRWowdDVMYzZnUzd6SXpFX19tZzJVYWdrZUgzc1lYc3ZGT0NTX1RHbGo5dkhQVHRDTG90ZHpGcWNaN1dBODlpNWFwXzZYTzdlbzUtUU4taUg5S2owN1BnVHFOdTJfZU9hYzgwOVJNV2hfLXF2bUZXbnpv?oc=5",
+     "te",
+     "Sheikh Hasina : 'మళ్లీ ప్రయత్నిస్తా'. సరిహద్దు దాటలేకపోయిన షేక్ హసీనా- తిరిగి దిల్లీకి!"
+    ],
+    [
+     "news",
+     "NewsBytes Telugu",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDI2ZG9WanBSMzQ0MnRNbmR1dm5FcmVCYm8xVGxteTU1OTNhc0laZDRNWXg2VHdjaFJ4NkxOOU0xbmZBUUxNQlprRm9GZElJVjNaa1g0NjEyczJobjdmdGZJS0dXSzFHWVFmT0dHRzZNbW5XREItVlBWRl9xdFNvdXY2SzRoMExRQkVzQ3NMTTV4bk4zY0hpZEFtd3lrZWROMnNKYW1JVFUzVktMYTFQVEpSVGEzWi1KSWt3?oc=5",
+     "te",
+     "Bangladesh: బంగ్లాదేశ్‌ సరిహద్దులో మిస్టరీ హెలికాప్టర్‌. హసీనా రాకపై ఉత్కంఠ"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:56:34Z",
+     5
     ]
    ]
   },
@@ -1275,7 +2051,7 @@
    "l": [
     "ml"
    ],
-   "t": "कोल्लम में नवविवाहिता पति के घर में मृत पाई गई; परिवार ने लगाए आरोप, पति फरार | कोल्लम के पठानपुरम में नवविवाहिता मृत पाई गई; परिवार ने जताई आशंका | कोल्लम पठान",
+   "t": "कोल्लम में नवविवाहिता पति के घर में मृत पाई गई; परिवार ने लगाए आरोप, पति फरार | कोल्लम के पठानपुरम में नवविवाहिता मृत पाई गई; परिवार ने जताई आशंका | कोल्लम पठानपुरम समाचार: नवविवाहिता",
    "s": "Mathrubhumi (मलयालम) की रिपोर्ट के मुताबिक: कोल्लम में नवविवाहिता पति के घर में मृत पाई गई; परिवार ने लगाए आरोप, पति फरार | कोल्लम के पठानपुरम में नवविवाहिता मृत पाई गई; परिवार ने जताई आशंका | कोल्लम पठानपुरम समाचार: नवविवाहिता। मूल शीर्षक: “കൊല്ലത്ത് നവവധു ഭർതൃവീട്ടിൽ മരിച്ച നിലയിൽ; ആരോപണവുമായി കുടുംബം, ഭർത്താവ് ഒളിവിൽ | കൊല്ലം പത്തനാപുരത്ത് നവവധു മരിച്ച നിലയിൽ; ദുരൂഹത ആരോപിച്ച് കുടുംബം | Kollam Pathanapuram News: Newlywed”। 5 प्रकाशनों ने यह ख़बर दी।",
    "n": 6,
    "v": 0,
@@ -2076,7 +2852,7 @@
    "l": [
     "te"
    ],
-   "t": "सीएम परिवार पर कीचड़ उछालने की कोशिशों से बचेंः आदि श्रीनिवास - आंध्र प्रभा | तेलुगु न्यूज़ डेली, लेटेस्ट तेलुगु न्यूज़, लेटेस्ट तेलुगु न्यूज़ और लाइव अपडेट्स |",
+   "t": "सीएम परिवार पर कीचड़ उछालने की कोशिशों से बचेंः आदि श्रीनिवास - आंध्र प्रभा | तेलुगु न्यूज़ डेली, लेटेस्ट तेलुगु न्यूज़, लेटेस्ट तेलुगु न्यूज़ और लाइव अपडेट्स | एपी और तेलंगाना में ब्रेकिंग न्यूज़ | टॉप स्टोरीज इन",
    "s": "prabhanews.com (तेलुगु) की रिपोर्ट के मुताबिक: सीएम परिवार पर कीचड़ उछालने की कोशिशों से बचेंः आदि श्रीनिवास - आंध्र प्रभा | तेलुगु न्यूज़ डेली, लेटेस्ट तेलुगु न्यूज़, लेटेस्ट तेलुगु न्यूज़ और लाइव अपडेट्स | एपी और तेलंगाना में ब्रेकिंग न्यूज़ | टॉप स्टोरीज इन। मूल शीर्षक: “సీఎం కుటుంబంపై బురదజల్లే ప్రయత్నాలు మానుకోండి: ఆది శ్రీనివాస్ - Andhra Prabha | Telugu News Daily , Latest Telugu News , Latest తెలుగు వార్తలు and LIVE Updates | Breaking News in AP and Telangana | Top Stories in”। 1 स्रोतों ने यह ख़बर दी।",
    "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
    "sig": [
@@ -2722,562 +3498,6 @@
      7
     ]
    ]
-  },
-  {
-   "id": "afd3387a24e",
-   "auto": 1,
-   "c": "न्यायपालिका",
-   "ts": "2026-12-28T06:21:52Z",
-   "l": [
-    "en"
-   ],
-   "t": "ताज़ा ख़बर: कलकत्ता हाईकोर्ट ने रुबेल शेख की 'एनकाउंटर' में हुई मौत के मामले की जाँच के लिए सीआईडी के डीआईजी को नियुक्त किया।",
-   "s": "Live Law (अंग्रेज़ी) की रिपोर्ट के मुताबिक: ताज़ा ख़बर: कलकत्ता हाईकोर्ट ने रुबेल शेख की 'एनकाउंटर' में हुई मौत के मामले की जाँच के लिए सीआईडी के डीआईजी को नियुक्त किया।। मूल शीर्षक: “BREAKING: Calcutta High Court Appoints DIG CID To Conduct Probe Into Rubel Sheikh 'Encounter' Death Case, .”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "ताज़ा ख़बर: कलकत्ता हाईकोर्ट ने रुबेल…",
-   "en": "BREAKING: Calcutta High Court Appoints DIG CID To Conduct Probe Into Rubel Sheik",
-   "keys": [
-    "न्यायपालिका",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: ताज़ा ख़बर: कलकत्ता हाईकोर्ट ने रुबेल शेख की 'एनकाउंटर'…",
-    "न्यायपालिका से जुड़ी बड़ी ख़बर — ताज़ा ख़बर: कलकत्ता हाईकोर्ट ने रुबेल शेख की 'एनकाउंटर'…",
-    "ताज़ा ख़बर: कलकत्ता हाईकोर्ट ने रुबेल शेख की 'एनकाउंटर'… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Live Law: ताज़ा ख़बर: कलकत्ता हाईकोर्ट ने रुबेल शेख की 'एनकाउंटर' में हुई मौत के मामले की जाँच के लिए सीआईडी के डीआईजी को नियुक्त किया।",
-    "The Hindu: पश्चिम बंगाल में एक और एनकाउंटर, कालीगंज हादसे के आरोपी को गोली मारकर ढेर किया गया",
-    "Bar and Bench: Truck driver's encounter killing: Calcutta High Court declines to pass orders to preserve CCTV footage, conduct second post…"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#SupremeCourt",
-    "#Law",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "ताज़ा ख़बर: कलकत्ता…",
-    "न्यायपालिका"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Live Law",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdXNvdlJTdXNMV25ldHcwZExqOVBVMU5oU2FDMng1ZEl5cFItVHlJZUJMSE8xTkViU2p1aTBBU3Q5WVZEaGxCa1pSN1ZxSENLeUpINFBUa2RNaklwdGR3Wk5wZzhQMFJSeGhiOGlOemp1VGR6N3lDbUxPell6QWJwamFHZTFSeXk1VUN1MzlPbnh4cE1PSFREdTc3Q2VXNzJTWGJldkYwSUHSAa4BQVVfeXFMT0t5TE1XbEFrWDg0aEdnYlRzTDFpczU3U1JNY2FkSDdQQnJMV0E3RlhlZ0Z0bm5QOXVlVkdSWXg5RTJmTTFjWF9nVnFtYXRILWgxWHdLVV9nMG8tUGNkTFhJZERHT2lYdUtVWVB6cHdGV3dOek54dmtUd1JqSXBZSWhHTW9iVTdvMUNPVkxRWDMwX0xKOWdFUlFlbW55ajQwSmhpWVRKWEJXWkFOSlZn?oc=5",
-     "en",
-     "BREAKING: Calcutta High Court Appoints DIG CID To Conduct Probe Into Rubel Sheikh 'Encounter' Death Case, ."
-    ],
-    [
-     "news",
-     "The Hindu",
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFVrOHJoWExJQ1JhZnhhUmtuUzV5SHVsLTJsVGZ3X1BVZnZYMVZBZFhsanh0YWRZTzRfYnphN3RObmVDeDQ1bGZQMnhhRnZtUkNtXzF5U21kNlVRLVc5LXY5V3hZeXl0X0ViTGZJVVF0RHhpQ0JlWWFjRlVxNWxaMVdYZm4xcjE2RHZPNnE3djJfTGk5MnVNcEJsYkdtUlRJQVNnRDF0TEl4bFRLZG55ZkRnWXFEMi1iakQzOFE2OXNpbXdYbExNVHBOVDZ5VmJ6OUxySFdFVWJGUQ?oc=5",
-     "en",
-     "Another encounter in West Bengal, Kaliganj accident accused shot dead"
-    ],
-    [
-     "news",
-     "Bar and Bench",
-     "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRHUxXzBvTXltTDMwM2F3Q01tb3R0QTZZazJoWEJ6emlLbVRtRVViNmlpcmxYalEyUTQyNG5Ub0tHMFgxcWF3Qm11SDU1aFAwb0owTnVHa2FxaEVSZGJiQWc5M1liaW1jNzlzQXVpRWlkQVo2RTRTN29rNENnMDRWalk2T013THVCWXZUcDZYaWtobFAtTzlWZHBYRHFkSVo5dTRpdkJQX2c3a29EWThqRDZacTY4TU9iaWVSU2VqaHU3YmlvN0drRFZPWlNZdThwWGRZOG1aWnVPODQtOG54UE1YR0dvd1l0MENienlaV0RRRXN3U3Z3SFhHV0VPYlVz0gGOAkFVX3lxTFB2RUdNMW9LeERWWml3bU9hV18xSW1yUDI1cnRibHZFcXFocENmOHRSRll4LTBtc2w1dmtWcU9TWjNoRl81anRWTXBtV0FwOUZCSkFZYnlBNHJBZmpPZ2xscFRmOUt3Q2dhOVJielZiRDQ5R1VPeVNjWDl1VWlQVzd5N19TaFJoVE5FUVBJb213d0hka09nYXo5XzBpem5KOEgtTWtyODM1QkI5ZkNHUnlkNDNSdFMwTXl6bWRGamIyOTBPN2VDY2lkR0Z1QnFWM004eFg1SVBoRUFUV1RpWkotLTgxLU5XcjhCbU9XQU1tUXpwSHc2NTVtS3NTTC1TZlNHVjh2OXJEYTNRMmRPdw?oc=5",
-     "en",
-     "Truck driver's encounter killing: Calcutta High Court declines to pass orders to preserve CCTV footage, conduct second post mortem"
-    ],
-    [
-     "news",
-     "The News Minute",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTmZGT3pSVDNyQ0xLTHlNTFhxYWVRT2Yzc09xYV93bFFiSG5BaTRnTUl3REE0UURrWXp4aXM4NWk0eTdmVTNfXzdPMENJTGhZenNweUNwTTlZM25JRnlYQmF4eUZ6M1VsdUFkTUs1UmJ0WHgtMDdsSjNKUy1PRjdGQnQxY29QU2lWQWtJUXY3NTBTTERLX05lYk1VQm16VnNsaGNZRmpYYVFWS21M?oc=5",
-     "en",
-     "West Bengal: Drivers block highways over “encounter” killing of lorry driver"
-    ],
-    [
-     "news",
-     "Telegraph India",
-     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQ21yQWw2eENrc0QyWDBhVUVjaXpLQms4ajFUU2hGc2R2UlVaUjR3R3lrT1NtY0xDUDBnbWx2TkJ1SjdCMzB5c3hDcEY4WUZtSXlmVDBKMGstMmtZOVFRNG1QZUFCSHZiS2tsQTZmMXQ2RHYxTEp4dmw1MWstNDBLdXdjZkYwa2FocUtBOUN3eVBrdl9mRzZEME5PWnJiZ3V2NnhjRjE3ODl3ZlRKcDdJMzlzR0JvZXl2d0dfcDQ5RUN5T3l1QlZUd2ZpTHliWEVVNXM4dFFtT3lrRE9vMUlmNG1VSzFYeF82NmhlNzJkbE1iVnhOc3NoR1BER3JMd9IBgwJBVV95cUxOSDRTUEVZSTFBa0FhR084M2JDX2JERkY0ZGdCNlN6VTAyY0lWSWhKWlNHNFlGMEJmTjVpOVRkUzZwMGs3S2JINW9KSHNjUWVDS3FLWjZaM0JFVVRCQlBxUURfdDZPWXRYQzluTDVDYWw1TFZuT3ZXazVtTXZ2OEZucm85enpwSXFMWTRjd0ZkaGlEZWRKUGN2VGNrX1hfZnUxWnJ6XzBVSkxtR1V4bW8wT0ZVZE9iRnBzYXRrT05oUnJiZ0prQ21wZXJ1VW5CUElRVXNMQkRRNlNsdzdPS1FDemh2UWlzaFdlYm5Ud1VFWlZEUU45c2FqRnZuNHBUWlFMT3NV?oc=5",
-     "en",
-     "Calcutta HC division bench to hear appeal seeking second autopsy of man killed in police encounter"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a495dbb70dc",
-   "auto": 1,
-   "c": "टेक्नोलॉजी",
-   "ts": "2026-12-28T06:21:47Z",
-   "l": [
-    "te"
-   ],
-   "t": "साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके अकाउंट में मौजूद पैसा पूरी तरह से सुरक्षित रहेगा। ऐसा कोई नहीं बताता।",
-   "s": "TV9 Telugu (तेलुगु) की रिपोर्ट के मुताबिक: साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके अकाउंट में मौजूद पैसा पूरी तरह से सुरक्षित रहेगा। ऐसा कोई नहीं बताता।। मूल शीर्षक: “సైబర్ దాడులతో టెన్షన్ వద్దు. ఇలా చేస్తే మీ అకౌంట్లోని డబ్బులు పూర్తిగా సేఫ్. ఎవ్వరూ చెప్పని.”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "साइबर हमलों से परेशान न हों। अगर आप…",
-   "en": "",
-   "keys": [
-    "टेक्नोलॉजी",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "ब्रेकिंग: साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके…",
-    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके…",
-    "साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "TV9 Telugu: साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके अकाउंट में मौजूद पैसा पूरी तरह से सुरक्षित रहेगा। ऐसा कोई नहीं बताता।",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Tech",
-    "#AI",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "साइबर हमलों से परेशान…",
-    "टेक्नोलॉजी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "TV9 Telugu",
-     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdml1N2J1MHRuS1F4UnpkelpYRVRpdFIwWm5sdEpoWkNRd2VvQTNsbUpodGJxTHM3ZFMxUWJ3ckE3a2lMazNyQjFFalRBSjgyelVVRXNQaUdfTDJpQkR2SVpMNE1OOUtESlhCZFR4bnZzRXNyODJOSHByWHl3Ri13c2JIUENpMHY2RWdVR3lZaDF1WmpuVnVERmxVcUJlRnU1b1dqclNGZExoY1hGcWVYa3pEVUwxRnhDOGpXRW5lZWxWQ0hBR0VkWHpqd21nRmM1UUNSbzFSNnhNZXg5V3dXV3l3?oc=5",
-     "te",
-     "సైబర్ దాడులతో టెన్షన్ వద్దు. ఇలా చేస్తే మీ అకౌంట్లోని డబ్బులు పూర్తిగా సేఫ్. ఎవ్వరూ చెప్పని."
-    ],
-    [
-     "news",
-     "Eenadu",
-     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHM2dzFWZkVvaHlfRHVDZEVFNmgzRzE2dGlxaVh2aUE4X3Ytcm1ZMlNPNE1nNnhqYlB0SzBGZkdHbFBiSnlVTUJOT28waXpCSUxOS1VqQVpiQjlGZ0NsYVJIWC1waHlqemlUZzZDSkRTdHdFMkNHdGROUGdvdzZxSGhNZnlONlXSAYcBQVVfeXFMTnRzNncxVmZFb2h5X0R1Q2RFRTZoM0cxNnRpcWlYdmlBOF92LXJtWTJTTzRNZzZ4amJQdEswRmZHR2xQYkp5VU1CTk9vMGl6QklMTktVakFaYkI5RmdDbGFSSFgtcGh5anppVGc2Q0pEU3R3RTJDR3RkTlBnb3c2cUhoTWZ5TjZV?oc=5",
-     "te",
-     "Cyber Attack: బ్యాంకులకు సైబర్‌ ముప్పు"
-    ],
-    [
-     "news",
-     "Andhrajyothy",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmlFTEhZM3ZfRjhyLXdHOF9neHo4Y0lrTmZINVh0bWlLVTFaejJyaEkzNkVZNGd1cVJTOHFqUVJkY0VER0dULUtXXzB2OS1xSlVSMVhmeV9xTzBoNTB0d3hiRVFzZ24tMkhMRkctRVJnUUVjMl9ZbEdVby1TRVlTY3VsRWU2dmFucGpKRVZiYkstVkoxN0JVYmtQbFZXemJ6NDhR?oc=5",
-     "te",
-     "14 రోజుల్లో 8 బ్యాంకులపై సైబర్ దాడులు. రూ.92 కోట్లకు పైగా నగదు మాయం!"
-    ],
-    [
-     "news",
-     "News18 Telugu",
-     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPekVxVXctbEliSy1yOVZ4STA4ZExSendXV1lKTnpBUEkxeEZZUU53V3FSMndQamEtWm5aYkF3a3dLWmE5ekgwdkNWc1otSHVkWktzRmZtTHZhT1BiU2E3cWFUSG0yaG0xdFJoaU9PVGgyTE1jNWFhMHVOd3ZCS3VvUzE5OG9qbzFqQzluTGxjSGJLXzJzQ1pJWlpvd3o5LWVVRUN3YkFpZkUzXzJDSlFDUkVRYS0wYXZZMkhRU0J5Tl9TazBaZk9rMGN3c0RydXJEQUQ2QW5WWlc2anhsa0RuSFZR?oc=5",
-     "te",
-     "యాక్సిస్ బ్యాంక్ కస్టమర్లకు అలర్ట్. సైబర్ అటాక్ కలకలం. మీ డబ్బుకు ప్రమాదమా?"
-    ],
-    [
-     "news",
-     "Samayam Telugu",
-     "https://news.google.com/rss/articles/CBMingJBVV95cUxQNnFoR2RxRDNJdEVfMUROVnJnNUNsbVVEektfeUNhU3dQXzhfb3FhRWR4Yng4b3dvUUtRbkdHcDBvR05PQW5nbkdkRV9zdFVHVS1ZUW81bUdVMFhKWGx6dU9EWXZhSTRTYnJsakl3OWFibUMtVlM4NTNvNFZ4NGhCQWlfOVBkQ1dDX2YwUC1zQWZsbE1LUmFfampjOGNnbE8tSldMQkwtdF9LOVNZOVhZQ2NvaDVZV3p5el82SnhhaHdHVTFfY090bDBkbHFqdzVYTUlyR2phMkk3OVBuYklWeGR6WjJUTWsxeGFhSXhPZ0M4b3VtQzNEY29UZGRmWW45Qzl3ZXI4ZDhSR2NKdUJWSUF0YVBydG55Ry1DSHZB?oc=5",
-     "te",
-     "Axis Bank Cyber Attack: బ్యాంకుల్లో సైబర్ దాడుల కలకలం. ఎస్బీఐ నుంచి యాక్సిస్ వరకు డబ్బు భద్రమేనా? అసలేం జరుగుతోంది?"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:24:39Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a237f214ac4",
-   "auto": 1,
-   "c": "टेक्नोलॉजी",
-   "ts": "2026-12-28T06:02:12Z",
-   "l": [
-    "en"
-   ],
-   "t": "हैंड्स-ऑन: सेइको एस्ट्रॉन HAA001 और HAB013 स्टारी स्काई लिमिटेड एडिशन",
-   "s": "Fratello Watches (अंग्रेज़ी) की रिपोर्ट के मुताबिक: हैंड्स-ऑन: सेइको एस्ट्रॉन HAA001 और HAB013 स्टारी स्काई लिमिटेड एडिशन। मूल शीर्षक: “Hands-On: The Seiko Astron HAA001 And HAB013 Starry Sky Limited Editions”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "हैंड्स-ऑन: सेइको एस्ट्रॉन HAA001 और…",
-   "en": "Hands-On: The Seiko Astron HAA001 And HAB013 Starry Sky Limited Editions",
-   "keys": [
-    "टेक्नोलॉजी",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: हैंड्स-ऑन: सेइको एस्ट्रॉन HAA001 और HAB013 स्टारी स्काई…",
-    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — हैंड्स-ऑन: सेइको एस्ट्रॉन HAA001 और HAB013 स्टारी स्काई…",
-    "हैंड्स-ऑन: सेइको एस्ट्रॉन HAA001 और HAB013 स्टारी स्काई… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Fratello Watches: हैंड्स-ऑन: सेइको एस्ट्रॉन HAA001 और HAB013 स्टारी स्काई लिमिटेड एडिशन",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Tech",
-    "#AI",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "हैंड्स-ऑन: सेइको…",
-    "टेक्नोलॉजी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Fratello Watches",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGpfVFNMcEJxbDNYUnBCcGx1WHB3ZVQ1X1VkZWRmanMzTzVhMHZFbEtJUHdnYk1qbFZCMVVRT1J2SWVMVlkzYWRSVk04MmJTbzdXWmllNGsyenhHUmdFdVdZSzMtR2tKbkoybHRHN0dlMS12TG1CX0k2cG1ZeTZkcmEzR3NKQWpVRlA2cGlMaUVENWhaOGlyX3ZFMDYzSGU2Mk45YmtiUQ?oc=5",
-     "en",
-     "Hands-On: The Seiko Astron HAA001 And HAB013 Starry Sky Limited Editions"
-    ],
-    [
-     "news",
-     "aBlogtoWatch",
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQXFWTGItVFVCRFlDb3MxTXJBUS1jbXlPaGh3NERBU3BnQkRINU1ZMFo2S2xfOEl0TjdleXpocEdRRlhuMjIzejA0aG1Yd2V4OFVET09ycmdFVWNIQThXWEd3V2l1d1NPVFBucUpaWW9aRVN4clB0Zmd6dmxzMEhPMUxMenBBZDl6RzktWlhzSjAxaTRkbTJxZmM5UzBOeVlaNXZKMUNQUTZXSnZWSXNLYTJVYy1tY1Fwa1k5SGcwUW1qZlNuNEp3eF9kRFhta1lyb01JdFc5WXZLNXBudlBTQg?oc=5",
-     "en",
-     "aBlogtoWatch Weekly Podcast #253: Seiko Unleashes Its Creativity, Rolex Gets Hacked, & the Illusion of Swiss Watch Scarcity"
-    ],
-    [
-     "news",
-     "IFAB MEDIA",
-     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TeER1YXhKb25YVlVYRDJHUmpyemVjM0RpcnFnbndkVElDNmVqdUVwamxOX3htZjJzejhKcmpaRmhQaWpkSXdpZjNYWEZCcGhpMWowQ3NoM1lFeXlMVlNfcWJ3?oc=5",
-     "en",
-     "SEIKO Marks 145 Years Of Watchmaking With Special Showcase In Bengaluru"
-    ],
-    [
-     "news",
-     "DAMAN Magazine",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeks1YUhxZjE5M0dFRkVtcjI2V2NhUE5RcG9CZkx3aHh2eG9PTURlNGJBd1V2cVo3Um5ybmhpOV8tckVMczhQbWcyWm9iX3JqQTVZME5SRXNDUDhtSnlIY2dZNWdBdzA1bmw3bXoxM0EwNXlYQklINEl4S2xYMEJwdVZiSFhwdHB3VmhKdm13ZGNPZm1n?oc=5",
-     "en",
-     "Seiko Astron GPS Solar Dual-Time Chronograph| DAMAN"
-    ],
-    [
-     "news",
-     "NewsBreak: Local News & Alerts",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWEpiUFF6TUd5dGlIZldHZkFsZEM2WDFkLUJUNkw1bmw4dTEtMUpJX2xzcThZVTFYbFQ1aHZ6U0xhNzUydXpsT18zb0NNeHhrcmNJZGFIMGc4U19PNk9LUVZtY2Zya0RXM3I2bG8wdnREMFpjdWZLTE5ZaHRnZFk4UWdETTlWQlNNZFVhS0YzLVVsNkk5alBhTGhQcktKeDBxbzhuY3JDS3FnWWhB?oc=5",
-     "en",
-     "Seiko’s Top 10 Watches of 2026 (Year-End Update)"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a4f864b7582",
-   "auto": 1,
-   "c": "विज्ञान",
-   "ts": "2026-12-28T06:00:00Z",
-   "l": [
-    "en"
-   ],
-   "t": "स्टारवॉच: बृहस्पति और मंगल ग्रह चमकीले तारे रेग्युलस के दोनों ओर मौजूद हैं",
-   "s": "The Guardian (अंग्रेज़ी) की रिपोर्ट के मुताबिक: स्टारवॉच: बृहस्पति और मंगल ग्रह चमकीले तारे रेग्युलस के दोनों ओर मौजूद हैं। मूल शीर्षक: “Starwatch: Jupiter and Mars flank bright star Regulus”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "स्टारवॉच: बृहस्पति और मंगल ग्रह चमकीले…",
-   "en": "Starwatch: Jupiter and Mars flank bright star Regulus",
-   "keys": [
-    "विज्ञान",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: स्टारवॉच: बृहस्पति और मंगल ग्रह चमकीले तारे रेग्युलस के…",
-    "विज्ञान से जुड़ी बड़ी ख़बर — स्टारवॉच: बृहस्पति और मंगल ग्रह चमकीले तारे रेग्युलस के…",
-    "स्टारवॉच: बृहस्पति और मंगल ग्रह चमकीले तारे रेग्युलस के… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Guardian: स्टारवॉच: बृहस्पति और मंगल ग्रह चमकीले तारे रेग्युलस के दोनों ओर मौजूद हैं",
-    "Space: Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
-    "Vocal: Tonight the Moon Walks Between Jupiter and Mars, and a Lion's Heart Marks the Way"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Science",
-    "#ISRO",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "स्टारवॉच: बृहस्पति और…",
-    "विज्ञान"
-   ],
-   "fmt": "विज़ुअल एक्सप्लेनर (आधिकारिक तस्वीरें/वीडियो, स्रोत सहित)",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "The Guardian",
-     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTVBiSXh3UU1VV21TQWRpT1A1WXVTRHg5N1l5SmFFMWFQU0pITHpUSVBNRS1qRDB0VzdGZ0UzaUJGU0cyejZ6aUtWcW0tUWJJZFZvSTdLVkFrb2ZSNGZvZ25WQmdobXd4dktOTVAzX2NPdnRnSVRsdDNLTGNsc3drTjdqYkoxdzdJS3ZB?oc=5",
-     "en",
-     "Starwatch: Jupiter and Mars flank bright star Regulus"
-    ],
-    [
-     "news",
-     "Space",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOekRmN1RKMFJHSHBDcmJ0QngwTFlHdTl6dFZOTkpNN2Z5RE9YYUk0MEV4bV9yX2EzUHFtcDhkck9yQWlLV1pMbW5xZmRLU3B0NUNzREZpamg1RlpKZnRuWml6U2JSTnNlZEV5cXFEdnI2NEFrdzBFRmRjTVB5X3hvVmpmQkp1RHdKUEJxblJTS3BUTTZpN0NrcWw3bFZZUFBWbmdfenRSdVoxclJEVDdlZkFJckwxQ0xvX3c?oc=5",
-     "en",
-     "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight"
-    ],
-    [
-     "news",
-     "Vocal",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS0IyUWJERUJLclhZLTdHcjItV3RobDZESGF0MEM4TGJPTW00dXJkRjE0ejNDY0pnN09rQkRHc01pUzd6aTBJZVNzVGxyT21fN1pKNFJpcDE3dkZDSWdwVzNPUUhSVXoxWU9mZXBVY2JtWUZaUW9DXzA4a0J3M1FIM1Y4TmxhOWw1LURFMEJ3NjFaOEFTX3lLd3VsLXJINm4tZUxRR3lfV20?oc=5",
-     "en",
-     "Tonight the Moon Walks Between Jupiter and Mars, and a Lion's Heart Marks the Way"
-    ],
-    [
-     "news",
-     "The Peninsula Qatar",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdl9xRlo4ZlJoajlpMXFJOWxQQmFpU1ZqaERDYTdVd0tUaU52ak1IcDA5d21oNzI5aXU4SjQwT09hT09OX3ZicVh2NV8zX2NzblpEcjd1YzQwMm05RWFOQ2ZqUnFPNnM5MGx6QkVRaG1ZbWpnWkhCUVFVTjRicEtFUkxha2FwOVd2RFlQMVlYbHI4QjdMb08zZGhNNzE2RjJvaVNtWmhtWkllcjFzN1E?oc=5",
-     "en",
-     "Moon, Jupiter to appear close in Qatar's night sky on Sunday"
-    ],
-    [
-     "news",
-     "Oman Observer",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0w2LXNCX2FNU3FtcFAxV0Z1Z3F3MzdNYm9RZkdLZU5PR0t1OHNYRTI4ZkMtTXp3cXY2UXZUNnY3QlR1Qzg4U0phU2gwNWQ3S184R3JfU1NxbUZSQkw3RkNpOWtoOGdvMDRLOUt4VWN0UlUtT25sUThfWmFTYnlkVERDVndrbVVYN0Z6WTRaYk55VjNKejlnLUp0N256RmcySzY4djUxTWZ4UTduY2JMOXRDRlrSAVpBVV95cUxPaGNiOFA3ekZUZElTMTNiNVBSMEFmdWhBRkVhTjg0LU52RVVVWGtoSl84U2J2MFZsd2JDLXNHTXBtMEs1bV93anoyQUUwNGhSdWlXNFlKVVExd2c?oc=5",
-     "en",
-     "Moon and Jupiter to appear close in Oman’s skies tonight"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "aef36a491d2",
-   "auto": 1,
-   "c": "विदेश",
-   "ts": "2026-12-28T05:56:00Z",
-   "l": [
-    "bn"
-   ],
-   "t": "शेख हसीना की बांग्लादेश वापसी: हेलीपैड पर केंद्रीय बल, सीमा पर हाई अलर्ट! शेख हसीना बांग्लादेश लौट रही हैं, बसिरहाट-घोजाडांगा का वीडियो देखें",
-   "s": "News18 Bengali (बांग्ला) की रिपोर्ट के मुताबिक: शेख हसीना की बांग्लादेश वापसी: हेलीपैड पर केंद्रीय बल, सीमा पर हाई अलर्ट! शेख हसीना बांग्लादेश लौट रही हैं, बसिरहाट-घोजाडांगा का वीडियो देखें। मूल शीर्षक: “Sheikh Hasina Bangladesh Return: হেলিপ্যাডে কেন্দ্রীয় বাহিনী, সীমান্তে হাই অ্যালার্ট! বাংলাদেশে ফিরছেন শেখ হাসিনা, দেখুন বসিরহাট-ঘোজাডাঙ্গার ভিডিও”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "शेख हसीना की बांग्लादेश वापसी: हेलीपैड…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: शेख हसीना की बांग्लादेश वापसी: हेलीपैड पर केंद्रीय बल,…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — शेख हसीना की बांग्लादेश वापसी: हेलीपैड पर केंद्रीय बल,…",
-    "शेख हसीना की बांग्लादेश वापसी: हेलीपैड पर केंद्रीय बल,… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 Bengali: शेख हसीना की बांग्लादेश वापसी: हेलीपैड पर केंद्रीय बल, सीमा पर हाई अलर्ट! शेख हसीना बांग्लादेश लौट रही हैं,…",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "शेख हसीना की…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News18 Bengali",
-     "https://news.google.com/rss/articles/CBMixgJBVV95cUxObkQzZWczdkNIZlpEMEZBRmJXUjI3UUxkU2hiaGYybEdpdXVxY0FxWXcyUmpKUHBwck9rbDB2ZnJGdkM0bnEtQUw2SVZGZHByZkZJSUJtbEpsWG9CUU5la2c3Yy1mbkRJc09EcEtMV08zaUNYSGFUVzBBQmxCakxzMWpWQnlXSmtWMXlVeEYzQTlkV3VZQkNRMUY2RHFSb2d1ZXRWSXI1eERGeFpRSXNzQXZnRmxLbE9UeldGU1YtZnUzYVQ1WmxGMWFyUWVzQmdWNDdqUy1Xc1VMOV9YME5wR25hM3Awdi01RGRzMWw4TFJoTXJLQ3lIT01pbXFXVFNzUTdkT2NyUFJLTkg3R0QyWmxOd3lHdnB2bnAzSmNuM1B6a0s3NFZnODhzRXpVdEtISE84MGxtaFo1bFZXamNzY3hyc1p1Zw?oc=5",
-     "bn"
-    ]
-   ]
-  },
-  {
-   "id": "af81d9eab03",
-   "auto": 1,
-   "c": "न्यायपालिका",
-   "ts": "2026-12-28T05:54:09Z",
-   "l": [
-    "en"
-   ],
-   "t": "सुप्रीम कोर्ट के पूर्व न्यायाधीश पंकज मित्तल को उत्तर प्रदेश का लोकायुक्त नियुक्त किया गया",
-   "s": "Bar and Bench (अंग्रेज़ी) की रिपोर्ट के मुताबिक: सुप्रीम कोर्ट के पूर्व न्यायाधीश पंकज मित्तल को उत्तर प्रदेश का लोकायुक्त नियुक्त किया गया। मूल शीर्षक: “Former Supreme Court Justice Pankaj Mithal appointed Lokayukta of Uttar Pradesh”। 2 स्रोतों ने यह ख़बर दी।",
-   "w": "2 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "2 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 57,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "सुप्रीम कोर्ट के पूर्व न्यायाधीश पंकज…",
-   "en": "Former Supreme Court Justice Pankaj Mithal appointed Lokayukta of Uttar Pradesh",
-   "keys": [
-    "न्यायपालिका",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: सुप्रीम कोर्ट के पूर्व न्यायाधीश पंकज मित्तल को उत्तर…",
-    "न्यायपालिका से जुड़ी बड़ी ख़बर — सुप्रीम कोर्ट के पूर्व न्यायाधीश पंकज मित्तल को उत्तर…",
-    "सुप्रीम कोर्ट के पूर्व न्यायाधीश पंकज मित्तल को उत्तर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Bar and Bench: सुप्रीम कोर्ट के पूर्व न्यायाधीश पंकज मित्तल को उत्तर प्रदेश का लोकायुक्त नियुक्त किया गया",
-    "The Law Advice: समाचार - सुप्रीम कोर्ट के पूर्व न्यायाधीश जस्टिस पंकज मित्तल को उत्तर प्रदेश का लोकायुक्त नियुक्त किया गया",
-    "2 स्रोतों में ख़बर"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#SupremeCourt",
-    "#Law",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "सुप्रीम कोर्ट के पूर्व…",
-    "न्यायपालिका"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Bar and Bench",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTF9iUFpMUWJIMFNWT210M0pTbVV5UGhmNWd2em1yZTdDZzRkS2hsWG5ZQl9qQTZUOS0xbFRoY3B0dmVKV2prQnhxTHE2ZUpVa2dIbHMzRjVzSjNkdmp1Q3plekV5NUVYZWFPXzgtU1ViWmFORm0ybXB6QUZsMkFSTHVMVjBTQm54YjRXUVhIXzBFazg5Z292SGhpY1lfNG9FOXNHS1MyOVJQSGZIUktiN2NZS1otYS1DVEQyYmxRM1rSAc4BQVVfeXFMT1FCYlNnM1VlUWM2S2pyRENkSTJPTkpTRU5TSTYxa0FROGhKcktFeUdHNVdabVZTdTk4R08xc1laaGNjLTNodjBMVlZDLUtJQUlHMEEwNlRnMGJjZ1k0RXhTeXBzYUxvUHZFV2R1UE5pZzFmNFA4SjdDTGt1UWdIbno1MnJpem9VaWxjTVl1ZXpNWktLcUlHbGRkME1MODhFdjY2Q29YeDZjYUJIMzBSZnc4RWxEYUVXMWVjamVNZDZkWUxaU3JJUWNtRUhZNGc?oc=5",
-     "en"
-    ],
-    [
-     "news",
-     "The Law Advice",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOTEzQkc1MXFtRF9IZXgwaUg1alBrSDZDc0E5MVZpREljQnFObXRLUmFTTUZUczMtZ2RlTHg2cmJUU3UwaVlfalh0bnJEVHotbGpqZ0dEVVk3b0lfSEpKelg2dU1PbXZyT2hEY25IancxTnphaGRtekRCeUdjQ3UtQURhODJ1YlRuS0xwM0Jib3VGSlRxTWJlSGIwYU41NEFVdnU5SGhLN0I3TVdnMDRhYkQ1OXFfd3c?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "a370ae70c1b",
-   "auto": 1,
-   "c": "विदेश",
-   "ts": "2026-12-28T05:45:15Z",
-   "l": [
-    "ml"
-   ],
-   "t": "ट्रंप ने सीधी बातचीत के लिए शेयर किया वॉट्सऐप नंबर, ईरान ने नहीं दी कोई प्रतिक्रिया",
-   "s": "News18 Malayalam (मलयालम) की रिपोर्ट के मुताबिक: ट्रंप ने सीधी बातचीत के लिए शेयर किया वॉट्सऐप नंबर, ईरान ने नहीं दी कोई प्रतिक्रिया। मूल शीर्षक: “നേരിട്ടുള്ള ചർച്ചയ്ക്ക് വാട്‌സ്ആപ്പ് നമ്പർ പങ്കുവച്ച് ട്രംപ്; പ്രതികരിക്കാതെ ഇറാൻ”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "ट्रंप ने सीधी बातचीत के लिए शेयर किया…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: ट्रंप ने सीधी बातचीत के लिए शेयर किया वॉट्सऐप नंबर, ईरान…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — ट्रंप ने सीधी बातचीत के लिए शेयर किया वॉट्सऐप नंबर, ईरान…",
-    "ट्रंप ने सीधी बातचीत के लिए शेयर किया वॉट्सऐप नंबर, ईरान… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 Malayalam: ट्रंप ने सीधी बातचीत के लिए शेयर किया वॉट्सऐप नंबर, ईरान ने नहीं दी कोई प्रतिक्रिया",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "ट्रंप ने सीधी बातचीत…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News18 Malayalam",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQclljWmllZ2VBZV9SLTZ3aUowdlpLTWQxQTM1LTQ3U1kwMTdUQ3hnZkxBTVMxb05ad2taRDREYzlnRDhDeW1KYXB3TUNRZ1BKTFpyVVpjQ2l6ajFqWGhNRmdMblNielZUa2twV3d5OUoxQkpOTmdJUTlqUFpiaG1wMm9XTkV2N1hLODEtUWlMQTZ4RFR4ZlI3TElhS2I5OXJ1akpvYmdfUFZwOUNTeG5oVWQtWnRHNzdXcVVqZDA3eHNDeGJn?oc=5",
-     "ml"
-    ]
-   ]
   }
  ],
  "m": [
@@ -3570,6 +3790,244 @@
    ]
   },
   {
+   "id": "a14f30fc2ee",
+   "auto": 1,
+   "c": "जाति जनगणना",
+   "ts": "2026-12-28T08:38:10Z",
+   "l": [
+    "hi"
+   ],
+   "t": "जनगणना-2027 की तैयारी तेज, प्रगणकों और पर्यवेक्षकों को दिया जा रहा प्रशिक्षण",
+   "s": "हिन्दुस्थान समाचार (हिंदी) की रिपोर्ट के मुताबिक: जनगणना-2027 की तैयारी तेज, प्रगणकों और पर्यवेक्षकों को दिया जा रहा प्रशिक्षण। 3 प्रकाशनों ने यह ख़बर दी।",
+   "n": 3,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "जनगणना-2027 की तैयारी तेज, प्रगणकों और…",
+   "en": "",
+   "keys": [
+    "जाति जनगणना",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: जनगणना-2027 की तैयारी तेज, प्रगणकों और पर्यवेक्षकों को…",
+    "जाति जनगणना से जुड़ी बड़ी ख़बर — जनगणना-2027 की तैयारी तेज, प्रगणकों और पर्यवेक्षकों को…",
+    "जनगणना-2027 की तैयारी तेज, प्रगणकों और पर्यवेक्षकों को… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "हिन्दुस्थान समाचार: जनगणना-2027 की तैयारी तेज, प्रगणकों और पर्यवेक्षकों को दिया जा रहा प्रशिक्षण",
+    "Prabhat Khabar: मैरवा में जनगणना तैयार, 373 प्रगणकों को प्रशिक्षण",
+    "Dainik Bhaskar: जनगणना की तैयारी तेज, दूसरे बैच के कर्मियों को दूसरे दिन भी मिला प्रशिक्षण"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#CasteCensus",
+    "#जातिजनगणना",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "जनगणना-2027 की तैयारी…",
+    "जाति जनगणना"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "हिन्दुस्थान समाचार",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVF93Z0lHVTVrUHh0Ulh2aml6WjFJUW4yR0VpRU9FMW5ZUDRybHhSUjJlVXB4OGliNXVlWWhiTzVDaTA1dlNrX01nVkItWlNObW9LOUxscGE0R1BUVHdVNnVzOHUzVXhaSDlGMi1ZWnhNT09MdnA2aXg5NEZ3UDFCNkZwdEh3OV84V2xUTDhn?oc=5",
+     "hi",
+     "जनगणना-2027 की तैयारी तेज, प्रगणकों और पर्यवेक्षकों को दिया जा रहा प्रशिक्षण"
+    ],
+    [
+     "news",
+     "Dainik Bhaskar",
+     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVHNuRU0zZ0RNREN4SW1CUVpGTElCM0VfX2YySmE2NmN6Zy1CZW1rRGpsTkl0N0VEeXBjcmxfMnFrb0M4azUyd2VDNHIwQWg5R2Z1U2hJTlllTlEzeUdSVUFqNnZMTnFlZ19oMXhjdGZYMTBrOGV6VVFjenRQR1NnZW1BVWdKaGJqZ2lsYzZBMG9rZmQzMkIyWGlPeUtKQmt2VVVxWVg1MWJWS1dvV19BTGdHWUExTWU0VU5VZ3BPcTFIWkhtTko0cG9DQkt0QWJ3clo0cmQ0bXNuSTd1QldmMzdHX3llc1lm0gHuAUFVX3lxTE12cy1ETmZJU0dTekxkLUlKbE1ENjc1c0JFanYwMXVTc0p2RWcxUmtrZVJ0eFRjU3oyZXpoTjVHd1VySmtyWS1zaDZDMTlTaFNEVFpDa3d2NGVDNkxrRXdFbHFkUnNIaXRVU0t5WVhfWFdoX0lxM0RfUVBTeVVuZ0VDYnBYMjlMckNhSks0ZHRrbmZnZkl0cnRaamktVlB2aFZQZXlKamo5RVRFT3JGdHZHMXpSekN3MjVKRk1rYy1sckZVcE1vdjd3U3JxV0cwTW5RZUY5bVpUTWl6MGp3U1BOX244WXp2VHRjUjVocUE?oc=5",
+     "hi",
+     "जनगणना की तैयारियां तेज, दिया प्रगणकों व पर्यवेक्षकों को प्रशिक्षण"
+    ],
+    [
+     "news",
+     "Dainik Bhaskar",
+     "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNG5CVU56SE9MbW1iYmRmUl8xWkNUc2R4NlU5b1g0STEzYTRYNzVITUxaeEgtOUxCOFBXQkZYaTd5RVEwM3NFUEh5ZHg0RXNwZzRjZjJqZFYzVWltTnZoQ1l2UHA1UFFoRU9maVRSUDFFVmFPYmxvRGE1SXREWnN3QWVwMkpVWWxBUDd3eTlHNl9keGw2SWYwdmN0QWRpUnpDUkhINDdOWEtOLV9WcjREaWZwZzlGTjVFVnRXek1RbktVc0wtOTZKRjZJSnBCQ01oZEp1bmROSVhNWTQ5V1dWZ1J6SDFUT3pxUVF5RVk1OWZwMGZUT1ZLTFVDczVYVVhiQWV0WNIBigJBVV95cUxNa2Z5cVFYSG0yUzNIR2FRYTBWdHZ1OVVGVHp4Q0l3YVlrVFhBcUlIeURoTlJEaHhXR1JLeXdWMkNiSUZPOWlGMl9ZOGh5RFBnZi1QWXBJZFlrUU1QLVIyakFfSmwya1liRHFGalZlTDlMaGxNVlREVFFBOGJMaS1sUHFfOGNGVHlHZ1MtZ0R0VWFiQ2VhcllScWc2dTRETTZvQmthNmtrdXUzeTk4Y0l3OFVnVlNjVHJtejVHM2ZrWFhBbjRZLUhhYV80cFd2OFFoWldiRWtMN2pHQWNxZlVORGNWZVJoQUdaSUZ3ZDdObE5hc3Q2ZGFiaGdWeTQyZEVPVmY5cTdaQjkyZw?oc=5",
+     "hi",
+     "जनगणना के द्वितीय चरण की तैयारियां तेज, प्रगणकों और पर्यवेक्षकों को दिया प्रशिक्षण"
+    ],
+    [
+     "news",
+     "Prabhat Khabar",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUUxzTmdRbF8yMWhBc2RvMDFqakx1OUMwZnFwYVRacHhrX0ZuNi00cm9EeFdIb00zdVFqWUFlOEFDX3JGSjlGdERlWklyX1BzWUZSVnJTQUhWd1ZyREVuYjdOWWdiS3NKMTNWalJUSXROVmxWQ1M3SVBXSkFqMXlpRGlBVkdWalR5dFhRMXJsajBFUWE0T3czMtIBngFBVV95cUxPa216V3Yzb0QwMmhHZkwzem1MM29GZG5pTGtJSVJZUVFYUzNsclZFVGs0R0hEWmpUd3FaWmwydTBNT3JZQzJHdzFjaE1zOV9kRTM1azd0OVpfMFU4UWMwdm5JZlR5bHUzRl80VXRvcFk3RUdMQ3VVLVI3bFM2TXpHRHJYSXV5ODZYX1drQVlZUjMyUmVxcG9LZ0ZBM2VDUQ?oc=5",
+     "hi",
+     "मैरवा में जनगणना तैयार, 373 प्रगणकों को प्रशिक्षण"
+    ],
+    [
+     "news",
+     "Dainik Bhaskar",
+     "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRlRqdExQNl9IbEZyOHJqLThyT19QWm91MTM0cXpOakJGZTRyT0laTmNUX2pIYzZzSlY1OEcwZUtsbFFZdUVhREVBa0ExZlhyR2JmOE1vcHl1YmI1WDE0b1p0V240WkpkcVQwR3plNE55WV9zbkFfbUM2UVBxQ3FNSnNTNjdja0UtSWFOaHJFOUhCMzdMNGJ1LVdVVllVNkFKTTJoTjJQeUtWZmRSQVBSdFpQU2NmUUVqekVUV3NRSnQzYTdaaWxGbWxuSDJjZmF5SDJMcHg3clJvX09PSV9vZ3F6cmxfM2UzWFhUQzduaTBUUVNFY3h3Z1hyaUlRdWV4ekxtZdIBigJBVV95cUxPUjN2emJzelZ3RzUwb3ZISmd5dEhJYzZjdXFISXFHZmNvMUNqUkhSU1h6dURyWFhYa0g2WmZqVVBZLWJlNnpoN2NBM1E3YVFIV1ZhVkJVZndaNlROWXc3QVhjY3Y4RTFCTEV4YmQzbVQ3ZUpYbkl0U3BPZ1FSU2tLZmlRNmdnMjlJNWZQUzNDNEphTUMwdFliMU1QZzJFUGtzNWs3cV9jeUFCRXZRaHVqSDAtQVdWUFF3SGhidE5HZko3U0hITGQwR2dsanJ1Q1IxTGNXaW15VS1aOUNxZmVjR2tEczlmRFY5M0NJY3pTZ1FjbWdaYlZKM1V6M0hOOVFweGpFbjRISzlCdw?oc=5",
+     "hi",
+     "जनगणना की तैयारी तेज, दूसरे बैच के कर्मियों को दूसरे दिन भी मिला प्रशिक्षण"
+    ],
+    [
+     "news",
+     "Dainik Bhaskar",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZmpTOGdBeFRmbGkwM0o0MUZ1NG1hdUI1bi1zQmRMdU9XUU5uOHhKSXJWSmNKSHNqcHpUQVFBRThHZUpfZ3ZnUlVhQTBvTExZVHFmUmZnTmpfTjR5aHo0djh3dVJqMlNGRnQ4N09vWGtkSHZXZ1pjdlpsWHY3WkJyblk0dkRiQ2ZKNWh4QzU0T3JnaFQtLU9BazVkMV8zYWtsc1BmSS1XUWRZRkFnQldRdEsxUDRSV1Zvb3pUMW530gHDAUFVX3lxTFBjbEpKaDBUNlZVc1g1S2wyd1N1c3JzMEY1aktjckZGN19qQnB1ZENjQjBsWGpyUmo1SXE2em12WEdVMHVhR0RfUXE1c1o1SU5NZ0xQMk55dGN1eFVhY251cktKVm5ndXNhcldQRWJLTTJDcnAzcUFaVGVwemJOYVM2YXZRX1NsRmtVOFlJZWJjZHBrc09uV1Y3aFVhSjNzOGl6LW5LeDJoZG1ZcmNtNXBFMmlnclg2VlZ5bmo2S1pKQzBOYw?oc=5",
+     "hi",
+     "डुमरिया में 149 प्रगणकों का प्रशिक्षण शुरू: जनगणना के पहले चरण की तैयारी के लिए तीन दिन का कार्यक्रम 31 दिस."
+    ]
+   ],
+   "e": 65,
+   "sig": [
+    "3 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "3 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:56:34Z",
+     3
+    ]
+   ]
+  },
+  {
+   "id": "a489695dfee",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-28T08:34:38Z",
+   "l": [
+    "gu"
+   ],
+   "t": "आदिवासियों के मुद्दे पर भाजपा की नई रणनीति, आदिवासी सांसद देंगे विपक्ष को जवाब",
+   "s": "AajkaalDaily (गुजराती) की रिपोर्ट के मुताबिक: आदिवासियों के मुद्दे पर भाजपा की नई रणनीति, आदिवासी सांसद देंगे विपक्ष को जवाब। मूल शीर्षक: “આદિવાસીના મુદ્દે ભાજપે ઘડી નવી રણનીતિ આદિવાસી સાંસદો આપશે વિપક્ષને જવાબ”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आदिवासियों के मुद्दे पर भाजपा की नई…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "गुजराती"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: आदिवासियों के मुद्दे पर भाजपा की नई रणनीति, आदिवासी सांसद…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासियों के मुद्दे पर भाजपा की नई रणनीति, आदिवासी सांसद…",
+    "आदिवासियों के मुद्दे पर भाजपा की नई रणनीति, आदिवासी सांसद… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "AajkaalDaily: आदिवासियों के मुद्दे पर भाजपा की नई रणनीति, आदिवासी सांसद देंगे विपक्ष को जवाब",
+    "अभी सिर्फ़ AajkaalDaily की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: गुजराती मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासियों के मुद्दे…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "AajkaalDaily",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV1hZR2lBeVZ0T0xSUHRtUnE3TVJjUnhFQzhwazk3QjFLNFBUS1Zud1BPLTBjQ2tUX2lTUHIxaEItcmVSOHI5WkM2dG1TRTNXdHJIbmNMSDdmNGVZRThDcWw4MGZfVnMtdnRxX1d3ZlR5dldNTEdaaW1zXzVqeVhlRmFlVkZ1WEIzNXhYT3BFYVBtRzBfc1dfdzJMQkJOX2x4OVh4V3JEckFZcl9zYTUzWWxxM1dVY0pHVXprTlJ4UnRNTG8ybUJhcW05ZU5DalpGN0FKeWU0dw?oc=5",
+     "gu",
+     "આદિવાસીના મુદ્દે ભાજપે ઘડી નવી રણનીતિ આદિવાસી સાંસદો આપશે વિપક્ષને જવાબ"
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-28T08:56:34Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a8a6dd07040",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-28T08:31:53Z",
+   "l": [
+    "ta"
+   ],
+   "t": "BREAKING | आरक्षण पर भाजपा नेता के बयान की निंदा! | कलैग्नार न्यूज़",
+   "s": "Dailyhunt (तमिल) की रिपोर्ट के मुताबिक: BREAKING | आरक्षण पर भाजपा नेता के बयान की निंदा! | कलैग्नार न्यूज़। मूल शीर्षक: “BREAKING | இட ஒதுக்கீடு குறித்த பாஜக நிர்வாகியின் பேச்சுக்கு கண்டனம்! | Kalaignar News”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "BREAKING | आरक्षण पर भाजपा नेता के…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "तमिल"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: BREAKING | आरक्षण पर भाजपा नेता के बयान की निंदा! |…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — BREAKING | आरक्षण पर भाजपा नेता के बयान की निंदा! |…",
+    "BREAKING | आरक्षण पर भाजपा नेता के बयान की निंदा! |… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Dailyhunt: BREAKING | आरक्षण पर भाजपा नेता के बयान की निंदा! | कलैग्नार न्यूज़",
+    "अभी सिर्फ़ Dailyhunt की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: तमिल मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "BREAKING | आरक्षण पर…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Dailyhunt",
+     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSzBPVEg5eUhEODBGTFhheEVRSk11NTZ0dEZGak1xZThITVlrY25qekV2MzBxNWtnVmVXM2c4anc5enlzSVV3UkhJZUNSX3RBbE1oRVFENzlyTWxpbmtVNGxZSE9mQ19YeFVLY25vNzdnaXpWVTU0aml0cXNUcy1zTlFhcw?oc=5",
+     "ta",
+     "BREAKING | இட ஒதுக்கீடு குறித்த பாஜக நிர்வாகியின் பேச்சுக்கு கண்டனம்! | Kalaignar News"
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-28T08:56:34Z",
+     1
+    ]
+   ]
+  },
+  {
    "id": "a8823f09edd",
    "auto": 1,
    "c": "संविधान",
@@ -3788,7 +4246,7 @@
     "hi"
    ],
    "t": "Congress Foundation Day : जामताड़ा में कांग्रेस का 141वां स्थापना दिवस, संविधान की रक्षा का संकल्प",
-   "s": "Prabhat Khabar (हिंदी) की रिपोर्ट के मुताबिक: Congress Foundation Day : जामताड़ा में कांग्रेस का 141वां स्थापना दिवस, संविधान की रक्षा का संकल्प। 2 प्रकाशनों ने यह ख़बर दी।",
+   "s": "Prabhat Khabar (हिंदी) की रिपोर्ट के मुताबिक: Congress Foundation Day : जामताड़ा में कांग्रेस का 141वां स्थापना दिवस, संविधान की रक्षा का संकल्प। 3 प्रकाशनों ने यह ख़बर दी।",
    "n": 3,
    "v": 0,
    "top": 0,
@@ -3810,7 +4268,7 @@
    "facts": [
     "Prabhat Khabar: Congress Foundation Day : जामताड़ा में कांग्रेस का 141वां स्थापना दिवस, संविधान की रक्षा का संकल्प",
     "Dainik Bhaskar: फारबिसगंज में कांग्रेस ने 141वां स्थापना दिवस मनाया: कार्यकर्ताओं ने संविधान की रक्षा और संगठन मजबूत करने क.",
-    "2 प्रकाशनों में यह ख़बर"
+    "ABP News: कांग्रेस स्थापना दिवस पर बोले मल्लिकार्जुन खरगे, संविधान-लोकतंत्र की रक्षा"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
    "tags": [
@@ -5065,7 +5523,7 @@
    "l": [
     "ml"
    ],
-   "t": "संसद में आदिवासी चर्चा में केवल आदिवासी सांसद ही बोलेंगे; किरण रिजिजू ने कांग्रेस की आदिवासी विरोधी नीतियों का पर्दाफ़ाश करने की बात कही | BJP tribal MPs Adivas",
+   "t": "संसद में आदिवासी चर्चा में केवल आदिवासी सांसद ही बोलेंगे; किरण रिजिजू ने कांग्रेस की आदिवासी विरोधी नीतियों का पर्दाफ़ाश करने की बात कही | BJP tribal MPs Adivasi debate",
    "s": "Times Kerala (मलयालम) की रिपोर्ट के मुताबिक: संसद में आदिवासी चर्चा में केवल आदिवासी सांसद ही बोलेंगे; किरण रिजिजू ने कांग्रेस की आदिवासी विरोधी नीतियों का पर्दाफ़ाश करने की बात कही | BJP tribal MPs Adivasi debate। मूल शीर्षक: “പാർലമെന്റിലെ ആദിവാസി ചർച്ചയിൽ ഗോത്രവിഭാഗ എം പിമാരെ മാത്രം ഇറക്കാൻ ബിജെപി; കോൺഗ്രസിന്റെ ആദിവാസി വിരുദ്ധ നയങ്ങൾ തുറന്നുകാട്ടുമെന്ന് കിരൺ റിജിജു | BJP tribal MPs Adivasi debate”। 1 स्रोतों ने यह ख़बर दी।",
    "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
    "sig": [
@@ -5168,6 +5626,127 @@
      "Lokal Telugu",
      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3hlcUVhWFlaQndtZTZ0bW96aTV6VnRQaEQtUUp3cGpuRlk3YS1zQXVCUFlWemppS2d2NFRFZ1BoTzJZOUxSZzZoUW9CT3IxRG92MGpibFFXME9WSkdoa1g4UFpzY1dkMmNZaHo5THNWem5mWkVXREJUNDBIVnhTT1FTMzZHaDNFYkQ2cTF3ZzRNN1hHenVPeU5kanl3VFRFMzZkQzN0Y0xtbEEwNWdYWDJ6OVA2Y2tKWlVMU2x3YjdWTE1mNjVrTk03LUNtb3phNjc00gHYAUFVX3lxTFAtYnhyd2RrRUR6SFRfYnpnN1haWm9jZWtsdmdzMTMzc1hPLXNSV3BLQ0NWendmb3d0VE1iWXpqMXAwTEduWnNxMGwwSWxWOUowWlVfa0JkS2pqUWRiSVM1dGgyeHB4aVZGZDZMcmhTNVZ2NnJkOV9WSEFPQlhyN21ONmJyUlNZU25QOVZUM3NNX004UVRsa1lRM3loSzhmUnFSV2V0QmFOUHhzV1QzNUZIR2VDaUdzcjVNM3dmV1dwajJINDQxTFBnY1duUC1ieVRGQ3pLTHdYTQ?oc=5",
      "te"
+    ]
+   ]
+  },
+  {
+   "id": "a646302a5fa",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-28T04:13:19Z",
+   "l": [
+    "en"
+   ],
+   "t": "आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर से शायद सिर्फ आदिवासी सांसद ही बोलें; एनडीए के सहयोगियों की भूमिका ज़्यादा अहम होगी",
+   "s": "CNBC TV18 (अंग्रेज़ी) की रिपोर्ट के मुताबिक: आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर से शायद सिर्फ आदिवासी सांसद ही बोलें; एनडीए के सहयोगियों की भूमिका ज़्यादा अहम होगी। मूल शीर्षक: “BJP likely to field only tribal MPs in Parliament debate on Adivasi issues; NDA allies to play bigger role”। 2 प्रकाशनों ने यह ख़बर दी।",
+   "n": 8,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आदिवासी मुद्दों पर संसद में होने वाली…",
+   "en": "BJP likely to field only tribal MPs in Parliament debate on Adivasi issues; NDA ",
+   "keys": [
+    "आदिवासी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर…",
+    "आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "CNBC TV18: आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर से शायद सिर्फ आदिवासी सांसद ही बोलें; एनडीए के सहयोगियों की भूमिका…",
+    "ANI News: दोनों सदनों में आदिवासी मुद्दों पर चर्चा के दौरान बीजेपी की ओर से शायद सिर्फ आदिवासी सांसद ही बोलें",
+    "2 प्रकाशनों में यह ख़बर"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासी मुद्दों पर…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "CNBC TV18",
+     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQWFNSzhSOG52eTlWeXlpanY2RzFPTEZwdjJhOVY0R1dnYnQ0emtMd3BYb04xbUM2M09tYlNNYkJYclRDWTRIYjZfU2xpMlhYY3M2Nm1zMktXdHc0VVFmc3JKUHlVczNSMHJ5OXRzQk9wLUlESFNtTXo4V1F1RlI2cEhyZUtaYUlyTHE4a1FGR0plTFdkMVdfeHFZVFNMWTAxQVVtdnZHdkJNWlk3U0hqbnZGclcwYUVac2ZSS2J2TUlycFgzY3NCZnpka21SVWx5cTZ1VHl2LURWSGNKSFJBWFJUREVmOThPUmoxODhIa9IB9AFBVV95cUxOUzJmOEZCV3BCcHhraXZiZ1VfSDdrTFBEZzNvamt2NTBwcTY2ZmZYYzVQR0o3RFhDMnF6QkN5Y010VmJ2X2dzMkFVMW1IUkp5cGFVOXRzRGYtUWdOM1puMzJEOHVIZnBjOUpHNGNkaWVIOU1EdkYwZG9nYnNFdGpfcjdIQ3RhQU83LXlLb1VtdG95TGd2TzhOQzZEUlptRlM5dTQ5NDV2MHMxZnNzczVHUGlZc3padmx6OFpSek1DVmFHcWhLY29iQi1pN1FkbTg4M2hsd19OVVNRejFuUk13Z0J1Z1YxWW9MMjlwRXd5N25rMkFH?oc=5",
+     "en",
+     "BJP likely to field only tribal MPs in Parliament debate on Adivasi issues; NDA allies to play bigger role"
+    ],
+    [
+     "news",
+     "ANI News",
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQTNTakdtSTNVVkg0Q05xMldJTlFGZWRaVEhpMUhZWmxSNkVPYTQ4Y2d3LTVocjhJa25oMTJfakswYTk5c2RaMW11TXJzWldDNGNpYnRGZEYtY0R4M0xSODBWck5ZUzlnSFVaUjJNOEQ5Y1B5R0N1bzRzdW90cF84TDN0eGNWRHdEWU9yN2ZKeGJuVllhWGIxRk5oVEJtX0dEWU9NS3F5TktqQVU4d2JLSTN4M3hOZmcwVVpBd2ZaeWpUX1ZyTGdtczY2dUYtQTM5Z3hFRGJIOEJaQXRoMzZPag?oc=5",
+     "en",
+     "BJP likely to field only tribal MPs during discussion on Adivasi issues in both Houses"
+    ],
+    [
+     "news",
+     "Bold News",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWkF0V2R6S042aDliRVpFZmZVNkdyS004bC1DTXJ6V0NzeW4yMjJBOFlfb2lUOWFvb2VOcFQ4ZTNrbU05SEl0STRjNzdCQ0Y0ZFNCTnNpbUpJd0pKcXhQS1ZoNUFDNHN1cmFFQ2t0Q250M2JGX29mRzVncjdPN0RmczZ3WkJwR1FyV0xuRk9tdDFLdW9tNUl4SkFhWmxtZ0JZTmsxV2RJQmV6R3dweWVGZkRFOWJrTVItYzFuaHdtS1pLd3ZMWEZj?oc=5",
+     "en",
+     "BJP May Field Only Tribal MPs in Adivasi Debate, Rijiju Vows to Expose Congress's Anti-Tribal Policies"
+    ],
+    [
+     "news",
+     "NDTV",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3hBb0JfNEtPMWc3OXhkS1NaMzNZX1l3U1lhcUFReF9kemlKaXhIZnY5RGEyaWVRUnN2dUhyMjNWbXpnR1Z6aGU5TDcwVnVTN0pUTW9PSmkxbjlzdTU1RnBvMHhQRVVQalhrOFVWcVMyaGdMNk1iakl4TFE1LTdOUHUybkZMaXRCMDVWZlgwcDNxb0lGRDdqakVISmNxX3cxd1hHXzZaY3jSAbABQVVfeXFMTkE5UUdQTmpETHktQW1MNkdBVVhEN2JwSTN5RFBpd3V0dkp5RjRhR0NCRWp4dGpFcEtJXzFLU0JuSjBkZmFERnk2MU1tTjMyenpSYndqUG1NZTM5dDFMeXJLOTZOLVA1LXlYQnVmY19BSE5yWFZ4U29FYjVSZHdxSkh0bl9xb0NCYUdqNnNIZFlHcDIxSTJTOFc4MTdhQk5NUkktazRSMVV1WmpNNkJOaFY?oc=5",
+     "en",
+     "BJP Likely To Field Only Tribal MPs For Adivasi Debate On Monday"
+    ],
+    [
+     "news",
+     "The Siasat Daily",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdEN3dS1QWFQ5UzVyeS1PZ2VWcDNVNVE2NElwVGMzMnAzMU5DdTVRZnBhZ01kMmUzOHZDT3ZUckFoX1hJMURVZlJMQUtPd0Q0UlNWeVVMaTRhV0NLTkhMNG0yYW9DSFpzT3IxN1VvN2s2V0UwVVRlYkVxcFFwTTFVYjY2SFV5VGtEWmZRSEZKOEFhVFpYVXVZ0gGcAUFVX3lxTFBmZjJ4cncyQXIyRk5sSWdsQ0ZnMldrZzQ5ZEhGV0t0MF8zWjRBSURib2VfclEyZXZFTmxyTXU3MWpvY2p4QldvN3Z5U1Z1WFpRdzZlZmFnMnJ6bjMwcm1BbXcyQTVJWnlYcUxCRDJSRng2RDE3TFRPRjR1dDA5RHRfU3BUV3d4bFlvOUtTMlZoNVBvSGpuT1RUYnJpVg?oc=5",
+     "en",
+     "BJP to field only tribal MPs for LS debate on Adivasi issues"
+    ],
+    [
+     "news",
+     "Hindustan Times",
+     "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQemgxRnRRTVNKbmFGaHQ0YTBYVlFpMzF2NE5rMlpVVXZQT3ZMZWZrSnI1MEo2WVBzMEVtd2NveUlMMVBwUVA1aGJaN1BLZ2tGRTFBTFBLTUJzY0huSnRrZUhDY1pTTWg4eDBCM0xMdHlNeXBmaVRtSjg0bTl4S2F5OC15RzJremRwM09YWThzQWs0N2lWek9qT2d3RnlrWFo1Y1VnV0h5NE9xVGU3M1ljMEJScEFDV1hMOFc4M0d4V1V3TVZ0Yk90clBTNUY5MjlnOXItR3NlTkgwRE5BeTdUaEtFQlY3b1JTOWU1VTg3elpIbmtoUDc2bzFjWFnSAYICQVVfeXFMTVFYRG9OX1FtRHdKQ0ZlMy1HMlZUOEg5QTNoT3kwaU9QWHpHRmwxOF9zLWJhT29XS3N2aEdaOXB3bDU0RzU5Q18wcVlORVRPeUV6V2tvWXdaT1dDWFBpQkRmbWd6N0NhbERlc3lrRnZQNVJGSU9ORGJrNHJTQXdFS0tQdk5PbTdoaG8zVFhrdzNKUVFvQVliLTVDcXZLMllOaWRaMWpnZkRnRF9VSi16S2RPcm5ySlQwbnRMZTNWU1d2WnM2NC1IbE5KMFJ0ZlRPQkpXZmNHV01EXzVMWWNCQWhMaW0tUVUwYkxqVm0zaXF0OW1KNDBXWjA0X1FmQzV5Z3ZR?oc=5",
+     "en",
+     "BJP likely to field only tribal MPs for debate on Adivasi issues in both houses of Parliament, issues whip | India News"
+    ],
+    [
+     "news",
+     "Moneycontrol.com",
+     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRm52b3dIVUdWTGNPVjJFMnR2Vm9YbnpWM2hoMmtuRkJWTDV4N0dJdXV0VUV0Ulg4S0RsMUtsZE90bmptbjM3U3o3ZkhXZWxhU21BZGtwR3Nsa01MMHcwUlZXRGFsOS1GSGczWmJkYlRKaU55QkRKZk16WDZ5RGUtbWRLQkJXendaZFlfNmhPaEY2NElINGRoamF4MV9qbDFUa1Q4ZzEzZFJSanEwVC1OeF8tN1R1c0o2Ri1PZ3U0Ujc0RlhnalpEZVd6NDlSVHRBVHF3eWMxTVEzR2NqdDUwa1JoZHd3OHc5czkzMmlEOGIyNVNkYzNOZ9IB_gFBVV95cUxPU3o5VGFJcC1YR1NKeVhuQ0poV0RQUFhTdzNidFFMeXR5Rm5aOWFjNkVMZWZIRXRzRnRTRFRScS05WTdsc0ZnbFIyOWZUaWdud29lTmhBbWVJQlh1NVYwVnBqV1M1YzN6U2Q4TDZKNE1SR25nazRiMWJkNC0zT0JRN21iSy1EVHNZVFkyYXVPYU1xUklseDc3NGhLUWh4OUl1YWwxLUlxUW95UGl1QWk2S1ViWi04aW1NeV92RG5PUDVhQ3RjcGhSOTJPWWt6VmZ4bXFvX3VvQ2ZXRkVSN0pzRDJCekVGTXQzR1BhZEVlTjNNR1J2Y2R3ZFlzME8xZw?oc=5",
+     "en",
+     "NDA allies to step up participation in Parliament debate on Adivasi rights, BJP may field only tribal MPs:."
+    ],
+    [
+     "news",
+     "DNA India",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTR5OWtFemFtTXpfYTR1X3dSTFcyMXpjdGlhVk1vd2ExVC0wcERONkdSU0k4SEYzTnVCY1RuNmJ1NVl6aERXblktbjJRdEVfdTFCOGJoSUJ3Y2JXSjNWekQ2QU1TRzZDcEwzdUZkUksyUDc1bE11LWhsaWx5cFI3MlFiNnNBWTZSUHM5UVd3RjBmU0RoTFVZdjZxTE5za1A3Y1B2WnZRSFUyRnBGZ3hrZDVWM2wyTVZZYmcxX3NyQ212RUdTdGJjelJLaGbSAdIBQVVfeXFMTmNPNHotUlBKR29reVdrMmg5VHpjQXQyRElNODdsbmhMMFFPQ1NjTzlwUVZCLWhlZXZPNXpKdzliOUZTMUg1WWgtcEQ2OWJhSTk2a3k3dkdxcmpQXzhiZHlscXh4bFhoVzh0dk9vTHdqUWEwY3BIZlBpcFhaZTVZVEJfb0t1czJackNLdGViTEZaU09hT3Ata2dKZThTTmlQWmE0SzY2ckVVRmFHbHlIR0lqUUoyaEhLQjFaRWlRb2E3QWVVc2JpVGZheGdxMWE4RXBn?oc=5",
+     "en",
+     "Only tribal MPs from BJP? Party plans special strategy for Adivasi debate in Parliament"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "8 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "8 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:10:02Z",
+     7
+    ],
+    [
+     "2026-12-28T08:56:34Z",
+     8
     ]
    ]
   },
@@ -5325,75 +5904,6 @@
    ]
   },
   {
-   "id": "a35de1d8040",
-   "auto": 1,
-   "c": "दलित",
-   "ts": "2026-12-28T03:00:16Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Why Did the Dalit Panthers Fall Apart in Just 5 Years? | Alif Laila 285",
-   "s": "Khabargaon (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Why Did the Dalit Panthers Fall Apart in Just 5 Years? | Alif Laila 285।",
-   "n": 1,
-   "v": 9212,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Why Did the Dalit Panthers Fall Apart…",
-   "en": "",
-   "keys": [
-    "दलित",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Why Did the Dalit Panthers Fall Apart in Just 5 Years? |…",
-    "दलित से जुड़ी बड़ी ख़बर — Why Did the Dalit Panthers Fall Apart in Just 5 Years? |…",
-    "Why Did the Dalit Panthers Fall Apart in Just 5 Years? |… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Khabargaon (YouTube): Why Did the Dalit Panthers Fall Apart in Just 5 Years? | Alif Laila 285",
-    "अभी सिर्फ़ Khabargaon (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Dalit",
-    "#दलित",
-    "#DalitLivesMatter",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Why Did the Dalit…",
-    "दलित"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "yt",
-     "Khabargaon (YouTube)",
-     "https://www.youtube.com/watch?v=oPhxVrsQ_Sk",
-     "hi",
-     "Why Did the Dalit Panthers Fall Apart in Just 5 Years? | Alif Laila 285"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~9,212 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~9,212 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2026-12-28T08:24:39Z",
-     1
-    ]
-   ]
-  },
-  {
    "id": "aa5734f1cbb",
    "auto": 1,
    "c": "आदिवासी",
@@ -5465,116 +5975,6 @@
     [
      "2026-12-28T08:22:02Z",
      2
-    ]
-   ]
-  },
-  {
-   "id": "a646302a5fa",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-28T02:55:18Z",
-   "l": [
-    "en"
-   ],
-   "t": "आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर से शायद सिर्फ आदिवासी सांसद ही बोलें; एनडीए के सहयोगियों की भूमिका ज़्यादा अहम होगी",
-   "s": "CNBC TV18 (अंग्रेज़ी) की रिपोर्ट के मुताबिक: आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर से शायद सिर्फ आदिवासी सांसद ही बोलें; एनडीए के सहयोगियों की भूमिका ज़्यादा अहम होगी। मूल शीर्षक: “BJP likely to field only tribal MPs in Parliament debate on Adivasi issues; NDA allies to play bigger role”। 7 प्रकाशनों ने यह ख़बर दी।",
-   "n": 7,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "आदिवासी मुद्दों पर संसद में होने वाली…",
-   "en": "BJP likely to field only tribal MPs in Parliament debate on Adivasi issues; NDA ",
-   "keys": [
-    "आदिवासी",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर…",
-    "आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "CNBC TV18: आदिवासी मुद्दों पर संसद में होने वाली बहस में बीजेपी की ओर से शायद सिर्फ आदिवासी सांसद ही बोलें; एनडीए के सहयोगियों की भूमिका…",
-    "NDTV: भाजपा सोमवार को होने वाली आदिवासी बहस में संभवतः सिर्फ़ आदिवासी सांसदों को उतारेगी",
-    "DNA India: क्या बीजेपी की ओर से सिर्फ़ आदिवासी सांसद ही बोलेंगे? पार्टी ने संसद में आदिवासी समुदाय से जुड़े मुद्दों पर होने वाली बहस के…"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "आदिवासी मुद्दों पर…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "CNBC TV18",
-     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQWFNSzhSOG52eTlWeXlpanY2RzFPTEZwdjJhOVY0R1dnYnQ0emtMd3BYb04xbUM2M09tYlNNYkJYclRDWTRIYjZfU2xpMlhYY3M2Nm1zMktXdHc0VVFmc3JKUHlVczNSMHJ5OXRzQk9wLUlESFNtTXo4V1F1RlI2cEhyZUtaYUlyTHE4a1FGR0plTFdkMVdfeHFZVFNMWTAxQVVtdnZHdkJNWlk3U0hqbnZGclcwYUVac2ZSS2J2TUlycFgzY3NCZnpka21SVWx5cTZ1VHl2LURWSGNKSFJBWFJUREVmOThPUmoxODhIa9IB9AFBVV95cUxOUzJmOEZCV3BCcHhraXZiZ1VfSDdrTFBEZzNvamt2NTBwcTY2ZmZYYzVQR0o3RFhDMnF6QkN5Y010VmJ2X2dzMkFVMW1IUkp5cGFVOXRzRGYtUWdOM1puMzJEOHVIZnBjOUpHNGNkaWVIOU1EdkYwZG9nYnNFdGpfcjdIQ3RhQU83LXlLb1VtdG95TGd2TzhOQzZEUlptRlM5dTQ5NDV2MHMxZnNzczVHUGlZc3padmx6OFpSek1DVmFHcWhLY29iQi1pN1FkbTg4M2hsd19OVVNRejFuUk13Z0J1Z1YxWW9MMjlwRXd5N25rMkFH?oc=5",
-     "en",
-     "BJP likely to field only tribal MPs in Parliament debate on Adivasi issues; NDA allies to play bigger role"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3hBb0JfNEtPMWc3OXhkS1NaMzNZX1l3U1lhcUFReF9kemlKaXhIZnY5RGEyaWVRUnN2dUhyMjNWbXpnR1Z6aGU5TDcwVnVTN0pUTW9PSmkxbjlzdTU1RnBvMHhQRVVQalhrOFVWcVMyaGdMNk1iakl4TFE1LTdOUHUybkZMaXRCMDVWZlgwcDNxb0lGRDdqakVISmNxX3cxd1hHXzZaY3jSAbABQVVfeXFMTkE5UUdQTmpETHktQW1MNkdBVVhEN2JwSTN5RFBpd3V0dkp5RjRhR0NCRWp4dGpFcEtJXzFLU0JuSjBkZmFERnk2MU1tTjMyenpSYndqUG1NZTM5dDFMeXJLOTZOLVA1LXlYQnVmY19BSE5yWFZ4U29FYjVSZHdxSkh0bl9xb0NCYUdqNnNIZFlHcDIxSTJTOFc4MTdhQk5NUkktazRSMVV1WmpNNkJOaFY?oc=5",
-     "en",
-     "BJP Likely To Field Only Tribal MPs For Adivasi Debate On Monday"
-    ],
-    [
-     "news",
-     "The Siasat Daily",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdEN3dS1QWFQ5UzVyeS1PZ2VWcDNVNVE2NElwVGMzMnAzMU5DdTVRZnBhZ01kMmUzOHZDT3ZUckFoX1hJMURVZlJMQUtPd0Q0UlNWeVVMaTRhV0NLTkhMNG0yYW9DSFpzT3IxN1VvN2s2V0UwVVRlYkVxcFFwTTFVYjY2SFV5VGtEWmZRSEZKOEFhVFpYVXVZ0gGcAUFVX3lxTFBmZjJ4cncyQXIyRk5sSWdsQ0ZnMldrZzQ5ZEhGV0t0MF8zWjRBSURib2VfclEyZXZFTmxyTXU3MWpvY2p4QldvN3Z5U1Z1WFpRdzZlZmFnMnJ6bjMwcm1BbXcyQTVJWnlYcUxCRDJSRng2RDE3TFRPRjR1dDA5RHRfU3BUV3d4bFlvOUtTMlZoNVBvSGpuT1RUYnJpVg?oc=5",
-     "en",
-     "BJP to field only tribal MPs for LS debate on Adivasi issues"
-    ],
-    [
-     "news",
-     "DNA India",
-     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTR5OWtFemFtTXpfYTR1X3dSTFcyMXpjdGlhVk1vd2ExVC0wcERONkdSU0k4SEYzTnVCY1RuNmJ1NVl6aERXblktbjJRdEVfdTFCOGJoSUJ3Y2JXSjNWekQ2QU1TRzZDcEwzdUZkUksyUDc1bE11LWhsaWx5cFI3MlFiNnNBWTZSUHM5UVd3RjBmU0RoTFVZdjZxTE5za1A3Y1B2WnZRSFUyRnBGZ3hrZDVWM2wyTVZZYmcxX3NyQ212RUdTdGJjelJLaGbSAdIBQVVfeXFMTmNPNHotUlBKR29reVdrMmg5VHpjQXQyRElNODdsbmhMMFFPQ1NjTzlwUVZCLWhlZXZPNXpKdzliOUZTMUg1WWgtcEQ2OWJhSTk2a3k3dkdxcmpQXzhiZHlscXh4bFhoVzh0dk9vTHdqUWEwY3BIZlBpcFhaZTVZVEJfb0t1czJackNLdGViTEZaU09hT3Ata2dKZThTTmlQWmE0SzY2ckVVRmFHbHlIR0lqUUoyaEhLQjFaRWlRb2E3QWVVc2JpVGZheGdxMWE4RXBn?oc=5",
-     "en",
-     "Only tribal MPs from BJP? Party plans special strategy for Adivasi debate in Parliament"
-    ],
-    [
-     "news",
-     "Hindustan Times",
-     "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQemgxRnRRTVNKbmFGaHQ0YTBYVlFpMzF2NE5rMlpVVXZQT3ZMZWZrSnI1MEo2WVBzMEVtd2NveUlMMVBwUVA1aGJaN1BLZ2tGRTFBTFBLTUJzY0huSnRrZUhDY1pTTWg4eDBCM0xMdHlNeXBmaVRtSjg0bTl4S2F5OC15RzJremRwM09YWThzQWs0N2lWek9qT2d3RnlrWFo1Y1VnV0h5NE9xVGU3M1ljMEJScEFDV1hMOFc4M0d4V1V3TVZ0Yk90clBTNUY5MjlnOXItR3NlTkgwRE5BeTdUaEtFQlY3b1JTOWU1VTg3elpIbmtoUDc2bzFjWFnSAYICQVVfeXFMTVFYRG9OX1FtRHdKQ0ZlMy1HMlZUOEg5QTNoT3kwaU9QWHpHRmwxOF9zLWJhT29XS3N2aEdaOXB3bDU0RzU5Q18wcVlORVRPeUV6V2tvWXdaT1dDWFBpQkRmbWd6N0NhbERlc3lrRnZQNVJGSU9ORGJrNHJTQXdFS0tQdk5PbTdoaG8zVFhrdzNKUVFvQVliLTVDcXZLMllOaWRaMWpnZkRnRF9VSi16S2RPcm5ySlQwbnRMZTNWU1d2WnM2NC1IbE5KMFJ0ZlRPQkpXZmNHV01EXzVMWWNCQWhMaW0tUVUwYkxqVm0zaXF0OW1KNDBXWjA0X1FmQzV5Z3ZR?oc=5",
-     "en",
-     "BJP likely to field only tribal MPs for debate on Adivasi issues in both houses of Parliament, issues whip | India News"
-    ],
-    [
-     "news",
-     "ANI News",
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQTNTakdtSTNVVkg0Q05xMldJTlFGZWRaVEhpMUhZWmxSNkVPYTQ4Y2d3LTVocjhJa25oMTJfakswYTk5c2RaMW11TXJzWldDNGNpYnRGZEYtY0R4M0xSODBWck5ZUzlnSFVaUjJNOEQ5Y1B5R0N1bzRzdW90cF84TDN0eGNWRHdEWU9yN2ZKeGJuVllhWGIxRk5oVEJtX0dEWU9NS3F5TktqQVU4d2JLSTN4M3hOZmcwVVpBd2ZaeWpUX1ZyTGdtczY2dUYtQTM5Z3hFRGJIOEJaQXRoMzZPag?oc=5",
-     "en",
-     "BJP likely to field only tribal MPs during discussion on Adivasi issues in both Houses"
-    ],
-    [
-     "news",
-     "Moneycontrol.com",
-     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRm52b3dIVUdWTGNPVjJFMnR2Vm9YbnpWM2hoMmtuRkJWTDV4N0dJdXV0VUV0Ulg4S0RsMUtsZE90bmptbjM3U3o3ZkhXZWxhU21BZGtwR3Nsa01MMHcwUlZXRGFsOS1GSGczWmJkYlRKaU55QkRKZk16WDZ5RGUtbWRLQkJXendaZFlfNmhPaEY2NElINGRoamF4MV9qbDFUa1Q4ZzEzZFJSanEwVC1OeF8tN1R1c0o2Ri1PZ3U0Ujc0RlhnalpEZVd6NDlSVHRBVHF3eWMxTVEzR2NqdDUwa1JoZHd3OHc5czkzMmlEOGIyNVNkYzNOZ9IB_gFBVV95cUxPU3o5VGFJcC1YR1NKeVhuQ0poV0RQUFhTdzNidFFMeXR5Rm5aOWFjNkVMZWZIRXRzRnRTRFRScS05WTdsc0ZnbFIyOWZUaWdud29lTmhBbWVJQlh1NVYwVnBqV1M1YzN6U2Q4TDZKNE1SR25nazRiMWJkNC0zT0JRN21iSy1EVHNZVFkyYXVPYU1xUklseDc3NGhLUWh4OUl1YWwxLUlxUW95UGl1QWk2S1ViWi04aW1NeV92RG5PUDVhQ3RjcGhSOTJPWWt6VmZ4bXFvX3VvQ2ZXRkVSN0pzRDJCekVGTXQzR1BhZEVlTjNNR1J2Y2R3ZFlzME8xZw?oc=5",
-     "en",
-     "NDA allies to step up participation in Parliament debate on Adivasi rights, BJP may field only tribal MPs:."
-    ]
-   ],
-   "e": 97,
-   "sig": [
-    "7 प्रकाशनों में, 1 भाषा में"
-   ],
-   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:10:02Z",
-     7
     ]
    ]
   },
@@ -5796,170 +6196,9 @@
      2
     ]
    ]
-  },
-  {
-   "id": "afbacc5c602",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-28T01:11:12Z",
-   "l": [
-    "bn"
-   ],
-   "t": "लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने जारी किया सख्त व्हिप",
-   "s": "Puber Kalom (बांग्ला) की रिपोर्ट के मुताबिक: लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने जारी किया सख्त व्हिप। मूल शीर्षक: “আজ লোকসভায় আদিবাসী ইস্যুতে আলোচনা, কংগ্রেস-বিজেপির কড়া হুইপ জারি”। 2 प्रकाशनों ने यह ख़बर दी।",
-   "n": 2,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "लोकसभा में आज आदिवासी मुद्दों पर…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने…",
-    "लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Puber Kalom: लोकसभा में आज आदिवासी मुद्दों पर चर्चा, कांग्रेस-भाजपा ने जारी किया सख्त व्हिप",
-    "2 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "लोकसभा में आज आदिवासी…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Puber Kalom",
-     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEdE05YnNLY1BOU2MxaWlvVWVHd2pFSmpkQ1h6YmFWcUF5ZG95Smd1akloWGRabldRRkR1emFTa29QbXp6ZzNnZU01a3QyT0drU0o5algweVFZTkJ1MjRPVGc3RWtIcGNpbFgwMk42R0xYR3c?oc=5",
-     "bn",
-     "আজ লোকসভায় আদিবাসী ইস্যুতে আলোচনা, কংগ্রেস-বিজেপির কড়া হুইপ জারি"
-    ],
-    [
-     "news",
-     "Bartaman Patrika",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjhBcjZIdjZBUkc4anNobDFGVmhhOVZVR2g5eThId2FYZDVXLUdtUE51elF6dGZDenlBcFBnZVA1eUNvSW9GNXV5R2ZKdnNqR1RRTE1ROXdaMjRxZDBlMmxaczVtUlR4azdqSksyV2FSVUFXMm00M3BrVEo4cW8wZS1HMjB0ZHlMOWZwRnJOUWZ2WkVIbjJUTXVlaXdBMnNiOUp6ZnNySE9ZVkpn?oc=5",
-     "bn",
-     "আজ লোকসভায় আদিবাসী ইস্যুতে আলোচনা, হুইপ কংগ্রেস-বিজেপির"
-    ]
-   ],
-   "e": 57,
-   "sig": [
-    "2 प्रकाशनों में, 1 भाषा में"
-   ],
-   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T08:17:52Z",
-     2
-    ]
-   ]
-  },
-  {
-   "id": "a237ce4b2fd",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-27T11:45:14Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़",
-   "s": "Ajit Anjum (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़।",
-   "n": 1,
-   "v": 12602,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Sanjay Singh ने आरक्षण पर Yogi…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे…",
-    "Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Ajit Anjum (YouTube): Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़",
-    "अभी सिर्फ़ Ajit Anjum (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Sanjay Singh ने आरक्षण…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "Ajit Anjum (YouTube)",
-     "https://www.youtube.com/watch?v=GFaAK4fHgMM",
-     "hi",
-     "Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~12,602 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~12,602 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2026-12-28T08:17:52Z",
-     1
-    ]
-   ]
   }
  ],
  "tx": {
-  "5a11cc82a38251ad": "सूखाग्रस्त जिलों में कृषि ऋण की अवधि बढ़ाई गई",
-  "f40721621ef82149": "संपत्ति के लिए भाई ने भाई को मार डाला!",
-  "0500a343624d0483": "रेणुकास्वामी हत्या मामले में महत्वपूर्ण वीडियो..",
-  "9e3e3a58ec72b3c4": "पोंगुलेटी श्रीनिवास रेड्डी | मंत्री पोंगुलेटी का सनसनीखेज बयान",
-  "07183332f6e36305": "दुनिया - 24/12/2026 GMT - BBC News हिंदी - BBC News हिंदी",
-  "7fc4eed3842d3cd6": "नशे के खिलाफ 'मूनलाइट वॉक' और आदिवासी सांस्कृतिक संध्या - LOCAL - IDUKKI",
-  "3872ec3258a8085b": "अम्बेडकर का महाड़ विद्रोह: समानता की ज़ोरदार अपील | द बिज़नेस गार्डियन - न्यूज़पेपर",
-  "c9ddd90e2ee9a3ab": "तमिलनाडु सरकार महिलाओं के खिलाफ अपराधों को रोकने में विफल रही: के. अन्नामलाई",
-  "0412eb413b9586cb": "गरीब छात्रों को कॉर्पोरेट स्तर की शिक्षा प्रदान करना उद्देश्य है - आंध्र प्रभा | तेलुगु न्यूज़ डेली, लेटेस्ट तेलुगु न्यूज़, लेटेस्ट तेलुगु न्यूज़ और लाइव अपडेट्स | एपी और तेलंगाना में ब्रेकिंग न्यूज़ | टॉप स्टोरीज इन टी",
-  "47bd3656b0ab4040": "आज क्रिसमस है; दुनिया भर में क्रिसमस के त्योहार को मनाया जा रहा है, देश ने क्रिसमस का स्वागत सितारों की रोशनी के साथ किया | क्रिसमस 2026 के उत्सवों ने केरल की सड़कों को रोशन कर दिया है",
-  "db577f8df886ab3c": "नए साल में 2 बार शनि-गुरु के गोचर से बनेगा षडाष्टक योग, 6 राशियों का छूट जाएगा पसीना!",
-  "ebc75f12195fa2e0": "हैदराबाद-विजयवाड़ा के बीच अब सिर्फ 3 घंटे की यात्रा!",
-  "7162c9eed7a060bb": "तमिलनाडु में 30 दिसंबर तक हल्की बारिश की संभावना",
-  "6a5d52c813fdf824": "एकनाथ शिंदे | भुजबल के साथ कोई बैठक नहीं हुई: ना. शिंदे",
-  "faad429c6370633c": "पेरियार स्मृति दिवस",
-  "e3f7defa2f60f9c6": "जंगल की गोद में आदिवासी उत्सव",
-  "26a498ee529431d3": "विभागों के बीच विवाद; वझाणी में सड़क अवरुद्ध - लोकल - त्रिशूर",
   "514d92dd56ce2c54": "राजनीतिक बयानबाजी से आगे बढ़कर विकास के मुद्दे लोगों तक ले जाएं सांसद - मोदी",
   "6757662f4eb5a709": "‘डॉट हेड’ से लेकर ‘मंकी हाउस’ तक: अमेरिकन एक्सप्रेस के सीईओ पर भारतीयों के खिलाफ ‘जातिवादी टिप्पणियाँ’ करने के आरोप में उनके अंगरक्षक ने मुकदमा दायर किया,",
   "1ee8ab22373a0558": "सोनिया गांधी की मतदाता सूची विवाद के पीछे हैं अंबेडकर नगर के एक वकील",
@@ -7442,17 +7681,97 @@
   "c8704487dc09e09f": "साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके अकाउंट में मौजूद पैसा पूरी तरह से सुरक्षित रहेगा। ऐसा कोई नहीं बताता।",
   "111c67511a62a740": "शेख हसीना की वापसी: बांग्लादेश में तनाव बढ़ा, सीमा पर सुरक्षा कड़ी; ढाका में सर्वदलीय बैठक",
   "4f5c442f7919865e": "Apple के iPhone 18 लाइनअप और Air 2 के कैमरों का नया डिज़ाइन",
-  "165d4fcbbf27bc14": "मनोज जरांगे पाटिल का विरोध प्रदर्शनः मुंबई गया तो मांगें पूरी हुए बिना नहीं लौटूंगा; जरांगे पाटिल की चेतावनी"
+  "165d4fcbbf27bc14": "मनोज जरांगे पाटिल का विरोध प्रदर्शनः मुंबई गया तो मांगें पूरी हुए बिना नहीं लौटूंगा; जरांगे पाटिल की चेतावनी",
+  "14b938bb5678ad66": "कपल स्वैपिंग रैकेट का खुलासाः दो मंजिला घर, 50 लोग और पार्टी में पत्नी की अदला-बदली",
+  "0274834755654a11": "राष्ट्रपति ट्रम्प ने क्यूबा पर अमेरिकी हमले की घोषणा की।",
+  "be9d94c21b603519": "अजित डोभाल: शेख हसीना की बांग्लादेश वापसी की यात्रा। अजित डोभाल की निगरानी में सुरक्षित",
+  "a9e38a731c70c23c": "'जिस दिमाग ने भारतीय सेना पर हमला करने की सोची, उसे अब सूरज नहीं देखना चाहिए'; जयसूर्या की 'ऑपरेशन त्राल' का ट्रेलर आया",
+  "3a8c3a4b73484cb3": "क्यूबा के हवाना बंदरगाह पर अमेरिका का हमला! ट्रंप का दावा है कि ड्रोन और मिसाइल बनाने वाले ठिकानों को नष्ट कर दिया गया है",
+  "3e8e4c970f40046b": "Nothing Phone (4c) की कीमत लॉन्च से पहले ही 23,999 रुपये बताई गई",
+  "efdc1017f82dcf42": "Nothing Phone (4c) भारत में लॉन्च: कीमत, फ़ीचर्स, कैमरा, बैटरी, बिक्री की तारीख और अन्य जानकारी देखें",
+  "16cd6119341b60da": "नए 7-सीटर मॉडल 2027 में लॉन्च होंगे - महिंद्रा, टाटा, मारुति, रेनॉल्ट",
+  "257148a21414a52e": "हिमाचल प्रदेश में भूकंप के झटके: पंजाब में भी महसूस किए गए झटके",
+  "5a3888d4d6003fc9": "कई वर्षों की प्रतीक्षा का अंत। गाँव में पहुंची RTC बस! #कल्याणपुलोवा #APSRTC #अनाकापल्ली #अल्लूरीजिला #ग्रामविकास #शिक्षा #RTV",
+  "83dcfa1c78f7ca2c": "आदिवासियों के मुद्दे पर भाजपा की नई रणनीति, आदिवासी सांसद देंगे विपक्ष को जवाब",
+  "4f8abc5594fdf372": "BJP आदिवासी बहस में सिर्फ़ आदिवासी सांसदों को उतारेगी, रिजिजू ने कांग्रेस की आदिवासी-विरोधी नीतियों का पर्दाफ़ाश करने का संकल्प लिया",
+  "2a83e0dd3c51e141": "'जीवन के विचार' का 20वां खंड जारी – डॉ. भारती कृष्णकुमार का विशेष व्याख्यान!",
+  "84f5f6be3704d75e": "डीएमके ने स्पीकर ओम बिरला से जस्टिस जीआर स्वामीनाथन के खिलाफ कार्रवाई की मांग की!",
+  "0c6a00fd23e75567": "BREAKING | आरक्षण पर भाजपा नेता के बयान की निंदा! | कलैग्नार न्यूज़",
+  "3b2710eaf264e134": "हम छात्रों को नशे की गिरफ्त से बचाएंगे!",
+  "4188d0f1c40f26e2": "किसानों की पीड़ा को जल्द दूर करने की योजना बनाएं! - उदयनिधि स्टालिन"
  },
  "gt": [
+  {
+   "q": "ક્રિકેટ",
+   "n": 5000,
+   "news": [
+    [
+     "IND vs SL: વૈભવ સૂર્યવંશીની છોતરા ફાડ બેટિંગ, મેચના પહેલા જ બોલ પર છગ્ગો ફટકારીને કર્યું આ મોટું કારનામું",
+     "News18 Gujarati",
+     "https://gujarati.news18.com/photogallery/sport/vaibhav-sooryavanshi-100-sixes-t20-cricket-2026-youngest-batter-record-ym-2691609.html"
+    ],
+    [
+     "CMs entry on the incident with Kohli in Kabini a new twist in the controversy",
+     "Sandesh",
+     "https://sandesh.com/cricket/news/india/cms-entry-on-the-incident-with-kohli-in-kabini-a-new-twist-in-the-controversy"
+    ],
+    [
+     "IND vs SL T20I: શ્રીલંકા સામે રોમાંચક મેચમાં ભારતની 17 રનથી જીત, સીરિઝ પર 3-0થી કબજો, સૂર્યવંશી-સિરાજ છવાયા",
+     "Gujarat Samachar",
+     "https://www.gujaratsamachar.com/news/sports/live-third-t20i-between-india-and-sri-lanka-toss-in-a-few-minutes-know-who-has-the-upper-hand-90649168048"
+    ]
+   ]
+  },
+  {
+   "q": "nothing",
+   "n": 2000,
+   "news": [
+    [
+     "Nothing Phone (4c) is official with a 6.67-inch display and 5,200mAh battery - GSMArena.com news",
+     "GSMArena.com",
+     "https://www.gsmarena.com/nothing_phone_4c_is_official_with_a_667inch_display_and_5200mah_battery-news-76076.php"
+    ],
+    [
+     "Nothing Phone (4c) listed on Flipkart ahead of India launch",
+     "91Mobiles",
+     "https://www.91mobiles.com/hub/nothing-phone-4c-flipkart-listing-india-price-specs/"
+    ],
+    [
+     "All Upcoming Phones Launching This Week (December 28 - January 3)",
+     "Beebom Gadgets",
+     "https://gadgets.beebom.com/news/all-upcoming-phones-launching-this-week-december-28-january-3"
+    ]
+   ]
+  },
+  {
+   "q": "hea vs str",
+   "n": 2000,
+   "news": [
+    [
+     "Aussie star returns from injury lay off as Stokes and Marnus fight for top spot - BBL LIVE",
+     "Fox Sports",
+     "https://www.foxsports.com.au/en-AU/news/cricket/bbl-2026-brisbane-heat-v-adelaide-strikers-how-to-watch-start-time-live-blog-team-news-video-highlights/1m35kpr7hlw7t1b61d2enukctk"
+    ],
+    [
+     "BARTLETT RETURNS | Quick Back For Strikers Clash",
+     "Brisbane Heat",
+     "https://www.brisbaneheat.com.au/news/4628420/bartlett-returns-quick-back-for-strikers-clash"
+    ],
+    [
+     "HEA vs STR Match 15 Prediction, Match Preview And Playing XIs",
+     "Cricketnmore",
+     "https://www.cricketnmore.com/cricket-news/hea-vs-str-match-15-prediction-match-preview-and-playing-xis-211276"
+    ]
+   ]
+  },
   {
    "q": "suzlon inox wind stock news",
    "n": 1000,
    "news": [
     [
-     "Govt begins phased assessment of 25 GW legacy wind projects",
-     "ET EnergyWorld",
-     "https://energy.economictimes.indiatimes.com/news/renewable/govt-begins-phased-assessment-of-25-gw-legacy-wind-projects/137095328"
+     "Govt begins phased assessment of 25 GW legacy wind energy projects",
+     "Business Standard",
+     "https://www.business-standard.com/industry/news/govt-begins-phased-assessment-of-25-gw-legacy-wind-energy-projects-126122700197_1.html"
     ],
     [
      "Explained - Why Suzlon, Inox Wind, Tenneco Clean Air shares gained up to 7% on Monday",
@@ -7460,57 +7779,15 @@
      "https://www.cnbctv18.com/market/suzlon-energy-inox-wind-tenneco-clean-air-why-are-these-shares-higher-on-monday-legacy-projects-25-gw-review-repowering-potential-20061408.htm"
     ],
     [
-     "Govt begins phased assessment of 25 GW legacy wind projects",
-     "BusinessLine",
-     "https://www.thehindubusinessline.com/news/govt-begins-phased-assessment-of-25-gw-legacy-wind-projects/article71861425.ece"
-    ]
-   ]
-  },
-  {
-   "q": "hea vs str",
-   "n": 1000,
-   "news": [
-    [
-     "Brisbane Heat v Adelaide Strikers: match preview",
-     "cricket.com.au",
-     "https://www.cricket.com.au/news/4628315/brisbane-heat-adelaide-strikers-gabba-copy-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets"
-    ],
-    [
-     "Big Bash League 2026-27 Match 15 - Brisbane Heat vs Adelaide Strikers – Cricket Match Predictions: December 28th",
-     "Cricket World",
-     "https://www.cricketworld.com/big-bash-league-2026-27-match-15-brisbane-heat-vs-adelaide-strikers-cricket-match-predictions-december-28th/114994.htm"
-    ],
-    [
-     "Strikers name 14-player squad for Brisbane Heat match-up",
-     "Adelaide Strikers",
-     "https://www.adelaidestrikers.com.au/news/4628436/strikers-name-14-player-squad-for-brisbane-heat-match-up"
-    ]
-   ]
-  },
-  {
-   "q": "दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम",
-   "n": 500,
-   "news": [
-    [
-     "Shafali Verma, bowlers give India early series lead",
-     "Cricbuzz",
-     "https://www.cricbuzz.com/cricket-news/141440/shafali-verma-bowlers-give-india-women-early-series-lead-vs-south-africa-cricbuzzcom"
-    ],
-    [
-     "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
-     "Cricinfo",
-     "https://www.cricinfo.com/story/richa-ghosh-becomes-second-youngest-indian-woman-to-100-t20is-in-series-opener-against-south-africa-in-benoni-1568396"
-    ],
-    [
-     "Wolvaardt says India were 'very good' as South Africa lose ODI series 3-0 by 80, 130 and 154 runs",
-     "懂球帝",
-     "https://m.dongqiudi.com/en/news/530878"
+     "Suzlon Energy, Inox Wind shares jump 7%, recover up to 18% from last week’s lows. Here’s why",
+     "The Economic Times",
+     "https://m.economictimes.com/markets/stocks/news/suzlon-energy-inox-wind-shares-jump-7-recover-up-to-18-from-last-weeks-lows-heres-why/articleshow/137101611.cms"
     ]
    ]
   },
   {
    "q": "शाहिद कपूर",
-   "n": 200,
+   "n": 500,
    "news": [
     [
      "क्या शाहिद कपूर ने सलमान खान के बर्थडे लुक का उड़ाया मजाक? वायरल रील रीपोस्ट से गरमाया मामला",
@@ -7531,22 +7808,43 @@
   },
   {
    "q": "क्यूबा",
-   "n": 200,
+   "n": 500,
    "news": [
     [
-     "अमेरिका का क्यूबा पर बड़ा हमला, आधी रात को किया ड्रोन सेंटर-वेपन डिपो तबाह",
+     "कभी US का दोस्त रहा क्यूबा, कैसे बन गया सबसे बड़ा दुश्मन... समझें पूरी कहानी",
      "AajTak",
-     "https://www.aajtak.in/defence-news/story/trump-cuba-attack-claim-havana-military-base-naval-shipyard-us-tensions-dskc-2733044-2026-12-28"
+     "https://www.aajtak.in/information/story/us-cuba-relations-history-why-cuba-became-americas-enemy-tstsd-dskc-2733075-2026-12-28"
+    ],
+    [
+     "क्यूबा कैसे दशकों से अमेरिका के संभावित सैन्य हमले की तैयारी कर रहा है?",
+     "BBC",
+     "https://www.bbc.com/hindi/articles/cr3ww8qxw2qyo"
     ],
     [
      "क्यूबा पर अमेरिका का हमला, नौसेना का शिपयार्ड तबाह, राष्ट्रपति ट्रंप ने की पुष्टि",
      "India TV Hindi",
      "https://www.indiatv.in/world/us/us-military-launched-precision-strike-against-cuba-destroyed-military-facility-naval-shipyard-trump-2026-12-28-1261919"
+    ]
+   ]
+  },
+  {
+   "q": "মোহাম্মদ শামি",
+   "n": 200,
+   "news": [
+    [
+     "রাজনীতিতে নেমেই মেজাজ হারালেন শামি! প্রধানমন্ত্রীর সঙ্গে কী কথা হয়েছে? প্রশ্ন উঠতেই জবাব, ভদ্র ভাবে কথা বলুন",
+     "Anandabazar Patrika",
+     "https://www.anandabazar.com/sports/cricket/cricketer-mohammed-shami-loses-cool-after-reporters-question-him-regarding-his-meeting-with-pm-narendra-modi-dgtl/cid/1735925"
     ],
     [
-     "अमेरिका ने क्यूबा पर हमला किया: ट्रम्प बोले- ड्रोन और मिसाइल कार्यक्रम खत्म करने के लिए कार्रवाई की",
-     "Dainik Bhaskar",
-     "https://www.bhaskar.com/international/news/donald-trump-cuba-precision-strike-drone-missile-program-attack-140123267.html"
+     "Mohammed Shami: রাজনীতিতে যোগ দিয়েই বড় পদ পেলেন শামি, নজর শিক্ষা, স্বাস্থ্য, খেলাধুলা",
+     "ABP Ananda",
+     "https://bengali.abplive.com/sports/cricket/indian-cricketer-mohammed-shami-gets-general-secretary-post-in-rld-ahead-of-uttar-pradesh-polls-bcci-1203269"
+    ],
+    [
+     "কেউ যুদ্ধের ময়দান, কেউ ক্ষমতার অলিন্দে, কারও কূটনৈতিক চাল! বছরভর দাপট দেখালেন যে বিশ্বনেতারা",
+     "Sangbad Pratidin",
+     "https://www.sangbadpratidin.in/photo/look-back-2026-world-leaders-who-held-sway-throughout-the-year/"
     ]
    ]
   },
@@ -7591,52 +7889,10 @@
      "https://www.sport.fr/football/stade-rennais-cette-pepite-de-21-ans-va-rapporter-un-joli-jackpot-1513309.shtm"
     ]
    ]
-  },
-  {
-   "q": "latest news",
-   "n": 200,
-   "news": [
-    [
-     "SKIMS Postpones Walk-In Interview For Senior Residents",
-     "Kashmir Life",
-     "https://kashmirlife.net/skims-postpones-walk-in-interview-for-senior-residents-467483/"
-    ],
-    [
-     "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
-     "The Hindu",
-     "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece"
-    ],
-    [
-     "Callisto Moon, Discovery, Key Facts, Latest News",
-     "Vajiram & Ravi",
-     "https://vajiramandravi.com/current-affairs/callisto/"
-    ]
-   ]
-  },
-  {
-   "q": "bbc",
-   "n": 200,
-   "news": [
-    [
-     "'Mothers at risk' overnight and 'Guards cut at military bases'",
-     "BBC",
-     "https://www.bbc.com/news/articles/ck877d4jv8rxo"
-    ],
-    [
-     "Mothers at risk from lack of NHS night staff",
-     "The Telegraph",
-     "https://www.telegraph.co.uk/news/2026/12/27/nhs-maternity-care-mothers-at-risk-lack-night-staff/"
-    ],
-    [
-     "Vast majority of NHS trusts do not require a single maternity consultant to be on site overnight",
-     "GB News",
-     "https://www.gbnews.com/health/nhs-vast-majority-trusts-maternity-consultant"
-    ]
-   ]
   }
  ],
  "health": {
-  "at": "2026-12-28T08:24:39Z",
+  "at": "2026-12-28T08:56:34Z",
   "ok": 107,
   "all": 107,
   "gt": 9
