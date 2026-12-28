@@ -117,7 +117,6 @@ git push -u origin main
 | Name | फ़ायदा | कैसे पाएँ |
 |---|---|---|
 | `MYMEMORY_EMAIL` | मुफ़्त अनुवाद-सीमा 5,000 से 50,000 अक्षर/दिन | बस अपना ईमेल पता डालें |
-| `PUSH_1` … `PUSH_6` | ऐप बंद हो तब भी नए ट्रेंड की सूचना (हर डिवाइस का एक) | डैशबोर्ड → सेटिंग → सूचना → “बंद ऐप में भी सूचना पाएँ” से कोड कॉपी करें |
 | `YOUTUBE_API_KEY` | YouTube के तेज़ चलते वीडियो और व्यूज़/घंटा | console.cloud.google.com → नया प्रोजेक्ट → “YouTube Data API v3” Enable → Credentials → Create credentials → API key (मुफ़्त कोटा काफ़ी है) |
 
 ---

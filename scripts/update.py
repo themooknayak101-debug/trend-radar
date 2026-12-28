@@ -827,12 +827,10 @@ def main():
     print(f"फ़ीड: {FEED['ok']}/{FEED['all']} चलीं")
     if FEED["ok"] < 0.4 * FEED["all"]:
         prev["health"] = health
-        prev.pop("new", None)
         save(prev)
         print("ज़्यादातर फ़ीड विफल — पुराने विषय जस के तस रखे गए")
         return 0
     changed = False
-    fresh = {"at": iso(NOW)}   # इस रन के बिल्कुल नए विषय: notify.py इन्हीं की सूचना भेजता है
     for mode in ("p", "m"):
         cands = got[mode]
         tr.budget = MAX_TRANSLATE // 2   # दोनों अकाउंट को बराबर अनुवाद
@@ -843,8 +841,6 @@ def main():
         enrich(merged, trends, checks)
         if json.dumps(merged, sort_keys=True, ensure_ascii=False) != json.dumps(prev.get(mode, []), sort_keys=True, ensure_ascii=False):
             changed = True
-        had = {i["id"] for i in prev.get(mode, [])}
-        fresh[mode] = [i["id"] for i in merged if i["id"] not in had]
         prev[mode] = merged
         print(f"[{mode}] {len(new)} नए/ताज़ा विषय; 3+ प्रकाशन: {sum(i.get('n', 0) >= 3 for i in merged)}; सर्च-मेल: {sum(bool(i.get('gt')) for i in merged)}; फ़ैक्ट-चेक: {sum('fc' in i for i in merged)}")
         for i in new[:12]:
@@ -852,7 +848,7 @@ def main():
     prev["tx"] = dict(list(tr.cache.items())[-1500:])
     prev["gt"] = trends or prev.get("gt", [])
     prev["health"] = health
-    prev["new"] = fresh
+    prev.pop("new", None)
     if changed or not prev.get("scan"):
         prev["scan"] = iso(NOW)
     prev.pop("h", None)
