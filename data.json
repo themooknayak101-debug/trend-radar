@@ -1,6 +1,109 @@
 {
- "scan": "2026-12-28T08:22:02Z",
+ "scan": "2026-12-28T08:24:39Z",
  "p": [
+  {
+   "id": "a54eef0f433",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2026-12-28T08:13:16Z",
+   "l": [
+    "hi"
+   ],
+   "t": "जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके गए पत्थर",
+   "s": "AajTak (हिंदी) की रिपोर्ट के मुताबिक: जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके गए पत्थर। 6 प्रकाशनों ने यह ख़बर दी।",
+   "n": 6,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "जीरो लाइन से लौटीं शेख हसीना,…",
+   "en": "",
+   "keys": [
+    "विदेश",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके…",
+    "विदेश से जुड़ी बड़ी ख़बर — जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके…",
+    "जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "AajTak: जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके गए पत्थर",
+    "First India News: बांग्लादेश सीमा से वापस भारत लौटीं शेख हसीना",
+    "BBC: शेख़ हसीना पेट्रापोल बॉर्डर पहुँचीं, कहा- चाहे जो हो, मैं अपने वतन वापस जाऊंगी"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "जीरो लाइन से लौटीं शेख…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVUZCOC1rVWRzVWRvLTF3cWZlaXFaOVhtQ0psb0dVWkd5TmwwLWE3ekRzeVYwOUEzT3B6RnViUWpReVFxNUdDV0NkYW80Q0I4MjJJQWJoMGdhcWpWenp5cmZHX2FfNEVXNjhDUWk1N1Bhdm9veUJxVnVaUXVqVmFxXzZxcEdVS0I1R2xRVDNEWFN3NzE2TWVGbGZDOWFaLTlJVktacGFLUmN2Rks5ZDdGVXhTSkM4LWxCMFZ3?oc=5",
+     "hi",
+     "जीरो लाइन से लौटीं शेख हसीना, बांग्लादेश की तरफ से फेंके गए पत्थर"
+    ],
+    [
+     "news",
+     "First India News",
+     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GR2FrSkVqMXc2NVRMRFY4TlZraURkcWhxdnlfNUpfWW1UdlhPN1pQRHBYVVVVSEVTUjBzSm5UYWQ3YzNIdlozNTVKR3NaQ0FycFlSMHpQREQ?oc=5",
+     "hi",
+     "बांग्लादेश सीमा से वापस भारत लौटीं शेख हसीना"
+    ],
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hbzFwNkJfd0JKcGFqbVpueUNmeU9JVlhhNXc3cnpDdUdSMThlWWp6WnZ3aWUyczRrbFVQa2lLb2VQd0tRejg2RUJETkZ1Yi1lcTMtdjdOYXhiZDh1?oc=5",
+     "hi",
+     "शेख़ हसीना पेट्रापोल बॉर्डर पहुँचीं, कहा- चाहे जो हो, मैं अपने वतन वापस जाऊंगी"
+    ],
+    [
+     "news",
+     "ThePrint Hindi",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmdtSm5Ydmt1V2U0Y0p6d0UtMGZCSVhQeldDRmEzb3lZbWZiVU5rOWVXR0FvdHYwR0wwM21fWHFWaVlWcFBNblNQbHZXS3ptT2wyTC1leUdlU2poOXU1Z3pMVzNnZTFMaG5WQkl0Nl83UEpTMHBWMlpGN0JmSThlVlg5c1pmWFJFM0RvUTdqRWNCZEhMVmxOeWFHaEptLUV0OTBxUnRnNWd2dWxlLVE2OXNKWDJLUdIBuwFBVV95cUxPNzFxbjQteGtheXhNb256UlB4RmJYODlYZERqWDM0NzlrUVNSSlMzWDFEVHREekhRN0dXNWUwNDFEOEx6dzdWNTRaVUNNdnNpTmR4a0tPZ0NSN2d2RU5tZVVlQXFrOFpmWGY5a2s2Y3hNUEc2ekFFVDEwUnBWdURNZXlHWHNlaGVlVVZnTGdkTHlTYmk2ZkJpM2RGY2tXckFVeGcxRGotaUhSOUFNaDBMTjAtemhKcnU5cVJv?oc=5",
+     "hi",
+     "मुझे अपने देश में प्रवेश नहीं करने दिया गया : बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQWVNNF9IU2dBZVg1ZHdVNTloN1JJSlRZb2t1ZTNoRTRuQjA0MDNGdTFST0JfTVprTFY1bnJOa181Zjg4N3N6eHVHSmFxbG92a2d4Y1dnU29QR0ZvMUplbk9CNkVSa1UwY09TaFJvTWJEZ0plQUhWUVNMM3J4RlNZY3RzbV9rRzEtaW1aMGttUUo4b0RFSFBTb3JuMEU5eEJYODhfVEdiZENBT1NiMEJZN1d3SkY?oc=5",
+     "hi",
+     "अवामी लीग को रोकने के लिए बांग्लादेश सरकार ने सेना को दी पूरी छूट, बेनापोल बॉर्डर पर पसरा सन्नाटा"
+    ],
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcUJ5U2pwUUYyLVdhMUw4b01PMHhiRjh2d0p6aFpib2xRNDRxQm9aUUU2VlphRkhGVDJKaGdKVHplVzFJNDFCaUxHM25JS2tUTlJxYXdlbVFydWdJb3MzOGxzNG9TckVQXzlndGVEalNRenpHSHNWTGJDT2JZTkNVdVN2QXFHc0FRZGoxa3V0NElYSnlFLWJfaW4yYXF4ZW45UUNWUHgxM3E0NW1HZkc3YlJLQWRsbHZpcldWcmNKYnBjTGxFMkc2RU9VN2NqN1I5TnlaS2lSWGF3UFB0X1JhUDd1ZUk5ZTAzZXhJ?oc=5",
+     "hi",
+     "बांग्लादेश के हालात नाजुक: भारतीयों को सलाह- प्रदर्शन वाले इलाकों में जाने से बचें, कैंपस में ही रहें छात्र"
+    ]
+   ],
+   "e": 95,
+   "sig": [
+    "6 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:24:39Z",
+     6
+    ]
+   ]
+  },
   {
    "id": "a82b14b9986",
    "auto": 1,
@@ -57,17 +160,17 @@
     ],
     [
      "news",
-     "Telegraph India",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaHpvQUhVT1BXT3B1dkVxWm1NRlFYUm5HUWtXTHZLdzI3V0tEVmdqc1JXQUVzeEltT25BZENQTlkyTWNaeHNidG5wcEJTN3d2bHhIUm14Mm9zOElRbUNVaVFXQ0NkMExrbTZLNjBtQS1kbk00UGlpb3c4bEcxS001dXdjQ2tORFRmZUZhUmxjRXRRZkhFRENqN3E4SG9JeEltWnZjSENpUFZUS0dkMXQwbjJ6QmUxS2RfYWlhRXExX0g3UDZBa1QwNVVZLUlNYkhGb1Bj0gHYAUFVX3lxTE95RnZpU2RtSEZ0eElnUGZ6dnZJWlByUkszejY4VlVDZWw5dEFfRE04SzBmaHlOTWw5OVFnU2loUHJXUWlkSE9oYUJOSndYWWZXa1ZTMjlaMktvWjZOTVFmUG16VGVTb2otczMzYlJHcmJVcTBFRnpvRHB2Tkg0X1ZWSlJId3VfdXZHMjRwX2kzQzBETlg5d1ZJX1Zaby04Y2puWFh1cmg1eFV4elpLZ0NsMWZUTE5PZHpNRUxkRW9ELU91OFlrVWZObTRWMUhrWVlFN29saHNhTQ?oc=5",
-     "en",
-     "BJP eyes all-tribal speaker line-up for Parliament debate, NDA allies to take active role"
-    ],
-    [
-     "news",
      "The New Indian Express",
      "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN0VxZXhTbElTaGxYUTVKSXlYeVZCRnY2LVd3czRjTmVwVElPWUZ6LXFzbXNFYm1iT1pZUlNGVFhmRXRFeFVSMFAwWklaWWg0VzZKd1lmeGthNl8ybFhfVG1CYkRiQTF3M1NJX3Jja01RLU05dVpvaEw5WWZuenlPaUtiajFkeklJeEFGR2RRcHlvd0FyLUZfMU4xbkpTanV3ZllrdExnQ0otRDJvMm9sOTRR0gG_AUFVX3lxTE9Hakl0c0VtTmhjWVV1cmhoY1huNkYzN3ozNUVhWEN5RFlBZFFGX0JYMWc2N0JONGkxUFQ4R0JKM19iM24zVXVWY3VmRWF6Z0VEQ0xXd2NBeV9xU1lvMTJPZ3k4em5hVnBVd1R5SkJ0U2p0RldlQWFLdmVyUU93SkJfZ29xY29hSGd1MUctWkZtNkY1NWZkZ01Rc0RNTndOdDhZdmRXODlaREVJY0w3SDBEMl9NcmwweDhheENwaF9R?oc=5",
      "en",
      "Lok Sabha gears up for full-day debate on tribal rights today"
+    ],
+    [
+     "news",
+     "Telegraph India",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaHpvQUhVT1BXT3B1dkVxWm1NRlFYUm5HUWtXTHZLdzI3V0tEVmdqc1JXQUVzeEltT25BZENQTlkyTWNaeHNidG5wcEJTN3d2bHhIUm14Mm9zOElRbUNVaVFXQ0NkMExrbTZLNjBtQS1kbk00UGlpb3c4bEcxS001dXdjQ2tORFRmZUZhUmxjRXRRZkhFRENqN3E4SG9JeEltWnZjSENpUFZUS0dkMXQwbjJ6QmUxS2RfYWlhRXExX0g3UDZBa1QwNVVZLUlNYkhGb1Bj0gHYAUFVX3lxTE95RnZpU2RtSEZ0eElnUGZ6dnZJWlByUkszejY4VlVDZWw5dEFfRE04SzBmaHlOTWw5OVFnU2loUHJXUWlkSE9oYUJOSndYWWZXa1ZTMjlaMktvWjZOTVFmUG16VGVTb2otczMzYlJHcmJVcTBFRnpvRHB2Tkg0X1ZWSlJId3VfdXZHMjRwX2kzQzBETlg5d1ZJX1Zaby04Y2puWFh1cmg1eFV4elpLZ0NsMWZUTE5PZHpNRUxkRW9ELU91OFlrVWZObTRWMUhrWVlFN29saHNhTQ?oc=5",
+     "en",
+     "BJP eyes all-tribal speaker line-up for Parliament debate, NDA allies to take active role"
     ],
     [
      "news",
@@ -751,8 +854,8 @@
     ],
     [
      "news",
-     "inkl",
-     "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xSm5XMC0wWmJNWXFoUXRsMVZobGxMRWhtVUZkeEp5b0VEY2VJZTVYNzVFVkt5UXVBbU5NVzJGa3RYazY3RXBnVGxNVEhjMEh1NHVSV3RsVUE0OS02LWlrT1VtOWdVUE8zd0l2bHFHNkh6aEtOWC1B?oc=5",
+     "Blue Mountains Gazette",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzZPQjlZVUVWZm1vV2JLYm5KUGQ1VDFJbWFael94cGpaZ2J3SEF5NG1VR0lIUVE1S29mczhiVTNqbHJiaEZ3NVBLSXhfc0hETE5SN25jdFVnaW1oeDA4S09LaUx1ODhGSDlKQ0NTUXdfOHY5VDdNZEpjTk9tWkRVSlJRU3R5YWpYYTB1TmlZb2ZFSEFHZjRxX2d3T1c?oc=5",
      "en",
      "Ebola in Congo tops 14,000 confirmed cases"
     ],
@@ -786,8 +889,8 @@
     ],
     [
      "news",
-     "Blue Mountains Gazette",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzZPQjlZVUVWZm1vV2JLYm5KUGQ1VDFJbWFael94cGpaZ2J3SEF5NG1VR0lIUVE1S29mczhiVTNqbHJiaEZ3NVBLSXhfc0hETE5SN25jdFVnaW1oeDA4S09LaUx1ODhGSDlKQ0NTUXdfOHY5VDdNZEpjTk9tWkRVSlJRU3R5YWpYYTB1TmlZb2ZFSEFHZjRxX2d3T1c?oc=5",
+     "inkl",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xSm5XMC0wWmJNWXFoUXRsMVZobGxMRWhtVUZkeEp5b0VEY2VJZTVYNzVFVkt5UXVBbU5NVzJGa3RYazY3RXBnVGxNVEhjMEh1NHVSV3RsVUE0OS02LWlrT1VtOWdVUE8zd0l2bHFHNkh6aEtOWC1B?oc=5",
      "en",
      "Ebola in Congo tops 14,000 confirmed cases"
     ]
@@ -1280,7 +1383,7 @@
     "en"
    ],
    "t": "सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से ट्रांसफ़र करने का आरोप लगाया है",
-   "s": "Al Jazeera (अंग्रेज़ी) की रिपोर्ट के मुताबिक: सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से ट्रांसफ़र करने का आरोप लगाया है। मूल शीर्षक: “Singapore charges Megaspeed with illegally transferring Nvidia chips”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "s": "Al Jazeera (अंग्रेज़ी) की रिपोर्ट के मुताबिक: सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से ट्रांसफ़र करने का आरोप लगाया है। मूल शीर्षक: “Singapore charges Megaspeed with illegally transferring Nvidia chips”। 6 प्रकाशनों ने यह ख़बर दी।",
    "n": 6,
    "v": 0,
    "top": 1,
@@ -1301,8 +1404,8 @@
    ],
    "facts": [
     "Al Jazeera: सिंगापुर ने मेगास्पीड पर Nvidia चिप्स को अवैध रूप से ट्रांसफ़र करने का आरोप लगाया है",
-    "BBC: सिंगापुर Nvidia चिप घोटाले में मेगास्पीड पर जुर्माना लगाने वाला पहला देश बना",
-    "5 प्रकाशनों में यह ख़बर"
+    "Reuters: सिंगापुर के अभियोजकों ने Nvidia चिप्स से जुड़े मामले में Megaspeed पर आरोप लगाए हैं",
+    "BBC: सिंगापुर Nvidia चिप घोटाले में मेगास्पीड पर जुर्माना लगाने वाला पहला देश बना"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
@@ -1324,6 +1427,13 @@
      "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkVPdEdoQzhHOW1BaFFSNXZvMnh0UFNZcVZ4SGF4cXJQNWFCN0ZwazVVX05ra3ozSGcweWJCS0YxSnoycjI5NEVPcDFSMVNjWGJSQ1FuT1FDSDNSNHJJam1CSnJkeElTRFctdVdleW5jTG91US1tdGJiNjEyZUVPS0d6eC1JMk4tRXh4WmZwZVFHUlUxejFyX3A1UHpabmtSUU90TGhaekRLMnVUWk4yX1FHZ9IBuAFBVV95cUxNa2RDOUFBVWRfVllpMi1ITXBFeVFOQkVBeHdIcUJrSjNsYXVLS0hBUVAyLTVsaHZESUlpS1hJNDhXU0h2ZVhPNkk1ZmNVN2hsbURFZlZITVhab1YycXdvWk9ja3J1VVpWWU9NR3JwSVdUVmFWMnVGRkRwdnNncFhJMzZSMW5YQVAyYlc4QklSZWtKN0RFeHc1bHVqRkk1LU4tS0FJcHExSlNkQTMxRlNvZ3p4SWRyWUtG?oc=5",
      "en",
      "Singapore charges Megaspeed with illegally transferring Nvidia chips"
+    ],
+    [
+     "news",
+     "Reuters",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+     "en",
+     "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
     ],
     [
      "news",
@@ -1352,13 +1462,6 @@
      "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9RRmU5cTFFVHhzVDU5RkxFdmFWbEtCdHJZUkgzZUhXVldudHJaOVZHb3BWRjVHb2FWaHBEUVZHQnoxcGtOdmZ4Z21yY2FuT2xLQUpUekNlcEd0NkxITWEteVNJNWI4U250azlEX0tnM1NiX2g0cVZ2N05LRkM0M2VR?oc=5",
      "en",
      "Singapore Charges Megaspeed in Nvidia Chip Diversion Case"
-    ],
-    [
-     "news",
-     "Reuters",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
-     "en",
-     "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips"
     ],
     [
      "news",
@@ -2348,6 +2451,102 @@
    ]
   },
   {
+   "id": "a6fc5e52a4d",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-28T06:30:51Z",
+   "l": [
+    "en"
+   ],
+   "t": "Apple के iPhone 18 लाइनअप और Air 2 के कैमरों का नया डिज़ाइन",
+   "s": "NewsBytes (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Apple के iPhone 18 लाइनअप और Air 2 के कैमरों का नया डिज़ाइन। मूल शीर्षक: “Apple's iPhone 18 lineup and Air 2 get camera redesigns”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Apple के iPhone 18 लाइनअप और Air 2 के…",
+   "en": "Apple's iPhone 18 lineup and Air 2 get camera redesigns",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Apple के iPhone 18 लाइनअप और Air 2 के कैमरों का नया डिज़ाइन",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Apple के iPhone 18 लाइनअप और Air 2 के कैमरों का नया डिज़ाइन",
+    "Apple के iPhone 18 लाइनअप और Air 2 के कैमरों का नया डिज़ाइन — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "NewsBytes: Apple के iPhone 18 लाइनअप और Air 2 के कैमरों का नया डिज़ाइन",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Apple के iPhone 18…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "NewsBytes",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDlVMUZ1SHVxd2Z2RHAzZ083bEhyaHpOeWUwZVpmQWhmN3M1Z19hU2hyWVA3NWx0WEVXcXlzMWdoc0JiMi1xOUxJYkFSNW5wSmljYjVBcFlBTzR6MDVKMW04Vkd2WnI4bWdqMzVjSGxPTHUxTFA4bnpRMTc0ZFR1aGh4Ni1WMW9uM1NvZW9fWG1wR1pWX3I5U05QRXpUN0VacUtR?oc=5",
+     "en",
+     "Apple's iPhone 18 lineup and Air 2 get camera redesigns"
+    ],
+    [
+     "news",
+     "Forbes",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY1FBamdWbUZBT0IzSFRRb3JGR2ZleEg5WUVBRlNqb3QzVERDN1BQdDZ5NnBsLWlxYW1uSnhLbmdMLTNVSEVodDRpODZ1UXhmRDlCaUduM042bl9uQTdqQ3Zsdmg0S3o5X0NLNFMyNGl5T3R1VE9wb1VpYURNUlhDV3NsNGxvWmF0ZDBlQXBoZ0FXNU1UT1NYRkRoam5HNUdVRXlTQWFzaVlrbFp5VUg3R3diTFc3ZV85YlpxUHZhUGVzdDROQjRxbm40b2o?oc=5",
+     "en",
+     "Apple iPhone 18 Release Date: New Design Report Sheds Light On March 2027 Launch"
+    ],
+    [
+     "news",
+     "Gizmochina",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeVJiM1FOc0VMajBYSG1Zb1BlT0ZuTlpfVUd4UU1yODI0YVlEMTFxMzhRbUVLWjUzVkJaLTJLbnZxMm9ORjdtOHl1eVJQSnl0alMwZEEzZTl4VUdyTFUxdGVKRWJxWHpxV3Fxa0xaOVp4VHBTVS0yYk9vOWFSVEpCMExBYWRqQTY5?oc=5",
+     "en",
+     "iPhone 18, 18e, and Air 2 launch date tipped"
+    ],
+    [
+     "news",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZm90R0ZsMllJemhnZ1kzbFVNR1pCVVZvaGFzUGlYZDNJQUZwY2lIRDNuYkpvcmtQX25QMWllZjhSTnJTQktSSGRUVDhabkQxaFFsdWJtLXVBdHhKMFhLZ09fUmZnb3pvTXdST2R2R2VJR1k3ekxEelZnUjRSaXY2a3JpM2MtRG1jMFlzVjA4bVZXTnV0VDB1ejV0bkVJbk9qVHdwWlNEVWstcXRnLW04ck5LU0EzZFk2dWlueVoxZTgyT2tKNi1hZkpxY0NzYy1pV2VFaG5USGJZT3F4Vm5iSjF4c1ZEOVdOZ0liemt0VVlnaHVfTV9BNWl3?oc=5",
+     "en",
+     "Apple iPhone 18 launch date leaked: Three new iPhones may arrive on March 10, 2027"
+    ],
+    [
+     "news",
+     "MacRumors",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGRmZ0p5QzFNbnhiaWRTT2J5Q0ozRDBYb1pPcm9FRkxOa0pHbXJRMW8zT0FNTmpXT1poRUwtdUlDN2xGT3A5X0c3NTEwQlE1SHNKYVZqeXg3dm53STVrR1NrN2J0S3duTWRvZy10cDFRRVRZQ1NYU2kyUjg5SElNbkd6MmpjdUU?oc=5",
+     "en",
+     "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:24:39Z",
+     5
+    ]
+   ]
+  },
+  {
    "id": "ae824cd17c0",
    "auto": 1,
    "c": "राष्ट्रीय",
@@ -2615,6 +2814,102 @@
    "hist": [
     [
      "2026-12-28T08:10:02Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a495dbb70dc",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-28T06:21:47Z",
+   "l": [
+    "te"
+   ],
+   "t": "साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके अकाउंट में मौजूद पैसा पूरी तरह से सुरक्षित रहेगा। ऐसा कोई नहीं बताता।",
+   "s": "TV9 Telugu (तेलुगु) की रिपोर्ट के मुताबिक: साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके अकाउंट में मौजूद पैसा पूरी तरह से सुरक्षित रहेगा। ऐसा कोई नहीं बताता।। मूल शीर्षक: “సైబర్ దాడులతో టెన్షన్ వద్దు. ఇలా చేస్తే మీ అకౌంట్లోని డబ్బులు పూర్తిగా సేఫ్. ఎవ్వరూ చెప్పని.”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "साइबर हमलों से परेशान न हों। अगर आप…",
+   "en": "",
+   "keys": [
+    "टेक्नोलॉजी",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "ब्रेकिंग: साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके…",
+    "साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "TV9 Telugu: साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके अकाउंट में मौजूद पैसा पूरी तरह से सुरक्षित रहेगा। ऐसा कोई नहीं बताता।",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "साइबर हमलों से परेशान…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "TV9 Telugu",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdml1N2J1MHRuS1F4UnpkelpYRVRpdFIwWm5sdEpoWkNRd2VvQTNsbUpodGJxTHM3ZFMxUWJ3ckE3a2lMazNyQjFFalRBSjgyelVVRXNQaUdfTDJpQkR2SVpMNE1OOUtESlhCZFR4bnZzRXNyODJOSHByWHl3Ri13c2JIUENpMHY2RWdVR3lZaDF1WmpuVnVERmxVcUJlRnU1b1dqclNGZExoY1hGcWVYa3pEVUwxRnhDOGpXRW5lZWxWQ0hBR0VkWHpqd21nRmM1UUNSbzFSNnhNZXg5V3dXV3l3?oc=5",
+     "te",
+     "సైబర్ దాడులతో టెన్షన్ వద్దు. ఇలా చేస్తే మీ అకౌంట్లోని డబ్బులు పూర్తిగా సేఫ్. ఎవ్వరూ చెప్పని."
+    ],
+    [
+     "news",
+     "Eenadu",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHM2dzFWZkVvaHlfRHVDZEVFNmgzRzE2dGlxaVh2aUE4X3Ytcm1ZMlNPNE1nNnhqYlB0SzBGZkdHbFBiSnlVTUJOT28waXpCSUxOS1VqQVpiQjlGZ0NsYVJIWC1waHlqemlUZzZDSkRTdHdFMkNHdGROUGdvdzZxSGhNZnlONlXSAYcBQVVfeXFMTnRzNncxVmZFb2h5X0R1Q2RFRTZoM0cxNnRpcWlYdmlBOF92LXJtWTJTTzRNZzZ4amJQdEswRmZHR2xQYkp5VU1CTk9vMGl6QklMTktVakFaYkI5RmdDbGFSSFgtcGh5anppVGc2Q0pEU3R3RTJDR3RkTlBnb3c2cUhoTWZ5TjZV?oc=5",
+     "te",
+     "Cyber Attack: బ్యాంకులకు సైబర్‌ ముప్పు"
+    ],
+    [
+     "news",
+     "Andhrajyothy",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWmlFTEhZM3ZfRjhyLXdHOF9neHo4Y0lrTmZINVh0bWlLVTFaejJyaEkzNkVZNGd1cVJTOHFqUVJkY0VER0dULUtXXzB2OS1xSlVSMVhmeV9xTzBoNTB0d3hiRVFzZ24tMkhMRkctRVJnUUVjMl9ZbEdVby1TRVlTY3VsRWU2dmFucGpKRVZiYkstVkoxN0JVYmtQbFZXemJ6NDhR?oc=5",
+     "te",
+     "14 రోజుల్లో 8 బ్యాంకులపై సైబర్ దాడులు. రూ.92 కోట్లకు పైగా నగదు మాయం!"
+    ],
+    [
+     "news",
+     "News18 Telugu",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPekVxVXctbEliSy1yOVZ4STA4ZExSendXV1lKTnpBUEkxeEZZUU53V3FSMndQamEtWm5aYkF3a3dLWmE5ekgwdkNWc1otSHVkWktzRmZtTHZhT1BiU2E3cWFUSG0yaG0xdFJoaU9PVGgyTE1jNWFhMHVOd3ZCS3VvUzE5OG9qbzFqQzluTGxjSGJLXzJzQ1pJWlpvd3o5LWVVRUN3YkFpZkUzXzJDSlFDUkVRYS0wYXZZMkhRU0J5Tl9TazBaZk9rMGN3c0RydXJEQUQ2QW5WWlc2anhsa0RuSFZR?oc=5",
+     "te",
+     "యాక్సిస్ బ్యాంక్ కస్టమర్లకు అలర్ట్. సైబర్ అటాక్ కలకలం. మీ డబ్బుకు ప్రమాదమా?"
+    ],
+    [
+     "news",
+     "Samayam Telugu",
+     "https://news.google.com/rss/articles/CBMingJBVV95cUxQNnFoR2RxRDNJdEVfMUROVnJnNUNsbVVEektfeUNhU3dQXzhfb3FhRWR4Yng4b3dvUUtRbkdHcDBvR05PQW5nbkdkRV9zdFVHVS1ZUW81bUdVMFhKWGx6dU9EWXZhSTRTYnJsakl3OWFibUMtVlM4NTNvNFZ4NGhCQWlfOVBkQ1dDX2YwUC1zQWZsbE1LUmFfampjOGNnbE8tSldMQkwtdF9LOVNZOVhZQ2NvaDVZV3p5el82SnhhaHdHVTFfY090bDBkbHFqdzVYTUlyR2phMkk3OVBuYklWeGR6WjJUTWsxeGFhSXhPZ0M4b3VtQzNEY29UZGRmWW45Qzl3ZXI4ZDhSR2NKdUJWSUF0YVBydG55Ry1DSHZB?oc=5",
+     "te",
+     "Axis Bank Cyber Attack: బ్యాంకుల్లో సైబర్ దాడుల కలకలం. ఎస్బీఐ నుంచి యాక్సిస్ వరకు డబ్బు భద్రమేనా? అసలేం జరుగుతోంది?"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T08:24:39Z",
      5
     ]
    ]
@@ -2980,174 +3275,6 @@
      "news",
      "News18 Malayalam",
      "https://news.google.com/rss/articles/CBMixAFBVV95cUxQclljWmllZ2VBZV9SLTZ3aUowdlpLTWQxQTM1LTQ3U1kwMTdUQ3hnZkxBTVMxb05ad2taRDREYzlnRDhDeW1KYXB3TUNRZ1BKTFpyVVpjQ2l6ajFqWGhNRmdMblNielZUa2twV3d5OUoxQkpOTmdJUTlqUFpiaG1wMm9XTkV2N1hLODEtUWlMQTZ4RFR4ZlI3TElhS2I5OXJ1akpvYmdfUFZwOUNTeG5oVWQtWnRHNzdXcVVqZDA3eHNDeGJn?oc=5",
-     "ml"
-    ]
-   ]
-  },
-  {
-   "id": "a87c9faf14b",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-28T05:42:55Z",
-   "l": [
-    "gu"
-   ],
-   "t": "अहमदाबाद में 'प्यार' के संदेह में क्रूरता: युवती के लापता होने पर परिवार ने...",
-   "s": "Gujarat Samachar (गुजराती) की रिपोर्ट के मुताबिक: अहमदाबाद में 'प्यार' के संदेह में क्रूरता: युवती के लापता होने पर परिवार ने...। मूल शीर्षक: “અમદાવાદમાં 'પ્રેમ'ની શંકામાં ક્રૂરતા: યુવતી ગુમ થતાં પરિવાર…”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "अहमदाबाद में 'प्यार' के संदेह में…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "गुजराती"
-   ],
-   "hooks": [
-    "ब्रेकिंग: अहमदाबाद में 'प्यार' के संदेह में क्रूरता: युवती के लापता…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — अहमदाबाद में 'प्यार' के संदेह में क्रूरता: युवती के लापता…",
-    "अहमदाबाद में 'प्यार' के संदेह में क्रूरता: युवती के लापता… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Gujarat Samachar: अहमदाबाद में 'प्यार' के संदेह में क्रूरता: युवती के लापता होने पर परिवार ने...",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: गुजराती मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "अहमदाबाद में 'प्यार'…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Gujarat Samachar",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdnhjWmFLN3RoV01hUURBM0dtWEVpWXJzM1ZwdGhiYUdZRXRob0NHYnBFNk9BZm1EaVA2TkhLeVJvUGw3dEFxY09RTnRMVE40OGVRNHlVOFJzam1iOW13aS1BNEVubXV4b21DQWZYRnRUQU42MXhGbC13clQ3TzFITHRmNjVfTC1pSjQwQ19PbDRCdzlkOGdUX1hVa1BMNTltTk56bXpLYnRQR2pLSm5SbkNYZDJxZXdmWmNmeGszcVk1eTRFT25WTUF4UnZGTHJZdFRRSA?oc=5",
-     "gu"
-    ]
-   ]
-  },
-  {
-   "id": "ac811055f95",
-   "auto": 1,
-   "c": "टेक्नोलॉजी",
-   "ts": "2026-12-28T05:40:00Z",
-   "l": [
-    "en"
-   ],
-   "t": "भारत ने सवाल उठाया है कि क्या उसे आर्टिफिशियल इंटेलिजेंस को नियंत्रित करने के लिए एक अलग कानून की ज़रूरत है",
-   "s": "PRESS Insider (अंग्रेज़ी) की रिपोर्ट के मुताबिक: भारत ने सवाल उठाया है कि क्या उसे आर्टिफिशियल इंटेलिजेंस को नियंत्रित करने के लिए एक अलग कानून की ज़रूरत है। मूल शीर्षक: “India asks whether it needs a dedicated law to regulate artificial intelligence”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "भारत ने सवाल उठाया है कि क्या उसे…",
-   "en": "India asks whether it needs a dedicated law to regulate artificial intelligence",
-   "keys": [
-    "टेक्नोलॉजी",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: भारत ने सवाल उठाया है कि क्या उसे आर्टिफिशियल इंटेलिजेंस…",
-    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — भारत ने सवाल उठाया है कि क्या उसे आर्टिफिशियल इंटेलिजेंस…",
-    "भारत ने सवाल उठाया है कि क्या उसे आर्टिफिशियल इंटेलिजेंस… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "PRESS Insider: भारत ने सवाल उठाया है कि क्या उसे आर्टिफिशियल इंटेलिजेंस को नियंत्रित करने के लिए एक अलग कानून की ज़रूरत है",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Tech",
-    "#AI",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "भारत ने सवाल उठाया है…",
-    "टेक्नोलॉजी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "PRESS Insider",
-     "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqOWExQjdjYzBNdHoyQ1pBWnZ5SUg0R1NCUENmbXAzbXp5VXRKY3JCMVFud0ZNb3oxMEVmSkFfbjhqM1FTblJMbjdKNGppUkpYV2Y2WDJhNGpLcHB1RWdTWmduVkhkU1dFN3YyRFN3Z3RSX3lWMGpn?oc=5",
-     "en"
-    ]
-   ]
-  },
-  {
-   "id": "a65fb40c323",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-28T05:39:42Z",
-   "l": [
-    "ml"
-   ],
-   "t": "'शूटिंग की अनुमति तो मुझे ही देनी है, इसलिए मैं गीत नहीं लिखता'; के. जयकुमार की मृत्यु पर डॉ. अंबडी",
-   "s": "News18 Malayalam (मलयालम) की रिपोर्ट के मुताबिक: 'शूटिंग की अनुमति तो मुझे ही देनी है, इसलिए मैं गीत नहीं लिखता'; के. जयकुमार की मृत्यु पर डॉ. अंबडी। मूल शीर्षक: “'ഷൂട്ടിംഗ് പെർമിഷൻ ഞാൻ തന്നെ അല്ലേ തരേണ്ടത്, അത് കൊണ്ട് പാട്ട് എഴുതുന്നില്ല'; കെ. ജയകുമാറിന്റെ മരണത്തിൽ ഡോ. അമ്പാടി”। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "'शूटिंग की अनुमति तो मुझे ही देनी है,…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 'शूटिंग की अनुमति तो मुझे ही देनी है, इसलिए मैं गीत नहीं…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 'शूटिंग की अनुमति तो मुझे ही देनी है, इसलिए मैं गीत नहीं…",
-    "'शूटिंग की अनुमति तो मुझे ही देनी है, इसलिए मैं गीत नहीं… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 Malayalam: 'शूटिंग की अनुमति तो मुझे ही देनी है, इसलिए मैं गीत नहीं लिखता'; के. जयकुमार की मृत्यु पर डॉ. अंबडी",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "'शूटिंग की अनुमति तो…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News18 Malayalam",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEJTREZCWVFVNko2M1JQRU5ldHVmemVLVjdLRHVxZDhrMzI4Q0IwYTNodzNfT2FaYmJiNng5SlB2RXF3aGJ3Sl9ZR0haUTB1Z29KRVdyMVEzY1VKQlM3WVJyOC1sSWNqMzFDS0QwOFNpSy13b1VrQVpWYkhfRGl6VjJ4R3hSNENsclFoOXEtWXRndnYtS2NCTF85OA?oc=5",
      "ml"
     ]
    ]
@@ -3661,7 +3788,7 @@
     "hi"
    ],
    "t": "Congress Foundation Day : जामताड़ा में कांग्रेस का 141वां स्थापना दिवस, संविधान की रक्षा का संकल्प",
-   "s": "Prabhat Khabar (हिंदी) की रिपोर्ट के मुताबिक: Congress Foundation Day : जामताड़ा में कांग्रेस का 141वां स्थापना दिवस, संविधान की रक्षा का संकल्प। 3 प्रकाशनों ने यह ख़बर दी।",
+   "s": "Prabhat Khabar (हिंदी) की रिपोर्ट के मुताबिक: Congress Foundation Day : जामताड़ा में कांग्रेस का 141वां स्थापना दिवस, संविधान की रक्षा का संकल्प। 2 प्रकाशनों ने यह ख़बर दी।",
    "n": 3,
    "v": 0,
    "top": 0,
@@ -3683,7 +3810,7 @@
    "facts": [
     "Prabhat Khabar: Congress Foundation Day : जामताड़ा में कांग्रेस का 141वां स्थापना दिवस, संविधान की रक्षा का संकल्प",
     "Dainik Bhaskar: फारबिसगंज में कांग्रेस ने 141वां स्थापना दिवस मनाया: कार्यकर्ताओं ने संविधान की रक्षा और संगठन मजबूत करने क.",
-    "ABP News: कांग्रेस स्थापना दिवस पर बोले मल्लिकार्जुन खरगे, संविधान-लोकतंत्र की रक्षा"
+    "2 प्रकाशनों में यह ख़बर"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
    "tags": [
@@ -5208,7 +5335,7 @@
    "t": "Why Did the Dalit Panthers Fall Apart in Just 5 Years? | Alif Laila 285",
    "s": "Khabargaon (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Why Did the Dalit Panthers Fall Apart in Just 5 Years? | Alif Laila 285।",
    "n": 1,
-   "v": 9287,
+   "v": 9212,
    "top": 0,
    "gt": 0,
    "m": 60,
@@ -5256,12 +5383,12 @@
    "e": 64,
    "sig": [
     "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~9,287 व्यूज़/घंटा"
+    "YouTube: ~9,212 व्यूज़/घंटा"
    ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~9,287 व्यूज़/घंटा।",
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~9,212 व्यूज़/घंटा।",
    "hist": [
     [
-     "2026-12-28T08:22:02Z",
+     "2026-12-28T08:24:39Z",
      1
     ]
    ]
@@ -5756,7 +5883,7 @@
    "t": "Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़",
    "s": "Ajit Anjum (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Sanjay Singh ने आरक्षण पर Yogi Adityanath की मंशा को ऐसे किया एक्सपोज़।",
    "n": 1,
-   "v": 12557,
+   "v": 12602,
    "top": 0,
    "gt": 0,
    "m": 60,
@@ -5804,9 +5931,9 @@
    "e": 64,
    "sig": [
     "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~12,557 व्यूज़/घंटा"
+    "YouTube: ~12,602 व्यूज़/घंटा"
    ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~12,557 व्यूज़/घंटा।",
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~12,602 व्यूज़/घंटा।",
    "hist": [
     [
      "2026-12-28T08:17:52Z",
@@ -5816,10 +5943,6 @@
   }
  ],
  "tx": {
-  "2e90335a87091c78": "राज्यों के बीच कनेक्टिविटी को और मजबूत किया गया",
-  "2d7b45e4cffb4392": "पंजाब पुलिस 2016 वेटिंग लिस्ट के उम्मीदवारों का संघर्ष जारी",
-  "f1ce4ef49939c5ef": "पंजाब पीसीएस मुख्य परीक्षा भर्ती विवाद में हाईकोर्ट का बड़ा फैसला, 6 सदस्यीय जांच समिति भंग",
-  "cf484e9a82663503": "पंजाब, हरियाणा और उत्तर प्रदेश को खरीफ के मौसम के लिए ‘एक्शन प्लान’ बनाने की सलाह",
   "5a11cc82a38251ad": "सूखाग्रस्त जिलों में कृषि ऋण की अवधि बढ़ाई गई",
   "f40721621ef82149": "संपत्ति के लिए भाई ने भाई को मार डाला!",
   "0500a343624d0483": "रेणुकास्वामी हत्या मामले में महत्वपूर्ण वीडियो..",
@@ -7315,54 +7438,37 @@
   "84b62f07d1740b2e": "आदिलाबाद: आदिलाबाद कलेक्टर कार्यालय पर आदिवासियों का प्रदर्शन। विधानसभा को घेरने का आह्वान",
   "e0669cb04be7cec1": "क्रिसमस की छुट्टियों के बाद आज संसद की बैठक होगी; आदिवासी मुद्दों पर होगी चर्चा",
   "844038c2db4dcb87": "प्रियंका गांधी: केंद्र सरकार आदिवासियों की जमीन छीनकर अपने उद्योगपति दोस्तों को दे रही है",
-  "5eb6411f5f264504": "वीडियोः संसद के मकर द्वार पर एनडीए के आदिवासी सांसदों के साथ किरण रिजिजू की मौजूदगी"
+  "5eb6411f5f264504": "वीडियोः संसद के मकर द्वार पर एनडीए के आदिवासी सांसदों के साथ किरण रिजिजू की मौजूदगी",
+  "c8704487dc09e09f": "साइबर हमलों से परेशान न हों। अगर आप ऐसा करते हैं, तो आपके अकाउंट में मौजूद पैसा पूरी तरह से सुरक्षित रहेगा। ऐसा कोई नहीं बताता।",
+  "111c67511a62a740": "शेख हसीना की वापसी: बांग्लादेश में तनाव बढ़ा, सीमा पर सुरक्षा कड़ी; ढाका में सर्वदलीय बैठक",
+  "4f5c442f7919865e": "Apple के iPhone 18 लाइनअप और Air 2 के कैमरों का नया डिज़ाइन",
+  "165d4fcbbf27bc14": "मनोज जरांगे पाटिल का विरोध प्रदर्शनः मुंबई गया तो मांगें पूरी हुए बिना नहीं लौटूंगा; जरांगे पाटिल की चेतावनी"
  },
  "gt": [
   {
-   "q": "cuba news",
-   "n": 5000,
+   "q": "suzlon inox wind stock news",
+   "n": 1000,
    "news": [
     [
-     "U.S. hit military targets in Cuba, says Trump",
-     "The Hindu",
-     "https://www.thehindu.com/news/international/usa-military-strikes-on-cuba-donald-trump-december-28-2026/article71864336.ece"
+     "Govt begins phased assessment of 25 GW legacy wind projects",
+     "ET EnergyWorld",
+     "https://energy.economictimes.indiatimes.com/news/renewable/govt-begins-phased-assessment-of-25-gw-legacy-wind-projects/137095328"
     ],
     [
-     "Cuban immigrant and US Secy of State hails US strikes",
-     "Rediff.com",
-     "https://www.rediff.com/news/commentary/2026/dec/28/cuban-immigrant-and-us-secy-of-state-hails-us-strikes/0758bc7b9d8b1970da0319be3fe128d6"
+     "Explained - Why Suzlon, Inox Wind, Tenneco Clean Air shares gained up to 7% on Monday",
+     "CNBC TV18",
+     "https://www.cnbctv18.com/market/suzlon-energy-inox-wind-tenneco-clean-air-why-are-these-shares-higher-on-monday-legacy-projects-25-gw-review-repowering-potential-20061408.htm"
     ],
     [
-     "Donald Trump announces 'precision strike' on Cuba, targets drone and missile programme",
-     "Telegraph India",
-     "https://www.telegraphindia.com/world/donald-trump-announces-precision-strike-on-cuba-targets-drone-and-missile-programme/cid/2196460"
-    ]
-   ]
-  },
-  {
-   "q": "दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम",
-   "n": 2000,
-   "news": [
-    [
-     "Shafali Verma, bowlers give India early series lead",
-     "Cricbuzz",
-     "https://www.cricbuzz.com/cricket-news/141440/shafali-verma-bowlers-give-india-women-early-series-lead-vs-south-africa-cricbuzzcom"
-    ],
-    [
-     "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
-     "Cricinfo",
-     "https://www.cricinfo.com/story/richa-ghosh-becomes-second-youngest-indian-woman-to-100-t20is-in-series-opener-against-south-africa-in-benoni-1568396"
-    ],
-    [
-     "Wolvaardt says India were 'very good' as South Africa lose ODI series 3-0 by 80, 130 and 154 runs",
-     "懂球帝",
-     "https://m.dongqiudi.com/en/news/530878"
+     "Govt begins phased assessment of 25 GW legacy wind projects",
+     "BusinessLine",
+     "https://www.thehindubusinessline.com/news/govt-begins-phased-assessment-of-25-gw-legacy-wind-projects/article71861425.ece"
     ]
    ]
   },
   {
    "q": "hea vs str",
-   "n": 500,
+   "n": 1000,
    "news": [
     [
      "Brisbane Heat v Adelaide Strikers: match preview",
@@ -7378,6 +7484,27 @@
      "Strikers name 14-player squad for Brisbane Heat match-up",
      "Adelaide Strikers",
      "https://www.adelaidestrikers.com.au/news/4628436/strikers-name-14-player-squad-for-brisbane-heat-match-up"
+    ]
+   ]
+  },
+  {
+   "q": "दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम",
+   "n": 500,
+   "news": [
+    [
+     "Shafali Verma, bowlers give India early series lead",
+     "Cricbuzz",
+     "https://www.cricbuzz.com/cricket-news/141440/shafali-verma-bowlers-give-india-women-early-series-lead-vs-south-africa-cricbuzzcom"
+    ],
+    [
+     "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
+     "Cricinfo",
+     "https://www.cricinfo.com/story/richa-ghosh-becomes-second-youngest-indian-woman-to-100-t20is-in-series-opener-against-south-africa-in-benoni-1568396"
+    ],
+    [
+     "Wolvaardt says India were 'very good' as South Africa lose ODI series 3-0 by 80, 130 and 154 runs",
+     "懂球帝",
+     "https://m.dongqiudi.com/en/news/530878"
     ]
    ]
   },
@@ -7424,6 +7551,27 @@
    ]
   },
   {
+   "q": "sydney fc vs macarthur",
+   "n": 200,
+   "news": [
+    [
+     "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026",
+     "Dailysports",
+     "https://dailysports.net/predictions/organized-defense-against-a-potent-attack-sydney-vs-macarthur-prediction/"
+    ],
+    [
+     "Sydney FC vs Macarthur FC Prediction and Betting Tips | December 28th 2026",
+     "Sportskeeda",
+     "https://www.sportskeeda.com/football/sydney-fc-vs-macarthur-fc-prediction-betting-tips-december-28th-2026"
+    ],
+    [
+     "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz",
+     "A-Leagues",
+     "https://aleagues.com.au/news/ins-and-outs-mw-10-teams-are-in-for-monday-night-clash-at-allianz/"
+    ]
+   ]
+  },
+  {
    "q": "mahamadou nagida",
    "n": 200,
    "news": [
@@ -7445,23 +7593,23 @@
    ]
   },
   {
-   "q": "sydney fc vs macarthur",
+   "q": "latest news",
    "n": 200,
    "news": [
     [
-     "Sydney FC vs Macarthur FC prediction and betting tips 28 December 2026",
-     "Dailysports",
-     "https://dailysports.net/predictions/organized-defense-against-a-potent-attack-sydney-vs-macarthur-prediction/"
+     "SKIMS Postpones Walk-In Interview For Senior Residents",
+     "Kashmir Life",
+     "https://kashmirlife.net/skims-postpones-walk-in-interview-for-senior-residents-467483/"
     ],
     [
-     "Sydney FC vs Macarthur FC Prediction and Betting Tips | December 28th 2026",
-     "Sportskeeda",
-     "https://www.sportskeeda.com/football/sydney-fc-vs-macarthur-fc-prediction-betting-tips-december-28th-2026"
+     "How China’s voyage to Jupiter’s moon will push deep-space engineering to its edge",
+     "The Hindu",
+     "https://www.thehindu.com/sci-tech/science/china-voyage-tianwen-4-jupiter-moon-callisto-push-deep-space-edge/article71861501.ece"
     ],
     [
-     "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz",
-     "A-Leagues",
-     "https://aleagues.com.au/news/ins-and-outs-mw-10-teams-are-in-for-monday-night-clash-at-allianz/"
+     "Callisto Moon, Discovery, Key Facts, Latest News",
+     "Vajiram & Ravi",
+     "https://vajiramandravi.com/current-affairs/callisto/"
     ]
    ]
   },
@@ -7485,31 +7633,10 @@
      "https://www.gbnews.com/health/nhs-vast-majority-trusts-maternity-consultant"
     ]
    ]
-  },
-  {
-   "q": "vivo y700 pro max release",
-   "n": 200,
-   "news": [
-    [
-     "vivo teases a new Pro Max phone, could belong to the Y600 series - GSMArena.com news",
-     "GSMArena.com",
-     "https://www.gsmarena.com/vivo_teases_a_new_pro_max_phone_could_belong_to_the_y600_series-news-76065.php"
-    ],
-    [
-     "Vivo Y700 Pro Max confirmed for January 5 launch with a 12,300mAh battery",
-     "Gizmochina",
-     "https://www.gizmochina.com/2026/12/28/vivo-y700-pro-max-january-5-launch-12300mah-battery/"
-    ],
-    [
-     "Vivo teases a new Pro Max phone with metal frame, five durability technologies; could be Y600 Pro Max",
-     "91Mobiles",
-     "https://www.91mobiles.com/hub/vivo-tease-new-pro-max-phone-y600-pro-max/"
-    ]
-   ]
   }
  ],
  "health": {
-  "at": "2026-12-28T08:22:02Z",
+  "at": "2026-12-28T08:24:39Z",
   "ok": 107,
   "all": 107,
   "gt": 9
