@@ -1,7 +1,7 @@
 /* ट्रेंड रडार — सर्विस वर्कर: ऑफ़लाइन चलना + (Android Chrome में) बंद ऐप में भी समय-समय पर जाँच */
-const V = 'tr-v2';                 // इस फ़ाइल का कैश-ढाँचा बदलें तो संख्या बढ़ाएँ
+const V = 'tr-v3';                 // इस फ़ाइल का कैश-ढाँचा बदलें तो संख्या बढ़ाएँ
 const DATA = 'tr-data';            // data.json और सूचना-सेटिंग; संस्करण बदलने पर भी बचा रहता है
-const SHELL = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon.svg',
+const SHELL = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon.svg', 'icons/rajan.webp', 'icons/rajan-face.webp',
   'fonts/anek-disp-devanagari.woff2', 'fonts/anek-body-devanagari.woff2', 'fonts/anek-bold-devanagari.woff2',
   'fonts/anek-disp-latin.woff2', 'fonts/anek-body-latin.woff2', 'fonts/anek-bold-latin.woff2'];
 const url = p => new URL(p, self.registration.scope).href;
