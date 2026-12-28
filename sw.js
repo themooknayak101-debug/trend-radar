@@ -40,7 +40,7 @@ self.addEventListener('fetch', e => {
   else e.respondWith(netFirst(r, V, u.origin + u.pathname, 4000));
 });
 
-/* सूचनाएँ। दो रास्ते: (1) वेब पुश — GitHub का रन पूरा होते ही, ऐप बंद हो तब भी; (2) periodicsync — पुश न जुड़ा हो तो ब्राउज़र जब चलाए */
+/* सूचनाएँ: ऐप खुला या पीछे चलता हो तो पेज ख़ुद देता है; यहाँ सिर्फ़ periodicsync (ब्राउज़र जब चलाए) और सूचना पर क्लिक */
 const nz = s => String(s || '').toLowerCase().replace(/\u093c/g, '');
 async function conf() {
   const c = await caches.open(DATA), r = await c.match(url('__cfg'));
@@ -60,26 +60,8 @@ async function notice(items, total, cfg) {
     actions: [{ action: 'top', title: 'पहली ख़बर खोलें' }, { action: 'all', title: 'सभी नए देखें' }]
   });
 }
-self.addEventListener('push', e => e.waitUntil((async () => {
-  let j = {}; try { j = e.data.json(); } catch (_) {}
-  const items = Array.isArray(j.i) ? j.i : [], cfg = await conf();
-  const cs = await self.clients.matchAll({ type: 'window' });
-  cs.forEach(c => c.postMessage({ refresh: 1 }));       // खुला पेज तुरंत ताज़ा हो जाए
-  try {                                                  // बंद ऐप भी अगली बार ताज़ा डेटा से खुले
-    const r = await fetch(url('data.json'), { cache: 'no-cache' });
-    if (r.ok) await (await caches.open(DATA)).put(url('data.json'), r);
-  } catch (_) {}
-  if (j.test) return self.registration.showNotification('सूचनाएँ चालू हैं', {
-    body: 'यह जाँच-सूचना है। अब नया ट्रेंड आते ही यहाँ दिखेगा, ऐप बंद हो तब भी।' + (items.length ? '\nअभी नया: ' + items[0].t : ''),
-    tag: 'test', lang: 'hi', icon: url('icons/icon-192.png'), badge: url('icons/badge-96.png'), data: { ids: items.map(i => i.id) }
-  });
-  if (!items.length) return self.registration.showNotification('ट्रेंड रडार अपडेट हुआ', { tag: 'trends', silent: true, lang: 'hi', icon: url('icons/icon-192.png'), badge: url('icons/badge-96.png') });
-  const total = cfg.acct ? j[cfg.acct] : (j.p || 0) + (j.m || 0);
-  return notice(items, total || 0, cfg);
-})()));
 self.addEventListener('periodicsync', e => { if (e.tag === 'trends') e.waitUntil(check()); });
 async function check() {
-  if (self.registration.pushManager && await self.registration.pushManager.getSubscription() && (await conf()).push) return;
   const c = await caches.open(DATA), cfg = await conf();
   if (cfg.notify === 'off' || !cfg.seen.length) return;
   const r = await fetch(url('data.json'), { cache: 'no-cache' });
