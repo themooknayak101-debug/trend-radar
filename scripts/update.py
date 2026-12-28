@@ -323,10 +323,10 @@ def parse_feed(content, lang, cat, top=0, limit=15, hours=LOOKBACK_H):
         title = clean_title(title)
         if not title or JUNK.search(title) or src.lower() in SKIP_SOURCES:
             continue
-        c = {"title": title[:220], "source": src or "समाचार", "url": link, "ts": iso(ts), "lang": lang, "type": "news", "cat": cat}
+        c = {"title": title[:400], "source": src or "समाचार", "url": link, "ts": iso(ts), "lang": lang, "type": "news", "cat": cat}
         if top:   # सुर्खी के साथ Google जो “पूरी कवरेज” देता है, वही ख़बर दूसरे प्रकाशनों में
             c["top"] = 1
-            c["rel"] = [{"title": clean_title(html.unescape(re.sub("<[^>]+>", "", t)))[:220], "source": html.unescape(re.sub("<[^>]+>", "", n)).strip(),
+            c["rel"] = [{"title": clean_title(html.unescape(re.sub("<[^>]+>", "", t)))[:400], "source": html.unescape(re.sub("<[^>]+>", "", n)).strip(),
                          "url": html.unescape(u), "ts": c["ts"], "lang": lang, "type": "news", "cat": cat}
                         for u, t, n in REL.findall(e.get("summary", "")) if html.unescape(u) != link][:8]
         out.append(c)
@@ -407,7 +407,7 @@ def youtube(q, lang, cat):
         title = clean_title(html.unescape(it["snippet"]["title"]))
         if not title or JUNK.search(title):
             continue
-        out.append({"title": title[:220],
+        out.append({"title": title[:400],
                     "source": it["snippet"]["channelTitle"] + " (YouTube)",
                     "url": "https://www.youtube.com/watch?v=" + it["id"], "ts": iso(pub), "lang": lang,
                     "type": "yt", "cat": cat, "vph": round(views / hrs)})
@@ -625,7 +625,7 @@ def build(mode, chosen, tr):
             risk += " अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।"
         out.append(growth({
             "id": "a" + hashlib.md5(head["url"].encode()).hexdigest()[:10], "auto": 1, "c": cat,
-            "ts": max(c["ts"] for c in items), "l": langs, "t": title[:160], "s": s[:700],
+            "ts": max(c["ts"] for c in items), "l": langs, "t": title if len(title) <= 320 else short(title, 320), "s": s[:1200],
             "n": nsrc, "v": vph, "top": top, "gt": max(c.get("gt", 0) for c in items), "m": 85 if strong else 60, "f": 92 if mode == "m" else 80, "q": 75 if strong else 65,
             "kw": short(title, 40), "en": head["title"][:80] if head["lang"] == "en" else "", "keys": [cat, LN[head["lang"]]],
             "hooks": [f"{'ब्रेकिंग' if hot else 'बड़ी ख़बर'}: {sh}", f"{cat} से जुड़ी बड़ी ख़बर — {sh}", f"{sh} — पूरा मामला क्या है?"],
@@ -656,6 +656,13 @@ def absorb(new, old):
 def off_topic(it, mode):
     s0 = (it.get("src") or [["", "", "", "hi"]])[0]
     return mode == "m" and not m_cat(it["t"], s0[4] if len(s0) > 4 else "", s0[3])
+
+
+def uncut(items, cache):
+    """पुराने संस्करण में 160 अक्षर पर कटे शीर्षक अनुवाद-कैश से पूरे करो।"""
+    for it in items:
+        if it.get("auto") and len(it["t"]) == 160:
+            it["t"] = next((clean_title(v) for v in cache.values() if len(v) > 160 and clean_title(v).startswith(it["t"].rstrip())), it["t"])
 
 
 def enrich(items, trends, checks):
@@ -748,6 +755,7 @@ def main():
         print(f"[{mode}] {len(cands)} ख़बरें, {len({c['lang'] for c in cands})} भाषाएँ")
         new = build(mode, verify(pick(clusters_of(cands)), cands), tr) if cands else []
         merged = merge(prev.get(mode, []), new, tr.cache.values(), mode)
+        uncut(merged, tr.cache)
         enrich(merged, trends, checks)
         if json.dumps(merged, sort_keys=True, ensure_ascii=False) != json.dumps(prev.get(mode, []), sort_keys=True, ensure_ascii=False):
             changed = True

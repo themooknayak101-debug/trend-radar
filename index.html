@@ -1199,7 +1199,7 @@ function csv(){
 const SZ={reel:['रील / स्टोरी कवर',1080,1920],post:['पोस्ट 4:5',1080,1350],yt:['YouTube थंबनेल',1280,720]};
 let po={id:'',f:'reel',st:'acc',h:'',sub:'',img:null};
 function posterTab(){
- if(po.id!==cur.id)po={id:cur.id,f:po.f,st:po.st,h:cur.thumb[0].endsWith('…')?cur.t.slice(0,90):cur.thumb.slice(0,2).join(' — '),sub:cur.src[0]?'स्रोत: '+cur.src[0][1]:'',img:null};
+ if(po.id!==cur.id)po={id:cur.id,f:po.f,st:po.st,h:cur.t,sub:cur.src[0]?'स्रोत: '+cur.src[0][1]:'',img:null};
  const seg=(k,o)=>`<div class="seg">${o.map(x=>`<button data-po="${k}:${x[0]}" aria-pressed="${po[k]===x[0]}">${x[1]}</button>`).join('')}</div>`;
  $('#dB').innerHTML=`<div class="lab">आकार</div>${seg('f',Object.entries(SZ).map(([k,v])=>[k,v[0]]))}<div class="lab">रंग</div>${seg('st',[['acc','ब्रांड रंग'],['dark','गहरा'],['lite','सफ़ेद']])}
  <canvas id="pc" role="img" aria-label="पोस्टर की झलक"></canvas>
@@ -1219,10 +1219,10 @@ async function draw(){
  g.fillStyle=bg;g.fillRect(0,0,w,h);
  if(img){const k=Math.max(w/img.width,h/img.height),iw=img.width*k,ih=img.height*k;g.drawImage(img,(w-iw)/2,(h-ih)/2,iw,ih);const d=g.createLinearGradient(0,0,0,h);d.addColorStop(0,'rgba(0,0,0,.45)');d.addColorStop(.35,'rgba(0,0,0,.15)');d.addColorStop(1,'rgba(0,0,0,.88)');g.fillStyle=d;g.fillRect(0,0,w,h)}
  else{g.strokeStyle=lite||po.st==='dark'?A:'#fff';g.lineWidth=w*.02;g.lineCap='butt';for(const [r,a] of [[.3,.3],[.5,.2],[.7,.12]]){g.globalAlpha=a;g.beginPath();g.arc(w,0,Math.min(w,h)*r,Math.PI/2,Math.PI);g.stroke()}g.globalAlpha=1}
- const top=po.f==='reel'?h*.13:P,bot=po.f==='reel'?h*.8:h-P;
+ const top=po.f==='reel'?h*.13:po.f==='yt'?h*.075:P,bot=po.f==='reel'?h*.8:po.f==='yt'?h*.915:h-P;
  const M=md(cur)==='m';g.textBaseline='middle';g.textAlign='left';
  const ts=Math.round(w*(po.f==='yt'?.03:.038));g.font='800 '+ts+'px'+ff;const tw=g.measureText(cur.c).width,th=ts*1.75;
- const T=M?'#a72822':A;g.fillStyle=po.st==='acc'&&!img&&!M?'#fff':T;g.fillRect(P,top,tw+ts*1.2,th);if(M)g.fillRect(0,h-w*.022,w,w*.022);g.fillStyle=po.st==='acc'&&!img&&!M?A:'#fff';g.fillText(cur.c,P+ts*.6,top+th*.54);
+ const T=M?'#a72822':A;g.fillStyle=po.st==='acc'&&!img&&!M?'#fff':T;g.fillRect(P,top,tw+ts*1.2,th);if(M)g.fillRect(0,h-w*.022,w,w*.022);g.fillStyle=po.st==='acc'&&!img&&!M?A:'#fff';g.fillText(cur.c,P+ts*.6,top+th*.62);
  const dt=new Intl.DateTimeFormat('hi-IN',{timeZone:'Asia/Kolkata',day:'numeric',month:'long',year:'numeric'}).format(new Date()),hd=M?H.m.ig:po.f==='yt'?'@chroniclerajan':H.p.ig,F0=!M&&FACE.complete&&FACE.naturalWidth>0,fh=M||F0?3.9:1.9,f6='600 '+ts+'px'+ff.replace('"Anek Headline",','');
  g.fillStyle=ink;
  if(M){const v=$('#lgM').viewBox.baseVal,k=ts*2.9/v.height;g.save();g.translate(P,bot-ts*2.9);g.scale(k,k);g.translate(-v.x,-v.y);if(lite)g.fillStyle=A;g.fill(new Path2D($('#lgM path').getAttribute('d')),'evenodd');g.restore()}
@@ -1232,7 +1232,7 @@ async function draw(){
  let y=bot-ts*(fh+.7);
  if(po.sub.trim()){g.font='600 '+ts+'px'+ff.replace('"Anek Headline",','');const L=wrap(g,po.sub.trim(),w-2*P).slice(0,2);y-=L.length*ts*1.4;L.forEach((l,i)=>g.fillText(l,P,y+ts*1.4*(i+.5)));y-=ts*.5}
  const room=y-(top+th+ts*.8);let z=Math.round(w*(po.f==='yt'?.115:.15)),L;
- for(;z>24;z-=2){g.font='800 '+z+'px'+ff;L=wrap(g,po.h.trim()||cur.t,w-2*P);if(L.length*z*1.16<=room&&L.every(l=>g.measureText(l).width<=w-2*P))break}
+ for(;z>12;z-=z>60?2:1){g.font='800 '+z+'px'+ff;L=wrap(g,po.h.trim()||cur.t,w-2*P);if(L.length*z*1.16<=room&&L.every(l=>g.measureText(l).width<=w-2*P))break}
  y-=L.length*z*1.16;L.forEach((l,i)=>g.fillText(l,P,y+z*1.16*(i+.5)));
 }
 const poBlob=()=>new Promise(r=>$('#pc').toBlob(r,'image/png'));
