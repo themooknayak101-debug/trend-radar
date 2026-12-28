@@ -115,6 +115,20 @@
       "type": "image/jpeg",
       "form_factor": "narrow",
       "label": "कैप्शन और स्क्रिप्ट"
+    },
+    {
+      "src": "icons/wide-1.jpg",
+      "sizes": "1280x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "मेरे अकाउंट"
+    },
+    {
+      "src": "icons/wide-2.jpg",
+      "sizes": "1280x800",
+      "type": "image/jpeg",
+      "form_factor": "wide",
+      "label": "द मूकनायक"
     }
   ]
 }

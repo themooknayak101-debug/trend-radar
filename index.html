@@ -393,10 +393,10 @@ button,a,select,input,.bl{touch-action:manipulation;-webkit-tap-highlight-color:
     <h3>कितनी पक्की है</h3>
     <p>हर विषय के साथ लिखा है कि कितने स्वतंत्र प्रकाशनों ने वह ख़बर छापी। एक समूह के कई संस्करण एक गिने जाते हैं, सोशल मीडिया नहीं गिना जाता। ज़्यादा प्रकाशन का मतलब व्यापक कवरेज है, सच की गारंटी नहीं।</p>
     <h3>“बढ़ रहा है” और सूचनाएँ</h3>
-    <p>“बढ़ रहा है” तब दिखता है जब पिछले 6 घंटे में किसी ख़बर के स्रोत कम-से-कम 2 बढ़े हों। सूचना ऐप खुला रहने पर मिलती है; ऐप बंद हो तो सिर्फ़ Android Chrome में इंस्टॉल किए ऐप पर, और वह भी जब ब्राउज़र जाँच चलाए।</p>
+    <p>“बढ़ रहा है” तब दिखता है जब पिछले 6 घंटे में किसी ख़बर के स्रोत कम-से-कम 2 बढ़े हों। सूचना ऐप खुला या पीछे चलता रहने पर अपने-आप मिलती है। ऐप बंद हो तब भी चाहिए तो सेटिंग → सूचना में डिवाइस एक बार जोड़ें।</p>
     <h3>ईमानदार चेतावनी</h3>
     <p>कोई भी टूल 100% वायरल होने की गारंटी नहीं दे सकता — यह स्कोर संभावना का अनुमान है। पोस्ट करने से पहले मूल स्रोत खोलकर तथ्य जाँचें, ख़ासकर जातीय हिंसा, स्वास्थ्य और अदालती मामलों में।</p>
-    <p>ऑटो-रिफ्रेश: पेज हर 2 मिनट में data.json देखता है। GitHub वाले संस्करण में एक मुफ़्त ऑटोमैटिक जॉब (बिना AI) हर 30 मिनट 12 भाषाओं की ख़बरें जुटाकर, मिलती-जुलती ख़बरें जोड़कर और मशीन-अनुवाद करके यह फ़ाइल अपडेट करती है; नए विषय बिना रीलोड के “नया” टैग के साथ दिखते हैं। “स्वचालित” टैग वाले विषय सिर्फ़ शीर्षकों से बने हैं — वीडियो से पहले मूल ख़बर ज़रूर पढ़ें। बिना टैग वाले विषय Claude में गहराई से क्यूरेट किए गए हैं।</p>
+    <p>ऑटो-रिफ्रेश: पेज हर 2 मिनट में data.json देखता है। GitHub वाले संस्करण में एक मुफ़्त ऑटोमैटिक जॉब (बिना AI) घंटे में 2–3 बार 12 भाषाओं की ख़बरें जुटाकर, मिलती-जुलती ख़बरें जोड़कर और मशीन-अनुवाद करके यह फ़ाइल अपडेट करती है; नए विषय बिना रीलोड के “नया” टैग के साथ दिखते हैं। “स्वचालित” टैग वाले विषय सिर्फ़ शीर्षकों से बने हैं — वीडियो से पहले मूल ख़बर ज़रूर पढ़ें। बिना टैग वाले विषय Claude में गहराई से क्यूरेट किए गए हैं।</p>
    </div>
   </div>
  </div>
@@ -1099,13 +1099,13 @@ function render(){
  $('#bestL').textContent=inw.length<5&&win!=='all'?`इस समय-सीमा में ${inw.length} सत्यापित अपडेट मिले; बाक़ी जगहें सबसे क़रीबी ट्रेंड से भरी हैं।`:'किसी भी विषय पर क्लिक करें — कैप्शन, हुक, स्क्रिप्ट और स्रोत खुल जाएँगे।';
  $('#top5').innerHTML=top.length?card(top[0][0],0,top[0][1])+'<div class="rest">'+top.slice(1).map(([it,o],i)=>card(it,i+1,o)).join('')+'</div>':'<div class="empty">इस खोज या श्रेणी में कोई विषय नहीं मिला। फ़िल्टर हटाकर देखें।</div>';
  radar(top);
- const sv=saved.filter(i=>!qq||hay(i).includes(qq)),V={all:inw,rise:inw.filter(rising),sure:inw.filter(i=>i.n>=3),watch:inw.filter(i=>hits(i).length),saved:sv};
- $('#views').innerHTML=[['all','सभी'],['sure','3+ प्रकाशन'],['rise','बढ़ रहे'],['watch','मेरे शब्द'],['saved','सेव किए']].map(v=>`<button class="chip" data-v="${v[0]}" aria-pressed="${v[0]===view}">${v[1]}<em>${V[v[0]].length}</em></button>`).join('');
- $('#feedH').textContent=view==='saved'?'सेव किए विषय':win==='all'?'पूरी फ़ीड':'पिछले '+wl+' की फ़ीड';
- $('#feedL').textContent=view==='saved'?'दोनों अकाउंट के सेव विषय — साइट से हटने के बाद भी यहाँ रहते हैं।':`${V[view].length} विषय। स्कोर हर मिनट बदलता है।`;
+ const sv=saved.filter(i=>!qq||hay(i).includes(qq)),V={all:inw,rise:inw.filter(rising),sure:inw.filter(i=>i.n>=3),watch:inw.filter(i=>hits(i).length),saved:sv,nu:D.p.concat(D.m).filter(i=>i.nu)};
+ $('#views').innerHTML=[['all','सभी'],['nu','नए'],['sure','3+ प्रकाशन'],['rise','बढ़ रहे'],['watch','मेरे शब्द'],['saved','सेव किए']].map(v=>`<button class="chip" data-v="${v[0]}" aria-pressed="${v[0]===view}">${v[1]}<em>${V[v[0]].length}</em></button>`).join('');
+ $('#feedH').textContent=view==='nu'?'अभी आए नए विषय':view==='saved'?'सेव किए विषय':win==='all'?'पूरी फ़ीड':'पिछले '+wl+' की फ़ीड';
+ $('#feedL').textContent=view==='nu'?`दोनों अकाउंट के ${V.nu.length} विषय, जो पिछली बार के बाद जुड़े।`:view==='saved'?'दोनों अकाउंट के सेव विषय — साइट से हटने के बाद भी यहाँ रहते हैं।':`${V[view].length} विषय। स्कोर हर मिनट बदलता है।`;
  const by={t:(a,b)=>Date.parse(b.ts)-Date.parse(a.ts),s:(a,b)=>score(b)-score(a),n:(a,b)=>b.n-a.n||Date.parse(b.ts)-Date.parse(a.ts)}[srt];
  const L=[...V[view]].sort(by);
- const none={all:`पिछले ${wl} में इस श्रेणी का कोई नया सत्यापित अपडेट नहीं मिला। बड़ी समय-सीमा चुनें।`,sure:'इस समय-सीमा में किसी ख़बर को 3 प्रकाशनों ने नहीं छापा। बड़ी समय-सीमा चुनें।',rise:'अभी कोई ख़बर तेज़ी से नए स्रोतों में नहीं फैल रही। अगले स्कैन के बाद फिर देखें।',watch:watch.length?'आपके शब्दों पर अभी कोई ख़बर नहीं। बड़ी समय-सीमा चुनें या सेटिंग में शब्द बदलें।':'सेटिंग में अपने शब्द जोड़ें (जैसे “आरक्षण”, “लखनऊ”) — उन पर ख़बर आते ही यहाँ दिखेगी।',saved:'अभी कुछ सेव नहीं है। किसी विषय पर “सेव करें” दबाएँ।'};
+ const none={nu:'पिछली बार के बाद कोई नया विषय नहीं जुड़ा।',all:`पिछले ${wl} में इस श्रेणी का कोई नया सत्यापित अपडेट नहीं मिला। बड़ी समय-सीमा चुनें।`,sure:'इस समय-सीमा में किसी ख़बर को 3 प्रकाशनों ने नहीं छापा। बड़ी समय-सीमा चुनें।',rise:'अभी कोई ख़बर तेज़ी से नए स्रोतों में नहीं फैल रही। अगले स्कैन के बाद फिर देखें।',watch:watch.length?'आपके शब्दों पर अभी कोई ख़बर नहीं। बड़ी समय-सीमा चुनें या सेटिंग में शब्द बदलें।':'सेटिंग में अपने शब्द जोड़ें (जैसे “आरक्षण”, “लखनऊ”) — उन पर ख़बर आते ही यहाँ दिखेगी।',saved:'अभी कुछ सेव नहीं है। किसी विषय पर “सेव करें” दबाएँ।'};
  $('#list').innerHTML=L.length?L.slice(0,lim).map(it=>`<button class="it" data-open="${it.id}"><span class="t">${esc(age(it))}<br> <b>${esc(it.c)}</b></span><span><h3>${esc(it.t)}</h3><span class="meta">${badges(it)}${trust(it)}<span>${it.own?'':it.l.map(x=>LN[x]).join(', ')}</span>${facts2(it)}</span></span>${scB(it)}</button>`).join(''):`<div class="empty">${none[view]}</div>`;
  $('#more').hidden=L.length<=lim;$('#more').textContent=`और ${L.length-lim} विषय दिखाएँ`;
  tube();pulse();shown=true;
@@ -1320,7 +1320,8 @@ function settings(){
  const seg=(k,v,o)=>`<div class="seg">${o.map(x=>`<button data-${k}="${x[0]}" aria-pressed="${v===x[0]}">${x[1]}</button>`).join('')}</div>`;
  const perm=window.Notification?Notification.permission:'none';
  sheet('set','सेटिंग',`<div class="sg"><h3>मेरे अलर्ट शब्द</h3><p>इन शब्दों वाली ख़बर पर निशान लगेगा और नई ख़बर आते ही सूचना मिलेगी।</p><form id="wF" class="tools" style="margin:0 0 10px"><input id="wI" aria-label="नया शब्द" placeholder="जैसे आरक्षण, लखनऊ" maxlength="40" style="flex:1 1 180px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 12px;min-height:44px;font-size:16px"><button class="btn">जोड़ें</button></form><div class="wd">${watch.map((w,i)=>`<button class="chip" data-wx="${i}" aria-label="${esc(w)} हटाएँ">${esc(w)} ✕</button>`).join('')}</div></div>
- <div class="sg"><h3>सूचना</h3><p>${perm==='denied'?'ब्राउज़र में इस साइट की सूचना बंद है — ब्राउज़र की साइट-सेटिंग से चालू करें।':perm==='none'?'यह ब्राउज़र सूचना नहीं देता। iPhone पर पहले ऐप को होम स्क्रीन पर जोड़ें।':'ऐप खुला हो तो हर 2 मिनट जाँच होती है।'}</p>${seg('nt',perm==='granted'?notify:'off',[['all','हर नया ट्रेंड'],['watch','सिर्फ़ मेरे शब्द'],['off','बंद']])}</div>
+ <div class="sg" id="ntS"><h3>सूचना</h3><p>${perm==='denied'?'ब्राउज़र में इस साइट की सूचना बंद है — पते के पास वाले निशान → अनुमतियाँ → सूचना से चालू करें।':perm==='none'?(isIOS?'iPhone पर पहले ऐप को होम स्क्रीन पर जोड़ें, फिर वहीं से खोलकर सूचना चालू करें।':'यह ब्राउज़र सूचना नहीं देता।'):perm!=='granted'||notify==='off'?'अभी बंद है। चालू करते ही नए ट्रेंड की सूचना मिलने लगेगी।':pushed?'चालू है। ऐप बंद हो तब भी नया ट्रेंड आते ही सूचना आएगी।':'चालू है, पर सिर्फ़ ऐप खुला या पीछे चलता रहने पर। बंद ऐप में भी पाने के लिए नीचे का बटन दबाएँ।'}</p>${seg('nt',perm==='granted'?notify:'off',[['all','हर नया ट्रेंड'],['watch','सिर्फ़ मेरे शब्द'],['off','बंद']])}
+ ${perm==='granted'&&notify!=='off'?`<div class="lab">किस अकाउंट की</div>${seg('na',acct,[['','दोनों'],['p','मेरे अकाउंट'],['m','द मूकनायक']])}`:''}<div class="tools" style="margin-top:0">${perm==='none'||perm==='denied'?'':`<button class="btn${pushed?' ghost':''}" id="psB">${pushed?'डिवाइस कोड दोबारा देखें':'बंद ऐप में भी सूचना पाएँ'}</button>`}${perm==='granted'?'<button class="btn ghost" id="tsB">नमूना देखें</button>':''}</div></div>
  <div class="sg"><h3>रंग-रूप</h3>${seg('th',ls.get('tr-theme',''),[['','डिवाइस जैसा'],['light','लाइट'],['dark','डार्क']])}</div>
  <div class="sg"><h3>ऐप इंस्टॉल</h3>${standalone()?'<p>ऐप इंस्टॉल है।</p>':ask?'<button class="btn" id="ins2">ऐप इंस्टॉल करें</button>':howTo()}</div>
  <div class="sg"><h3>बैकअप</h3><p>कतार, सेव विषय, स्क्रिप्ट और अलर्ट शब्द एक फ़ाइल में। दूसरे फ़ोन पर वही फ़ाइल लौटाएँ।</p><div class="tools"><button class="btn ghost" id="bkD">बैकअप डाउनलोड करें</button><button class="btn ghost" id="bkU">बैकअप लौटाएँ</button><input type="file" id="bkF" accept="application/json,.json" hidden></div></div>`);
@@ -1344,19 +1345,55 @@ async function restore(f){
   saveQ();saveS();ls.set('tr-watch',watch);ls.set('tr-scr',scr);swCfg();render();settings();toast('बैकअप लौट आया');
  }catch(e){toast('यह ट्रेंड रडार की बैकअप फ़ाइल नहीं है')}
 }
+const canPush=()=>!!(reg0&&reg0.pushManager&&window.Notification),granted=()=>!!window.Notification&&Notification.permission==='granted';
+let pushed=false,acct=ls.get('tr-acct','');
 async function setNotify(v){
- if(v!=='off'){if(!window.Notification){toast('यह ब्राउज़र सूचना नहीं देता');return}if(await Notification.requestPermission()!=='granted'){toast('सूचना की अनुमति नहीं मिली');settings();return}}
- notify=v;ls.set('tr-notify',v);$('#ntf').hidden=true;swCfg();toast(v==='off'?'सूचना बंद':'सूचना चालू');if(shK==='set'&&$('#sheet').classList.contains('on'))settings();
+ if(v!=='off'){if(!window.Notification){if(isIOS&&!standalone())sheet('ins','पहले ऐप इंस्टॉल करें','<p>iPhone पर सूचना सिर्फ़ होम स्क्रीन पर जोड़े गए ऐप में मिलती है।</p>'+howTo());else toast('यह ब्राउज़र सूचना नहीं देता');return}if(await Notification.requestPermission()!=='granted'){toast('सूचना की अनुमति नहीं मिली');settings();return}}
+ notify=v;ls.set('tr-notify',v);$('#ntf').hidden=true;swCfg();toast(v==='off'?'सूचना बंद':'सूचना चालू');
+ if(shK==='set'&&$('#sheet').classList.contains('on')||v!=='off'){settings();const q=$('#ntS');if(q)q.scrollIntoView({block:'start'})}
  try{if(v!=='off'&&reg0&&reg0.periodicSync)await reg0.periodicSync.register('trends',{minInterval:36e5})}catch(e){}
 }
-async function swCfg(){try{if(!reg0)return;const c=await caches.open('tr-data');await c.put(new URL('__cfg',reg0.scope).href,new Response(JSON.stringify({notify:window.Notification&&Notification.permission==='granted'?notify:'off',watch,seen:D.p.concat(D.m).map(i=>i.id)})))}catch(e){}}
-async function ping(title,text,id){try{if(!window.Notification||Notification.permission!=='granted')return;if(reg0)await reg0.showNotification(title,{body:text,tag:'trends',icon:'icons/icon-192.png',data:{id},lang:'hi'});else new Notification(title,{body:text})}catch(e){}}
+async function swCfg(){try{if(!reg0)return;const c=await caches.open('tr-data');await c.put(new URL('__cfg',reg0.scope).href,new Response(JSON.stringify({notify:granted()?notify:'off',acct,push:pushed,watch,seen:D.p.concat(D.m).map(i=>i.id)})))}catch(e){}}
+async function ping(title,L){try{if(!granted())return;const o={body:L.slice(0,4).map(i=>'• '+i.t).join('\n'),tag:'trends',renotify:true,icon:'icons/icon-192.png',badge:'icons/badge-96.png',data:{id:L[0].id,ids:L.map(i=>i.id)},lang:'hi'};if(reg0)await reg0.showNotification(title,o);else new Notification(title,o)}catch(e){}}
+/* वेब पुश: हर डिवाइस अपनी चाबी ख़ुद बनाता है; कोड GitHub Secret में जाता है और वहीं से सूचना भेजी जाती है */
+const b64=u=>btoa(String.fromCharCode(...new Uint8Array(u))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''),unb=t=>Uint8Array.from(atob(t.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+async function devCode(){
+ let k=ls.get('tr-vk',null);
+ if(!k||!k.d||!k.p){const g=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']);k={d:(await crypto.subtle.exportKey('jwk',g.privateKey)).d,p:b64(await crypto.subtle.exportKey('raw',g.publicKey))};ls.set('tr-vk',k)}
+ let sb=await reg0.pushManager.getSubscription();
+ if(sb&&sb.options.applicationServerKey&&b64(sb.options.applicationServerKey)!==k.p){await sb.unsubscribe();sb=null}
+ if(!sb)sb=await reg0.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:unb(k.p)});
+ return b64(new TextEncoder().encode(JSON.stringify({s:sb.toJSON(),d:k.d})));
+}
+const GH='https://github.com/themooknayak101-debug/trend-radar/';
+async function pushSetup(){
+ if(isIOS&&!standalone()){sheet('ins','पहले ऐप इंस्टॉल करें','<p>iPhone पर सूचना सिर्फ़ होम स्क्रीन पर जोड़े गए ऐप में मिलती है।</p>'+howTo());return}
+ if(!canPush()){toast('यह ब्राउज़र बंद ऐप में सूचना नहीं देता — Chrome या Edge आज़माएँ');return}
+ if(await Notification.requestPermission()!=='granted'){toast('सूचना की अनुमति नहीं मिली');return}
+ if(notify==='off'){notify='all';ls.set('tr-notify',notify)}$('#ntf').hidden=true;
+ let code;try{code=await devCode()}catch(e){toast('इस ब्राउज़र में पुश नहीं जुड़ सका — Chrome या Edge आज़माएँ');return}
+ const nm=ls.get('tr-pn','')||(onPhone?'PUSH_1':'PUSH_2');
+ sheet('push','बंद ऐप में भी सूचना',`<p>यह एक बार का काम है और इस डैशबोर्ड के मालिक के लिए है: GitHub में लॉगिन चाहिए।</p>
+ <ol class="hs2"><li><b>यह किस नाम से जुड़े?</b> हर डिवाइस का नाम अलग रखें।<div class="seg" id="pnS">${[1,2,3,4,5,6].map(i=>`<button data-pn="PUSH_${i}" aria-pressed="${nm==='PUSH_'+i}">PUSH_${i}</button>`).join('')}</div></li>
+ <li><b>इस डिवाइस का कोड कॉपी करें।</b> इसे किसी को न भेजें।<div class="tools" style="margin-top:6px"><button class="btn" id="pcC">कोड कॉपी करें</button></div></li>
+ <li><b>GitHub में डालें।</b> Name में <b id="pnN">${nm}</b>, Secret में कॉपी किया कोड, फिर “Add secret”।<div class="links" style="margin-top:6px"><a href="${GH}settings/secrets/actions/new" target="_blank" rel="noopener">GitHub Secret पेज खोलें</a></div></li>
+ <li><b>जाँचें।</b> खुले पेज पर “Run workflow” दबाएँ। 3–4 मिनट में इस डिवाइस पर “सूचनाएँ चालू हैं” आएगा।<div class="links" style="margin-top:6px"><a href="${GH}actions/workflows/update.yml" target="_blank" rel="noopener">जाँच चलाएँ</a></div></li></ol>
+ <div class="tools"><button class="btn ghost" id="pcD">कोड GitHub में डाल दिया</button></div>`);
+ $('#pcC').dataset.code=code;ls.set('tr-pn',nm);
+}
+async function testNote(){if(!granted()){setNotify('all');return}try{await reg0.showNotification('सूचना ऐसी दिखेगी',{body:'आवाज़ या पट्टी न आए तो फ़ोन/कंप्यूटर की सेटिंग में इस ब्राउज़र की सूचना चालू करें।',tag:'test',icon:'icons/icon-192.png',badge:'icons/badge-96.png',lang:'hi'})}catch(e){toast('सूचना नहीं दिख सकी')}}
+async function pushState(){try{pushed=!!(ls.get('tr-pd',0)&&granted()&&canPush()&&await reg0.pushManager.getSubscription())}catch(e){pushed=false}swCfg()}
+/* सूचना से आए नए विषय: दोनों अकाउंट के एक साथ */
+let FR=new Set();
+function showFresh(ids){FR=new Set(ids);let n=0;for(const i of D.p.concat(D.m))if(FR.has(i.id)){i.nu=true;n++}if(n){view='nu';lim=20;render();go('nu')}else go('feed')}
+const unbadge=()=>{try{navigator.clearAppBadge&&navigator.clearAppBadge().catch(()=>{})}catch(e){}};
 /* इंस्टॉल: ब्राउज़र ख़ुद अनुमति दे तो सीधा डायलॉग, नहीं तो उसी ब्राउज़र के सही क़दम */
-const UA=navigator.userAgent,isIOS=/iphone|ipad|ipod/i.test(UA)||(/macintosh/i.test(UA)&&navigator.maxTouchPoints>1),inApp=/FBAN|FBAV|Instagram|WhatsApp|Line\/|; wv\)/i.test(UA),onPhone=isIOS||/android/i.test(UA);
+const UA=navigator.userAgent,isIOS=/iphone|ipad|ipod/i.test(UA)||(/macintosh/i.test(UA)&&navigator.maxTouchPoints>1),inApp=/FBAN|FBAV|Instagram|WhatsApp|Line\/|; wv\)/i.test(UA),onPhone=isIOS||/android/i.test(UA),macSaf=/macintosh/i.test(UA)&&/version\/[\d.]+ safari/i.test(UA);
 function howTo(){
  const S=inApp?['यह पेज किसी दूसरे ऐप के भीतर खुला है, जहाँ इंस्टॉल नहीं होता।',`ऊपर कोने के मेनू (⋮ या …) से “${isIOS?'Safari':'Chrome'} में खोलें” या “ब्राउज़र में खोलें” चुनें।`,'वहाँ इंस्टॉल का सुझाव फिर आएगा।']
   :isIOS?['ब्राउज़र का शेयर बटन (ऊपर तीर वाला चौकोर) दबाएँ।','नीचे जाकर “होम स्क्रीन में जोड़ें” (Add to Home Screen) चुनें।','“जोड़ें” (Add) दबाएँ।']
   :['ब्राउज़र के कोने में मेनू (⋮) दबाएँ।','“ऐप इंस्टॉल करें” या “होम स्क्रीन पर जोड़ें” चुनें।','“इंस्टॉल करें” दबाएँ।'];
+ if(!inApp&&!onPhone)S.splice(0,3,...(macSaf?['ऊपर मेनू में File (फ़ाइल) खोलें।','“Add to Dock” चुनें।','“Add” दबाएँ।']:/firefox/i.test(UA)?['Firefox में ऐप इंस्टॉल की सुविधा सीमित है।','यही पता Chrome या Edge में खोलें।','वहाँ इंस्टॉल का बटन दबाएँ।']:['पते की पट्टी के दाएँ छोर पर इंस्टॉल का निशान (कंप्यूटर और तीर) दबाएँ।','निशान न दिखे तो मेनू (⋮ या …) में “Install” / “ऐप इंस्टॉल करें” खोजें: Chrome में “Cast, save and share”, Edge में “Apps” के भीतर।','“Install” दबाएँ।']));
  return `<ol class="hs2">${S.map(x=>`<li>${x}</li>`).join('')}</ol>`;
 }
 async function install(){
@@ -1365,18 +1402,20 @@ async function install(){
  const a=ask;ask=null;$('#ins').hidden=true;a.prompt();const c=await a.userChoice;if(c&&c.outcome!=='accepted')ls.set('tr-ib',Date.now());
  if(shK==='set'&&$('#sheet').classList.contains('on'))settings();
 }
+function bar(k){const n=k==='ntf';$('#ib').dataset.k=k;$('#ib b').textContent=n?'नए ट्रेंड की सूचना':'ट्रेंड रडार ऐप';$('#ib small').textContent=n?'नई ख़बर आते ही पता चले':onPhone?'होम स्क्रीन से सीधे खुलेगा':'अपनी अलग विंडो में, एक क्लिक पर';$('#ibI').textContent=n?'चालू करें':'इंस्टॉल करें';$('#ib').hidden=false}
+function offerNote(){if(window.top!==window||!window.Notification||Notification.permission!=='default'||!$('#ib').hidden||layers.length||Date.now()-ls.get('tr-ibn',0)<3*864e5||(isIOS&&!standalone()))return;bar('ntf')}
 async function offer(){
- if(!onPhone||standalone()||(window.claude&&window.claude.use)||window.top!==window||ls.get('tr-inst',0)||Date.now()-ls.get('tr-ib',0)<3*864e5)return;
+ if(standalone()||(!onPhone&&!ask&&!macSaf&&!/chrome\//i.test(UA))||(window.claude&&window.claude.use)||window.top!==window||ls.get('tr-inst',0)||Date.now()-ls.get('tr-ib',0)<3*864e5)return;
  try{if(navigator.getInstalledRelatedApps&&(await navigator.getInstalledRelatedApps()).length)return}catch(e){}
- if(!layers.length)$('#ib').hidden=false;
+ if(!layers.length)bar('ins');
 }
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;ls.set('tr-inst',0);$('#ins').hidden=false;
  if(shK==='ins'&&$('#sheet').classList.contains('on'))$('#shB').innerHTML='<p>ऐप इंस्टॉल के लिए तैयार है।</p><button class="btn" id="ins2" style="width:100%">इंस्टॉल करें</button>';else offer()});
-window.addEventListener('appinstalled',()=>{ask=null;ls.set('tr-inst',1);$('#ins').hidden=$('#ib').hidden=true;if(shK==='ins'&&$('#sheet').classList.contains('on'))back();toast('ऐप इंस्टॉल हो गया')});
-setTimeout(offer,1500);
+window.addEventListener('appinstalled',()=>{ask=null;ls.set('tr-inst',1);$('#ins').hidden=$('#ib').hidden=true;setTimeout(offerNote,2500);if(shK==='ins'&&$('#sheet').classList.contains('on'))back();toast('ऐप इंस्टॉल हो गया')});
+setTimeout(async()=>{await offer();offerNote()},1500);
 function go(k){
  if(k==='set'){settings();return}
- if(k==='saved'||k==='feed'){view=k==='saved'?'saved':'all';lim=20;render()}
+ if(k==='nu')k='feed';else if(k==='saved'||k==='feed'){view=k==='saved'?'saved':'all';lim=20;render()}
  const id=k==='saved'?'feed':k,y=id==='top'?0:document.getElementById(id).getBoundingClientRect().top+scrollY-(getComputedStyle($('#ctl')).position==='sticky'?$('#ctl').offsetHeight:0);
  window.scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
 }
@@ -1387,7 +1426,9 @@ function entry(){
  const h=location.hash,q=new URLSearchParams(location.search);
  if(q.has('st')||q.has('sx')||q.has('su')){const x=(q.get('sx')||'')+' '+(q.get('su')||''),u=(x.match(/https:\/\/\S+/)||[''])[0],t=(q.get('st')||(q.get('sx')||'').replace(/https?:\/\/\S+/g,'')).trim();try{history.replaceState({l:0},'',location.pathname)}catch(e){}newTopic({t:t.split('\n')[0].slice(0,160),u});return}
  const m=/^#t=([a-z0-9-]+)$/i.exec(h);
- if(m||h==='#queue'||h==='#new'||h==='#saved')try{history.replaceState({l:0},'',location.pathname+location.search)}catch(e){}
+ const f=/^#n=([a-z0-9,-]+)$/i.exec(h);
+ if(m||f||h==='#queue'||h==='#new'||h==='#saved')try{history.replaceState({l:0},'',location.pathname+location.search)}catch(e){}
+ if(f){showFresh(f[1].split(','));return}
  if(m){const it=find(m[1]);if(it&&md(it)!==mode){mode=md(it);render()}open(m[1])}else if(h==='#queue')go('plan');else if(h==='#saved')go('saved');else if(h==='#new')newTopic();
 }
 
@@ -1426,8 +1467,10 @@ document.addEventListener('click',e=>{
  if(D2.po){const [k,v]=D2.po.split(':');po[k]=v;posterTab();return}
  if(D2.th!==undefined){ls.set('tr-theme',D2.th);if(D2.th)document.documentElement.dataset.theme=D2.th;else delete document.documentElement.dataset.theme;settings();return}
  if(D2.nt){setNotify(D2.nt);return}
+ if(D2.na!==undefined){acct=D2.na;ls.set('tr-acct',acct);swCfg();settings();return}
+ if(D2.pn){ls.set('tr-pn',D2.pn);$('#pnN').textContent=D2.pn;$('#pnS').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.pn===D2.pn));return}
  if(D2.wx!==undefined){watch.splice(+D2.wx,1);ls.set('tr-watch',watch);swCfg();render();settings();return}
- const F={shX:back,set:settings,'new':()=>newTopic(),qn:()=>newTopic(),ics,csv,ins:install,ins2:install,ibI:install,ibX:()=>{ls.set('tr-ib',Date.now());$('#ib').hidden=true},ytM:()=>{ytAll=true;tube()},howB:()=>{const o=$('#how').classList.toggle('on');$('#howB').setAttribute('aria-expanded',o);$('#howB').textContent=o?'छिपाएँ':'पूरी जानकारी देखें'},flt:()=>{if(cat||lng||qq){cat=lng=qq='';$('#q').value='';fltOn=false;render();return}fltOn=!fltOn;wins();if(fltOn)$('#q').focus()},ntf:()=>setNotify(notify==='off'?'all':notify),
+ const F={shX:back,set:settings,'new':()=>newTopic(),qn:()=>newTopic(),ics,csv,ins:install,ins2:install,ibI:()=>{if($('#ib').dataset.k==='ntf'){$('#ib').hidden=true;setNotify('all')}else install()},ibX:()=>{const n=$('#ib').dataset.k==='ntf';ls.set(n?'tr-ibn':'tr-ib',Date.now());$('#ib').hidden=true;if(!n)setTimeout(offerNote,4000)},psB:pushSetup,tsB:testNote,pcC:()=>copy($('#pcC').dataset.code),pcD:async()=>{ls.set('tr-pd',1);await pushState();settings();toast('इस डिवाइस पर पुश चालू माना गया')},ytM:()=>{ytAll=true;tube()},howB:()=>{const o=$('#how').classList.toggle('on');$('#howB').setAttribute('aria-expanded',o);$('#howB').textContent=o?'छिपाएँ':'पूरी जानकारी देखें'},flt:()=>{if(cat||lng||qq){cat=lng=qq='';$('#q').value='';fltOn=false;render();return}fltOn=!fltOn;wins();if(fltOn)$('#q').focus()},ntf:()=>setNotify(notify==='off'?'all':notify),
   brf:()=>share(briefTxt()),brl:()=>say(t,brief().map((i,n)=>`${n+1}. ${i.t}।`).join('\n')),more:()=>{lim+=20;render()},
   dSv:()=>toggleSave(cur.id),dQ:()=>{add(cur.id);dAct()},dSh:()=>share(shareTxt(cur)),dWa:()=>{const a=document.createElement('a');a.href='https://wa.me/?text='+encodeURIComponent(shareTxt(cur));a.target='_blank';a.rel='noopener';a.click()},
   tpO:tpOpen,scL:()=>say(t,$('#scT').value),scC:()=>copy($('#scT').value),scR:()=>{delete scr[cur.id];ls.set('tr-scr',scr);body()},
@@ -1460,7 +1503,7 @@ document.addEventListener('change',e=>{const t=e.target;
  if(t.id==='poF'&&t.files[0])createImageBitmap(t.files[0]).then(b=>{po.img=b;posterTab()}).catch(()=>toast('यह फ़ोटो नहीं खुल सकी'))});
 document.addEventListener('input',e=>{if(e.target.id==='q'){qq=nz(e.target.value.trim());render()}if(e.target.id==='capT')$('#cnt').textContent=e.target.value.length+' अक्षर'});
 document.addEventListener('change',e=>{if(e.target.id==='cat'){cat=e.target.value;render()}if(e.target.id==='lng'){lng=e.target.value;render()}if(e.target.dataset.qi!==undefined){queue[+e.target.dataset.qi].s=e.target.value;saveQ();renderQ()}});
-window.addEventListener('hashchange',()=>{const m=location.hash==='#mooknayak'?'m':location.hash==='#personal'?'p':null;if(m&&m!==mode){mode=m;render()}else if(/^#t=/.test(location.hash))entry()});
+window.addEventListener('hashchange',()=>{const m=location.hash==='#mooknayak'?'m':location.hash==='#personal'?'p':null;if(m&&m!==mode){mode=m;render()}else if(/^#[tn]=/.test(location.hash))entry()});
 
 const POLL=120000;
 const keyOf=it=>it.id;
@@ -1477,7 +1520,7 @@ async function pull(manual){
   D={p:j.p,m:j.m};SCAN=j.scan;norm(false);
   GT=arr(j.gt).filter(x=>x&&x.q&&x.n>0).map(x=>({q:String(x.q),n:+x.n,u:x.news&&x.news[0]&&/^https:\/\//.test(x.news[0][2])?String(x.news[0][2]):'https://www.google.com/search?q='+encodeURIComponent(x.q)}));
   let n=0;const nm={p:0,m:0};
-  for(const k of ['p','m'])for(const it of D[k]){it.nu=seen.size>0&&!seen.has(keyOf(it));if(it.nu){n++;nm[k]++}}
+  for(const k of ['p','m'])for(const it of D[k]){it.nu=FR.has(keyOf(it))||seen.size>0&&!seen.has(keyOf(it));if(it.nu){n++;nm[k]++}}
   ls.set('tr-seen2',D.p.concat(D.m).map(keyOf));swCfg();
   if(n)alertNew(n,nm);
   if(!layers.length){render();sweep()}
@@ -1487,19 +1530,21 @@ async function pull(manual){
 }
 function alertNew(n,nm){
  const b=$('#nb');b.textContent=`${n} नए ट्रेंड आए — देखें (मेरे अकाउंट: ${nm.p}, द मूकनायक: ${nm.m})`;b.hidden=false;
- const N=D.p.concat(D.m).filter(i=>i.nu),h=N.filter(i=>hits(i).length).sort((a,b)=>score(b)-score(a));
- if(h.length&&notify!=='off')ping('अलर्ट: '+hits(h[0])[0]+(h.length>1?' · '+h.length+' ख़बरें':''),h[0].t,h[0].id);
- else if(notify==='all'){const b0=N.sort((a,b)=>score(b)-score(a))[0];ping(n+' नए ट्रेंड',b0.t,b0.id)}
+ if(document.hidden&&!pushed&&notify!=='off'){
+ const N=D.p.concat(D.m).filter(i=>i.nu&&(!acct||md(i)===acct)).sort((a,b)=>score(b)-score(a)),h=N.filter(i=>hits(i).length);
+ if(h.length)ping('अलर्ट: '+hits(h[0])[0]+(h.length>1?' · '+h.length+' ख़बरें':''),h);
+ else if(notify==='all'&&N.length)ping(N.length+' नए ट्रेंड',N)}
  try{document.title='('+n+') ट्रेंड रडार'}catch(e){}
 }
-$('#nb').addEventListener('click',()=>{const b=$('#nb');b.hidden=true;document.title='ट्रेंड रडार';const nm=D.m.some(i=>i.nu)&&!D[mode].some(i=>i.nu);if(nm){mode='m';render()}go('best')});
+$('#nb').addEventListener('click',()=>{const b=$('#nb');b.hidden=true;document.title='ट्रेंड रडार';unbadge();showFresh(D.p.concat(D.m).filter(i=>i.nu).map(i=>i.id))});
 $('#chk').addEventListener('click',()=>pull(true));
 try{if(window.Notification&&Notification.permission==='default')$('#ntf').hidden=false}catch(e){}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()>nextAt-POLL+30000)pull(false)});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){unbadge();if(Date.now()>nextAt-POLL+30000)pull(false)}});
 /* लाइव साइट पर ताज़ा डेटा आने तक ढाँचा दिखाओ, पुराना अंदरूनी डेटा नहीं */
 if(/^http/.test(location.protocol)&&!window.claude){head();$('#top5').innerHTML='<div class="sk big"></div><div>'+'<div class="sk"></div>'.repeat(4)+'</div>';renderQ()}else render();
 tick();
-if('serviceWorker' in navigator&&!window.claude&&window.top===window){navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{reg0=r;swCfg()}).catch(()=>{});navigator.serviceWorker.addEventListener('message',e=>{if(e.data&&e.data.open&&find(e.data.open))open(e.data.open);else pull(false)})}
+if('serviceWorker' in navigator&&!window.claude&&window.top===window){navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{reg0=r;pushState()}).catch(()=>{});navigator.serviceWorker.addEventListener('message',e=>{const d=e.data||{};if(d.refresh){ls.set('tr-pd',1);pushState();pull(false);return}if(d.open&&find(d.open)){open(d.open);return}pull(false).then(()=>{if(d.fresh&&d.fresh.length)showFresh(d.fresh);else if(d.open)open(d.open)})})}
+unbadge();
 window.addEventListener('online',()=>pull(false));window.addEventListener('offline',()=>{offline=true;tick()});
 pull(false);
 setInterval(tick,1000);

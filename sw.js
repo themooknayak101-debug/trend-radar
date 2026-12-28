@@ -40,34 +40,66 @@ self.addEventListener('fetch', e => {
   else e.respondWith(netFirst(r, V, u.origin + u.pathname, 4000));
 });
 
-/* पृष्ठभूमि जाँच — ब्राउज़र तय करता है कि कब और चलाए या नहीं */
+/* सूचनाएँ। दो रास्ते: (1) वेब पुश — GitHub का रन पूरा होते ही, ऐप बंद हो तब भी; (2) periodicsync — पुश न जुड़ा हो तो ब्राउज़र जब चलाए */
+const nz = s => String(s || '').toLowerCase().replace(/\u093c/g, '');
+async function conf() {
+  const c = await caches.open(DATA), r = await c.match(url('__cfg'));
+  return Object.assign({ notify: 'all', acct: '', watch: [], seen: [] }, r ? await r.json() : {});
+}
+async function notice(items, total, cfg) {
+  const L = items.filter(i => !cfg.acct || i.m === cfg.acct);
+  const hit = L.filter(i => cfg.watch.some(w => nz(i.t + ' ' + i.c).includes(nz(w)))), quiet = cfg.notify === 'watch' && !hit.length;
+  if (!L.length) { L.push(...items.slice(0, 1)); total = 1; }
+  const top = hit.concat(L.filter(i => !hit.includes(i))), n = Math.max(total, L.length);
+  if (self.navigator.setAppBadge) self.navigator.setAppBadge(n).catch(() => {});
+  return self.registration.showNotification(hit.length ? 'अलर्ट: ' + hit[0].t : n > 1 ? n + ' नए ट्रेंड' : top[0].t, {
+    body: hit.length || n < 2 ? top.slice(1, 4).map(i => '• ' + i.t).join('\n') || top[0].c : top.slice(0, 4).map(i => '• ' + i.t).join('\n'),
+    tag: 'trends', renotify: !quiet, silent: quiet || cfg.notify === 'off', lang: 'hi', timestamp: Date.now(),
+    icon: url('icons/icon-192.png'), badge: url('icons/badge-96.png'),
+    data: { id: top[0].id, ids: top.map(i => i.id) },
+    actions: [{ action: 'top', title: 'पहली ख़बर खोलें' }, { action: 'all', title: 'सभी नए देखें' }]
+  });
+}
+self.addEventListener('push', e => e.waitUntil((async () => {
+  let j = {}; try { j = e.data.json(); } catch (_) {}
+  const items = Array.isArray(j.i) ? j.i : [], cfg = await conf();
+  const cs = await self.clients.matchAll({ type: 'window' });
+  cs.forEach(c => c.postMessage({ refresh: 1 }));       // खुला पेज तुरंत ताज़ा हो जाए
+  try {                                                  // बंद ऐप भी अगली बार ताज़ा डेटा से खुले
+    const r = await fetch(url('data.json'), { cache: 'no-cache' });
+    if (r.ok) await (await caches.open(DATA)).put(url('data.json'), r);
+  } catch (_) {}
+  if (j.test) return self.registration.showNotification('सूचनाएँ चालू हैं', {
+    body: 'यह जाँच-सूचना है। अब नया ट्रेंड आते ही यहाँ दिखेगा, ऐप बंद हो तब भी।' + (items.length ? '\nअभी नया: ' + items[0].t : ''),
+    tag: 'test', lang: 'hi', icon: url('icons/icon-192.png'), badge: url('icons/badge-96.png'), data: { ids: items.map(i => i.id) }
+  });
+  if (!items.length) return self.registration.showNotification('ट्रेंड रडार अपडेट हुआ', { tag: 'trends', silent: true, lang: 'hi', icon: url('icons/icon-192.png'), badge: url('icons/badge-96.png') });
+  const total = cfg.acct ? j[cfg.acct] : (j.p || 0) + (j.m || 0);
+  return notice(items, total || 0, cfg);
+})()));
 self.addEventListener('periodicsync', e => { if (e.tag === 'trends') e.waitUntil(check()); });
 async function check() {
-  const c = await caches.open(DATA), cr = await c.match(url('__cfg'));
-  if (!cr) return;
-  const cfg = await cr.json();
-  if (cfg.notify === 'off') return;
+  if (self.registration.pushManager && await self.registration.pushManager.getSubscription() && (await conf()).push) return;
+  const c = await caches.open(DATA), cfg = await conf();
+  if (cfg.notify === 'off' || !cfg.seen.length) return;
   const r = await fetch(url('data.json'), { cache: 'no-cache' });
   if (!r.ok) return;
   c.put(url('data.json'), r.clone());
-  const j = await r.json(), seen = new Set(cfg.seen), fresh = j.p.concat(j.m).filter(i => !seen.has(i.id));
-  const nz = s => String(s || '').toLowerCase().replace(/\u093c/g, '');
-  const hit = fresh.filter(i => cfg.watch.some(w => nz(i.t + ' ' + i.s + ' ' + i.c).includes(nz(w))));
-  const list = cfg.notify === 'watch' ? hit : fresh;
-  cfg.seen = j.p.concat(j.m).map(i => i.id);
+  const j = await r.json(), seen = new Set(cfg.seen), all = j.p.map(i => ({ ...i, m: 'p' })).concat(j.m.map(i => ({ ...i, m: 'm' })));
+  const fresh = all.filter(i => !seen.has(i.id) && (!cfg.acct || i.m === cfg.acct));
+  cfg.seen = all.map(i => i.id);
   await c.put(url('__cfg'), new Response(JSON.stringify(cfg)));
-  if (!list.length) return;
-  const top = hit[0] || list[0];
-  await self.registration.showNotification(hit.length ? 'आपके शब्द पर नई ख़बर' : list.length + ' नए ट्रेंड', {
-    body: top.t, tag: 'trends', icon: url('icons/icon-192.png'), data: { id: top.id }, lang: 'hi'
-  });
+  const list = cfg.notify === 'watch' ? fresh.filter(i => cfg.watch.some(w => nz(i.t + ' ' + i.c).includes(nz(w)))) : fresh;
+  if (list.length) await notice(list, list.length, cfg);
 }
 self.addEventListener('notificationclick', e => {
   e.notification.close();
-  const id = e.notification.data && e.notification.data.id;
-  e.waitUntil(self.clients.matchAll({ type: 'window' }).then(cs => {
+  const d = e.notification.data || {}, one = d.id && (e.action === 'top' || !(d.ids && d.ids.length > 1)), ids = (d.ids || []).slice(0, 20);
+  const msg = one ? { open: d.id } : { fresh: ids }, to = one ? './#t=' + d.id : ids.length ? './#n=' + ids.join(',') : './';
+  if (self.navigator.clearAppBadge) self.navigator.clearAppBadge().catch(() => {});
+  e.waitUntil(self.clients.matchAll({ type: 'window' }).then(async cs => {
     const c = cs.find(x => x.url.startsWith(self.registration.scope));
-    if (c) { c.postMessage({ open: id }); return c.focus(); }
-    return self.clients.openWindow(url(id ? './#t=' + id : './'));
+    if (c) { try { await c.focus(); } catch (_) {} c.postMessage(msg); return; }
+    return self.clients.openWindow(url(to));
   }));
 });
