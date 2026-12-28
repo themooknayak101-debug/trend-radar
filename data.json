@@ -1,5 +1,5 @@
 {
- "scan": "2026-12-28T12:33:13Z",
+ "scan": "2026-12-28T12:37:38Z",
  "p": [
   {
    "id": "a87829c81dc",
@@ -107,7 +107,7 @@
     "ta"
    ],
    "t": "बांग्लादेश में प्रवेश नहीं, शेख हसीना ने क्या कहा?",
-   "s": "BBC (मराठी) की रिपोर्ट के मुताबिक: बांग्लादेश में प्रवेश नहीं, शेख हसीना ने क्या कहा?। मूल शीर्षक: “बांगलादेशात प्रवेश नाहीच, शेख हसीना काय म्हणाल्या?”। 10 प्रकाशनों ने यह ख़बर दी, 2 भाषाओं में।",
+   "s": "BBC (मराठी) की रिपोर्ट के मुताबिक: बांग्लादेश में प्रवेश नहीं, शेख हसीना ने क्या कहा?। मूल शीर्षक: “बांगलादेशात प्रवेश नाहीच, शेख हसीना काय म्हणाल्या?”। 5 प्रकाशनों ने यह ख़बर दी।",
    "n": 13,
    "v": 0,
    "top": 1,
@@ -128,7 +128,7 @@
    ],
    "facts": [
     "BBC: बांग्लादेश में प्रवेश नहीं, शेख हसीना ने क्या कहा?",
-    "10 प्रकाशनों में यह ख़बर, 2 भाषाओं में",
+    "5 प्रकाशनों में यह ख़बर",
     "ताज़ा अपडेट: मराठी मीडिया"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
@@ -428,13 +428,6 @@
     ],
     [
      "news",
-     "Mangalam",
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeEh5SXpweVJsR1o3enZKMWhDWl9Ic3pBbjE0NTVzTWZRUFl5ZTUzVWM2Ymk1a2xlU0FlaXhoNjc0WkxJMWViRFYxLWRhWGpOSUE3Tzl6ZHVkZzBqVnVTZTNJdklkQTlzNDg3VzBoS3Q1ZE4xa080aUhfRmNocUFTN29lOA?oc=5",
-     "ml",
-     "കൊച്ചിയിൽ മൂന്നംഗ കുടുംബത്തിന്റെ ആത്മഹത്യാശ്രമം; ഒരാൾ മരിച്ചു, രണ്ടുപേർ ഗുരുതരാവസ്ഥയിൽ"
-    ],
-    [
-     "news",
      "Express Kerala",
      "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVXRUZ1hYYjllRnV1UEVrZldiTUpJMmtRbEZ5MWpQdU42ODdTXzA3NXRDU0xFRm1Gdl9LRi1ZWEdIX1ZSbjlKM3NVOTZlbktGNGExeXYzNlZuWFpBUjl2c2pmMWNXNWVzWmh5dl9ydmV0ZHBtMjIyMVRwSmdIazA5X2RNVWtSMXFPTWxibjY1X3JCSkJBOE9vVjhyRFpCYlNfS1A0YXFfUDRYVUFzRVRXU1dRaGZya3hkREh6WjE2Tkt6RHhj?oc=5",
      "ml",
@@ -453,6 +446,13 @@
      "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbHpUMWZzVGZBbF9QUUZCX1g1MFJhdVBmb0VBTnBMR0FkM2U5VHNsa3BUMTJvR0hQT2xjeV9FZzkweWJmdXdXRmlRLXBHaGl2Y1pFODJzNUFwdS1NMUoySzc3dnN6eldkMVRRN2tVOFR2WWRaV0dZXzBJXzNWVW5ER3NLS0VXMFhuYWNnQlZLOHNwbnlVVFlLZ3F5MXNRV1YzX2x5RkdQMA?oc=5",
      "ml",
      "കൊച്ചി മരടിലെ മൂന്നംഗ കുടുംബം ആത്മഹത്യയ്ക്ക് ശ്രമിച്ച സംഭവത്തിൽ യുവതി മരിച്ചു"
+    ],
+    [
+     "news",
+     "Mangalam",
+     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeEh5SXpweVJsR1o3enZKMWhDWl9Ic3pBbjE0NTVzTWZRUFl5ZTUzVWM2Ymk1a2xlU0FlaXhoNjc0WkxJMWViRFYxLWRhWGpOSUE3Tzl6ZHVkZzBqVnVTZTNJdklkQTlzNDg3VzBoS3Q1ZE4xa080aUhfRmNocUFTN29lOA?oc=5",
+     "ml",
+     "കൊച്ചിയിൽ മൂന്നംഗ കുടുംബത്തിന്റെ ആത്മഹത്യാശ്രമം; ഒരാൾ മരിച്ചു, രണ്ടുപേർ ഗുരുതരാവസ്ഥയിൽ"
     ]
    ],
    "e": 87,
@@ -498,8 +498,8 @@
    ],
    "facts": [
     "India TV Hindi: राहुल गांधी ने लोकसभा में BJP के आदिवासी सांसदों को कहा 'वनवासी', किरेन रिजिजू ने कहा- 'आप सर्टिफिकेट मत दी",
-    "Navbharat Live: आदिवासी ही भारत के असली मालिक, राहुल गांधी बोले- बीजेपी के सांसद जल, जंगल, जमीन छीन रहे",
-    "AajTak: 'कहां हवा में हजारों-करोड़ों की बात करते हो, हिम्मत है तो सबूत दो. ', लोकसभा में राहुल गांधी को रिजिजू का चैलेंज"
+    "AajTak: 'कहां हवा में हजारों-करोड़ों की बात करते हो, हिम्मत है तो सबूत दो. ', लोकसभा में राहुल गांधी को रिजिजू का चैलेंज",
+    "Navbharat Live: आदिवासी ही भारत के असली मालिक, राहुल गांधी बोले- बीजेपी के सांसद जल, जंगल, जमीन छीन रहे"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
@@ -524,13 +524,6 @@
     ],
     [
      "news",
-     "Navbharat Live",
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXVNWF9FTXoxUGFoU0ZJQno1QnpOUnFNWnRvTHNRNDB4UE1QaDVBYTl6QWxiUllPbWVXMWhIWVdwX2Fzb3MtMjYyRzJ1bTQ3WHhubGc5STFULVFpOWFyOEhhYXJmeDh0bENZSHdCRktHZWl0dUxJOFdJLUd1ckc2UGIxT2NqUURCNXNtMFB5dVlpd9IBnwFBVV95cUxQR0FkaVlrRFJvdVN1dVBHRzFJQ3B2UXgzajlnS0xTQVRhRFgtNXBCa2RnZGZSOWhTb3FxS3BCZG91cmFBTG9CVG1Wb0RfUlVhSGphUXotWGFHZzRpY0VhX1dPTmpJN1BORlZLcFBPa0JmYW9JbGV0Njg3MmxNZjRteUhtczZTd1VqVnJ6MUZESWE5eTkxdm1iNmZVNHF0dW8?oc=5",
-     "hi",
-     "आदिवासी ही भारत के असली मालिक, राहुल गांधी बोले- बीजेपी के सांसद जल, जंगल, जमीन छीन रहे"
-    ],
-    [
-     "news",
      "AajTak",
      "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZXlTX1BBdmtWZDNzeHBUcVpUZWt5V1o2SXB2cXJJaDE1UXl2OFNkYWREbV9MdWVfVUt3Q3ZoeW90clJNSkp2Mll2V2Q4Yi1XQnd3VXFLSm9YYmZIY3E4Zk85YjhjUm5WLXQyeng3YncwOFhWY0h4UGJtbjRUdHg2Q0I5N2RWVUFtVTRJZU1feXNRMFBQVURmUFo3RXRJV3VIeWNteXlLTk93ekNucExoTHpYWlJqaVBuVjZlc3AyY214SS10bzVtSlk3d0pyalk5QzlKTXFXeDDSAd4BQVVfeXFMUFBia2UzZlVTa3RHem5jLXMtcU5uZkJoakJQeHVPaFBVbGtTREZkaU40MXRTZURDdzl4X3oxZ0s1UTd0eHlyNU1WZTVCYVFGcmZSbUxERnRobkxKRjVRX1hUbm5JMUtndjR2alV6Q0FRRUs2OE1QcnY3Rzh6djN3R2FtNUtMZTY5YVlEUVVYellFWVhNVDlhbzFHOHhzS1VEaEI3czhMNGZWeTlHQWdWV3lMVVdBb0lsajBDdEJYUUxya0gwVFo3aW12N3hDRTdzRnowdElfWVJtSkRzaVRB?oc=5",
      "hi",
@@ -538,10 +531,10 @@
     ],
     [
      "news",
-     "Jagran",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmtaM25sLWpPZkZhUGc5NWhWUmdxZmswcGJfWlNuX0pJZUNpYy03Tk5LZlRBN3p2RTItaVU0azNQaDNwTUtEN0ZOQzV6M2hwWVRCd3FLSW13OUZEOFY3TkY0MF94R3ozU0hjVzRSWGRhSU04a0hwY1lYNml2WC1oV2dFbmRYcUptSmZUZ3Q2RU54SFMxTjFRZFBtVnNwTWR3M2s3VDhoZlRhYkNNZlppOHJxYWxxSGdjcU8w?oc=5",
+     "Navbharat Live",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXVNWF9FTXoxUGFoU0ZJQno1QnpOUnFNWnRvTHNRNDB4UE1QaDVBYTl6QWxiUllPbWVXMWhIWVdwX2Fzb3MtMjYyRzJ1bTQ3WHhubGc5STFULVFpOWFyOEhhYXJmeDh0bENZSHdCRktHZWl0dUxJOFdJLUd1ckc2UGIxT2NqUURCNXNtMFB5dVlpd9IBnwFBVV95cUxQR0FkaVlrRFJvdVN1dVBHRzFJQ3B2UXgzajlnS0xTQVRhRFgtNXBCa2RnZGZSOWhTb3FxS3BCZG91cmFBTG9CVG1Wb0RfUlVhSGphUXotWGFHZzRpY0VhX1dPTmpJN1BORlZLcFBPa0JmYW9JbGV0Njg3MmxNZjRteUhtczZTd1VqVnJ6MUZESWE5eTkxdm1iNmZVNHF0dW8?oc=5",
      "hi",
-     "'आप आदिवासी नहीं, वनवासी. ', सत्ता पक्ष पर राहुल गांधी का हमला, रिजिजू ने किया पलटवार; लोकसभा में हंगामा"
+     "आदिवासी ही भारत के असली मालिक, राहुल गांधी बोले- बीजेपी के सांसद जल, जंगल, जमीन छीन रहे"
     ],
     [
      "news",
@@ -549,6 +542,13 @@
      "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcVdqRVVVVjZvMnZZV3hXWmdZLVNYbHBvSUNKVnhoM3UwcmJGcFJOZzFkUjNBb1hocHlJbmkzSWNLZksyMjBiNjZoRE53QklDVkRLTzdGV1Jnd1JYdDVJcWx0S2p1cEJGc2ZmSmRmNnlzU2lGSEtSalh5ckM5NzFzNk9qajVCWlhubFNNbUZaY1FQTFY1Z2hGQ1kzSDBwdmhVY2paeHhFM2R2bjBtcUVpQS1saEFTcGl1Y2dheEtreV9ZT0Zvc3c5aHhBTlcwTXR5TXVlZjlaTTc3aUxxQjU4ZWFIQ2pDVmQwenfSAe8BQVVfeXFMUG54dkhTUXpvT3hkcEFXdTUyRzRuVHhIeFg3NzJsQkhaUms4UXFVTXhhSUQ2SVR4REtBZUhTNkMwOGMzYVZLQUk5RElxVzlicF91ME9maDFwbjEwRkpvRkdic3UtX3JDYkNQWlZHaUFBbm41OG8wTlRJeUtKUmVyVjhuM2otNlc5NHBnVjg5dzROY2lvRV9YS0VkOUVObU82YjA0dDVrTkNWTjlPNlZEUW9uTGg1cEs4cFFmekFSU090WWUtQzBidTRhZVk5Zi1YQUJEWmk5SjBkTGNMSWx1akp1SnV3eGVUVG82ZUpaaFk?oc=5",
      "hi",
      "संसद का शीत सत्र LIVE: राहुल गांधी ने भाजपा के आदिवासी सांसदों को कहा वनवासी; रिजिजू बोले- हमें उकसाएं नहीं"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmtaM25sLWpPZkZhUGc5NWhWUmdxZmswcGJfWlNuX0pJZUNpYy03Tk5LZlRBN3p2RTItaVU0azNQaDNwTUtEN0ZOQzV6M2hwWVRCd3FLSW13OUZEOFY3TkY0MF94R3ozU0hjVzRSWGRhSU04a0hwY1lYNml2WC1oV2dFbmRYcUptSmZUZ3Q2RU54SFMxTjFRZFBtVnNwTWR3M2s3VDhoZlRhYkNNZlppOHJxYWxxSGdjcU8w?oc=5",
+     "hi",
+     "'आप आदिवासी नहीं, वनवासी. ', सत्ता पक्ष पर राहुल गांधी का हमला, रिजिजू ने किया पलटवार; लोकसभा में हंगामा"
     ],
     [
      "news",
@@ -837,6 +837,34 @@
     ],
     [
      "news",
+     "Telegraph India",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYm9HUDJnWGxTSy1QaEdqS1gyUS1sQXNsWFFYemNHekc4SE5KYjBQNXA0UkRoejI5X2llWWRGejBBTW1KenB2MlNaTW9oUzNQX0ZsX0syeFkyWXoydFB4cmd6VGVYcF9mT0kybzV5Z3hXUy1nekhQSk5yOUNYOVE0bDlEOS1CYmY1Z3B6YUFOeW5xeGhvMHVNU2l6Qkx2ZnV3M1dhRXFOQ1ZsWGkzNVREeUt1dUJXcW13SFB4aFZyQV95QdIBxwFBVV95cUxNa1E4SnhCQkJQMllxV0NabEJvZGJFMnhJWUF4XzNPYXNFdWFmZWRIQk5aRkdzalBtVlFkQ3lkLThrOGVFM2NHZzNXVm9jLXhkejJMWm9YR0Qxa3d4VkVwdEtlSHdNUjVQUWpUbEhJUDFaYVFrZzhzcUE2TUJWcUxhVFJLd0pWSUxFSWtQbVpvQ29GS0JOUkJ4eTJ5emVFNk1XZWJJekJNd1ByRFRTMGNIWHZOcEpjemctLVFVT1A5anlrcUtSX1RF?oc=5",
+     "en",
+     "Sheikh Hasina came to India legally at Dhaka's request, no curbs on activities, says govt sources"
+    ],
+    [
+     "news",
+     "The Daily Star",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWDROS1gwUmtSdDlqMW1mY3NndkJvVDFmWjZjOWxFdy1KQ0NIcVFZVUNxeFA0WlVBV2oxRlgydUxCTHRkaFk4cFUzenZpRkJVSUZQcUxySnJ0ZTNicm9XTzJ0ZjI4RFZMUmxDN3hPc2NaeEwwRFZlUnNUUEtJWHk0N1pScG11TS15X1UtSDZGbDZjdw?oc=5",
+     "en",
+     "Sheikh Hasina Return to Bangladesh | Extradition or no entry for Hasina"
+    ],
+    [
+     "news",
+     "The Indian Express",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR0hkRV9hVnVNX0dFOXZ5OWZ4T202MVA5N3BNLW5Rbm9WcW5zOVFPQkNEdHVtemw3OVpad00wYUticzFJcGxIbVZKd2V2R1d5eTRldXU1Zm9uaU05Z2tXWmNWQmRMelpucTFwMkhrN1kxZlNwT0RXNVl6Y1kxcGdOeVhveHU2bEtDeHpRZmtNNklLdkVtUzBtV2UtSTMzcWNZV291czRMOXVRS3V4X2tNMml0Vl81QnFsVFdaaWFYOA?oc=5",
+     "en",
+     "8 hours of suspense: How Sheikh Hasina reached border, then turned back"
+    ],
+    [
+     "news",
+     "Rediff.com",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNmhCLWVaeGpBMzFTY1ZqdVJLUjVSZVVSNW9TWV91VVU3VEF1SmN3eDZPUElqcjRnZklOb01Ba2dFUjVfNTdHUXBXeHFFdHdLXzEtcUhWLVd6SzhiNWZRa1hUa2RjUVE2U0dvNVNJZnRNZENieWtDVWtqZkV5OFhhQ3JVWElaMDhpU3hLUzBfVVVSWGp2ckt2RExRMk85blhFb1ZN0gGoAUFVX3lxTE5qZVZOY0twdTJVa2NfOExfM055MGNWejVRczZqYzVsRjlFOTNiX25qeUZDamZrZzI3REpuM3d6bVdWYWlFSXJVQjhPdjBhVEljQ1ljUk1rN0ZtVHZ4N0I4dEZPX3VzMXc0OFE4QkdYNy1ldkpWQXlpckhoRklGejBWTFVoWWpYcENMYzVfLTVaUkVSNXBKbHEwN2N4dkZEcWZLNDJFUmFLTA?oc=5",
+     "en",
+     "'Tarique Rehman Doesn't Want Sheikh Hasina To Return'"
+    ],
+    [
+     "news",
      "NDTV",
      "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRFhqZGVqOUt6RG15SER2SGo1d203SVV3eWZDazFKcTJPZmtReHRfVVE0SlM5OVl6M2RpckRnUHdnVl9od1U5SWUyX0ZJZHFaWVJJMDFsam1ocG9YdDVhd1FBdHBEZldvYnJpd1FreTc2RXF1RWU1TzBkZnoyNkdEZ1NNUUcyYVlodzZwVnFEZ2M0LUpLZEo5aU1xbnB5TFhpZzFPYTZrVjdHalRvQmlxMlpXbDBmOXdkcWJGYkFTMWxEMWxwVF95c9IB0AFBVV95cUxPUVhMQzVuWTVhWnhLekk3WHh1aDlsU0diRGNwYTRpbVhoTVRsNzdBVDRZY2VoQUdQLW1hMnNPa1BNSUpDVHFBakZwV0tkOGVGSzZFYVFGdW9kbG01N1huV3pyeUFzRERLQXRkdEljQ19kN2VyWC03SUVYR1VlbzFZZDlTQWdna0pKQS01Nm5zQ0tONGMxaExoVHFoVm1nQXNCRHYzTVd4TXBVNjFHN0pWZnRsV3RxS2pENU5ia2s2SEQweHF4RnNOaEpwMU02VEZR?oc=5",
      "en",
@@ -883,34 +911,6 @@
      "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkWjJvWGVseDdBSlUyLWwzU21ZZEIwdjBkaWZmMW1OUTZEQXNreENkSGg2d0h0Mkt1RHJHT1JKQXoyTnE2MGJsNjA1N1pCZFlHbEs0RFoxX2E3bzg?oc=5",
      "en",
      "Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0l6NE9NNnZST0pLQWJvQ0N0dE85eGdvTl9DZHZ6eGYwLUNoZHd0RDJCZFhaSXJqb2NGMHo3LUo1OGhkWW5qdVJmejNKOVpFam9hcVBKbUU2dWI1TG92cHZJVnV1RkZCeWlUYmw1ek1NNjFkdndILVRCSElLNkF0em1sQUlJZTJCTElES28taU1QMm9mMHZIcWxRX05Dem9DNVBNYVBMVjF2T2VE0gG0AUFVX3lxTFBVTndaZWZGbTVQOHAxb0I4R3VtZ0ZOaUNDX0tOMzJIMmV5ODBsMGVBZXB3OHRWMXhOZDZPSk9wc3hxVzhURlVlYkZMb19JUVRaUVpzWENZbS1FRi1qVmlBX3Y0LVVRblVLNS1ibTlTTS1aUXVoUXl5X09oUzZTbDZTeVZzZXlHT2ppTWVQUWZ0bGxaX1RUSGJNSXczX0JsRWljcS0xSmttWGlNZFFxbXVfZGN1QQ?oc=5",
-     "en",
-     "India's \"Free Will\" Explanation On Why Sheikh Hasina Decided To Return"
-    ],
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdjlaV0JTcFNDVURESUU3SG1oUDhqWEJmb2t0bmI4TkRheGNKUjJWZlR3WVByU3phYjJHLVNSQ0FLQUlmWEVDeFoyZ1otM195aVRmRzNIMGZWdVlaM2hhY0hBN0NJOTVIYU40X2VOM21aTkVubU5PZkg0M0VxYTFKMGxQdVRsQUNWWW91TS1VU0dHS1FlakwtSTdEQW9ydTZrTTA0enBOOUJLX3UweWhpeE1XcGZQcEp2bEViTWZYSGpnVlliOHBUQUdsUHdmR3JtN1U2ekFYdm1GNEpVeWpLSlRVYlRIY2ZNdzJLOE1rT2k4bG9WRkFxTzJfaVc?oc=5",
-     "en",
-     "'Hasina wants to return, safety fears real': India draws line on extradition, sends message to Bangladesh"
-    ],
-    [
-     "news",
-     "Rediff.com",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxObngzUTFha3FMRlcxbjFkbWk1NmVJcGtFTHgwcDgzRmlsZjFNai1xcU82Ulc4NlZicmNkV2pRVVBLb2wyeURyZFR5QzROR1hfR3NsS2RaTGdwZ0R6Z2xTWnlmVXJramE1UDVZUlEwS0RXRC03dW5fUURvaGRUSWFIQlNaVDk0cGk3U2RESzliWTZuUDNxQUw3ZUdtONIBoAFBVV95cUxNUlM0M2ZiOEExSnlDU0xfX1BEMlBYRlhQN0c0b2R3MFFPdWxBZXlxV29SMVpyTHlPOWNDOTBfY2Z4VWhCc1FBSnUzbjIwQUM0VFpMTzVrTHE3QVI5UkxjZnNzVkdOdEdNeU5uOVJ3ZnRwdHFBekF5SElQc3RQekFvN2QydHNlcFBHV0hxOWVsOTJLTUp6NC1tS2dlTWdjODJx?oc=5",
-     "en",
-     "India cautions citizens in Bangladesh amid unrest"
-    ],
-    [
-     "news",
-     "Telegraph India",
-     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUkdhSzNuVWM2a1pHWWQ2a1haS2s5M1RPeW15VE5wRXM4SHRsbzVqR0VQa0xoR1J0ZWUwMHpDd1ZBa2t1aHhmTUJTMDAzcDRQc01Ya3FjWWpxUWdFUUl4UDNMa0JoVmN6QXlIam15QU1hWDNhZkhicWdJaV93UUNWV1dHMGVibk1VdkY3c0U5MG1zdUE1UGdicTljdl95M1E3WlpZNW1yTm1jcGpETTIyS3A3bnh5cjZ3cEFTdFVQX09DQ2FoRVZNdnJXSi1wRk92U1F3Y09YcGx6a0XSAeABQVVfeXFMTTFaM1ZYRVNrcjZLdEswX2VNSE5rVWNJNXJWbGZXTG92eFItQ3JzUVYteUdhVkdVb3FIaGNfR0ZxZDFIRXpVR09waVR0Vm00Y1NQbEVWMUpvTXJfX3h3VklvdzhnTDRwUnFtcUgxUTgwMW4tVEpPRDVVR19tY3l3TkJxQ2VYbXRBWnJyV1BGTnFMNU9rNFdmTTJjNXMtYmZfMFl1MGxMejN5eXNpR2JFQXpLR25rWHBBU09xa1p1SW9NaXl4VkYzN2ZzUFpoTmxvZl9BdnBOU3lKRmZCTWRSQUw?oc=5",
-     "en",
-     "For 735 exiled Awami League workers in Kolkata, Hasina's return offers hope of a road home"
     ]
    ],
    "e": 98,
@@ -1156,6 +1156,102 @@
    "hist": [
     [
      "2026-12-28T12:33:13Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a51a8cc303b",
+   "auto": 1,
+   "c": "राजनीति",
+   "ts": "2026-12-28T10:56:56Z",
+   "l": [
+    "hi"
+   ],
+   "t": "कांग्रेस से सीट शेयरिंग पर अखिलेश यादव बोले, 'गलती हमारी है, लिफाफा खोलकर नहीं देखा'",
+   "s": "ABP News (हिंदी) की रिपोर्ट के मुताबिक: कांग्रेस से सीट शेयरिंग पर अखिलेश यादव बोले, 'गलती हमारी है, लिफाफा खोलकर नहीं देखा'। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "कांग्रेस से सीट शेयरिंग पर अखिलेश यादव…",
+   "en": "",
+   "keys": [
+    "राजनीति",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: कांग्रेस से सीट शेयरिंग पर अखिलेश यादव बोले, 'गलती हमारी…",
+    "राजनीति से जुड़ी बड़ी ख़बर — कांग्रेस से सीट शेयरिंग पर अखिलेश यादव बोले, 'गलती हमारी…",
+    "कांग्रेस से सीट शेयरिंग पर अखिलेश यादव बोले, 'गलती हमारी… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "ABP News: कांग्रेस से सीट शेयरिंग पर अखिलेश यादव बोले, 'गलती हमारी है, लिफाफा खोलकर नहीं देखा'",
+    "Navbharat Live: UP कांग्रेस-सपा गठबंधन पर प्रियंका बोलीं-6 दिन से जवाब नहीं म‍िला,सपा सांसद बोले-प्रत्‍याशि‍यों की ल‍िस्‍ट दें",
+    "AajTak: 6 दिन बाद भी अखिलेश के जवाब का कांग्रेस को इंतजार, प्रियंका गांधी बोलीं- बात बनी या बढ़ी, उनसे पूछिए"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#IndianPolitics",
+    "#Politics",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "कांग्रेस से सीट…",
+    "राजनीति"
+   ],
+   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "ABP News",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWTFKV28zaGpQTXZEMWZQdkltQnk5U2FabWNLeVJRN1VoY0Jnd3hIcW9CcDhEMkVqTVlueEhLUTBMQmVIMDdMb3JZajNwUlVWRnpKNFpkSDFfVzVnc0Nyb0VqMGN4Z0h5VDNYc3R1SDFmR0hJUlVzd09iLXcwaExGNGo0RjNMbzBaU1l5dkN5MEtnZE53Y05iM0tXT1lqSktQd1lYWlFqV0U1VmxVckpBaQ?oc=5",
+     "hi",
+     "कांग्रेस से सीट शेयरिंग पर अखिलेश यादव बोले, 'गलती हमारी है, लिफाफा खोलकर नहीं देखा'"
+    ],
+    [
+     "news",
+     "Navbharat Live",
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZmFRVWNsU2RSQUdncE1zZGRCSGRDQlZNQ09nOEpSZHpiT0FxOHF5Y3dPU1g4SGFiR2YwMDhBTDdWc0tCb1RKRzFfeFpaUDhLSkJsck44blZQMlRveXRtTGFHWlc0ZzhzSjUweXlvbXlld0llY1ktS1c2bDFtdG81eWxSSDBIZmlZdXhiVW5hdktNX3c5V1JMMlhsWEVKN0VmaGczdU5scWJoYnNzYThMRG1QampsejNEY1ZFMlVR0gHLAUFVX3lxTE5tbHlGVW9peU1WUFF0TWxvQnlfNTMyQTFuNzRZZG5pUVNfdUlfT2p2SVhvUFIwVThmdUc4ZkNXQkMwQ2ZFSmN2MFJkSUFrU2pDRWFPYndzdW4zR0ZKZjhuaTlMYl9UaXFBcXJVWkVJU1djUHNNQjRCQU9UWkxSZmxCblZOdUVTN0liS1pCQW5ZaW1MRlVjSDhRSlJ2RGVvYzEzRERKTWN1WjBkS09USWNZamJzcE1oeEJjQTdBUGJUWDN2ZUVlaDNYVzRZ?oc=5",
+     "hi",
+     "UP कांग्रेस-सपा गठबंधन पर प्रियंका बोलीं-6 दिन से जवाब नहीं म‍िला,सपा सांसद बोले-प्रत्‍याशि‍यों की ल‍िस्‍ट दें"
+    ],
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSlNFS0xBQUZHRTV1amk5U2ZOTWc2bEpJLXJrd1VJZzlCUHBxZ2lsZncwNjZsbG51aXVLMzBoam5fYWhtVkdCN2lHa0swTFk0aU52LUtnU1p6UUk1dktxaHJwTVMtYkEtYXcxelRsR0ZYOE5aNHRvUXg0SUZXdURKYUdWQUxwTjlldnc4VlVSOUpiS0doQUYwR3BTbmNKY1ZBWnAyTm5HTlMzU1F6SUttczVPcEVlQzN0bHNJLWFoWVZRZ3VLSjZFazgxTE9ZdG8yX09YRE5tX05xeVVZMG5mMkVZTG5mZG5kLVRVYVRB0gHzAUFVX3lxTFB4eGh3aHlNUTFGcDlrUUFvUnpYMlcxY2s0cE1QRHRJS1RtczFpV1Z4ZzhfbUczdlhoQkh5blExaTkwVk9rM05rNGhXY2VWeXVlQU1DX3NuQ0pZZWc0am8wcDJtNVJwSWc3VWNSYTRRcEd3WGx3amM5SW14NGtFakNscHlJNktwZkd4dk8zUzhqT1JvRTY3Ul83QjczcXlsblRoWEh2eXVDNVlMYmctSUE1V2dTdmlvZE4tXzVDVl9kRk5IS0hFT29SWGNnbU16UDFpSUNuMmhVaTkxRjVsQ3pLWXhEUGtQbGV0X1NiNmFaR3RKTQ?oc=5",
+     "hi",
+     "6 दिन बाद भी अखिलेश के जवाब का कांग्रेस को इंतजार, प्रियंका गांधी बोलीं- बात बनी या बढ़ी, उनसे पूछिए"
+    ],
+    [
+     "news",
+     "Inshorts",
+     "https://news.google.com/rss/articles/CBMi-ARBVV95cUxQWlBMeEN5NW5ONUw1WVhqUmlBV2xDS3U0R2dvcHNmUFhlQk92MnNKcFV1N2IzMGxVRk4zMDFVQ2RrVVVyZ0t2ekxodGc5RzVtdkROYlJKY0dkLS03ejYyOV9LN0d6TW9xNnU4cTBHaG5TbVlseTlZam5QOHYyRXZELUgwMnY2c0MxR2R4bzNyc1NZSXliR3Z2T0dCRG5ONzEyb1ZvYThybzF0ZjV3cTlPcGhuZHN6MXBiNFd4RnpEUWdIX2dBWmNFMmZVSGpEQzBmZVJfVUJKS01uT2gtdTBtUmdFLTNwb3ctaHFqMTVVLVlDc1QtY2Z0aEVQdXhQdU9Bc2c3ZGVQUkowZ2ViR01idnJUemVudUowUDBYTXJpWTRjWVhZM2gtZUh6eC16Q01TdGdLaXp0dWFJbEdieWZOa3AzTlVBZ09IVGVZM3FzMmZiSUVMY01wQ2s1LWhqcTZhdEdqRjU4YV94OHVfU19aWTZkQWN5b0Z0Rm1JeDVXbU9WUWFIUG1hS3pucnhrb3lWXzlQU0JmRmpTYWFib3poQmdCVDJ0cWx6LXlSWnVWMFVaeFBuRUFtb05yYlhCY3V4UTdGc2Y0bjlsQ3dKQjNwY1J2RWlMcnp5elRLOWVDZEpUTlFjUGd6YlRxdk51NFdZMmZfOG42UkhJRHRSbGRFcVlSS25RbnBfRFNMeERnWDM5VnQtWkpPMWVxSzVicHhselNmQUhWNHZzWVoyZVZIakwtTFQzVVdVNHo4ZDVpaTVfbmdfVUxzV2lwQ1N4SENTb2ZtU29SNEZZVE04dHd2cXNEOTZOV29yUEhkYXE0cVBjQ1dCUkJOM9IB_gRBVV95cUxOTks1cUNkS0pBTzFMN3ZHR3RrOWFVOVhDcnE0VmtVRHVybDhHX2NDM2RBTG5QcnBlYndjOF91SHNXOW5oVjNHNkM4UGVBVzFYU0lqa1NkZmFaWGRvUEZPckJoeTAwWVFUSi1sMG1UOW55TFo4VWtPcC1MZ2xHeEVMUXh5WWFrVFJxZkxUbnlXU0p4XzVGQW5tMEprc2ZhS1gtUnRVZWQwYkt2ay16WnJUcm9NeWtURVVqT0JXT2gzLUo2Y0hEQ0ZwRlV6dEMxaExlVjdxTGNNeVhWanFJRFdzem1FZ0lQZVdSZmZWTnlBcXVlNU9jSjFBZGtqdHpxSmltZDgwSnU3U080WHUxME5yZmFCcElwdGtPRXpGSENxTlc2Mnc1NjMxSWp5eTFNYWh0MjFZWUFrVGZWOHNzaFBSOXFielQxYVhPc1hRbENKMDh3Tm5jdDd5YUl6UHZNMy10aklaZDRxU1plaVk2SXFrOFBpNy1SdmVZMzdvTG5ySVFSazc2QmNTakdnRmNnMHR0YUJBdWVnRF9hNHA2YnhMTnVGaV80c2V4TDY3ZUNLQzNibGs0NTBsbGFKd2E4TFU4TXB5VlR4a3FSSllJbHNOYmt1Y3JwLU80bTFybjJpR3Q1TGVZcVlkWmlSUWt1MXVNWHA5T1ZCS2RJTVJKQW1La1NodExVZUVyZEwyM2N3QXVFSVFNVGZJbkYyR1A3RHg4RzJoejNzdzZIUjF5TFM1ZHdYamNLZUhQaVNiaTd2YXNnQk0yWHpWTWVPN3NlMFU2NTFONldvSV9yLVVtaGVQLUtiYk1aRE12dFBIX19rZzZMd3Y2dTNMNkFYOTFUZw?oc=5",
+     "hi",
+     "इंतज़ार कर रहे हैं, 6 दिन हो गए जवाब नहीं आया: UP में कांग्रेस-सपा सीट बंटवारे पर प्रियंका | कांग्रेस अध्यक्ष मल्लिकार्जुन खरगे और प्रियंका "
+    ],
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkJEMlZsV053Ulg3V29QUWZoT0NaTlJ3QnNxRTlpa2NpUmlLR3RZbXVHMWN3S2dCSFJ3cExwMk83N196aTZPWThfY2JCbTl5c1lodDlwUjR5SzhLcEZMSnhGMmlZMm9hdEt4bEphMjU3NzBzWWhPOGl4TnE4ZWgtcnZ0bENBS0w5MXBsZlZLNzRGWnpTZUJwMjVWNGptbmVLQS1KM2RybWhiVVRSUy1sNzV6WXJtRUNZaFdOTUowcWZEUDB5UExhQUlORdIB0AFBVV95cUxNTmxVNEx6Uk1idi0zLXVXWUN5WEszSngwNnYtRlloQXFtc1BkN0w5eThTS2xlYUZWcU44N1NIMDlkMzh6dG51Tmx5Sk85MG00VE4ydnVBOU11Q1g1WnBJMDd2eGZqRUxjTGhGS0JDSlpxdnlTU0VFV25xNTk0NFF0SUtuVHpNcHkwWHItbXVOUWRhT2o3QXRBSXJkZVg0dUdWTXdyb3RwaTVHSHdzOTJzc2hUQXlrZDlLSEZDQ2FfWUFkM3VocVgyRWduX1NNSlE5?oc=5",
+     "hi",
+     "यूपी: सपा-कांग्रेस में सीट बंटवारे पर पेंच? राजीव राय के 'बंद लिफाफे' वाले बयान पर प्रियंका की मीडिया को नसीहत"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-28T12:37:38Z",
      5
     ]
    ]
@@ -1661,7 +1757,7 @@
    ],
    "t": "दक्षिण अफ़्रीका ने क्यूबा पर अमेरिकी सैन्य हमलों की निंदा की: विदेश मंत्रालय",
    "s": "Reuters (अंग्रेज़ी) की रिपोर्ट के मुताबिक: दक्षिण अफ़्रीका ने क्यूबा पर अमेरिकी सैन्य हमलों की निंदा की: विदेश मंत्रालय। मूल शीर्षक: “South Africa condemns US military strikes against Cuba, foreign ministry says”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
+   "n": 6,
    "v": 0,
    "top": 1,
    "gt": 0,
@@ -1714,6 +1810,13 @@
     ],
     [
      "news",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNjdwU2dtc05TWTlqSXRBbnlNaTF3bE03UVd5Nm1qaUZlYXpHYlprd2cxeVpVdm1kVjJfenFBYmxvMTdkWVUtdWZtX05pMDdSLUZyQ1Jydm9rdkxPdUN2MFAzVFhYTXNEdkd2X09qbUltbkU4dkNoN29NY1ZUS2VTeFFYUjNWakg5a2VBbGJ5SEk2am10bHVtUmFHVnZCZElRSDFwMmRaV3BYWUE0R3FEZ1FBV29QeV9UbEhqaFRoMEJoYzZseUIyRTBVM251NVBtMUtoRXZsVDFyU0VlSDRpNHV1T2Q?oc=5",
+     "en",
+     "‘End coercion immediately’: China slams US military action against Cuba"
+    ],
+    [
+     "news",
      "The Hindu",
      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd3Y2NUstdEYyNnFYS3VOVG5oRU1CTjBUOUVrS2lUMEhUZC10WEFTS3NRRnhHdmhxVTZMSjVXallvaFh6ZkNlN1A3RklFYXA5dWZJUUl3TWNkVjMxR3hMTTZvcTdfN2xwYVotWmZKOFY5Y2xSSVpfS2hwSTNEVXV5SlpwT3JvQ3o3NlFoRnh0QWpvakZNS0l3VUZyU3VaVmg5dVM2SnMtN0ZfbWxmTkVZVUF0NnR5YjQ0bjFCX0VyamY4a0NuZnRIVmZfYTgyQTVDM3BEZ3Y3QV9yWmpzbzBqLdIB5wFBVV95cUxObUd3ZjRrcWs2MjBla2JkZG9mR1d5QTFkR0tsZ0pMMnVwYm9INHlkQkhuS29wOW5ZSEJCNWJteTR5c0ZFUTRuaW1vSDdMRjJGTzJoLVlNN0dJTzlKQXBEQUhyNzRGb1BoeUZEZWc0SHl0NnM4dHlZWHhvT3VyblNHYm84NzMzSUM0VEVVZXl1dThLYk94SVVsZ2VOYlgyY3NkRnd4aVFyQjluMHl1cnQ4MWt6YmVFdXh2UVlsYmQ1VHQyenBFXzVlekgwMThTVEJLbzAtbDc0S0IxMzRDOVVLdEpIeGVQZkU?oc=5",
      "en",
@@ -1721,10 +1824,10 @@
     ],
     [
      "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNjdwU2dtc05TWTlqSXRBbnlNaTF3bE03UVd5Nm1qaUZlYXpHYlprd2cxeVpVdm1kVjJfenFBYmxvMTdkWVUtdWZtX05pMDdSLUZyQ1Jydm9rdkxPdUN2MFAzVFhYTXNEdkd2X09qbUltbkU4dkNoN29NY1ZUS2VTeFFYUjNWakg5a2VBbGJ5SEk2am10bHVtUmFHVnZCZElRSDFwMmRaV3BYWUE0R3FEZ1FBV29QeV9UbEhqaFRoMEJoYzZseUIyRTBVM251NVBtMUtoRXZsVDFyU0VlSDRpNHV1T2Q?oc=5",
+     "TheWire.in",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVFl2dXdFUks5NkFHcUo5NVRSdlJEWTdONk9PZ0V3VXpkczRnN0FqdzNfLUdKdEU4aXF4UTRYMThobVZXZXZFMG8wZnlXNm1rNXZJdnBSajcwRkQzVDlVRDlxU0xUejFhTE50a255MWkwZHByLUhRbnZyN3lSSjhXM1hWX09rUDIzbXZuNFdka0diVUl2REhEYUxpMnp3VTNacFdObW5aN1ZRQ0psQXfSAbMBQVVfeXFMTjFQNDVDX0tuTFlZUTJzOHlGQmt3ak5oMnk4b09VOGFzYndoYTVLWHA3MnMtb1c2SE5EOXJhNHhmUlBPVjU4Q1Q3MkoyMHVhSGprc1Z1THRRM1d0YVZ4dVJoODhORXBNakR0U3diZm5pUkJ0cHhpTGotanU0SDdnM3NqVFQ1VmVpdG1hSUlGX0l5LUJyVXkyN2hmZG9wNzhzQmZRTW1nM1E0ZXBSVXY1VkFPSlU?oc=5",
      "en",
-     "‘End coercion immediately’: China slams US military action against Cuba"
+     "Over 1,800 Scholars Urge US Congress to Block Trumps Military Action in Cuba"
     ],
     [
      "news",
@@ -1734,16 +1837,20 @@
      "China strongly condemns US strike on Cuba, urges halt to military operations"
     ]
    ],
-   "e": 87,
+   "e": 95,
    "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
+    "6 प्रकाशनों में, 1 भाषा में",
     "Google News की मुख्य सुर्खी"
    ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2026-12-28T12:33:13Z",
      5
+    ],
+    [
+     "2026-12-28T12:37:38Z",
+     6
     ]
    ]
   },
@@ -1959,7 +2066,7 @@
     "hi"
    ],
    "t": "Vivo ला रहा 12300mAh बैटरी वाला फोन, 5 जनवरी को होगा लॉन्च",
-   "s": "India TV Hindi (हिंदी) की रिपोर्ट के मुताबिक: Vivo ला रहा 12300mAh बैटरी वाला फोन, 5 जनवरी को होगा लॉन्च। 7 प्रकाशनों ने यह ख़बर दी।",
+   "s": "India TV Hindi (हिंदी) की रिपोर्ट के मुताबिक: Vivo ला रहा 12300mAh बैटरी वाला फोन, 5 जनवरी को होगा लॉन्च। 5 प्रकाशनों ने यह ख़बर दी।",
    "n": 9,
    "v": 0,
    "top": 1,
@@ -1980,8 +2087,8 @@
    ],
    "facts": [
     "India TV Hindi: Vivo ला रहा 12300mAh बैटरी वाला फोन, 5 जनवरी को होगा लॉन्च",
-    "AajTak: आ रहा 13500mAh बैटरी वाला फोन, 4 जनवरी को लॉन्च होगा HONOR X90 Pro Max",
-    "91Mobiles: Vivo Y700 Pro Max 5 जनवरी को चीन में होगा लॉन्च, मिलेगी 12,300mAh बैटरी और डाइविंग-ग्रेड वाटरप्रूफ डिजाइन"
+    "91Mobiles: Vivo Y700 Pro Max 5 जनवरी को चीन में होगा लॉन्च, मिलेगी 12,300mAh बैटरी और डाइविंग-ग्रेड वाटरप्रूफ डिजाइन",
+    "Raj Express: Vivo 15000mAh Battery Phone: 2027 में हो सकता है लॉन्च"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
@@ -2003,13 +2110,6 @@
      "https://news.google.com/rss/articles/CBMiugFBVV95cUxPejNaQzI0ZXJtX0VIeFVrZFpXcGFqRUd3RWVvZVBfQWo3RS1rTWRtSDhHSEJ0b2ZWVVJDOS1UZEJwWHVFRlJYRFdGMHhXQ1A2SnQ5NGlxV1hsYUk5LXhDMTA4ZktlLXBXQUlYeXBsZGt1YTJOdzlEX1hJUlUzbEdOWHdsdmZWc1Q0SmhmSW9fOU5xUHpGam9zeFdWQkFSRXZINUFCR2V0TDJmQkFtZkx4SUVxR1BpRXZiUWc?oc=5",
      "hi",
      "Vivo ला रहा 12300mAh बैटरी वाला फोन, 5 जनवरी को होगा लॉन्च"
-    ],
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb0h6UVpvSXluWmlpalJzUHF6X2NzT1J6V2FOallsR0RQQjhiT0NlU1Q2NFQ5akREUHZmTmY3ZjdIYS1QYVlaeHdFUzJCWHc1dk9rTnpJemRURVpNV21yeUVWcWNDV1gySk9nUmdHcTVLQnppemwxSHFwaDlCWXctWF9helUyOWFjbzRRbXA5NXV2SDk0OUYtcXgzc0dZaWJrQ2FRbGJ5MXZWZW1BVUMyQkdDYWl0ZXY2WThORmo3dEpPS1VDSW5vbDlXSXQzanFablHSAdcBQVVfeXFMUHhlcS16NGpWTDBwLVcxdU80azFZcS1Ud0ZlYzl3ejlHVEhVSXdtUzFhcVU1blNjdDE0V2hnaDh4UVRrT25nRlVXaVgzcHlUcl90b1h0RHV1Z01RZXZNQmp4eFlPa3JtcWFPRVc5ZHV0dS0xU2pWNVJ2a195WTNsTFEwOEptX3lkYmRQWGl5TW9DTE9KUU9LQXpOR0U4NEtPMWJlcnFieWREV2wxc1NMQlZkQkR3WTZQN2gzV0dhcGd3Ujl3dmRUZldaZlE4dzRlQXdYeUhqQms?oc=5",
-     "hi",
-     "आ रहा 13500mAh बैटरी वाला फोन, 4 जनवरी को लॉन्च होगा HONOR X90 Pro Max"
     ],
     [
      "news",
@@ -2038,6 +2138,13 @@
      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdm5DN0JnU0ZmVWwyQVRiYlprb3RvTlNLUEw1WXVwYW16b1JCMEliaHlGb1dDRkhoZDdxY1MtUDJWZXZPeWpRcHRZbTkwd1NPcFNfeDBLYXZJN3d2bng3b0ZZQXdGSWdmcEV4R25CQnNPYVNJRFl6bUNfRUhMb1pGanpJVHJzc3ZWTmVLR1lxT0xtU1ZCdVJBV1JwR1czeGdyQ3VMc01reHNZb0xNMmNCMFVUdldackQxbUNvX0J2a3lGREQ2eWRaSm5mWmZ0cm43bkhBMVVVTQ?oc=5",
      "hi",
      "भूल जाओगे कहां रहा था चार्जर! Vivo ला रहा है 12300mAh बैटरी वाला फोन; कब होगा लॉन्च?, Gadgets Hindi News - हिन्दुस्तान"
+    ],
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb0h6UVpvSXluWmlpalJzUHF6X2NzT1J6V2FOallsR0RQQjhiT0NlU1Q2NFQ5akREUHZmTmY3ZjdIYS1QYVlaeHdFUzJCWHc1dk9rTnpJemRURVpNV21yeUVWcWNDV1gySk9nUmdHcTVLQnppemwxSHFwaDlCWXctWF9helUyOWFjbzRRbXA5NXV2SDk0OUYtcXgzc0dZaWJrQ2FRbGJ5MXZWZW1BVUMyQkdDYWl0ZXY2WThORmo3dEpPS1VDSW5vbDlXSXQzanFablHSAdcBQVVfeXFMUHhlcS16NGpWTDBwLVcxdU80azFZcS1Ud0ZlYzl3ejlHVEhVSXdtUzFhcVU1blNjdDE0V2hnaDh4UVRrT25nRlVXaVgzcHlUcl90b1h0RHV1Z01RZXZNQmp4eFlPa3JtcWFPRVc5ZHV0dS0xU2pWNVJ2a195WTNsTFEwOEptX3lkYmRQWGl5TW9DTE9KUU9LQXpOR0U4NEtPMWJlcnFieWREV2wxc1NMQlZkQkR3WTZQN2gzV0dhcGd3Ujl3dmRUZldaZlE4dzRlQXdYeUhqQms?oc=5",
+     "hi",
+     "आ रहा 13500mAh बैटरी वाला फोन, 4 जनवरी को लॉन्च होगा HONOR X90 Pro Max"
     ],
     [
      "news",
@@ -3353,7 +3460,7 @@
     "बांग्ला"
    ],
    "hooks": [
-    "ब्रेकिंग: कोविड-19 का नया वेरिएंट : नए साल से पहले नया डर? भारत में…",
+    "बड़ी ख़बर: कोविड-19 का नया वेरिएंट : नए साल से पहले नया डर? भारत में…",
     "राष्ट्रीय से जुड़ी बड़ी ख़बर — कोविड-19 का नया वेरिएंट : नए साल से पहले नया डर? भारत में…",
     "कोविड-19 का नया वेरिएंट : नए साल से पहले नया डर? भारत में… — पूरा मामला क्या है?"
    ],
@@ -4255,102 +4362,6 @@
      7
     ]
    ]
-  },
-  {
-   "id": "a01122aa41c",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-28T08:38:51Z",
-   "l": [
-    "hi"
-   ],
-   "t": "TVS Apache 2.0 के लिए हो जाएं तैयार, कई बदलाव के साथ आएगी बाइक",
-   "s": "AajTak (हिंदी) की रिपोर्ट के मुताबिक: TVS Apache 2.0 के लिए हो जाएं तैयार, कई बदलाव के साथ आएगी बाइक। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "TVS Apache 2.0 के लिए हो जाएं तैयार,…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: TVS Apache 2.0 के लिए हो जाएं तैयार, कई बदलाव के साथ आएगी…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — TVS Apache 2.0 के लिए हो जाएं तैयार, कई बदलाव के साथ आएगी…",
-    "TVS Apache 2.0 के लिए हो जाएं तैयार, कई बदलाव के साथ आएगी… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "AajTak: TVS Apache 2.0 के लिए हो जाएं तैयार, कई बदलाव के साथ आएगी बाइक",
-    "Jagran: नई TVS Apache क्विकशिफ्टर और क्रूज कंट्रोल से होगी लैस, नए डिजाइन और एडवांस फीचर्स के साथ 2027 में देगी दस्तक",
-    "TV9 Hindi: Pulsar का घमंड तोड़ने की तैयारी. ! Apache का नया अवतार ला रही TVS, मिलेंगे ये अपडेट्स"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "TVS Apache 2.0 के लिए…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcUlIS0tpVnZQVHRkbnBhVFdFdmgwLXZrUW5NMmRHNWk1aHRxeV83T3RmdnpQMmlGOXBQaU00SjFVSjlMM2FMaGRvQUlPcWVfYWtpeTJhdlNSb1ZpTmtnSWNJaTBYdnVpQlpRcE9UUHNuZHN6a2w0MVd2Nm05LWt3SmtwRTVtY3BGS2RFMGZ4UDQ4RENITUg0aGFDaWgxU0Zqa3pxTm9GRzlWZzJhanBoVGJjYXJjM2xrUDN1cTQxdWV1SnFWYkHSAcsBQVVfeXFMT01PSldjQTVHMzZJRHZWREFYRnFLeTh4ZVJBSEx1ZmtybE00VUtlVzhBMlJVajNwTjlIemM5WndQVzJsNDhUTmIyMXZSWFNYZ3ZWVWlRS3hzQUNmdlE4VnM3cmlNWFJIbktEM1BCZ3ZrMEVmQWpRYjFjOUIzcDZSR1NfN2hPZEFEUF9JLVFhMVY5cWhuOS1QRHY3ZksyZUN2YldjZVpNWjNlS3prVmVuejY3QjA3bnZIUlRLRVRxVm10TmM2RjlkWkxhOGc?oc=5",
-     "hi",
-     "TVS Apache 2.0 के लिए हो जाएं तैयार, कई बदलाव के साथ आएगी बाइक"
-    ],
-    [
-     "news",
-     "Jagran",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeXBpS3RfTDE3dXBkbFZxc0ZnSDBYYWV1WFJpaXdVVkw1Y1RiSmxzd2duaGk0MWVjQWtxbWpjZ2x6ZDJySjFaa01UcFF3NTNkb1ZYZy1ZazltRjBkVEFyMDBwQV9oWWRYNVZoS3lPYkJ2eFNGcXRoalpOUG93QzNKQllPOHJTSzdKQlo4YTlPaTJIcm02ZXVBMW50Qk5zR3o2UDA0ZG9aZjhReHlLbEYzVlZlOFFCcmhBS2VUeEtrdFpDNXhSdHYweGhn?oc=5",
-     "hi",
-     "नई TVS Apache क्विकशिफ्टर और क्रूज कंट्रोल से होगी लैस, नए डिजाइन और एडवांस फीचर्स के साथ 2027 में देगी दस्तक"
-    ],
-    [
-     "news",
-     "TV9 Hindi",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnFkeDJ6REpaUkU1VVZ6UnVfalZLelNkQmMtTHZ1Uy03cGVWUUdUeW94ak16OGhQTVIzT2Npdkdjc1dKQVo3c21wVHRoZy1odFpvWVhMWDJGRXJQNVlXVUEzU1VYNVZvVFpobjlGa0k4UlJkT1RpSkVHM01OcEF5VGNEM2ZnV3pzMUJuNEhLZ1pMZGJDbmp0T3BQRkpibkhROVk2NDVzaWhCRWV3cnZXSWZ3?oc=5",
-     "hi",
-     "Pulsar का घमंड तोड़ने की तैयारी. ! Apache का नया अवतार ला रही TVS, मिलेंगे ये अपडेट्स"
-    ],
-    [
-     "news",
-     "Hindustan",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzE3X192VWNoU1VGNTFqaUNBV2JseDZDd2IzdVRyYUoyUW90bnM2T3Ztc0FCa2w2ZkoxZkVxdFdYSl9NcGZaZGpoR04zQmJISkVJRURtMEZabExualFJZDlGM0h0d2pfMXJTeDI0dWdBTUp6cmlMOXlSbEc2U3V5dDFFYlFHZW81VS1GLWZlN21obTM4TGJmYmI3clF1UVpQLUZhaUxCalZZRmlYV2tpWXZ0U2hJeW9FUFNQdnRvQQ?oc=5",
-     "hi",
-     "अपाचे फैन्स के लिए बड़ी खुशखबरी, न्यू जेनरेशन मॉडल्स लाने की तैयारी में TVS, अगले साल हो सकती है एंट्री"
-    ],
-    [
-     "news",
-     "Prabhat Khabar",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVWJ2MjhVZGtNU24zcHFqUU5VS19DaWlSUUE3NENmWGJ3a1RVWnFUNzkzRVhXNWExbUVsQktBQ2FpbzVueG5pck05XzdYdEF5eW96dHlLaEdsdHN4VmYxZ0dhcWpEQUJyUVlxaFl2Zmh3czlNaHdxRTRuN1hNZlJ2S1BpcXdYbjNxWENoZnhBZ1c?oc=5",
-     "hi",
-     "TVS Apache 2.0 पर काम शुरू, 2027 में आएगी नई जनरेशन, इंजन से लेकर फीचर्स तक होंगे बड़े बदलाव"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T09:30:47Z",
-     5
-    ]
-   ]
   }
  ],
  "m": [
@@ -4643,86 +4654,10 @@
    ]
   },
   {
-   "id": "a3e52ff1af4",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-28T12:28:11Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Parliament Winter Session: आदिवासी या वनवासी Rahul Gandhi ने संसद में पूछे सवाल? | BJP Vs Congress",
-   "s": "TV9 Bharatvarsh (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Parliament Winter Session: आदिवासी या वनवासी Rahul Gandhi ने संसद में पूछे सवाल? | BJP Vs Congress।",
-   "n": 1,
-   "v": 2982,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Parliament Winter Session: आदिवासी या…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Parliament Winter Session: आदिवासी या वनवासी Rahul Gandhi…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — Parliament Winter Session: आदिवासी या वनवासी Rahul Gandhi…",
-    "Parliament Winter Session: आदिवासी या वनवासी Rahul Gandhi… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "TV9 Bharatvarsh (YouTube): Parliament Winter Session: आदिवासी या वनवासी Rahul Gandhi ने संसद में पूछे सवाल? | BJP Vs Congress",
-    "अभी सिर्फ़ TV9 Bharatvarsh (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Parliament Winter…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "TV9 Bharatvarsh (YouTube)",
-     "https://www.youtube.com/watch?v=wB1tf-aG8w4",
-     "hi",
-     "Parliament Winter Session: आदिवासी या वनवासी Rahul Gandhi ने संसद में पूछे सवाल? | BJP Vs Congress"
-    ],
-    [
-     "news",
-     "TV9 Hindi",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM1ljNnNzSlNjbUtCdzhyWEhwM2UtWVZVZmMyM2NVNFdYOGdBdlhDXzhwUFc0d1MxM2lwQjhnNDRraEFwMUdzemNNUGZ2NUJuMGlmaVZFT0xmNGdhSHVXWFRFc1owYkdSamc1LVZRMjNTbE9qM1FtVEswZlFPMEphdGtGMHN1a0E1Ql9QY1Ezd2Zxc3RuX1UxZGVwYzhicHhSVi1Bc2x1bnhGbHlMSHp5cnQ1bzhpVHZoemxjVVdVaFZzbE0t?oc=5",
-     "hi",
-     "Parliament Winter Session: आदिवासी या वनवासी Rahul Gandhi ने संसद में पूछे सवाल?"
-    ]
-   ],
-   "e": 57,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~2,982 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~2,982 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2026-12-28T12:33:13Z",
-     1
-    ]
-   ]
-  },
-  {
    "id": "a9772c843a6",
    "auto": 1,
    "c": "आदिवासी",
-   "ts": "2026-12-28T12:20:39Z",
+   "ts": "2026-12-28T12:35:52Z",
    "l": [
     "hi",
     "en",
@@ -4730,30 +4665,30 @@
     "te",
     "gu"
    ],
-   "t": "\"आप वनवासी हैं, आदिवासी नहीं\", लोकसभा में राहुल गांधी और भाजपा सांसदों के बीच नोंकझोंक",
-   "s": "Loksatta (मराठी) की रिपोर्ट के मुताबिक: \"आप वनवासी हैं, आदिवासी नहीं\", लोकसभा में राहुल गांधी और भाजपा सांसदों के बीच नोंकझोंक। मूल शीर्षक: ““तुम्ही वनवासी आहात, आदिवासी नाहीत”, लोकसभेत राहुल गांधी आणि भाजपा खासदार आमनेसामने”। 9 प्रकाशनों ने यह ख़बर दी, 4 भाषाओं में।",
-   "n": 18,
+   "t": "राहुल गांधी की ‘आदिवासी-वनवासी’ वाली टिप्पणी पर लोकसभा में हंगामा; किरेन रिजिजू ने उन पर आदिवासियों का अपमान करने का आरोप लगाया",
+   "s": "The Statesman (अंग्रेज़ी) की रिपोर्ट के मुताबिक: राहुल गांधी की ‘आदिवासी-वनवासी’ वाली टिप्पणी पर लोकसभा में हंगामा; किरेन रिजिजू ने उन पर आदिवासियों का अपमान करने का आरोप लगाया। मूल शीर्षक: “Rahul Gandhi’s ‘Adivasi-Vanvasi’ remarks trigger uproar in Lok Sabha; Kiren Rijiju accuses him of insulting tribals”। 3 प्रकाशनों ने यह ख़बर दी।",
+   "n": 25,
    "v": 0,
    "top": 0,
    "gt": 0,
    "m": 60,
    "f": 92,
    "q": 65,
-   "kw": "\"आप वनवासी हैं, आदिवासी नहीं\", लोकसभा…",
-   "en": "",
+   "kw": "राहुल गांधी की ‘आदिवासी-वनवासी’ वाली…",
+   "en": "Rahul Gandhi’s ‘Adivasi-Vanvasi’ remarks trigger uproar in Lok Sabha; Kiren Riji",
    "keys": [
     "आदिवासी",
-    "मराठी"
+    "अंग्रेज़ी"
    ],
    "hooks": [
-    "ब्रेकिंग: \"आप वनवासी हैं, आदिवासी नहीं\", लोकसभा में राहुल गांधी और…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — \"आप वनवासी हैं, आदिवासी नहीं\", लोकसभा में राहुल गांधी और…",
-    "\"आप वनवासी हैं, आदिवासी नहीं\", लोकसभा में राहुल गांधी और… — पूरा मामला क्या है?"
+    "ब्रेकिंग: राहुल गांधी की ‘आदिवासी-वनवासी’ वाली टिप्पणी पर लोकसभा में…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — राहुल गांधी की ‘आदिवासी-वनवासी’ वाली टिप्पणी पर लोकसभा में…",
+    "राहुल गांधी की ‘आदिवासी-वनवासी’ वाली टिप्पणी पर लोकसभा में… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "Loksatta: \"आप वनवासी हैं, आदिवासी नहीं\", लोकसभा में राहुल गांधी और भाजपा सांसदों के बीच नोंकझोंक",
-    "NewsBytes Telugu: लोकसभा में 'वनवासी' बनाम 'आदिवासी' शब्दों पर राहुल और भाजपा के बीच बहस",
-    "News18 Gujarati: 'आप वनवासी हैं, आदिवासी नहीं', राहुल गांधी के बयान से लोकसभा में हंगामा, रिजिजू ने दिया करारा जवाब"
+    "The Statesman: राहुल गांधी की ‘आदिवासी-वनवासी’ वाली टिप्पणी पर लोकसभा में हंगामा; किरेन रिजिजू ने उन पर आदिवासियों का अपमान करने का आरोप…",
+    "The Economic Times: राहुल गांधी की 'आदिवासी बनाम वनवासी' टिप्पणी पर लोकसभा में हंगामा, आदिवासी अधिकारों पर बहस के दौरान हुआ विवाद",
+    "3 प्रकाशनों में यह ख़बर"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
    "tags": [
@@ -4764,12 +4699,82 @@
     "#HindiNews"
    ],
    "thumb": [
-    "\"आप वनवासी हैं,…",
+    "राहुल गांधी की…",
     "आदिवासी"
    ],
    "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
    "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
    "src": [
+    [
+     "news",
+     "The Statesman",
+     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSXBHVkp5aEpfQS1PSlRKR0k4d012bHNxUEEyd3cxV2pKNmRmakN1b0sxVHFZN3RHOHNXam5BZUlHRGhoNlZrc2tEOHdiZGFZdE5OUWM3TWJBckI0RGlWUzVXV1YyN3lxLThXRldVYmlOcDAzaXZXZ3h4cWZfaUNpa1JXVFdRY0RkdnhJSlcyeEl5enVuS0tCX2VEdVhpOXV3MXF3WXRxUHYzc29Yekt3YXJNZGMxWWhTQ1JTSzNWVDBZVGozZjltaFVSSExjck5CY3RhSXRMQlVDQ0pQM2k2OFRtUGdYMmlTWWZsZVNCdFJmeGpw0gH6AUFVX3lxTFBYS2JRaGRvSElmM2pGYXdxb0JjZTJYd20zZnNnYXNHeG16X3pndzhJSEMzbFkzTDI1dnhuUGdjR1hNNmt6WnBQdFpBcXVxTGk5YXJOeC0wVjVva2k4R0YxLWpXVUlLMnlBdFJSSEk0ajdaNFNUcm1aeTI4QS01TzhQREtfd2NCbHNQYnc2OFJWVmZ3ei15amowdlgzcHBHVzQ1VnU3VVBCT2l2Mlo4SldLUXFLenRYZktxS01zRmQxaWJqanoySFVJY29kaDRWR3hfMUNWMXBFZEdQSEp4a3pYbHJ5ZnNDUUR6WjJqM3FwOUFSWGthRjBScFE?oc=5",
+     "en",
+     "Rahul Gandhi’s ‘Adivasi-Vanvasi’ remarks trigger uproar in Lok Sabha; Kiren Rijiju accuses him of insulting tribals"
+    ],
+    [
+     "news",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbzVqRHRxYjlVUEk0Vjh2andXSXljWkRLUnlwNzI1ZjViZ1owM1NuZzBmNFVBODFsaHpNMDZ3dWFKSWhCOUFYOGhmVEYxcUhtMkVzVXRseGFERFlMLWJjQ1ZZc0oyT0RwcnEzeGtZQXVBZ1NHczhPYm5ITVdabnh5STZZd0pzaTVvZ0hZQ2wwdGhJMWVXT3JCcUZPZ2JBWE15ZTVzLXp3UVY1d2JpTzl0bGlhQjV5ektXN2lGc1YzZUduUXhxMTNxTzZRYTE3S0hLMWk0RUNYU3VQOHNDSy1taHhZNNIB6AFBVV95cUxQd25FX0Qwbnd3QlBzcDZ5bXhUc2lEQWpjTmRBaEZTZDExdHRNSHhhWkNBbzl6SHlTV2g0ZTlSV0tvWVhzSVFXaU1wN0F4RDdvQ1VGTnV0NVVMMmJnUkhGdXFJbUlEOFVER1R6c1N2WWVKNkd0QlJfV1VlYURQOW5ab0pmYTdkeFI4c2xRUGxMOGdEZVp6S0tVQ0VFeDVGSGZldnNCQ0otYlU5UEI5TVpIRnBUS3ZvcThIaHBvTGtDLUlWcTBKVFk1aFVXWXh0OTcybnUxYnNvaWxhdzZIM0tMMTBCS2tHVHdv?oc=5",
+     "en",
+     "Rahul Gandhi 'adivasi vs vanvasi' remark spark uproar in Lok Sabha; Rijiju hits back"
+    ],
+    [
+     "news",
+     "The Economic Times",
+     "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSFNuUGNLblBUY2c3MHVqUGkwQk50XzB0LXoxNjBQanMzbDBkN0NxNXFtUzA3VldtcEp6eW9tZzVWVEJHR2VPTHNIQTlheXpkUzZfQThnSUtxaUlTbzN3dHM2QmtyR2hIaUdYRTNNUzZJYWlVZVFXN1pEa0tDb053a283dkRYaERaZm01amFiQmRudk41aFNyQlVPYVBfWDl4NTJxbjhjcWJMNTZIVFoyMEJ0dFppMzBNT2kwUnFOWTVFTDRRRE5VUlNONUg5SzctUm5FZGliczdoanFWc25NZTlXX3VWdkpseDE0TDdQbUR4bXBWV2lMX0N4ckwwdk9PUm840gGIAkFVX3lxTE1ZSnJ3bFl6TjlicHlLSW5nTi00TnFvVkN6N2FZdUtTUkcyeFV0ZmlySXA5OXJRODBFVG5Sa180MnplSWtqVHNydmdOUzlSZW5UaWlpSkxEcEhVeHRjSG1PNkRKUVIyR3JWYm9TTVN3UzZFQ3VCTFZtRm05X0MwWmtFX19yU2tGNUJJUk0wNW5oZTVwMXVsUEpOcnBaRDZWS1lnXzNHRWFTUml1ODRmVHA0VUxOd2ZqNHAwMEktQ0lfcWZzV1ZvWi0zYVZBUTRoUW5sX0ZnLWV2cENmeGM2MGN3cFQ0MHBTRE9VUzZEeV9kcER3TVRwczduLVRXVXVjZGFzeTE0OFlKWg?oc=5",
+     "en",
+     "Rahul Gandhi's 'Adivasi vs Vanvasi' remarks spark uproar in Lok Sabha during tribal rights debate"
+    ],
+    [
+     "news",
+     "The Hawk",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTGRPZGlLNjJLU05ranBrdUs2UzBuVmNMMGc2Vk1iOFZBMzNvelJ6QnpKWTU0VzVLa29RSjFIZXVPcjFNZ3ZpZ2lqeFlKczJoeV9Zc1JxNkw0V3FPQ1RiZTFwbGgzLTFTTXlZVXE1R1hlMFBBbTlEdm90eklsR1BjQkQwNkFwcXBweU9CaktfWmNDWUxoTzlpclBLY1pCMkFtT0JZT2FkU3RFM1d3TnlfSEZUbUItZ1k2ZzktRzZxUERZa1NRQTBtaFRjSUs?oc=5",
+     "en",
+     "Rahul Gandhi's 'Adivasi-Vanvasi' remarks trigger uproar in LS; BJP MPs accuse him of insulting tribals"
+    ],
+    [
+     "news",
+     "ANI News",
+     "https://news.google.com/rss/articles/CBMihgJBVV95cUxQN0xpaXJibnpWVE1RWllsdHVXT3hMcS1FTFl1OVRpZjZtN19icUFEZlBialhZVDJxMmZWRGwtZXlNZDBrRVhFU2hjQld0TFBqWjFNRzdXWmEzOS12bEJPTmttQmtBM2RhX19fS294ZzUtQVp4T0VkdFZDRTBEX3ZpRkI5U01ELVJsX1VxMkRNaXVfMXdQSFNqWFJFaV9iakNZUTEtaXpqMkJYdXVJdUtoZmdRNzhjM2RFaXRBcG9tcDcxanpQVlJkd2pSTlNIb2hjdE1JdXR1eEhOU21ORmliclUyaDlPNER2NXdRT0s5UVkxQmRiWG80Z3hzWmRHYzYxX0xNRkNn?oc=5",
+     "en",
+     "\"BJP snatching rights of tribals\": Rahul Gandhi sparks fierce debate in Parliament over 'Adivasi vs Vanvasi' distinction"
+    ],
+    [
+     "news",
+     "The Indian Express",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2VJaEVJdXZKckF1MHVwTU5KQkl4eFd5QVlrME9Bc1lKUnkxN0NqWGdtdWlKdTRuUjdXUDZnZE05QkpsdHBKVzJtRVZVOUk4dGJJdHd3WUo4STZMTUFlVk9tV2QzU25NY0NZWFdabnhnZE5ubXFfMnlodThaVWxaNVV4VmZCR2hGNUVQTWFMVDJiTVd3Zy0tNmdhQjJmM0JqTVZVd1l5WkRnLTZVXzJWYzFFbFlBN2dPUlVHd2s3ZENmVkXSAcoBQVVfeXFMTmxMcnI5OWxhczBKTWo1UmhtY2swcXNUaWZtR1F4VWtDWkVBQlJYQ21WT0thc3l5WnRzSzFwQV9Zc0hnLW8yRmxyaDdjZUIzLU9EQWUzWGpwV3ZZNGx5Sl9mcUszVzNKQmM1Ym9KRk1HR3VNTWpLQ3E0Q1ZwQi1nOW55eFMycHpfWk0tdllEdklpUnowZjVVbGRNeUtsQ1prZkdQVEQ3Q2VLZE1Ud1UyVFZuaWlZOVB3NUhraWIwdi1NdUt2ajR1akotZw?oc=5",
+     "en",
+     "Rahul Gandhi’s ‘Adivasi, Vanvasi’ distinction in Parliament, BJP’s ‘don’t provoke’ counter"
+    ],
+    [
+     "news",
+     "India Today",
+     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVlRiRUNWZ1duUHFTeVFISXV6OTNZMW0yUmRYRS1Dd21JMU9DVnBpMkl3RGpranBnVm5WZkliMEdMUnRMSkt3Y19iSGRzNU9GOXZmdnRSY2l6NDNNYU14WjZWc2syeW1nUEY1cWhqeTRGMFlseGR0RDhIZVJpNHFiYzNxZVQ0U0RzS0pGOTVrNDlEcnZVR1ZaVzNBaDFuZk8wRkc0UDBKUzZINENmeVIxQVlLYVpnWG4ySldCeml4ZDdfTnpFV3VUQ1EtVjRDV3lQZi1oQlRDd1FLOVRJTUN3WWdRWGhrbU1oTnZPRVdpYXjSAfYBQVVfeXFMTm5xVzFJeV9nT3dQUlFsS1o3WXNreWdvWnlFQWJVLWswVTVyS0w2bllSZjcxQjJ5NFdEc1JIUkdRN1d2T3UwUk8zQVFzOHRQUFNidWJqUEFielJuMkxnSkZ2R0hIajc3aWNmY3hyQVZJU0JFSU82Y2R0V2V2RUc2LVdPbWItU3VwX3lKN21zdnlzV2JRRUJGWG9ycmFoWDVxREQ2T2NqVXQ5MW5ydXdfOFdWME1ndmZJYnlBNjNsVkp4Z0s2UjFJUGJ3UXhtUTFSWWVCd1lTc1VUeVViVTJoeERUYm9Sa2lrV19OZHNFNzM0TWNRTWxn?oc=5",
+     "en",
+     "Rahul Gandhi draws Adivasi vs Vanvasi analogy in Parliament, sparks uproar during discussion on tribals"
+    ],
+    [
+     "news",
+     "www.indiagazette.com",
+     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTVE3Y2lCTzMwZEgwZHEwWlk2aHZmS3pBY1hxS2xyeHFNUGZKTGRnV0xPa1ZxMHpEWS01bFpsNmxXMHVQVVBhaTJwSm5JbGxXWnVDSENETFVrZWNiTzE5SHQ1TWJmUGNkcjdaYXB4OHBZNFI0bTl5TEJwSnptcF80LUpvVEdpZ241Z2lqZ3p3d09mUjBUejZvREo1S0tSY2lWdFNlcjhfMld6QTQtZ2psREhnN25UX3NIWERuVHNrYVBNbVJmcnpZVjR1Z3BJanZZUTdiWnR2VkI3Q1hqS1RwMm1MeVhQdEZsZE5KZWxfQXQ?oc=5",
+     "en",
+     "\"BJP snatching rights of tribals\": Rahul Gandhi sparks fierce debate in Parliament over 'Adivasi vs Vanvasi' distinction"
+    ],
+    [
+     "news",
+     "ANI News",
+     "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRlRFQ0pvOUNHeC1iMk5EcC1KR3VWZEhzVm9CU19Qck93OTliOWVidnpKMkdnNDFxemhxMTZRWWFmOG5IN0JXRUtuc2Q0RVQ1R1JkaWN3MkRhcUlqZ2M5NjhDUk5TOTg1VGpJSk9VVUprYWZiVUVVd1RQX2QycnNvRk1lVFJPbVpSaU5vN1kxYVBnVnQ2WVRmdWNDMlRveWx6SE5qVFVWTThaWHVVc0Z3VmVaTXpjWDgtQ1JFM1h6V2wtSUpld3ZFUTBwTzlzRU9nRENMUXFwQzJfclp0TjhhVlJsZHUxRTJCdWEwbnZsSFMxMFZpMDdjSXpJSHRkTzVMeFBCVl9zMA?oc=5",
+     "en",
+     "\"BJP snatching rights of tribals\": Rahul Gandhi sparks fierce debate in Parliament over 'Adivasi vs Vanvasi' distinction"
+    ],
+    [
+     "news",
+     "Big News Network.com",
+     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQckhsM0tnaEFjN3ZwWE1SS0dfYmVucmxWWEEwa0w0MnlnQWVCTDkwQ3hXZks0OUVEaWtHa2YyekNLR29nb2JMYmVGZ3V6aVR1a1V1Q3JaNml2YjBaVVQ4eU9VYUI2ckJhMTIzQkxXeWNleTczYm9wSC1GZENXTXJVc0pxMUx4UW9EN191RW5Db0RCVVlGYWR3bVZ5c3VyZ2xadHJHR2N6WFpkLUw0UmI0OThzWFh1SjRaSURKbWtBRk5RM2YyR0VLcGtoSGl2MW12dnlUZWlaUF9KMzhqYVJyUkgyaGM5dDVyY2tZeEc3eWthWW8?oc=5",
+     "en",
+     "\"BJP snatching rights of tribals\": Rahul Gandhi sparks fierce debate in Parliament over 'Adivasi vs Vanvasi' distinction"
+    ],
     [
      "news",
      "Loksatta",
@@ -4783,83 +4788,13 @@
      "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQzc1TE5DMmRpU2M3eThiYVpqMlZyVmhEQ0o3WnU2ZFVGMFFEeFVCOE1kc1BUVTNYRGpkWFZ0ejAxSzV0QzN1b1J3bnVtRGtyaVJ4V1g1WWxQdnlpVmRIV0lhTEJOQTVLLUJJV2xnZm92MnNva1EzMTRrSmhNR20weTZUa0t5OFRLWHdTMU1pVnJsdTM2bEVNN1RtSS11OEthVUJjRUluX1dJamdDQmNJM1RxbVZmeGdzejVoRlFMOVlFUW9jYV9rWGtKcHEwVzVIX3BHdXlRRdIB3AFBVV95cUxQZ0xLS2lDUnlwQzU4cHFtVXgwclpGY196dEpkZldpbWh6TVk2R0xWZzlxUGJRVVY3Y2x0MkRBMDR6RmloNXBpSEl1dWZKdnY3bHZxZFBxbnJkcDY0d0pSYnVoQk1XRnZKZG9qaVdId3ZUMEpJbzQ1TFJjVHktVXI4SXZBUkxMa0syVGtSTzdieUhIOWo3ak10TFJMQng3Zl9HMllJa1FwbmdhY2RpeWR4aEpjdWh0ZS1RRWhSbEpqNEkyb0tiMXdpWjBQekRIYlJfem9fOW5Sb0M5STBK?oc=5",
      "mr",
      "\"तुम्ही वनवासी आहात, आदिवासी नाही; तुम्ही भाजपाचे. \", राहुल गांधींचे विधान, लोकसभेत भाजपाचे खासदार संतापले"
-    ],
-    [
-     "news",
-     "NewsBytes Telugu",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORkVvRC1Pd2NlMmctOUJWeENrdVNmUm1JaWpxUVVBSHZzQWwxNHNXLVlyN2hOX1JHbTVVb2hFNUFScy1SNXRERnB6RzZBcUlFWVMxUzNtekN2Zm1qVWtOSzRsd2ZoeWNOUWdtYmpVTUIySUZGSWZhcnoxWHk0cEhGNUFvdEs1aEZ6cTAzY2hvYVB6dFJleUFrZGVRUkVZeEZXS2taS0ptQ1VxVktmc0RuZWdIeU9jeGNMMTZJ?oc=5",
-     "te",
-     "Lok Sabha: లోక్‌సభలో 'వనవాసీ' వర్సెస్ 'ఆదివాసీ' పదాలపై రాహుల్, బీజేపీ మధ్య వాగ్వాదం"
-    ],
-    [
-     "news",
-     "AP7AM",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmdERUU5MDNUOXhETW03MzhwcTVBdXhDbi12S2FJTU1qQ0NkZnFEUUNydWJhcGVuVzBTc3VlSHBIQjhURVJXUmprS1l1VjhEWng4enQ2TE9oU25jN21RUVRSMFFhUndsY2hLY2htcWdBOHViLVkwd3VpV0FqVjZRUDBQaFNzQ2dsQ3k2N3ZJVU50QzNFSi1GRFlKcWFva2ktUl9EQW5PN0JZdlF2NUs2VQ?oc=5",
-     "te",
-     "లోక్‌సభలో 'వనవాసీ' వర్సెస్ 'ఆదివాసీ' పదాలపై రాహుల్ గాంధీ, బీజేపీ మధ్య తీవ్ర వాగ్వాదం"
-    ],
-    [
-     "news",
-     "News18 Gujarati",
-     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLU9pZXFLeXRuWmlIaDJxcno1M1NPSms5MkNDZDdNYTVKYkNVVmYtMUQ2VV9GUkdGY1pnX1NwNHh2cVBBMHBmNWdGNTlvdTFHLUVwY0gzc1hELVgtQXlIN0FKcDZhUGtrOURDN0IyWHNzNlRIMjdQdHlZWDRFLU8xdVZYUXZCV09yc3J4RTRCYkdkREptbElwRDl3cndIanczMC1vWGRlbFNHY3ktM3Rra2hhb1RwYW5QRW84N3dmZTd2THoxYTNhOE9xdC1wTHZD?oc=5",
-     "gu",
-     "'તમે વનવાસી છો, આદિવાસી નહીં', રાહુલ ગાંધીના નિવેદનથી લોકસભામાં હંગામો, રિજિજુએ આપ્યો સણસણતો જવાબ"
-    ],
-    [
-     "news",
-     "Dynamite News",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR0FRTXc5Um80c0YwTENPa1B0SUhFU1FBbVVMaWxPMzJRdy1vMThIX1daQXZuTlhjMjBWSjY0ejNxUDg2ZkJael9icURtbVJjMTgzMldJdTNaaC1kUWRoRS1BRUdFdE5pQW1EZkJtT3pQMEJzQlFCM2dWckp6dmhCamFTTFkzWVJBM1MxUkFRNGtiRDZyOHVaWjNCVmQ3NGw5ZUtvYVlTWmxsTlBtenc4NHlvSk5Oem4xc1V5Vm9R0gHDAUFVX3lxTE1hczV4RnVTTWxrZUs1MXF1cVVSX09tTE5NZ1NIN1RNLXJod3ZYVDNTczhtTHhjenFSRV9Ub3ZzRzVuZ1dDZ0dGeldZSmg0cnhhblRwQk1fWUtuUTNDYmZVcUo0X0k1cXRGNmhmYWdvRDFaOVhBbGI4b09vM0pKTU9Rd2hWMDhGN0pqSVdBY0tNUEJPM3ZCUU9TLWJSZkQyR0ZqZmx0UF82d2J5WFFteXJCRUtRbEpvNFFXSmNvZUhkbHd3OA?oc=5",
-     "en",
-     "Rahul Gandhi Sparks Row in Lok Sabha Over 'Adivasi vs Vanvasi' Remark, BJP MPs Protest"
-    ],
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbzVqRHRxYjlVUEk0Vjh2andXSXljWkRLUnlwNzI1ZjViZ1owM1NuZzBmNFVBODFsaHpNMDZ3dWFKSWhCOUFYOGhmVEYxcUhtMkVzVXRseGFERFlMLWJjQ1ZZc0oyT0RwcnEzeGtZQXVBZ1NHczhPYm5ITVdabnh5STZZd0pzaTVvZ0hZQ2wwdGhJMWVXT3JCcUZPZ2JBWE15ZTVzLXp3UVY1d2JpTzl0bGlhQjV5ektXN2lGc1YzZUduUXhxMTNxTzZRYTE3S0hLMWk0RUNYU3VQOHNDSy1taHhZNNIB6AFBVV95cUxQd25FX0Qwbnd3QlBzcDZ5bXhUc2lEQWpjTmRBaEZTZDExdHRNSHhhWkNBbzl6SHlTV2g0ZTlSV0tvWVhzSVFXaU1wN0F4RDdvQ1VGTnV0NVVMMmJnUkhGdXFJbUlEOFVER1R6c1N2WWVKNkd0QlJfV1VlYURQOW5ab0pmYTdkeFI4c2xRUGxMOGdEZVp6S0tVQ0VFeDVGSGZldnNCQ0otYlU5UEI5TVpIRnBUS3ZvcThIaHBvTGtDLUlWcTBKVFk1aFVXWXh0OTcybnUxYnNvaWxhdzZIM0tMMTBCS2tHVHdv?oc=5",
-     "en",
-     "Rahul Gandhi 'adivasi vs vanvasi' remark spark uproar in Lok Sabha; Rijiju hits back"
-    ],
-    [
-     "news",
-     "Moneycontrol.com",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc1JoYm5URnBHVFQ0VXNxc01aaG1BM2xUSlh6cjRnMV9XbW1kcldoY3d4M2dBUm9oZGtDWV93YkpfZ0ttakFONHJ0REtiVThTQm55dlplX3N3bnctcnF4U1gyLVhGTmZUcFEzN2pNbE9xLUdlNy1hZ1QxbW9ucndTTnVuTk9idS1OdkJlY1hId2lMcnBOZ3JVSUR1S2lPb09iY0dZaS1MYzdvanczMFRYN2NiOERZYUh1dG5zV1dSVWRoZm_SAcgBQVVfeXFMUGptdVNNM0NBMjF3UHpmTXlHVWpMLV96eWd5b25wdDNHc2hsZk5BeVRZWDdVc1dOVTd3NkxiYjVPaEl2eGRKNUVrdXZfOUpNOVNvU3pqZVZzTU5YODB6a3VVNGQxNVFPejVYbEhYTUF3czhSbExMeFRqNE9pX29iWHhXZW5YVnlxT0I5eWItR3pEN3U2ak1uWmhiLWJ5NWVsT3duSnBMc1pDMEtCa1NzUjdtVzdTaG85bFpLeGRWUUI0MVJWSS1qYS0?oc=5",
-     "en",
-     "Why Rahul Gandhi's 'adivasi' vs 'vanvasi' remark sparked a row in Lok Sabha"
-    ],
-    [
-     "news",
-     "ANI News",
-     "https://news.google.com/rss/articles/CBMihgJBVV95cUxQN0xpaXJibnpWVE1RWllsdHVXT3hMcS1FTFl1OVRpZjZtN19icUFEZlBialhZVDJxMmZWRGwtZXlNZDBrRVhFU2hjQld0TFBqWjFNRzdXWmEzOS12bEJPTmttQmtBM2RhX19fS294ZzUtQVp4T0VkdFZDRTBEX3ZpRkI5U01ELVJsX1VxMkRNaXVfMXdQSFNqWFJFaV9iakNZUTEtaXpqMkJYdXVJdUtoZmdRNzhjM2RFaXRBcG9tcDcxanpQVlJkd2pSTlNIb2hjdE1JdXR1eEhOU21ORmliclUyaDlPNER2NXdRT0s5UVkxQmRiWG80Z3hzWmRHYzYxX0xNRkNn?oc=5",
-     "en",
-     "\"BJP snatching rights of tribals\": Rahul Gandhi sparks fierce debate in Parliament over 'Adivasi vs Vanvasi' distinction"
-    ],
-    [
-     "news",
-     "The Economic Times",
-     "https://news.google.com/rss/articles/CBMigwJBVV95cUxNSFNuUGNLblBUY2c3MHVqUGkwQk50XzB0LXoxNjBQanMzbDBkN0NxNXFtUzA3VldtcEp6eW9tZzVWVEJHR2VPTHNIQTlheXpkUzZfQThnSUtxaUlTbzN3dHM2QmtyR2hIaUdYRTNNUzZJYWlVZVFXN1pEa0tDb053a283dkRYaERaZm01amFiQmRudk41aFNyQlVPYVBfWDl4NTJxbjhjcWJMNTZIVFoyMEJ0dFppMzBNT2kwUnFOWTVFTDRRRE5VUlNONUg5SzctUm5FZGliczdoanFWc25NZTlXX3VWdkpseDE0TDdQbUR4bXBWV2lMX0N4ckwwdk9PUm840gGIAkFVX3lxTE1ZSnJ3bFl6TjlicHlLSW5nTi00TnFvVkN6N2FZdUtTUkcyeFV0ZmlySXA5OXJRODBFVG5Sa180MnplSWtqVHNydmdOUzlSZW5UaWlpSkxEcEhVeHRjSG1PNkRKUVIyR3JWYm9TTVN3UzZFQ3VCTFZtRm05X0MwWmtFX19yU2tGNUJJUk0wNW5oZTVwMXVsUEpOcnBaRDZWS1lnXzNHRWFTUml1ODRmVHA0VUxOd2ZqNHAwMEktQ0lfcWZzV1ZvWi0zYVZBUTRoUW5sX0ZnLWV2cENmeGM2MGN3cFQ0MHBTRE9VUzZEeV9kcER3TVRwczduLVRXVXVjZGFzeTE0OFlKWg?oc=5",
-     "en",
-     "Rahul Gandhi's 'Adivasi vs Vanvasi' remarks spark uproar in Lok Sabha during tribal rights debate"
-    ],
-    [
-     "news",
-     "Prabhat Khabar",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlpwQmVqN1ViTmlzbUxEZHZVd3V0bkRqRjFVYWxwVWlSbkpkQ2RvYnF2TWdnT0hpazh1MnpkNVRQNGUxQnA5R0JnRXBfVHZwdVVqYi1BVlZWN21pYUJyNXl4OC1UY0dTRmc4SWJsQThUOEtwQVJ6b0d5bTZMelUyNEw0OVN6bVRDczd5MS1RRmVMVi0tcTBGc1VVaXBfZ1R5dmRScUxvSWIyV0tf0gGyAUFVX3lxTFBGZ210c1g2cDdnNmw2WjFTYUpIazlja3BXRFJWcG5Dak1XbVlxOXI0VHVreTlfUWp5Z1pEQjFrS3ZydzY1QkZBaFpZTVg0NmFMelhwMzFTNFRTMjgtSkRJdU9rUTdkLVdmNUlWLUtSYUpGTndabl9tU3ZqUUIyQkhyZ0RzOHBLR0NGVll2VWhZbzg0Q0tfUkRTMWlNY3ppNzJHaXBXNTBpZzh3dks5RmVYM0E?oc=5",
-     "hi",
-     "राहुल गांधी का 'आदिवासी vs वनवासी' पर बयान, सदन में हंगामा"
-    ],
-    [
-     "news",
-     "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWV9iTENSVk5ONWJfSXdYWjhYeThLaUdNNG5fNFFqQ1g3TGtWYk1rMW9NWmtKWWtfbDNUQlpJVHgwbGxnSFZ4Um1xV1RuUHVYVkNTYWNJdUZYRkJQMXZZb09kaGJPUjlFR2dzYWI2WkJYMlpkNmNObFMzTHJiZXFWNElLWGFuSDhUYjRCSUd0RS1kc04xZ0hjRnd6bVdHbkp4SnVRaHdYRmtRODRGci04N1Q3b3kxNlFWLXBtcVJTYXowcmtzak9CeHNxaXA3UWhwbjRYanNLME7SAd4BQVVfeXFMT1BKamNzeWh4MUF3bDNPYTFGaTViOTlFMjJ1c29TX3dJTEtfT1BIaTBTSkVsRzUyLV8xcDc4eGhqRkZmMWpOd1FBbTZlYVFnSDhmdnN5dFZBdnZZaVB6QU9kbEZITFhSSmN6Sk1MZFlKUlp1S2tYbmtJWnoyeFk3Tk4yTGtmSVc1VVlvOEo0eXotbTljSl9HZWU3UGtHUUxyVVMzTjVjams3Qm9GTzJBaElCd2ZsZnREOXhZdzhBVnozLW5BU1BBMzJ1Vy1ZQk5uY1Bkc2VORHdkVFdHT3dR?oc=5",
-     "hi",
-     "संसद: राहुल गांधी के आदिवासी बनाम वनवासी वाले बयान पर हंगामा, जनजातीय मुद्दों पर चर्चा के दौरान छिड़ा विवाद"
     ]
    ],
    "e": 98,
    "sig": [
-    "18 प्रकाशनों में, 5 भाषाओं में"
+    "25 प्रकाशनों में, 5 भाषाओं में"
    ],
-   "w": "18 प्रकाशनों ने यह ख़बर दी, 5 भाषाओं में — कई जगह कवर हो रही है।",
+   "w": "25 प्रकाशनों ने यह ख़बर दी, 5 भाषाओं में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2026-12-28T10:41:06Z",
@@ -4876,6 +4811,222 @@
     [
      "2026-12-28T12:33:13Z",
      18
+    ],
+    [
+     "2026-12-28T12:37:38Z",
+     20
+    ],
+    [
+     "2026-12-28T12:37:38Z",
+     23
+    ],
+    [
+     "2026-12-28T12:37:38Z",
+     25
+    ]
+   ]
+  },
+  {
+   "id": "ae2b152d766",
+   "auto": 1,
+   "c": "दलित",
+   "ts": "2026-12-28T12:32:23Z",
+   "l": [
+    "te"
+   ],
+   "t": "मुलूगु | दलित किसानों की सड़क पर अवैध अतिक्रमण का प्रयास!",
+   "s": "aadabhyderabad.in (तेलुगु) की रिपोर्ट के मुताबिक: मुलूगु | दलित किसानों की सड़क पर अवैध अतिक्रमण का प्रयास!। मूल शीर्षक: “Mulugu | దళిత రైతుల రహదారిపై అక్రమ విస్తరణ యత్నం!”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "मुलूगु | दलित किसानों की सड़क पर अवैध…",
+   "en": "",
+   "keys": [
+    "दलित",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: मुलूगु | दलित किसानों की सड़क पर अवैध अतिक्रमण का प्रयास!",
+    "दलित से जुड़ी बड़ी ख़बर — मुलूगु | दलित किसानों की सड़क पर अवैध अतिक्रमण का प्रयास!",
+    "मुलूगु | दलित किसानों की सड़क पर अवैध अतिक्रमण का प्रयास! — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "aadabhyderabad.in: मुलूगु | दलित किसानों की सड़क पर अवैध अतिक्रमण का प्रयास!",
+    "अभी सिर्फ़ aadabhyderabad.in की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Dalit",
+    "#दलित",
+    "#DalitLivesMatter",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "मुलूगु | दलित किसानों…",
+    "दलित"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
+   "src": [
+    [
+     "news",
+     "aadabhyderabad.in",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE82UjRXVWZ5RXpGc3hhQThuRjNQR2JOQTVMVWs0U0lRbUcycnpiOVBZZ3ZMSy1icThNUGh2NmtUNzYydHdyWEFfajdOV0tZWFZIX1JZRFpjYV9wdHpGdEpfVW5jYlNqZFRHWGdOWlg3UVBWcWc?oc=5",
+     "te",
+     "Mulugu | దళిత రైతుల రహదారిపై అక్రమ విస్తరణ యత్నం!"
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-28T12:37:38Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "afa26113084",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-28T12:30:23Z",
+   "l": [
+    "gu"
+   ],
+   "t": "'इनमें से एक भी आदिवासी नहीं है', राहुल गांधी ने बीजेपी सांसदों से ऐसा क्या कहा कि लोकसभा में हंगामा मच गया? #rahulgandhi #Tribals #BJP #adivasi",
+   "s": "Instagram (गुजराती) की रिपोर्ट के मुताबिक: 'इनमें से एक भी आदिवासी नहीं है', राहुल गांधी ने बीजेपी सांसदों से ऐसा क्या कहा कि लोकसभा में हंगामा मच गया? #rahulgandhi #Tribals #BJP #adivasi। मूल शीर्षक: “'આમાં એક પણ આદિવાસી નથી', રાહુલ ગાંધીએ ભાજપના સાંસદોને એવું શું કહ્યું કે લોકસભામાં હંગામો થયો? #rahulgandhi #Tribals #BJP #adivasi”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "'इनमें से एक भी आदिवासी नहीं है',…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "गुजराती"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: 'इनमें से एक भी आदिवासी नहीं है', राहुल गांधी ने बीजेपी…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — 'इनमें से एक भी आदिवासी नहीं है', राहुल गांधी ने बीजेपी…",
+    "'इनमें से एक भी आदिवासी नहीं है', राहुल गांधी ने बीजेपी… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Instagram: 'इनमें से एक भी आदिवासी नहीं है', राहुल गांधी ने बीजेपी सांसदों से ऐसा क्या कहा कि लोकसभा में हंगामा मच गया? #rahulgandhi…",
+    "अभी सिर्फ़ Instagram की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: गुजराती मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "'इनमें से एक भी…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Instagram",
+     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLWFpObElUd201bGd5Z3lIaFczTkR4WW1TU0ZKY2NwNGljaU9wdk52amJEazV6X3ZuanNaRGZmNVpTdDUzcmpobW1oSjZmZ0dTeEFqNVFB?oc=5",
+     "gu",
+     "'આમાં એક પણ આદિવાસી નથી', રાહુલ ગાંધીએ ભાજપના સાંસદોને એવું શું કહ્યું કે લોકસભામાં હંગામો થયો? #rahulgandhi #Tribals #BJP #adivasi"
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-28T12:37:38Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "ae269ba62f6",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-28T12:25:35Z",
+   "l": [
+    "mr"
+   ],
+   "t": "संसद में कांग्रेस सांसदों का आदिवासी और आरक्षण के मुद्दों पर जोरदार प्रदर्शन",
+   "s": "Asianet News Marathi (मराठी) की रिपोर्ट के मुताबिक: संसद में कांग्रेस सांसदों का आदिवासी और आरक्षण के मुद्दों पर जोरदार प्रदर्शन। मूल शीर्षक: “Parliament Protest : संसदेत काँग्रेस खासदारांचे आदिवासी आणि आरक्षण मुद्द्यांवरून जोरदार आंदोलन”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "संसद में कांग्रेस सांसदों का आदिवासी…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "मराठी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: संसद में कांग्रेस सांसदों का आदिवासी और आरक्षण के मुद्दों…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — संसद में कांग्रेस सांसदों का आदिवासी और आरक्षण के मुद्दों…",
+    "संसद में कांग्रेस सांसदों का आदिवासी और आरक्षण के मुद्दों… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Asianet News Marathi: संसद में कांग्रेस सांसदों का आदिवासी और आरक्षण के मुद्दों पर जोरदार प्रदर्शन",
+    "अभी सिर्फ़ Asianet News Marathi की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: मराठी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "संसद में कांग्रेस…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Asianet News Marathi",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOemdOa1hwdVB5ejRfTXBoeVhhMWZoNVdQTF8zZF9ZNjNueTFQeXpoTXlNdHBnaTJvNTI2aWpoUmtRS1VFUVVDTWRIN2xRNm85Y3h5ckxBdEVHS2l6YkxLaldwVTVJRTJtNHJDUHBlckdWclNHd0NFamo4QTgtNGU3SHhibnM5VmhrM19CcTBjLXdzdTdkUXJEVkdlWVg0TklEaE5QSDlYVU5VYVB6V01GbEEtM0lsRUh1c2JCTTNCT2JaQzhsTDlVMklLVllERzBaZnlBSXVwZ1k4QdIB3wFBVV95cUxQeXkwYjl4dm54cVY3cGF5Y2FrQmY0cmExa25wem1VX1NTUktnWVowU3FOY3VVQXpYdEJwc0JJOTBYWHFPN0xvSzNPekxWMWFENUN5d2tZVGszek1zZ1E5a3lIY3ZsY2gyZ3c4SXdSb0pJd2dxRGwwMzllVHA1eEJJdGtiYkpUWEZ2SXJlQ0JjYWRaMmdYeEVDNWVqcHkwZWZQSU44UmNnQ2h4Szl6clh0WXRjUm13a3J6YTA1WC03bmZjb04tT2xOVzNxR0k2bV9uUjZHWFo5ZDFyd0ljeVQw?oc=5",
+     "mr",
+     "Parliament Protest : संसदेत काँग्रेस खासदारांचे आदिवासी आणि आरक्षण मुद्द्यांवरून जोरदार आंदोलन"
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-28T12:37:38Z",
+     1
     ]
    ]
   },
@@ -4945,88 +5096,6 @@
     [
      "2026-12-28T12:15:07Z",
      1
-    ]
-   ]
-  },
-  {
-   "id": "ae82b8092f6",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-28T12:12:00Z",
-   "l": [
-    "en"
-   ],
-   "t": "\"भाजपा आदिवासियों के अधिकार छीन रही है\": राहुल गांधी ने 'आदिवासी बनाम वनवासी' के बीच अंतर को लेकर संसद में तीखी बहस छेड़ दी",
-   "s": "ANI News (अंग्रेज़ी) की रिपोर्ट के मुताबिक: \"भाजपा आदिवासियों के अधिकार छीन रही है\": राहुल गांधी ने 'आदिवासी बनाम वनवासी' के बीच अंतर को लेकर संसद में तीखी बहस छेड़ दी। मूल शीर्षक: “\"BJP snatching rights of tribals\": Rahul Gandhi sparks fierce debate in Parliament over 'Adivasi vs Vanvasi' distinction”। 3 प्रकाशनों ने यह ख़बर दी।",
-   "n": 3,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "\"भाजपा आदिवासियों के अधिकार छीन रही…",
-   "en": "\"BJP snatching rights of tribals\": Rahul Gandhi sparks fierce debate in Parliame",
-   "keys": [
-    "आदिवासी",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: \"भाजपा आदिवासियों के अधिकार छीन रही है\": राहुल गांधी ने…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — \"भाजपा आदिवासियों के अधिकार छीन रही है\": राहुल गांधी ने…",
-    "\"भाजपा आदिवासियों के अधिकार छीन रही है\": राहुल गांधी ने… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "ANI News: \"भाजपा आदिवासियों के अधिकार छीन रही है\": राहुल गांधी ने 'आदिवासी बनाम वनवासी' के बीच अंतर को लेकर संसद में तीखी बहस छेड़ दी",
-    "3 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "\"भाजपा आदिवासियों के…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "ANI News",
-     "https://news.google.com/rss/articles/CBMihwJBVV95cUxNRlRFQ0pvOUNHeC1iMk5EcC1KR3VWZEhzVm9CU19Qck93OTliOWVidnpKMkdnNDFxemhxMTZRWWFmOG5IN0JXRUtuc2Q0RVQ1R1JkaWN3MkRhcUlqZ2M5NjhDUk5TOTg1VGpJSk9VVUprYWZiVUVVd1RQX2QycnNvRk1lVFJPbVpSaU5vN1kxYVBnVnQ2WVRmdWNDMlRveWx6SE5qVFVWTThaWHVVc0Z3VmVaTXpjWDgtQ1JFM1h6V2wtSUpld3ZFUTBwTzlzRU9nRENMUXFwQzJfclp0TjhhVlJsZHUxRTJCdWEwbnZsSFMxMFZpMDdjSXpJSHRkTzVMeFBCVl9zMA?oc=5",
-     "en",
-     "\"BJP snatching rights of tribals\": Rahul Gandhi sparks fierce debate in Parliament over 'Adivasi vs Vanvasi' distinction"
-    ],
-    [
-     "news",
-     "The Indian Express",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2VJaEVJdXZKckF1MHVwTU5KQkl4eFd5QVlrME9Bc1lKUnkxN0NqWGdtdWlKdTRuUjdXUDZnZE05QkpsdHBKVzJtRVZVOUk4dGJJdHd3WUo4STZMTUFlVk9tV2QzU25NY0NZWFdabnhnZE5ubXFfMnlodThaVWxaNVV4VmZCR2hGNUVQTWFMVDJiTVd3Zy0tNmdhQjJmM0JqTVZVd1l5WkRnLTZVXzJWYzFFbFlBN2dPUlVHd2s3ZENmVkXSAcoBQVVfeXFMTmxMcnI5OWxhczBKTWo1UmhtY2swcXNUaWZtR1F4VWtDWkVBQlJYQ21WT0thc3l5WnRzSzFwQV9Zc0hnLW8yRmxyaDdjZUIzLU9EQWUzWGpwV3ZZNGx5Sl9mcUszVzNKQmM1Ym9KRk1HR3VNTWpLQ3E0Q1ZwQi1nOW55eFMycHpfWk0tdllEdklpUnowZjVVbGRNeUtsQ1prZkdQVEQ3Q2VLZE1Ud1UyVFZuaWlZOVB3NUhraWIwdi1NdUt2ajR1akotZw?oc=5",
-     "en",
-     "Rahul Gandhi’s ‘Adivasi, Vanvasi’ distinction in Parliament, BJP’s ‘don’t provoke’ counter"
-    ],
-    [
-     "news",
-     "Big News Network.com",
-     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQckhsM0tnaEFjN3ZwWE1SS0dfYmVucmxWWEEwa0w0MnlnQWVCTDkwQ3hXZks0OUVEaWtHa2YyekNLR29nb2JMYmVGZ3V6aVR1a1V1Q3JaNml2YjBaVVQ4eU9VYUI2ckJhMTIzQkxXeWNleTczYm9wSC1GZENXTXJVc0pxMUx4UW9EN191RW5Db0RCVVlGYWR3bVZ5c3VyZ2xadHJHR2N6WFpkLUw0UmI0OThzWFh1SjRaSURKbWtBRk5RM2YyR0VLcGtoSGl2MW12dnlUZWlaUF9KMzhqYVJyUkgyaGM5dDVyY2tZeEc3eWthWW8?oc=5",
-     "en",
-     "\"BJP snatching rights of tribals\": Rahul Gandhi sparks fierce debate in Parliament over 'Adivasi vs Vanvasi' distinction"
-    ]
-   ],
-   "e": 65,
-   "sig": [
-    "3 प्रकाशनों में, 1 भाषा में"
-   ],
-   "w": "3 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-28T12:15:07Z",
-     3
     ]
    ]
   },
@@ -5239,13 +5308,13 @@
   {
    "id": "a97538d1d9f",
    "auto": 1,
-   "c": "अल्पसंख्यक",
+   "c": "आरक्षण",
    "ts": "2026-12-28T11:21:06Z",
    "l": [
     "en"
    ],
-   "t": "2026 में भी भारत में धार्मिक अल्पसंख्यकों को परेशान किया जाएगा",
-   "s": "TheWire.in (अंग्रेज़ी) की रिपोर्ट के मुताबिक: 2026 में भी भारत में धार्मिक अल्पसंख्यकों को परेशान किया जाएगा। मूल शीर्षक: “2026 Will Continue to Haunt Religious Minorities in India”। 2 प्रकाशनों ने यह ख़बर दी।",
+   "t": "भारत में धार्मिक धर्मांतरण और आरक्षण",
+   "s": "Drishti IAS (अंग्रेज़ी) की रिपोर्ट के मुताबिक: भारत में धार्मिक धर्मांतरण और आरक्षण। मूल शीर्षक: “Religious Conversion and Reservation in India”। 2 प्रकाशनों ने यह ख़बर दी।",
    "n": 3,
    "v": 0,
    "top": 0,
@@ -5253,43 +5322,37 @@
    "m": 60,
    "f": 92,
    "q": 65,
-   "kw": "2026 में भी भारत में धार्मिक…",
-   "en": "2026 Will Continue to Haunt Religious Minorities in India",
+   "kw": "भारत में धार्मिक धर्मांतरण और आरक्षण",
+   "en": "Religious Conversion and Reservation in India",
    "keys": [
-    "अल्पसंख्यक",
+    "आरक्षण",
     "अंग्रेज़ी"
    ],
    "hooks": [
-    "ब्रेकिंग: 2026 में भी भारत में धार्मिक अल्पसंख्यकों को परेशान किया…",
-    "अल्पसंख्यक से जुड़ी बड़ी ख़बर — 2026 में भी भारत में धार्मिक अल्पसंख्यकों को परेशान किया…",
-    "2026 में भी भारत में धार्मिक अल्पसंख्यकों को परेशान किया… — पूरा मामला क्या है?"
+    "ब्रेकिंग: भारत में धार्मिक धर्मांतरण और आरक्षण",
+    "आरक्षण से जुड़ी बड़ी ख़बर — भारत में धार्मिक धर्मांतरण और आरक्षण",
+    "भारत में धार्मिक धर्मांतरण और आरक्षण — पूरा मामला क्या है?"
    ],
    "facts": [
-    "TheWire.in: 2026 में भी भारत में धार्मिक अल्पसंख्यकों को परेशान किया जाएगा",
     "Drishti IAS: भारत में धार्मिक धर्मांतरण और आरक्षण",
-    "2 प्रकाशनों में यह ख़बर"
+    "2 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
    "tags": [
-    "#Minorities",
-    "#HumanRights",
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
     "#TheMooknayak",
     "#HindiNews"
    ],
    "thumb": [
-    "2026 में भी भारत में…",
-    "अल्पसंख्यक"
+    "भारत में धार्मिक…",
+    "आरक्षण"
    ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
    "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
    "src": [
-    [
-     "news",
-     "TheWire.in",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM25yTUMyR1JPNWN3WE04alNKamJTd1VCcGVpNjB1S0RHejBGd3BDbnhjVllJdlFYMks0Yi04Y19YMjg2dUh5cEUtNGlvZS1sdFFZVWdKUWVuaUxoeTlabFBBNU1FRUxkZmdxUXl2WG5IV1ozWllRemVSS0ctLUNzdHd5cXVaeFlQSjVfOEhPSDJZaUFuWFNieUFpTUtyREnSAaQBQVVfeXFMUElfd2k3S0NyVlVGNUhMOWxxQ2lzWTQxUURSZXpHbUZ5ZmVlWkFwbjNLVVRPVGZVNXhjYTBQbTBRQUtMczZhcFRBbFhuR0ZNZS1CNlloU1FoMFlZNnN4dW1Vc3FFb0RYZ0lJREJVa0hDUEN4YU5fS1JqajJGS0ZuUFdqVFkzU3FsaWl4VXRoM2ppLUZZT0VEak9tclZaMVQ2cTJ5YlM?oc=5",
-     "en",
-     "2026 Will Continue to Haunt Religious Minorities in India"
-    ],
     [
      "news",
      "Drishti IAS",
@@ -5303,6 +5366,13 @@
      "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ3VjY0lIN2hIdTgzdzZFMjA0RjRRZG9SMlh1N1NPdVg0c001ZzZDdWJuYVZMMDNoLWJjMkprYnp0MXdOY21KMmlXeHBsX0E3UjhZT1ItMGJmbkx2eVZoSkFRVERRNzZpOFB6TkZNOGRibkczM0Y1MmdHb1VGZXdKZUpCVkxBcGNEdlpLMXBpZnhyOVFrclJCRmdFcWNyLVVaT09v?oc=5",
      "en",
      "Religious Conversion, Reservation and Substantive Equality"
+    ],
+    [
+     "news",
+     "TheWire.in",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM25yTUMyR1JPNWN3WE04alNKamJTd1VCcGVpNjB1S0RHejBGd3BDbnhjVllJdlFYMks0Yi04Y19YMjg2dUh5cEUtNGlvZS1sdFFZVWdKUWVuaUxoeTlabFBBNU1FRUxkZmdxUXl2WG5IV1ozWllRemVSS0ctLUNzdHd5cXVaeFlQSjVfOEhPSDJZaUFuWFNieUFpTUtyREnSAaQBQVVfeXFMUElfd2k3S0NyVlVGNUhMOWxxQ2lzWTQxUURSZXpHbUZ5ZmVlWkFwbjNLVVRPVGZVNXhjYTBQbTBRQUtMczZhcFRBbFhuR0ZNZS1CNlloU1FoMFlZNnN4dW1Vc3FFb0RYZ0lJREJVa0hDUEN4YU5fS1JqajJGS0ZuUFdqVFkzU3FsaWl4VXRoM2ppLUZZT0VEak9tclZaMVQ2cTJ5YlM?oc=5",
+     "en",
+     "2026 Will Continue to Haunt Religious Minorities in India"
     ]
    ],
    "e": 65,
@@ -7278,7 +7348,7 @@
    "facts": [
     "Amar Ujala: देवबंद: केंद्रीय मंत्री चिराग पासवान के आगमन को लेकर कार्यकर्ताओं में उत्साह, आज अंबेडकर मेडिकल कॉलेज का करेंगे उद्घाटन",
     "Dainik Bhaskar: सहारनपुर के देवबंद में चिराग पासवान करेंगे जनसभा: अंबेडकर मेडिकल कॉलेज के कार्यक्रम के जरिए पश्चिमी यूपी मे.",
-    "2 प्रकाशनों में यह ख़बर"
+    "Amar Ujala: देवबंद में आज चिराग पासवान: बाबा साहब मेडिकल कॉलेज का करेंगे उद्घाटन, सुरक्षा के लिए पुलिस बल तैनात"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
    "tags": [
@@ -7312,6 +7382,13 @@
     [
      "news",
      "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbnFSSldpdHNQdm5XM0p5QVpJeGRDamRLdXpYbkg0eWp2SHpLSjl3Q3dPRDRFVXNuUHRHZUtVMTRnaWpSalRpOWg3dzYteUFnWmE3akJOcEZvZUc4UTRhTXM5a1kwRmQ1UHQyb0xveXU4d0lET1U0SkRyVmFvS3ZESE0zcmp5T3ZnbjFvTTVESVAxd3N4M3lJaTFKYUJONE9qcHNFQ2xNSVBac3NmS1Q4ZFdVYjZHRzhlVW1Xajh1UlZ0RjdTN3JVa0s2Y1lROVRoazlYWVJld1dlZnByZ3ZITU9HSnNWd9IB1wFBVV95cUxNUDhXVURYTkl4OWsxYTNOTVZkRXlidkZHUGZGSkw5ZmVidXRjeUFyeEw2ME5rSEtFRy1XbFhORDRqNU5NUlZQckpUYklqNnB6WnVEdHRLdVBEZmItSWJNUnBEREhOb0V3a1dEbW1ja3kzT19vYnhQTkxnd05PNm95ZjZUcnUydV9JZGFQempyYkpLQUhSQldzVEZocG00Q3pSOXA5TzBBY25VdGxtNUxKUk5WQ3dzVjE1a2ZCb09PakF5UnFnRElHQ2Q3MWVWeWpqZHZXZDRpVQ?oc=5",
+     "hi",
+     "देवबंद में आज चिराग पासवान: बाबा साहब मेडिकल कॉलेज का करेंगे उद्घाटन, सुरक्षा के लिए पुलिस बल तैनात"
+    ],
+    [
+     "news",
+     "Amar Ujala",
      "https://news.google.com/rss/articles/CBMimwJBVV95cUxOX1hOMVRUVFphOE9fTzZUb0xlWkdQNWw2VllVSnpyVFZZNjRNaTY2Zzl6bTRUWlU4aXN1YUhrcXpGeFNSN2FMU2dZYUt5akRZQk1jWWw2XzJNbTJ4R1YwZVVwTXBvWFo3c2JPRzV1a0F3TDJMS1ViLTVFQVY2dGd5bmZjdGJHcnh6R2pCRE01T2QxelBZVGs1aWhfUndnYl9aM3BMUFVkaWt4ZlpYeTAzSS1TSWY5Q3RaQWF5bHpMV19jaEJJdEVUX3lhZXhROFREWF9hRVJOcHFPRXhTUGJhLURPLUhmeklfcHJRLTRrWHdOOVpPcG5GRVg0ZnpDTG5FbGNFczBFVFJrUjFYREhoZlVyZGNiTjVzRGNv0gGgAkFVX3lxTE82YVZVczFpSTlVcVhLOUh1b0ZucGxPMWdCQkd0QUhlVWJoY3d2UzIyZThmbk5UNkpDdGR5Yll6dkxScllEUTMwZ1RqMFdIQkFqdG1pTWVCQmlRdlBvXzQxYnFvaHVtWTgxMEtaaU9SdDNqV3M3TkhaTU9tSXI5cmpLbmJ5ODVBNk5qeXJrcmlUb1dtUFN1cHZObEJ1M3hZczN1WHVlWUwzLThDN3NNM2ZqRURFV0diQ3Jyak9UUW5mVXZEOUJiWFhrV2hzRlVid0E0Nm5EVGhqWnB4Wnc2d1oya0hHaTlPODFxRGRDS1Y5bGE3dkx0aXBpZWZiWDB5ejE1N2J1VEdpamhEcWIyRHU1X3NMMDJVUGxYd2pGZ3d3bQ?oc=5",
      "hi",
      "Saharanpur News: आज देवबंद आएंगे केंद्रीय मंत्री चिराग पासवान, मेडिकल कॉलेज का करेंगे उद्घाटन"
@@ -7339,71 +7416,9 @@
      2
     ]
    ]
-  },
-  {
-   "id": "aa139863083",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-28T06:22:02Z",
-   "l": [
-    "hi"
-   ],
-   "t": "निषाद आरक्षण के बीच गोरखपुर से जयप्रकाश निषाद को MLC टिकट, संजय निषाद के समानांतर भाजपा की नई चाल?",
-   "s": "Navbharat Live (हिंदी) की रिपोर्ट के मुताबिक: निषाद आरक्षण के बीच गोरखपुर से जयप्रकाश निषाद को MLC टिकट, संजय निषाद के समानांतर भाजपा की नई चाल?। 1 स्रोतों ने यह ख़बर दी।",
-   "w": "1 स्रोत, 1 भाषा — ताज़ा और कई जगह कवर हो रही ख़बर।",
-   "sig": [
-    "1 रिपोर्टें, 1 भाषाओं में"
-   ],
-   "e": 49,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "निषाद आरक्षण के बीच गोरखपुर से…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: निषाद आरक्षण के बीच गोरखपुर से जयप्रकाश निषाद को MLC टिकट,…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — निषाद आरक्षण के बीच गोरखपुर से जयप्रकाश निषाद को MLC टिकट,…",
-    "निषाद आरक्षण के बीच गोरखपुर से जयप्रकाश निषाद को MLC टिकट,… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Navbharat Live: निषाद आरक्षण के बीच गोरखपुर से जयप्रकाश निषाद को MLC टिकट, संजय निषाद के समानांतर भाजपा की नई चाल?",
-    "1 स्रोतों में ख़बर",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "निषाद आरक्षण के बीच…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Navbharat Live",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1drWUNIY3RBNkpUR1otcEcwaVdhc0NaQ2szU1hjZERIWXNZc3QtMDhDZjk0ejJPdHQ3eG1GLVhrcFloWFdodG1qXzEybDVLZ1VpUVAtVXRVNjMzMGxUZnBKbFFGSDR3M3dNeU03ZDI4RXFUdThhZ1A1SGFFYVptUm43bVdHVFZQRXBINmZRLThUN2ZUTHM5QTU4MW42cUVkWGYzMkpYeG9lTW12WWZua1Jaa1ZvaHZPd18zVlM0Z9IBzAFBVV95cUxNTHZQVE1OTG1ycmZ6d0ZTNEx0ZEdkTHBSV2lYUUxVdWtQd3FFU3VHM09pQkZEMGJJTDdHRDBzVEpTTWw2Z1BJTmlaUlZEenROUE5VRGZRQlFQTGU0X084UVU1SjRBRjFCdTB4V2I2Rm5OODc1Tl9rLW56aW9QZ01NZXBTbzEtNlM5dThuMFJrTnF4TVNVcmhLZkJZVXlJQkVWdVdrS1hydEkzamM4NjlIazdkUWJSZDkzSEZJMGxIN21nVE16V204UGJ5VzM?oc=5",
-     "hi"
-    ]
-   ]
   }
  ],
  "tx": {
-  "3bf7e6a7221f5b45": "राधाकृष्ण विखे पाटिल: व्यक्तिगत विद्वेष से नहीं, बल्कि संवाद से हल होगा मुद्दा! चाहे कोई कुछ भी कहे, मैं उसकी अनदेखी करता हूँ; विखे पाटिल कार्यकर्ताओं से शांति की अपील करते हैं",
-  "b8b616dd00035845": "केंद्र ने विधानसभा सीटों के पुनर्गठन के लिए गोवा की अनुसूचित जनजाति (एसटी) आबादी को 1.33 लाख बताया",
-  "ef6669c511bc122f": "क्रिसमस के दिन, लूथर और अंबेडकर ने किताबें जलाईं। इनमें से एक की पूजा की जाती है, जबकि दूसरे को दलितों के गुस्से तक सीमित कर दिया गया है",
-  "24e47f6123ade6c9": "अल-इसा और डोभाल के बीच हुई बातचीत ने वैश्विक स्तर पर सभ्यताओं के बीच होने वाले संवाद का मार्ग प्रशस्त किया",
-  "9d37f47a5ac9073b": "BJP-MNS Dispute : मनसे-भाजपा का संघर्ष और बढ़ गया! संदीप देशपांडे का बड़ा दावा, भ्रष्टाचार का हवाला देते हुए उन्होंने क्या-क्या कहा?",
   "f5a65f992c8826b0": "सोने की कीमत में लगातार वृद्धि! 25 दिसंबर की स्थिति",
   "2045c765ed0db67e": "डॉलर के मुकाबले रुपया कमजोर, अगला महीना अहम!",
   "33d4a6464e823353": "'उस चेहरे पर एक बड़ी मुस्कान खिलने दो, सपना सच होने दो'; अमैया को राज्य स्कूल कला महोत्सव में भाग लेने की अनुमति मिली",
@@ -8898,9 +8913,35 @@
   "b20ab8d9b9a87a9a": "दक्षिण अफ़्रीका ने क्यूबा पर अमेरिकी सैन्य हमलों की निंदा की: विदेश मंत्रालय",
   "efc340387f03987e": "लोकसभा में 'वनवासी' बनाम 'आदिवासी' शब्दों पर राहुल और भाजपा के बीच बहस",
   "bc9b90dda723215d": "'आप वनवासी हैं, आदिवासी नहीं', राहुल गांधी के बयान से लोकसभा में हंगामा, रिजिजू ने दिया करारा जवाब",
-  "ab5eac89d4f1107c": "राहुल गांधी के 'आदिवासी बनाम वनवासी' वाले बयान पर लोकसभा में हंगामा, बीजेपी सांसदों ने किया विरोध"
+  "ab5eac89d4f1107c": "राहुल गांधी के 'आदिवासी बनाम वनवासी' वाले बयान पर लोकसभा में हंगामा, बीजेपी सांसदों ने किया विरोध",
+  "0304eed4e79a5c85": "'इनमें से एक भी आदिवासी नहीं है', राहुल गांधी ने बीजेपी सांसदों से ऐसा क्या कहा कि लोकसभा में हंगामा मच गया? #rahulgandhi #Tribals #BJP #adivasi",
+  "3030edb0aa7c9a48": "राहुल गांधी ने बीजेपी सांसदों को \"वनवासी\" कहा, किरेन रिजिजू ने लोकसभा में पलटवार करते हुए कहा, \"आप आदिवासियों का अपमान कर रहे हैं\"",
+  "3b6419dd4038fdce": "राहुल गांधी की ‘आदिवासी-वनवासी’ वाली टिप्पणी पर लोकसभा में हंगामा; किरेन रिजिजू ने उन पर आदिवासियों का अपमान करने का आरोप लगाया",
+  "dd3ef5cc5cf4eaa2": "मुलूगु | दलित किसानों की सड़क पर अवैध अतिक्रमण का प्रयास!",
+  "f7f5b7386ebca28a": "संसद में कांग्रेस सांसदों का आदिवासी और आरक्षण के मुद्दों पर जोरदार प्रदर्शन"
  },
  "gt": [
+  {
+   "q": "वंदे भारत",
+   "n": 5000,
+   "news": [
+    [
+     "इतनी बर्फ कि होटल की मंजिल तक दब गई! सोनमर्ग का VIDEO देख चौंके लोग",
+     "AajTak",
+     "https://www.aajtak.in/trending/story/kashmir-sonamarg-heavy-snowfall-tourists-stranded-viral-video-tstf-dskc-2733287-2026-12-28"
+    ],
+    [
+     "कश्मीर में भारी बर्फबारी भी नहीं रोक पाई भारतीय रेलवे की रफ्तार, मुश्किल मौसम के बीच 2 दिनों में 25 हजार से",
+     "India TV Hindi",
+     "https://www.indiatv.in/paisa/business/heavy-snowfall-fails-to-stop-indian-railways-over-25000-passengers-travel-across-kashmir-valley-on-26-27-december-2026-12-28-1261871"
+    ],
+    [
+     "धरती पर कहीं जन्नत है तो यही है! सफेद चादर में लिपटी घाटी ने कश्मीर को बनाया 'विंटर वंडरलैंड'; देखें Photos",
+     "Jagran",
+     "https://www.jagran.com/jammu-and-kashmir/srinagar-heaven-on-earth-jammu-kashmir-after-heavy-snowfall-tourism-boom-see-beautiful-photos-40484049.html"
+    ]
+   ]
+  },
   {
    "q": "ryan rickelton",
    "n": 1000,
@@ -9074,31 +9115,10 @@
      "https://timesofindia.indiatimes.com/short-videos/briefs/rahul-gandhi-and-sonia-gandhi-pay-tribute-to-dr-manmohan-singh-on-death-anniversary/videoshow/137066830.cms"
     ]
    ]
-  },
-  {
-   "q": "2027 budget income tax expectations",
-   "n": 200,
-   "news": [
-    [
-     "CII seeks time-bound disposal of tax appeals, two TDS rates, rule-based refunds in FY28 budget",
-     "cfo.economictimes.indiatimes.com",
-     "https://cfo.economictimes.indiatimes.com/news/tax-legal-accounting/cii-seeks-time-bound-disposal-of-tax-appeals-two-tds-rates-rule-based-refunds-in-fy28-budget/137095569"
-    ],
-    [
-     "Govt received proposals to reduce or scrap LTCG tax, STT on equities: Mos Finance Pankaj Chaudhary",
-     "Moneycontrol.com",
-     "https://www.moneycontrol.com/news/economy/policy/govt-received-proposals-to-reduce-or-scrap-ltcg-tax-stt-on-equities-mos-finance-pankaj-chaudhary-14112513.html"
-    ],
-    [
-     "Budget 2027 expectations: Will stock market investors get relief from STT and LTCG tax on equity investments?",
-     "Livemint",
-     "https://www.livemint.com/money/personal-finance/budget-2027-expectations-will-stock-market-investors-get-relief-from-stt-and-ltcg-tax-on-equity-investments-11798375616682.html"
-    ]
-   ]
   }
  ],
  "health": {
-  "at": "2026-12-28T12:33:13Z",
+  "at": "2026-12-28T12:37:38Z",
   "ok": 108,
   "all": 108,
   "gt": 10
