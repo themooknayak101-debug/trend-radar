@@ -66,7 +66,7 @@ jobs:
       - name: साइट फ़ाइलें तैयार करें
         run: |
           mkdir _site
-          cp -r index.html manifest.webmanifest sw.js icons fonts .nojekyll _site/
+          cp -r index.html poster.js manifest.webmanifest sw.js icons fonts .nojekyll _site/
           # साइट पर अनुवाद-कैश (tx) की ज़रूरत नहीं — उसे हटाने से हर जाँच का डेटा आधे से कम रह जाता है
           python3 -c "import json; d=json.load(open('data.json',encoding='utf-8')); d.pop('tx',None); json.dump(d,open('_site/data.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))"
       - uses: actions/configure-pages@v5
