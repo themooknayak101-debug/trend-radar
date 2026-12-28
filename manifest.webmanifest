@@ -10,22 +10,111 @@
   "display": "standalone",
   "background_color": "#c20d2a",
   "theme_color": "#c20d2a",
-  "categories": ["news", "productivity", "social"],
+  "categories": [
+    "news",
+    "productivity",
+    "social"
+  ],
   "icons": [
-    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
-    {"name": "द मूकनायक", "url": "./#mooknayak", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
-    {"name": "मेरे अकाउंट", "url": "./#personal", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
-    {"name": "मेरी कतार", "url": "./#queue", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]},
-    {"name": "अपना विषय जोड़ें", "url": "./#new", "icons": [{"src": "icons/icon-192.png", "sizes": "192x192"}]}
+    {
+      "name": "द मूकनायक",
+      "url": "./#mooknayak",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "मेरे अकाउंट",
+      "url": "./#personal",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "मेरी कतार",
+      "url": "./#queue",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "अपना विषय जोड़ें",
+      "url": "./#new",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
   ],
   "share_target": {
     "action": "./",
     "method": "GET",
     "enctype": "application/x-www-form-urlencoded",
-    "params": {"title": "st", "text": "sx", "url": "su"}
-  }
+    "params": {
+      "title": "st",
+      "text": "sx",
+      "url": "su"
+    }
+  },
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://themooknayak101-debug.github.io/trend-radar/manifest.webmanifest"
+    }
+  ],
+  "prefer_related_applications": false,
+  "screenshots": [
+    {
+      "src": "icons/shot-1.jpg",
+      "sizes": "780x1688",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "मेरे अकाउंट का रडार"
+    },
+    {
+      "src": "icons/shot-2.jpg",
+      "sizes": "780x1688",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "द मूकनायक का रडार"
+    },
+    {
+      "src": "icons/shot-3.jpg",
+      "sizes": "780x1688",
+      "type": "image/jpeg",
+      "form_factor": "narrow",
+      "label": "कैप्शन और स्क्रिप्ट"
+    }
+  ]
 }
