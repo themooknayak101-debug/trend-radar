@@ -237,6 +237,44 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
 #bn button[aria-current=true]{color:var(--acc);font-weight:600;box-shadow:inset 0 3px var(--fill)}
 #bn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #toast{bottom:calc(76px + env(safe-area-inset-bottom))}}
+
+/* इंस्टॉल का सुझाव */
+#ib{position:fixed;inset-inline:12px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:14;margin-inline:auto;max-width:460px;display:grid;grid-template-columns:44px minmax(0,1fr) auto 40px;gap:10px;align-items:center;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:5px solid var(--fill);border-radius:10px;padding:10px 4px 10px 12px;box-shadow:0 8px 30px rgba(10,15,32,.35);animation:ibin .3s ease-out}
+@keyframes ibin{from{transform:translateY(30px);opacity:0}}
+#ib img{width:44px;height:44px;border-radius:10px}#ib b{display:block;font-size:16px;line-height:1.25}#ib small{font-size:14px;line-height:1.35;color:var(--mute);display:block}
+#ib .btn{padding-inline:14px}#ib .x{border:0;background:none;padding:0;min-width:40px;min-height:46px;font-size:18px;color:var(--mute)}
+@media(min-width:761px){#ib{bottom:20px}}
+.hs2{padding-inline-start:24px;margin:0 0 14px}.hs2 li{padding:6px 0;font-size:17px}
+#flt,#howB,#ytM{display:none}
+
+/* फ़ोन: ख़बर पहले, कम स्क्रॉल, अँगूठे की पहुँच में बटन */
+button,a,select,input,.bl{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media(hover:none){.btn:active,.m2:active,.mini:active,.chip:active,.lk:active,.it:active,.yv:active,.da button:active,.tab:active,#bn button:active{opacity:.6}}
+@media(max-width:760px){
+.band{padding-block:28px}h2{font-size:29px}
+#top{padding-block:calc(12px + env(safe-area-inset-top)) 0}.bar{gap:10px}.brand{font-size:25px;gap:12px}.brand span,body[data-mode=m] .brand span{font-size:20px;padding-inline-start:12px;padding-block:3px}#lgM{height:42px}
+.hero{margin-top:12px}.hero h1{font-size:33px;line-height:1.12}#sub{display:none}#rad{margin-top:4px}#radT{font-size:14px;min-height:40px;padding:2px 10px 10px}
+.ar{gap:8px;margin-top:0}.ar .m2{font-size:15px;padding:4px 11px}#arS{font-size:14px}body[data-mode=m] .ar{margin-bottom:18px}
+.soc{grid-template-columns:repeat(4,auto);justify-content:space-between;gap:0 10px;margin:8px 0 12px}.soc a{font-size:0;border-top:0;min-height:44px;display:flex;align-items:center}.soc a{min-width:40px}.soc b{font-size:15px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.5)}
+#ctl{position:sticky;padding-block:6px;box-shadow:0 2px 10px rgba(10,15,32,.08)}#ctl .wrap{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+#wins [data-w=all]{order:-1}#flt{display:inline-block}#flt.act{border-color:var(--fill);color:var(--acc);font-weight:600}
+#ctl .row2{grid-column:1/-1;display:none;grid-template-columns:1fr 1fr}#ctl.on .row2{display:grid}#ctl .row2 select{max-width:none;width:100%}#ctl .row2 input{grid-column:1/-1}
+.t5h .tools{width:100%;display:grid;grid-template-columns:1fr 1fr}.t5h .tools .btn{padding-inline:8px;font-size:16px}
+.grid5{margin-top:18px}.lead{gap:12px;padding-block:18px}.lead h3{font-size:29px;line-height:1.16}.lead .sc b{font-size:44px}
+.lead .acts{display:grid;grid-template-columns:1fr 1fr}.lead .acts .btn:first-child{grid-column:1/-1}
+.rk{padding:14px 0;gap:4px 10px;grid-template-columns:30px minmax(0,1fr) auto}.rk .no{font-size:34px}.rk .acts{margin-top:0}
+#ytM{display:block;width:100%;margin-top:10px}
+#words{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}#words::-webkit-scrollbar{display:none}.pg{gap:24px}
+#feed .row2{display:grid;grid-template-columns:minmax(0,1fr)}#feed .row2 select{max-width:none}#feed .chips{margin-inline:-16px;padding-inline:16px}#more{width:100%}
+#howB{display:block;width:100%;margin-top:16px;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}#how:not(.on) .cols{display:none}
+.ph{padding-top:calc(12px + env(safe-area-inset-top));padding-inline:16px}.ph h2{font-size:24px;line-height:1.22}.ph .cl{top:calc(8px + env(safe-area-inset-top))}
+.da{display:grid;grid-template-columns:repeat(4,auto);gap:6px;margin-top:10px}.da button{padding:4px 4px;font-size:14px;line-height:1.2}
+.tabs{margin:10px -12px 0;gap:0;justify-content:space-between}.tab{padding:8px 9px;font-size:15px}
+.pb{padding:16px 16px calc(32px + env(safe-area-inset-bottom))}
+.pb .seg{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}.pb .seg::-webkit-scrollbar{display:none}.pb .seg button{flex:none;padding-inline:12px}
+#sheet .in{padding-inline:18px;overscroll-behavior:contain}.shh{position:sticky;top:-20px;background:var(--bg);z-index:1;padding-block:8px}
+}
+@media(max-width:374px){.tab{padding-inline:6px;font-size:14px}.da button{font-size:13px}.hero h1{font-size:30px}}
 </style>
 </head>
 <body data-mode="p">
@@ -269,6 +307,7 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
 <nav id="ctl" class="band" aria-label="फ़िल्टर">
  <div class="wrap">
   <div class="chips scroll" id="wins" role="group" aria-label="समय-सीमा"></div>
+  <button class="chip" id="flt" aria-expanded="false" aria-controls="ctl">खोजें</button>
   <div class="row2">
    <select id="cat" aria-label="श्रेणी"></select>
    <select id="lng" aria-label="स्रोत की भाषा"></select>
@@ -293,6 +332,7 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
   <h2>YouTube पर तेज़ चल रहे वीडियो</h2>
   <p class="lede" id="ytL"></p>
   <div class="yts" id="yts"></div>
+  <button class="btn ghost" id="ytM" hidden></button>
  </div>
 </section>
 
@@ -327,6 +367,7 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
 <section id="how" class="band">
  <div class="wrap">
   <h2>स्कोर कैसे बनता है, और इसकी सीमाएँ</h2>
+  <button class="btn ghost" id="howB" aria-expanded="false">पूरी जानकारी देखें</button>
   <div class="cols">
    <div>
     <h3>वायरल-संभावना स्कोर (0–100)</h3>
@@ -384,6 +425,7 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
 
 <div id="toast" role="status" aria-live="polite"></div>
 <button id="nb" hidden aria-live="polite"></button>
+<div id="ib" role="region" aria-label="ऐप इंस्टॉल का सुझाव" hidden><img src="icons/icon-192.png" alt="" width="52" height="52"><div><b>ट्रेंड रडार ऐप</b><small>होम स्क्रीन से सीधे खुलेगा</small></div><button class="btn" id="ibI">इंस्टॉल करें</button><button class="x" id="ibX" aria-label="अभी नहीं">✕</button></div>
 <nav id="bn" aria-label="ऐप">
  <button data-go="top" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M5 10v10h14V10"/></svg>होम</button>
  <button data-go="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>फ़ीड</button>
@@ -950,7 +992,7 @@ const ST=['आइडिया','स्क्रिप्ट','शूट','एड
 const cleanQ=q=>q&&q.id?{id:String(q.id).replace(/[^a-z0-9-]/gi,'').slice(0,40),s:ST.includes(q.s)?q.s:ST[0],at:+q.at||Date.now(),d:/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(q.d||'')?q.d:'',n:String(q.n||'').slice(0,500),it:clean(q.it)}:null;
 let queue=arr(ls.get('tr-queue-v1',[])).map(cleanQ).filter(Boolean),saved=arr(ls.get('tr-saved',[])).map(x=>clean(x)).filter(Boolean);
 let watch=arr(ls.get('tr-watch',[])).map(String),notify=ls.get('tr-notify','all'),scr=ls.get('tr-scr',{})||{};
-let GT=[],HL=null,YT=null;
+let GT=[],HL=null,YT=null,ytAll=false,fltOn=false;const phone=matchMedia('(max-width:760px)');
 let view='all',srt='t',lim=20;
 const saveQ=()=>ls.set('tr-queue-v1',queue),saveS=()=>ls.set('tr-saved',saved);
 const nz=v=>String(v).toLowerCase().replace(/\u093c/g,'').normalize('NFC');
@@ -998,7 +1040,8 @@ function tick(){
  $('#arS').textContent=!booted&&!live?'ताज़ा ख़बरें लोड हो रही हैं…':live?`आख़िरी स्कैन ${ag(ck)}`+(HL?`: ${HL.all} में से ${HL.ok} फ़ीड मिलीं${HL.gt?', Google Trends भी':', Google Trends नहीं मिला'}`:'')+'। यह पेज हर 2 मिनट ख़ुद जाँचता है।':'लाइव डेटा नहीं मिला। दिखाया गया डेटा '+fmtT(new Date(SCAN))+' का है।';
 }
 function wins(){
- const p=pool();
+ const p=pool(),act=!!(cat||lng||qq),on=fltOn||act;
+ $('#ctl').classList.toggle('on',on);$('#flt').classList.toggle('act',act);$('#flt').setAttribute('aria-expanded',on);$('#flt').textContent=act?'हटाएँ ✕':'खोजें';
  $('#wins').innerHTML=W.map(w=>`<button class="chip" data-w="${w[0]}" aria-pressed="${w[0]===win}">${w[1]}<em>${p.filter(i=>inWin(i,w[0])).length}</em></button>`).join('');
 }
 const metaL=it=>`<div class="meta">${badges(it)}<span class="cat">${esc(it.c)}</span><span>${esc(age(it))}</span>${trust(it)}${reg(it).length?`<span>${reg(it).map(x=>LN[x]).join(', ')} से</span>`:''}${facts2(it)}</div>`;
@@ -1093,7 +1136,8 @@ function tube(){
  $('#yt').hidden=!YT;if(!YT)return;
  const L=arr(YT[mode]).filter(v=>v&&v.t&&/^https:\/\/www\.youtube\.com\//.test(v.u)&&!isNaN(Date.parse(v.ts))),n=x=>Math.max(0,+x||0).toLocaleString('en-IN');
  $('#ytL').textContent=(YT.at?`आख़िरी जाँच ${age({ts:YT.at})}, लगभग हर 2 घंटे में।`:'अभी पहली जाँच बाक़ी है।')+(YT.err?` पिछली कोशिश में दिक़्क़त: ${YE[YT.err]||YT.err}।`:'');
- $('#yts').innerHTML=L.map(v=>`<a class="yv" href="${esc(v.u)}" target="_blank" rel="noopener"><h3>${esc(v.t)}</h3><div class="meta"><span class="cat">${esc(v.ch)}</span><span>${esc(age(v))}</span><span>${n(v.v)} व्यूज़</span></div><div class="sc"><b>${n(v.vph)}</b><small>व्यूज़/घंटा</small></div></a>`).join('')||'<div class="empty">पिछले 24 घंटे में इस अकाउंट के विषयों का कोई वीडियो नहीं मिला।</div>';
+ const cut=phone.matches&&!ytAll&&L.length>6;$('#ytM').hidden=!cut;$('#ytM').textContent=`और ${L.length-5} वीडियो दिखाएँ`;
+ $('#yts').innerHTML=(cut?L.slice(0,5):L).map(v=>`<a class="yv" href="${esc(v.u)}" target="_blank" rel="noopener"><h3>${esc(v.t)}</h3><div class="meta"><span class="cat">${esc(v.ch)}</span><span>${esc(age(v))}</span><span>${n(v.v)} व्यूज़</span></div><div class="sc"><b>${n(v.vph)}</b><small>व्यूज़/घंटा</small></div></a>`).join('')||'<div class="empty">पिछले 24 घंटे में इस अकाउंट के विषयों का कोई वीडियो नहीं मिला।</div>';
 }
 function pulse(){
  let L=all().filter(i=>hrs(i)<=24),t='पिछले 24 घंटे';if(L.length<8){L=all();t='सभी मौजूदा विषय'}
@@ -1274,11 +1318,11 @@ function sheet(k,t,h){shK=k;$('#shT').textContent=t;$('#shB').innerHTML=h;const 
 const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 function settings(){
  const seg=(k,v,o)=>`<div class="seg">${o.map(x=>`<button data-${k}="${x[0]}" aria-pressed="${v===x[0]}">${x[1]}</button>`).join('')}</div>`;
- const ios=/iphone|ipad/i.test(navigator.userAgent),perm=window.Notification?Notification.permission:'none';
+ const perm=window.Notification?Notification.permission:'none';
  sheet('set','सेटिंग',`<div class="sg"><h3>मेरे अलर्ट शब्द</h3><p>इन शब्दों वाली ख़बर पर निशान लगेगा और नई ख़बर आते ही सूचना मिलेगी।</p><form id="wF" class="tools" style="margin:0 0 10px"><input id="wI" aria-label="नया शब्द" placeholder="जैसे आरक्षण, लखनऊ" maxlength="40" style="flex:1 1 180px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 12px;min-height:44px;font-size:16px"><button class="btn">जोड़ें</button></form><div class="wd">${watch.map((w,i)=>`<button class="chip" data-wx="${i}" aria-label="${esc(w)} हटाएँ">${esc(w)} ✕</button>`).join('')}</div></div>
  <div class="sg"><h3>सूचना</h3><p>${perm==='denied'?'ब्राउज़र में इस साइट की सूचना बंद है — ब्राउज़र की साइट-सेटिंग से चालू करें।':perm==='none'?'यह ब्राउज़र सूचना नहीं देता। iPhone पर पहले ऐप को होम स्क्रीन पर जोड़ें।':'ऐप खुला हो तो हर 2 मिनट जाँच होती है।'}</p>${seg('nt',perm==='granted'?notify:'off',[['all','हर नया ट्रेंड'],['watch','सिर्फ़ मेरे शब्द'],['off','बंद']])}</div>
  <div class="sg"><h3>रंग-रूप</h3>${seg('th',ls.get('tr-theme',''),[['','डिवाइस जैसा'],['light','लाइट'],['dark','डार्क']])}</div>
- <div class="sg"><h3>ऐप इंस्टॉल</h3>${standalone()?'<p>ऐप इंस्टॉल है।</p>':ask?'<button class="btn" id="ins2">ऐप इंस्टॉल करें</button>':`<p>${ios?'Safari में शेयर बटन दबाएँ, फिर “होम स्क्रीन में जोड़ें”।':'ब्राउज़र के मेनू में “ऐप इंस्टॉल करें” या “होम स्क्रीन में जोड़ें” चुनें।'}</p>`}</div>
+ <div class="sg"><h3>ऐप इंस्टॉल</h3>${standalone()?'<p>ऐप इंस्टॉल है।</p>':ask?'<button class="btn" id="ins2">ऐप इंस्टॉल करें</button>':howTo()}</div>
  <div class="sg"><h3>बैकअप</h3><p>कतार, सेव विषय, स्क्रिप्ट और अलर्ट शब्द एक फ़ाइल में। दूसरे फ़ोन पर वही फ़ाइल लौटाएँ।</p><div class="tools"><button class="btn ghost" id="bkD">बैकअप डाउनलोड करें</button><button class="btn ghost" id="bkU">बैकअप लौटाएँ</button><input type="file" id="bkF" accept="application/json,.json" hidden></div></div>`);
 }
 function newTopic(p){p=p||{};
@@ -1307,9 +1351,29 @@ async function setNotify(v){
 }
 async function swCfg(){try{if(!reg0)return;const c=await caches.open('tr-data');await c.put(new URL('__cfg',reg0.scope).href,new Response(JSON.stringify({notify:window.Notification&&Notification.permission==='granted'?notify:'off',watch,seen:D.p.concat(D.m).map(i=>i.id)})))}catch(e){}}
 async function ping(title,text,id){try{if(!window.Notification||Notification.permission!=='granted')return;if(reg0)await reg0.showNotification(title,{body:text,tag:'trends',icon:'icons/icon-192.png',data:{id},lang:'hi'});else new Notification(title,{body:text})}catch(e){}}
-async function install(){if(!ask)return;const a=ask;ask=null;$('#ins').hidden=true;a.prompt();await a.userChoice;if(shK==='set'&&$('#sheet').classList.contains('on'))settings()}
-window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;$('#ins').hidden=false});
-window.addEventListener('appinstalled',()=>{ask=null;$('#ins').hidden=true;toast('ऐप इंस्टॉल हो गया')});
+/* इंस्टॉल: ब्राउज़र ख़ुद अनुमति दे तो सीधा डायलॉग, नहीं तो उसी ब्राउज़र के सही क़दम */
+const UA=navigator.userAgent,isIOS=/iphone|ipad|ipod/i.test(UA)||(/macintosh/i.test(UA)&&navigator.maxTouchPoints>1),inApp=/FBAN|FBAV|Instagram|WhatsApp|Line\/|; wv\)/i.test(UA),onPhone=isIOS||/android/i.test(UA);
+function howTo(){
+ const S=inApp?['यह पेज किसी दूसरे ऐप के भीतर खुला है, जहाँ इंस्टॉल नहीं होता।',`ऊपर कोने के मेनू (⋮ या …) से “${isIOS?'Safari':'Chrome'} में खोलें” या “ब्राउज़र में खोलें” चुनें।`,'वहाँ इंस्टॉल का सुझाव फिर आएगा।']
+  :isIOS?['ब्राउज़र का शेयर बटन (ऊपर तीर वाला चौकोर) दबाएँ।','नीचे जाकर “होम स्क्रीन में जोड़ें” (Add to Home Screen) चुनें।','“जोड़ें” (Add) दबाएँ।']
+  :['ब्राउज़र के कोने में मेनू (⋮) दबाएँ।','“ऐप इंस्टॉल करें” या “होम स्क्रीन पर जोड़ें” चुनें।','“इंस्टॉल करें” दबाएँ।'];
+ return `<ol class="hs2">${S.map(x=>`<li>${x}</li>`).join('')}</ol>`;
+}
+async function install(){
+ $('#ib').hidden=true;
+ if(!ask){sheet('ins','ऐप इंस्टॉल करें',howTo());return}
+ const a=ask;ask=null;$('#ins').hidden=true;a.prompt();const c=await a.userChoice;if(c&&c.outcome!=='accepted')ls.set('tr-ib',Date.now());
+ if(shK==='set'&&$('#sheet').classList.contains('on'))settings();
+}
+async function offer(){
+ if(!onPhone||standalone()||(window.claude&&window.claude.use)||window.top!==window||ls.get('tr-inst',0)||Date.now()-ls.get('tr-ib',0)<3*864e5)return;
+ try{if(navigator.getInstalledRelatedApps&&(await navigator.getInstalledRelatedApps()).length)return}catch(e){}
+ if(!layers.length)$('#ib').hidden=false;
+}
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;ls.set('tr-inst',0);$('#ins').hidden=false;
+ if(shK==='ins'&&$('#sheet').classList.contains('on'))$('#shB').innerHTML='<p>ऐप इंस्टॉल के लिए तैयार है।</p><button class="btn" id="ins2" style="width:100%">इंस्टॉल करें</button>';else offer()});
+window.addEventListener('appinstalled',()=>{ask=null;ls.set('tr-inst',1);$('#ins').hidden=$('#ib').hidden=true;if(shK==='ins'&&$('#sheet').classList.contains('on'))back();toast('ऐप इंस्टॉल हो गया')});
+setTimeout(offer,1500);
 function go(k){
  if(k==='set'){settings();return}
  if(k==='saved'||k==='feed'){view=k==='saved'?'saved':'all';lim=20;render()}
@@ -1363,7 +1427,7 @@ document.addEventListener('click',e=>{
  if(D2.th!==undefined){ls.set('tr-theme',D2.th);if(D2.th)document.documentElement.dataset.theme=D2.th;else delete document.documentElement.dataset.theme;settings();return}
  if(D2.nt){setNotify(D2.nt);return}
  if(D2.wx!==undefined){watch.splice(+D2.wx,1);ls.set('tr-watch',watch);swCfg();render();settings();return}
- const F={shX:back,set:settings,'new':()=>newTopic(),qn:()=>newTopic(),ics,csv,ins:install,ins2:install,ntf:()=>setNotify(notify==='off'?'all':notify),
+ const F={shX:back,set:settings,'new':()=>newTopic(),qn:()=>newTopic(),ics,csv,ins:install,ins2:install,ibI:install,ibX:()=>{ls.set('tr-ib',Date.now());$('#ib').hidden=true},ytM:()=>{ytAll=true;tube()},howB:()=>{const o=$('#how').classList.toggle('on');$('#howB').setAttribute('aria-expanded',o);$('#howB').textContent=o?'छिपाएँ':'पूरी जानकारी देखें'},flt:()=>{if(cat||lng||qq){cat=lng=qq='';$('#q').value='';fltOn=false;render();return}fltOn=!fltOn;wins();if(fltOn)$('#q').focus()},ntf:()=>setNotify(notify==='off'?'all':notify),
   brf:()=>share(briefTxt()),brl:()=>say(t,brief().map((i,n)=>`${n+1}. ${i.t}।`).join('\n')),more:()=>{lim+=20;render()},
   dSv:()=>toggleSave(cur.id),dQ:()=>{add(cur.id);dAct()},dSh:()=>share(shareTxt(cur)),dWa:()=>{const a=document.createElement('a');a.href='https://wa.me/?text='+encodeURIComponent(shareTxt(cur));a.target='_blank';a.rel='noopener';a.click()},
   tpO:tpOpen,scL:()=>say(t,$('#scT').value),scC:()=>copy($('#scT').value),scR:()=>{delete scr[cur.id];ls.set('tr-scr',scr);body()},

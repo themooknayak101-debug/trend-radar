@@ -99,6 +99,8 @@ QUERIES = {
 # हर खोज ≈ 101 यूनिट; 6 खोज × दिन में 12 बार ≈ 7,300 (मुफ़्त सीमा 10,000/दिन)। बढ़ाएँ तो TR_YT_EVERY_HOURS भी बढ़ाएँ
 YT_QUERIES = {"p": [("hi", "न्यूज़", "राष्ट्रीय"), ("en", "India news", "राष्ट्रीय")],
               "m": [("hi", "दलित", "दलित"), ("hi", "आरक्षण", "आरक्षण"), ("hi", "आदिवासी", "आदिवासी"), ("hi", "अंबेडकर", "अंबेडकर")]}
+YT_STORY = 2                                                 # एक ही ख़बर के अधिकतम कितने वीडियो
+YT_VER = 2                                                   # सूची बनाने का नियम बदले तो बढ़ाएँ: अगले रन में तुरंत नई जाँच
 YT_SHOW = 12                                                 # डैशबोर्ड की YouTube सूची में हर अकाउंट के कितने वीडियो
 
 TAGS = {
@@ -400,7 +402,7 @@ def yt_get(path, **params):
 
 def youtube(q, lang, cat, news=False):
     s = yt_get("search", part="snippet", q=q, type="video", regionCode="IN", relevanceLanguage=lang,
-               publishedAfter=iso(NOW - dt.timedelta(hours=LOOKBACK_H)), order="viewCount", maxResults=25,
+               publishedAfter=iso(NOW - dt.timedelta(hours=LOOKBACK_H)), order="viewCount", maxResults=50,
                **({"videoCategoryId": "25"} if news else {}))   # 25 = News & Politics
     ids = [i["id"]["videoId"] for i in s.get("items", []) if i.get("id", {}).get("videoId")]
     if not ids:
@@ -420,11 +422,48 @@ def youtube(q, lang, cat, news=False):
     return out
 
 
+# भारतीय लिपियों के यूनिकोड खंड एक जैसे क्रम में हैं, इसलिए एक तालिका से सबका व्यंजन-ढाँचा: “हसीना”, “হাসিনা”, “Hasina” → hsn
+INDIC = dict(zip(range(0x15, 0x3A), "k kh g gh n c ch j jh n t th d dh n t th d dh n n p f b bh m y r r l l l v sh sh s h".split()))
+INDIC.update({0x02: "n", 0x01: "n", 0x5B: "j", 0x5C: "d", 0x5D: "dh", 0x5E: "f"})
+
+
+def skeleton(w):
+    out = "".join(INDIC.get((ord(ch) - 0x900) % 0x80, "") if 0x900 <= ord(ch) <= 0xD7F else ch for ch in w.lower())
+    out = re.sub("[aeiou]", "", out.replace("ph", "f").replace("w", "v").replace("z", "j"))
+    return re.sub(r"(.)\1+", r"\1", out)
+
+
+YT_COMMON = {skeleton(w) for w in """live news breaking latest today update updates headlines watch video shorts short viral trending reels full india indian bharat hindi
+hindustan breakingnews khabar samachar december january report exclusive speech debate parliament lok sabha session government minister court supreme
+modi rahul gandhi yogi akhilesh yadav congress bjp delhi bihar uttar pradesh market aaj tak ndtv abp zee republic channel shortsfeed
+dalit adivasi tribal reservation ambedkar jaibhim babasaheb bhimrao caste rights samaj quota
+भारत समाचार खबर खबरें मुख्य ताजा लाइव वीडियो दिसंबर जनवरी संसद लोकसभा सरकार मंत्री राहुल गांधी मोदी योगी अखिलेश यादव कांग्रेस भाजपा बीजेपी
+दलित दलितों आदिवासी आदिवासियों आरक्षण अंबेडकर आंबेडकर बाबासाहेब संविधान समाज विपक्ष सांसद""".split()}
+
+
+def by_story(rows):
+    """व्यूज़/घंटा के क्रम में, पर एक ख़बर के YT_STORY से ज़्यादा वीडियो नहीं। दो ख़ास शब्द साझा = एक ही ख़बर, लिपि चाहे जो हो।"""
+    rows = sorted(rows, key=lambda c: -c["vph"])
+    keys = [{k for k in map(skeleton, toks(c["title"])) if len(k) >= 3 and k not in YT_COMMON and not k.isdigit()} for c in rows]
+    story = list(range(len(rows)))
+    for i in range(len(rows)):
+        for j in range(i):
+            if len(keys[i] & keys[j]) >= 2 and story[i] != story[j]:
+                a, b = story[i], story[j]
+                story = [b if x == a else x for x in story]
+    out, n = [], Counter()
+    for c, k in zip(rows, story):
+        n[k] += 1
+        if n[k] <= YT_STORY:
+            out.append(c)
+    return out
+
+
 def youtube_all(prev):
     """पिछली सफल जाँच को YT_EVERY_H घंटे हो गए हों तो सारे वीडियो लाओ।
     घड़ी का घंटा नहीं देखा जाता: GitHub का शेड्यूल देर से चलता है और तय मिनट चूक जाता है।
     लौटाता है: (विषय बनाने के लिए ताज़ा वीडियो, डैशबोर्ड की सूची व स्थिति)।"""
-    state = {"at": prev.get("at"), "err": "", "p": prev.get("p", []), "m": prev.get("m", [])}
+    state = {"ver": YT_VER, "at": prev.get("at") if prev.get("ver") == YT_VER else None, "err": "", "p": prev.get("p", []), "m": prev.get("m", [])}
     if not os.getenv("YOUTUBE_API_KEY", "").strip():
         print("YouTube: key नहीं मिली")
         return {}, {**state, "err": "noKey"}
@@ -447,7 +486,7 @@ def youtube_all(prev):
         show = [c for c in got[mode] if mode == "p" or m_cat(c["title"], c["title"], c["lang"])]
         if show:
             state[mode] = [{"t": c["title"], "ch": c["source"][:-len(" (YouTube)")], "u": c["url"], "ts": c["ts"], "v": c["views"], "vph": c["vph"]}
-                           for c in sorted(show, key=lambda c: -c["vph"])[:YT_SHOW]]
+                           for c in by_story(show)[:YT_SHOW]]
         found = len(got[mode])
         got[mode] = sorted(got[mode], key=lambda c: -c["vph"])[:20]   # विषय-सूची वीडियो से न भर जाए
         print(f"YouTube [{mode}]: {found} वीडियो मिले, {len(show)} विषय के")
