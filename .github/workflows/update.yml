@@ -2,7 +2,7 @@ name: ट्रेंड रडार — ऑटो अपडेट और प�
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # हर 30 मिनट (UTC). बदलना हो तो यहाँ बदलें, जैसे "*/20 * * * *"
+    - cron: "7,27,47 * * * *"   # घंटे में 3 बार (UTC)। पूरे/आधे घंटे पर GitHub में भीड़ रहती है और रन देर से चलता है, इसलिए ये मिनट
   workflow_dispatch: {}       # Actions टैब से हाथ से चलाने के लिए
   push:
     branches: [main]          # index.html वगैरह बदलने पर साइट तुरंत दोबारा प्रकाशित हो
@@ -77,3 +77,28 @@ jobs:
         run: sleep 20
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  notify:
+    needs: [update, deploy]   # साइट पर नया डेटा पहुँचने के बाद ही सूचना
+    if: always() && github.event_name != 'push' && needs.deploy.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    env:
+      PUSH_1: ${{ secrets.PUSH_1 }}   # हर डिवाइस का कोड: डैशबोर्ड → सेटिंग → सूचना
+      PUSH_2: ${{ secrets.PUSH_2 }}
+      PUSH_3: ${{ secrets.PUSH_3 }}
+      PUSH_4: ${{ secrets.PUSH_4 }}
+      PUSH_5: ${{ secrets.PUSH_5 }}
+      PUSH_6: ${{ secrets.PUSH_6 }}
+      TR_TEST: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}   # हाथ से चलाने पर जाँच-सूचना ज़रूर जाए
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: नए विषयों की सूचना भेजें
+        run: |
+          if [ -z "$PUSH_1$PUSH_2$PUSH_3$PUSH_4$PUSH_5$PUSH_6" ]; then echo "कोई डिवाइस नहीं जुड़ा"; exit 0; fi
+          pip install -q "pywebpush>=2.0"
+          python scripts/notify.py
