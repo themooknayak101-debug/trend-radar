@@ -1,6 +1,163 @@
 {
- "scan": "2026-12-29T20:28:45Z",
+ "scan": "2026-12-29T21:25:40Z",
  "p": [
+  {
+   "id": "a3b0174e6d0",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2026-12-29T20:03:43Z",
+   "l": [
+    "en"
+   ],
+   "t": "क्यूबा पर अमेरिकी हमला: लाइव अपडेट: संयुक्त राष्ट्र सुरक्षा परिषद की आपातकालीन बैठक में अमेरिका और क्यूबा के शीर्ष राजनयिकों के बीच हवाई हमलों को लेकर तीखी नोंक-झोंक हुई",
+   "s": "The Hindu (अंग्रेज़ी) की रिपोर्ट के मुताबिक: क्यूबा पर अमेरिकी हमला: लाइव अपडेट: संयुक्त राष्ट्र सुरक्षा परिषद की आपातकालीन बैठक में अमेरिका और क्यूबा के शीर्ष राजनयिकों के बीच हवाई हमलों को लेकर तीखी नोंक-झोंक हुई। मूल शीर्षक: “U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 12,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "क्यूबा पर अमेरिकी हमला: लाइव अपडेट:…",
+   "en": "U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes",
+   "keys": [
+    "विदेश",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: क्यूबा पर अमेरिकी हमला: लाइव अपडेट: संयुक्त राष्ट्र…",
+    "विदेश से जुड़ी बड़ी ख़बर — क्यूबा पर अमेरिकी हमला: लाइव अपडेट: संयुक्त राष्ट्र…",
+    "क्यूबा पर अमेरिकी हमला: लाइव अपडेट: संयुक्त राष्ट्र… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "The Hindu: क्यूबा पर अमेरिकी हमला: लाइव अपडेट: संयुक्त राष्ट्र सुरक्षा परिषद की आपातकालीन बैठक में अमेरिका और क्यूबा के शीर्ष राजनयिकों के…",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "क्यूबा पर अमेरिकी…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "The Hindu",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWpGQ0dTV3ppTFBHTElKRmtqQzJlOW5UNEpIc1dTMUVRR0QwUE41blVTcEJES2FkeTFfWlZJM2ZHelR0TnpueXBXYjBJVmNEc01TYVQtQU9ZN29la2FtSjhqLXM2Y0ZfeklKUmtIenk0MG4wc0NvTV9lM2pvTGtyZzZGakNtUVNtaXdtYmxEd2UzS2tUNFFscXFWTnJFOVJUelkwd3puZ3dlTHE2UHlGMk10Ni0yWmxQLW9HMndHOFczZXNvem9MTUVybnRsQzBsaTN5dGlpVnVqX00?oc=5",
+     "en",
+     "U.S. attack on Cuba LIVE updates: Top U.S., Cuban diplomats spar over airstrikes at emergency UN Security Council meeting"
+    ],
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wNnpwSWNaNHRkX05BakU3d3Juc3dqR19meE1WU3dZVXo2ZmlBOEk2OUhKY0NXMldCU2UwRmJ5M0ZUc0E3dWg0SkttU1pma1E5cUxGcHNwVDJMZjA?oc=5",
+     "en",
+     "US strike on Havana in maps and images"
+    ],
+    [
+     "news",
+     "The Guardian",
+     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMnhwZzcyLTJhOS1Na2lPNXJURkdmOHh1c29jcDlHS0RRQjYxVjNzZTEybkx3Q29UUTh6SkN5a2ZxakNqR0lsWGZzbzRqb1UxRFpfRTY1RVBNOXIzZ2pVVmlMdFZhVndyRDVMRzVZb3JXMGpoWWUxVXBzckVoUTd6WkxkRVhSd0pMdkFhWmo5MlJsTXRsWFA2QmF2OEI2ckliZ1lJRmRyd3U4MWRZNTJoQU5zemJrbmlOSi16MkRMWlZCbXc3b2dYbU5oWHBUZTVBUkNNSXZfSEc1a3RfOGVBY01ZN29mSXlOUE9VbmpR?oc=5",
+     "en",
+     "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live"
+    ],
+    [
+     "news",
+     "WSJ",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT25GeWpQNjZkLWNtZ0ZuQ2hsX3hrcjVFX19IUVJSd1l3V2ZlN2VIZ3YyYndRVTRLazh6c0dhT21RLXgzclVkdUh3Tmhwd0VybXRFMGE3YzdOaExPQlU4VGVFM0NvQk1SbDh1Ymk4Vmt5ZDFlR3YxRjdDQ1NKTmUzSFVDUU9kaUVOM2JZOFc3bE5vQ2w1WURrd0RuRThaMVk?oc=5",
+     "en",
+     "The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba"
+    ],
+    [
+     "news",
+     "U.S. Embassy in Cuba (.gov)",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVGFTTTctWWFMOGtOdWs1LXRmLU5GLS1tdnhrTi1GYlV5OWVnR252ODdYWU5neHl6MnhYTm44enNIZnIzSXlfSTNBcndXM1JZX3ZxcUFYNWFEWkVOeE52ZHVWeEhkZ0hNZ050Q0dsbEp5TFFLbkdrZW1TajA5cVAzUjJR?oc=5",
+     "en",
+     "Security Alert, U.S. Embassy Havana (December 28, 2026)"
+    ],
+    [
+     "news",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR3ZRNy1FbWpyaDdPVnpQN0kyR3BoeVFUUERBTTBOUlAxcGpsdDUtV3ctZkZMeS1CQ3dmSm1PUV9yb2xUMnl3RUR5Sk4za1lPeE1jVF83UVVKVEQxTDBnU1JoaUlzVm1NMzBIc1hDTzQ1Zldnb0gtcW1XWTRTWUtoazJRaDZvOVVkdGE2ODROam13ekFudmpOMDNHQVBDSml6NFhPNWhSSHdUaDh0TGpGTFo0X252OTVOZlp0bTI4RGZUZlUtRmgwU3AtRVpHTjRXM0FJWWNURURKc1ZDTFpZUEo5bw?oc=5",
+     "en",
+     "‘He got a taste for blood’: The strategy, backroom talks behind Trump’s Cuba attack"
+    ],
+    [
+     "news",
+     "UN News",
+     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yWkUwaDlaRzZoY0Rjakk2OEFCTE04bjYyR20xWXFBbmRmR2ZXdW5HX2lmeDlmanFISEFzelREeFBQMjBNRWtKUVo5aHI2cm5HY2RwTDJ3VQ?oc=5",
+     "en",
+     "Security Council LIVE: US attack on Cuba"
+    ],
+    [
+     "news",
+     "Al Jazeera",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGhVNTF2UUYxSENIRE15YUJPUUJqUjZEVVd0cnJfNE1zbWZEZmVKSzB4RXR2czJOVFVWSkRSMUpyYmplZ3puQi02OEtTUC13c1Y2TkZzdmdkc2VSVUN5cVdaNDJsX1hfVUNmVEN0OWtTZklyd1ZRcHliSDRMdGdPeWVYRHRpM2FhX0QwaHRjRzNCTlhTRUxiQjlmNEMxM09RWWdtMFlR0gGrAUFVX3lxTE4tQzBEYkxjR0lxME1TSmY1WTNHWkQ1bVV6dkhUZl9tMnZRRG1wYnU2ZUR6cl9NcExZcENkbkZEOU1pWnJWSGF5YUVaaFRxSjlPOWJ6aWtSMFBiWm8tYzFVbEhsZElONE5sTFd0RDhlWWxDZDZybFV1cldfVWtVT05ZWDdFcDgzSnJCdEcydVBJdlkzMlhqU0xZWG0zeFg5X2ZzWkcxcW0xejFjSQ?oc=5",
+     "en",
+     "What’s driving Marco Rubio, mastermind behind US strike on Cuba?"
+    ],
+    [
+     "news",
+     "The New York Times",
+     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rUG9ybGhLcGFOS2JQc01NWl9PancyOFRHdjFiMzVBdl9mNHh1WWoyOExHNENMeFFlQktGams0LW41VUVLRVpzS3d1Wm5mX2Rpa2prUlU4NTBrSkRnLUl3aUhaWU16bndvN2tuVTlwZjJURDA4RHc?oc=5",
+     "en",
+     "Cuba Live Updates: World Leaders Denounce U.S. Strikes as Trump Warns He’s ‘Not Finished’"
+    ],
+    [
+     "news",
+     "Al Jazeera",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVVPaDFGNjM4c2lQVnVNQlFtZ1Y3WVJMTnNTTWxMZEhPaUg1NHAyeERZREFiUmJtQzYxSWgtWjZDMXpTeVRGZmZNWUpSRWVDcGoxYk1Zb0dqRnV1RlM4MmhQZGROWmpuVW1mMkVXQjl1R2xhY1YwVEVKR0NBeEo3UGs3NGJYWWtIV2pWQ3VfUDZibkR0aVJFS2w3UDVnay1jbTlFRGVlS09GMEZpQ0hrRGRXbjZZTWtCckt4YdIBwgFBVV95cUxOX1QtR3NKY2JmMjRna0lMTUhYLUVlN2h6WVdKSEJZR3Q3Z1JoN3NCamxqZVNqSlpxS3VJeG1pcTVTZHBZWklWb2pmNDE1UzNnU0oxeXBmYVlpdE5yMVgwUnJCRGkzcTZVOXBkbHBVR1B5cUdtYXhOMmFFQndvODZrTE1uV0RDMFlTZWVsa0pQc0VLNTd0M1NBMTRkYjd5ZXVWX2h1VjkyUkpUQmZEak1pZ0hZd2c2aXVKYjBMVnF0b2tKUQ?oc=5",
+     "en",
+     "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit"
+    ],
+    [
+     "news",
+     "Telegraph India",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM29CUks4c3U0TWJ1b2gxcEc5RlhrakdkbXZGRlVybDl1NFU3dTB1WUFmSlZ0d0NENXRkaHRGa1dob1VhQ2tna0I5NmV0QUZNczdjUXRGZkgwUTdfUDJERWhKR284WVM5ZWplOWg3Z2Qyc05sQWtRY1BabTd2WWdkNnBsa2lwaWpyQnMyZkhhemMzdWRXTzMxMjNEQnVHcURwRlJUcXdUMFlCY1pKQlFJVHNmV3JQaW40SmdEdG8yOGlBOHdvX3prbWZsSnE1ZzRKRS1LMTRn0gHbAUFVX3lxTE5sMmpHWVR1NHVyWTV2ZFNTRVo3d1prS1paNHJMMGg4ajBuUHgteENtbGhRRTZvMHZOc1JNcVFDSG5tb2REUUt5QXNNU0ttd2hPWHVlZDlVSHZvb2NDc1pvbXNNY1hkVWVCQzVJTWxDQmNydkNwT2R2eWxSbm5rLWUyS0lNLUxjVnlXZmxBWmQ2MVRtbzdHUkl1YVNlWHR1aFZ2UmxvN1lNTFBiOVdlT0lYZzJpcjJNT29wZUdTYkkxOXByR3VDZ01KTllqbFFsWXJTajFYQmZHSU5lQQ?oc=5",
+     "en",
+     "Drones, missiles, Monroe Doctrine: US President Donald Trump lists reasons for Cuba airstrikes"
+    ],
+    [
+     "news",
+     "Financial Times",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2hQcHp0UkpWRFlXXzU3ek5EcUpxS2xwT2tyOEVsWUJ3WExqOXZEeHpLX2FwS3pzTkUtY2w0c181cTlKTF9CblZROW5weU1LVVl6U3NocTZYak9zTDluc3ZGY0NpZm9yVzFoQWdYRW1rQWkwaXRGRDlyY1ZSb0psd1d2aDk?oc=5",
+     "en",
+     "World leaders intensify condemnation of US strikes on Cuba"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "12 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "12 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-29T08:29:09Z",
+     5
+    ],
+    [
+     "2026-12-29T09:37:48Z",
+     7
+    ],
+    [
+     "2026-12-29T12:31:43Z",
+     11
+    ],
+    [
+     "2026-12-29T14:33:31Z",
+     12
+    ]
+   ]
+  },
   {
    "id": "a525360113e",
    "auto": 1,
@@ -339,6 +496,159 @@
    ]
   },
   {
+   "id": "a1740ed8633",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-29T18:53:10Z",
+   "l": [
+    "en"
+   ],
+   "t": "Google का कहना है कि डेटा ब्रीच में हैकर ने Gemini के दो AI मॉडल का कोड चुरा लिया",
+   "s": "Reuters (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Google का कहना है कि डेटा ब्रीच में हैकर ने Gemini के दो AI मॉडल का कोड चुरा लिया। मूल शीर्षक: “Google says hacker stole code of two Gemini AI models in data breach”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 11,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Google का कहना है कि डेटा ब्रीच में…",
+   "en": "Google says hacker stole code of two Gemini AI models in data breach",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Google का कहना है कि डेटा ब्रीच में हैकर ने Gemini के दो…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Google का कहना है कि डेटा ब्रीच में हैकर ने Gemini के दो…",
+    "Google का कहना है कि डेटा ब्रीच में हैकर ने Gemini के दो… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Reuters: Google का कहना है कि डेटा ब्रीच में हैकर ने Gemini के दो AI मॉडल का कोड चुरा लिया",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Google का कहना है कि…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Reuters",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+     "en",
+     "Google says hacker stole code of two Gemini AI models in data breach"
+    ],
+    [
+     "news",
+     "The Guardian",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5",
+     "en",
+     "Cyber-attackers steal code linked to Google’s Gemini AI models"
+    ],
+    [
+     "news",
+     "Bloomberg.com",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+     "en",
+     "Google System Breached by Hacker Who Stole Gemini AI Code"
+    ],
+    [
+     "news",
+     "Telegraph India",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQlFxbGZQVWl5VGVsc21pNmVTNjVRbE9tUVpTeUdBRGt2VTUzZ05EUC13dF9qbFE4ak95bXhKNU41ODJPb09KTXVaQktIUVJUM216LWhiWUtZX3h4MFgzekFCTEdwV0xWeHJESUdodTEwZ2Fld1EtaXBwY05mb2hJaUl4YXNaRFdpbFQ5eEdkUWJvV3hTYWVqU21lbVM1eFV6YmtFSW5EajctSkRnV1JJc19GbzQ3b2hGanItMlFCSHBvMHdDTUl6NXV5QU3SAdIBQVVfeXFMT2ZodTZQRm1pZHNZVXJVRFpvNC1RbHQ1elJ3bVgyOUdOOVpmaE55dV9Mdk1hdXJIbVIycGRoMHZFZWNHMU9ta18tTDFybTZqd0VFNDZHN0JCNTZkQTRZVjJ0Wnk4RmZoanhpblJaMHBGbThIeFdtX1pqaGliRUtwRHd1MUJNRGppeDVrVG84cUlWeDcwZ1ktUnFyU0V1Y3U5UnIwTVNPd2FSR2pzQktidFFWZ2dRUG54cjdKRUdBSVdWdlppVlluZlpIbHZKemUtS0JB?oc=5",
+     "en",
+     "Google reports breach of cloud testing environment, code from two Gemini AI models stolen"
+    ],
+    [
+     "news",
+     "Inshorts",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHcwMnFPLWV6LVhnRnJacG5BVmJIUTNtMUhobUowb1kyalpuZVBNcVdveGFuTjhSalRjVndJNHpsdDNFbFVCcmFtemVaS0FhSjRhZnNOTkg1OFpwaXg1R2hHVGtpQm1ZZjkwZVJfT1QyNEN0aHNTV3NOcEpXNTlYY1BjYjBMb2pLTUxXVmQwTXhaWHdYdW1hN3FHZ2lQeTg2NmFFYkxFNEtJUQ?oc=5",
+     "en",
+     "Gemini code theft fuels scrutiny over AI testing and encryption"
+    ],
+    [
+     "news",
+     "The Hacker News",
+     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
+     "en",
+     "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+    ],
+    [
+     "news",
+     "CNBC",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
+     "en",
+     "Google says attacker stole code of Gemini AI models in cyber breach"
+    ],
+    [
+     "news",
+     "Yahoo Finance",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzRsTm5lVkp1SndjclNLMDdsUEl2aHF6TWstaFJIN1dDQnFQSXMtbUtkVFpua3lNdHhscjV0bGhzQUFKMGhzSk1hbTdsUmVncGNvWjZTY3IxY3RkSFFETmRQUEhkVm44MENZU2RYa1gtcWJLWnJBUEhsSmdjU2NhU0pCX2VjNHBLMzVJVjNNaHpWSlA0SFMzWGZJcUZydFFJNzVEemI0NTdid0hSaW5KeHRxVQ?oc=5",
+     "en",
+     "Google says hacker stole code from 2 Gemini AI models"
+    ],
+    [
+     "news",
+     "Rediff.com",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY29nYmc3WWFuVFNGOVlSNUNVM3pSTlVBQkJxWm9WMWIzaV9HMzI2Y0NiblIzR3dabUNUa1ZiNjJObFlmcEdNV0U5N29oc2dsdkpveTU4WmRaLVIwOGp3OUpnLTdGaFd5end5NWxZR2lfR1E1NGlROEV0cjFleTJnNUF2N054Vm96TDA5UVRUejBxenFlM0J5dXJxaUF4ZXVDLWV2d3BQSjNKLWUyNXhQWWg0SDI4ckthYTNnVDhnTEdaUlBRR1VIUEJrWlN2Z3Fh0gHTAUFVX3lxTFAxeDEyd3ZKSVpVSnA1dTg5ZmUwUzBSWENrSGxrZ1AwY25udG9HaWlOajE1Y2RjRTQ1OXZnaTl5eUJnREhVZ194MjAxRGM2dUV0OVNUMDdOZXk4UnVabXNCVTlWLTFRbG5wdG9pQjZ0UURNakhEZVBkN1MwUzF0QTc5YWdLaUdwXzZPOWhKanJSbWE0Q3dXRXQzZ1JCcjJVYzFZblliVGZMbVdCcWEtTlBkTmxtbVVSWVdKUjZLUG9hWEdmaV9NUFhPM294bllBcVNkajg?oc=5",
+     "en",
+     "Google confirms Gemini AI code theft in cyberattack"
+    ],
+    [
+     "news",
+     "BleepingComputer",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
+     "en",
+     "Google confirms hackers stole Gemini 4 AI model code in breach"
+    ],
+    [
+     "news",
+     "NDTV",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaGR2aGYwd3RXWlJJS1RFd1BOMlhjU2VJRVlYQ3FWckdCSWFRNXhMOVhoVW1GbjkzSGFuUGJ5SlFHTUprTDRFMl9xdE9kTjFHcFBaZmY0R3VIdTVXYjhRUFpHQkRXZ0pwRGpKTWJVRVhPMjAxSlM4eXZEMDhjb0tKbjBHSlppeXZMN0NvNUNYZkJqTkZGbzJBMnlvZEZBdE1ORWduUHd0UFFPSXl3bUpmOUt1dUprSDFIc2ZtZjQxblpKUkE?oc=5",
+     "en",
+     "Google Says Gemini AI Models' Code Stolen. Hacker Used Employee Credential"
+    ],
+    [
+     "news",
+     "Rediff.com",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZktyaVF3MC0zckJZUzR6dGREZnZnWUVMNEpfVEU2RWRrVXVIYUZFNG1JNXVrS1p0eU1JdEgtdHBjX0dwTlctV2tLUnA0T1lBSXotbnNmWlV4U0RHQ1FRQWZoSWtGUzg4WlhhQzM4U2dYV0hWbi1kZWhKUU5CVDNkR2g3dDhWZjBsNng1VUpuckZBY0QyV2FwTFRLOUFBS1ZNQjZlbW16Ymdvc0JXN1E3WENJdjZwaGVZeUMzRWN1QkU5NGN0bE40c1JUeENQd9IB0wFBVV95cUxQMXgxMnd2SklaVUpwNXU4OWZlMFMwUlhDa0hsa2dQMGNubnRvR2lpTmoxNWNkY0U0NTl2Z2k5eXlCZ0RIVWdfeDIwMURjNnVFdDlTVDA3TmV5OFJ1Wm1zQlU5Vi0xUWxucHRvaUI2dFFETWpIRGVQZDdTMFMxdEE3OWFnS2lHcF82TzloSmpyUm1hNEN3V0V0M2dSQnIyVWMxWW5ZYlRmTG1XQnFhLU5QZE5sbW1VUllXSlI2S1BvYVhHZmlfTVBYTzNveG5ZQXFTZGo4?oc=5",
+     "en",
+     "Google confirms Gemini AI code theft in cyberattack"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "11 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "11 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-29T16:33:00Z",
+     5
+    ],
+    [
+     "2026-12-29T17:29:56Z",
+     8
+    ],
+    [
+     "2026-12-29T21:25:40Z",
+     11
+    ]
+   ]
+  },
+  {
    "id": "ac3051fd409",
    "auto": 1,
    "c": "विदेश",
@@ -348,7 +658,7 @@
    ],
    "t": "सैमसंग ने अमेरिका में गैलेक्सी बड्स में हियरिंग एड, हियरिंग टेस्ट और नॉइज़ प्रोटेक्शन की सुविधाएँ जोड़ीं",
    "s": "Arageek (अंग्रेज़ी) की रिपोर्ट के मुताबिक: सैमसंग ने अमेरिका में गैलेक्सी बड्स में हियरिंग एड, हियरिंग टेस्ट और नॉइज़ प्रोटेक्शन की सुविधाएँ जोड़ीं। मूल शीर्षक: “Samsung brings hearing aid, hearing test and noise protection to Galaxy Buds in the US”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
+   "n": 6,
    "v": 0,
    "top": 1,
    "gt": 0,
@@ -415,10 +725,117 @@
     ],
     [
      "news",
+     "AndroidPure",
+     "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6N2VhVlAzb2czbEFjaWVZdUxTT0xPVUJaWldvNkp0dkM1ZzA0b0k5cmdQRmh3d2ZVM3ZUZHNxUmdPaXNFdjc5eDhkanBEM2gxU2lpY0I1Tnc2OFdGSnh4bS03UVo0SWg2YVZkZ3JiV0E?oc=5",
+     "en",
+     "Galaxy Buds Hearing Aid Is Live in the US: How to Turn It On"
+    ],
+    [
+     "news",
      "MLQ.ai",
      "https://news.google.com/rss/articles/CBMilwFBVV95cUxORmJZTFVzWlZwMXhaZzRZSGItdGg2dzUtMEk3aXgzT056X053WVVrWFBoeXhNeUdTT2gyNWtLYXM3cmRYTDNiTFFDaW5nVFFwZmFLWjgzbk1vSWQ5YXhwMlNqZTRENEtlWjFnRThjQlI5bDg2ZUZsLTR3N2VGTGI5UEgwa2pDS1JWWGhfdWhDY3dQR2dJZ1JR?oc=5",
      "en",
      "Samsung turns on FDA-cleared hearing aid mode for Galaxy Buds in the US"
+    ]
+   ],
+   "e": 95,
+   "sig": [
+    "6 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-29T20:28:45Z",
+     5
+    ],
+    [
+     "2026-12-29T21:25:40Z",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "af87c325501",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-29T18:31:45Z",
+   "l": [
+    "mr"
+   ],
+   "t": "WTC Point Table: दक्षिण अफ्रीका ने पहली टेस्ट में मिली हार का बदला लिया, इंग्लैंड को दी करारी शिकस्त",
+   "s": "ABP Majha (मराठी) की रिपोर्ट के मुताबिक: WTC Point Table: दक्षिण अफ्रीका ने पहली टेस्ट में मिली हार का बदला लिया, इंग्लैंड को दी करारी शिकस्त। मूल शीर्षक: “WTC Point Table : दक्षिण आफ्रिकेनं पहिल्या कसोटीतील पराभवाचा वचपा काढला, इंग्लंडवर दणदणीत”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "WTC Point Table: दक्षिण अफ्रीका ने…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "मराठी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: WTC Point Table: दक्षिण अफ्रीका ने पहली टेस्ट में मिली हार…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — WTC Point Table: दक्षिण अफ्रीका ने पहली टेस्ट में मिली हार…",
+    "WTC Point Table: दक्षिण अफ्रीका ने पहली टेस्ट में मिली हार… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "ABP Majha: WTC Point Table: दक्षिण अफ्रीका ने पहली टेस्ट में मिली हार का बदला लिया, इंग्लैंड को दी करारी शिकस्त",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: मराठी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "WTC Point Table:…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "ABP Majha",
+     "https://news.google.com/rss/articles/CBMikwJBVV95cUxPc2xYR3pQWUo2T1c1RlJhbEpuUHhGTXFSNjlhMnlHaWU1Mk5HQTFIRGVJMWI3QnB2SXlybUZvUzQzeTB4RnZGc1VjLTVPQmd3dW9FX0ZpelhFRW1ZaGUyU2laWWgzZmNPTkRSOTVKNWo4bURwbmJOWDJlajg0bEJsdDVIUk5LcDlVRjF1TUIyblU4RnVMQnZDWjVId1RlbFkzR0Q4b3dpd0hkWVpJY2szbW96SzJyb2l2UG5icmlQenBkS0ZHQVJHZU0zTU1xRXhJMGlzX3lIbDI1c0hqZWNwelFiM3hzMloyckhqZFVlOV9ORElVc1NORTNZaXlTUVItTTdjaTFJcDhFTF9aRy0tY1pqZ9IBmAJBVV95cUxNcXJiWnpnX0U1aG9INW8yMFg1UU0yWFhxZ2QyU2pHcDItY3lyWFNZbGNsSmFCNno3aVNxVmljSURPd3NxMmx2akFCWk5HNmtRTGNTaUtRSG90VTBJZ3M4bHN4QXRscU1UR1RPZE1maTJrYl9sYjlUNVF2Q05sd0pZa2lfX1pLamFqUHJYNmYxTzZpZVdWbzdadFh4ZHVNemtQWnFzUzdPZ1EyUG5rbUUtcVIxSElJbWtBcjBuTVJaUXJSRFJsWVVyOVBNVGVlelNNT1pnRUlSd3JaT2ZFZ0ZWSG1nM0VkaENKYTBmVk1nUmZKbGMwQ3otNm9mdW1zdzdWbnMwbjNqR1NnRTlTMzFzU1FsdXFLeTlU?oc=5",
+     "mr",
+     "WTC Point Table : दक्षिण आफ्रिकेनं पहिल्या कसोटीतील पराभवाचा वचपा काढला, इंग्लंडवर दणदणीत"
+    ],
+    [
+     "news",
+     "Maharashtra Times",
+     "https://news.google.com/rss/articles/CBMixwJBVV95cUxOeHRkaFhhdzdHYjNqOVFpTHRfM29OZWRneEw2ekIxQmo5cW8zcmxNRlVUY0J0djV2ZGU5a1NTZ2F0ZE00dlJDNGtaOXpCRExFTXFyeHdHbllMQWU2bnZvam5mUUttR3ozVWxxcTV6cXFLLXZYX3FlNExfOHhaM24xVksyUEJJbVZadEVwYURmZHUtaHI4b0dHR3A4V0lYT0lBNVVzUVkzRS1ibTVKVnFTNkZPYnVHMnlBUl9ONDIzZFBGWUNWaTh0VHNtRDNQenBERWJndERKazBnOE1pLUZqUXZnS0tBQVFGaHNuWHR0aU9sNVpKNmQyMkNDUk8yczZYbWRCYkx6YTN4bm5wX0Z6NG5EZ0JReUs4aHRmaHlJSzZGUXUyRE1zN3ZCTElOU1JKVVRIM2NiVnNqLUJoWTBOZG5sVTlNZ1E?oc=5",
+     "mr",
+     "SA vs ENG : दक्षिण आफ्रिकेचा जोरदार पलटवार, इंग्लंडचा दुसऱ्या कसोटीत 191 धावांनी धुव्वा, पहिल्या पराभवाची परतफेड"
+    ],
+    [
+     "news",
+     "Lokmat.com",
+     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWW8wSzNJd1g1V3F5eVdUVWVESWw2NGZWc296V1lySWpOZDRZMklLc0o3OFBBS1o1bG9uNUV6a3YxNG5meGNZc0IzNTlvYmxCdmxtSXVtMjdteFBTTFlfbGpGQ1RuTmRRaGkyUUpuSC1zWXlFby04bEpjZ0gzRmhCX0sxVjluUlhrOFhsUXV2cjR5V3l5VUp1OVpZdVZVZXhJTk5JYzJMa3ZucFlEYU9Hb3lrWmpWMnFBem5NaVY4dDFfRFl5eHQwMGFucEZrd0FkVFpUZ1hyQUpyZ2NOUUNYTG1aTk95TTVwWFQ1UlJHYy0?oc=5",
+     "mr",
+     "WTC Points Table : दक्षिण आफ्रिकेचा इंग्लंडवर पलटवार; टीम इंडियाच्या ऑस्ट्रेलिया-न्यूझीलंडवर नजरा!"
+    ],
+    [
+     "news",
+     "News18 Marathi",
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQY3hjQnZrUWNTWkdmdnBMcHM1Y25yaFFsVFVlQmM2VVJUbjYwRVd2Slk0M2hTbncybzhsTlVSb0FDOERJbUFjTDd5NVp2NnJTdGc5aFM5WndpZFJQYzlydFAxeGNUUGktZlRsTWdEcm9OUEtadXVNaWdEZzNldUdNVE90RjJFQVdqcTFCV1BrUko5SEhrRk02eTRhRkdjTWk0dFUzQTZUekM5c1BINzZYQUY4Nk5WaUc3UGtNUGpoU2h0Y0ZUY0o3c0VKNlREd3I4ZzN3eWtjei1MS21f?oc=5",
+     "mr",
+     "SA vs ENG : इंग्लंडचा पराभव करून साऊथ आफ्रिका सेफ झाली, भारतासाठी धोक्याची घंटा, WTC फायनलला कशी पोहोचणार?"
+    ],
+    [
+     "news",
+     "Pudhari News",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTdRSlcwam1tdUpjeVdnWGY1WnZSVXVQVWcta3luNFdDUWhtd2ExaWlMUTFOV2JJcVk5WTlmVnZtenFZTHVkMTlyN2tWa1NOV2VKc1hDeDNqUGgySXVTRzltRlhCdDdNNU5BZjR3Z2ltb0N2R3Z3YkdkTmtTTkxQMXd0VGZFNDZ6UmFrLVBDS3VLSmlSclM5N0x3M3d0MHVlRk1pUlFVY1RSMFQ1cmFKZkJhR2pZTF9pcmE4?oc=5",
+     "mr",
+     "WTC Final च्या शर्यतीत द. आफ्रिकेची वेगाने घोडदौड! अव्वल स्थान केले आणखी भक्कम"
     ]
    ],
    "e": 87,
@@ -429,7 +846,7 @@
    "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
-     "2026-12-29T20:28:45Z",
+     "2026-12-29T21:25:40Z",
      5
     ]
    ]
@@ -458,7 +875,7 @@
     "अंग्रेज़ी"
    ],
    "hooks": [
-    "ब्रेकिंग: संसद के शीतकालीन सत्र का छठा दिन: संसद में रेलवे (संशोधन)…",
+    "बड़ी ख़बर: संसद के शीतकालीन सत्र का छठा दिन: संसद में रेलवे (संशोधन)…",
     "राजनीति से जुड़ी बड़ी ख़बर — संसद के शीतकालीन सत्र का छठा दिन: संसद में रेलवे (संशोधन)…",
     "संसद के शीतकालीन सत्र का छठा दिन: संसद में रेलवे (संशोधन)… — पूरा मामला क्या है?"
    ],
@@ -615,7 +1032,7 @@
     "हिंदी"
    ],
    "hooks": [
-    "ब्रेकिंग: शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का…",
+    "बड़ी ख़बर: शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का…",
     "मनोरंजन से जुड़ी बड़ी ख़बर — शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का…",
     "शाहरुख़ ख़ान ने अपने सोशल मीडिया हैंडल से हटाया 'किंग' का… — पूरा मामला क्या है?"
    ],
@@ -1033,7 +1450,7 @@
    ],
    "t": "अंतर्राष्ट्रीय अंतरिक्ष स्टेशन के पंप को ठीक करने के लिए अंतरिक्ष यात्रियों ने तीसरा स्पेसवॉक किया",
    "s": "Arab News (अंग्रेज़ी) की रिपोर्ट के मुताबिक: अंतर्राष्ट्रीय अंतरिक्ष स्टेशन के पंप को ठीक करने के लिए अंतरिक्ष यात्रियों ने तीसरा स्पेसवॉक किया। मूल शीर्षक: “Astronauts conduct third spacewalk to fix International Space Station pump”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
+   "n": 6,
    "v": 0,
    "top": 1,
    "gt": 0,
@@ -1080,9 +1497,9 @@
     [
      "news",
      "NASA (.gov)",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUx2bG9TTjdxdTgxSjI2R0pjYXkzYjg2WC03OE9GazFCeFF5QjZ6WFJuUkFPU2tNVU9NbWljc05weHJ0NGJsWEVTQVdoVS02dXd4bHBJY2MtalNxaDEyN1k3NzZ4VEllVGVhUEJOSGo0c2k1OUxpbC05QlFvLW9JbURtUXBFNzBZV3NfVjFKOHQ0cElDaDlhVHBmOHEyanNMYVEzWjU3eWc3M09mLTZHX0pzdHpnUGw2UGVr?oc=5",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ2lRZFRXcHZHRnpKTGY2VE9KQ2hhUnA5dzd6aWVEbTRoRDd6N3Bfb0lIOW0zTy1WN081b0Y2THpMaVZPZWlvYUplSTBKMy1BU2NkcnVGQVROd3VSTVRrSjFiSTZpV0VhcnNoLW1zNUlzWURKSk9aSDJFX01HR2ZiVlN5TENHdDVieE80TVc5RE9KdUo3VXJ2emNLZWpOalJlcl9MZVFEM05VSTR3ejJrbTUydy0wdkk?oc=5",
      "en",
-     "Astronauts Complete Spacewalk, Restore Station Cooling Functionality"
+     "Spacewalk Begins to Complete Pump Module Installation on Station"
     ],
     [
      "news",
@@ -1093,6 +1510,13 @@
     ],
     [
      "news",
+     "NDTV",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVm9MV0lHWGxsR1FmdDZUZU05VGY1enBDQk5yQ2M2cWVnVnh5bXJzb3d2bGZoSXg5VGtlS1pCcWpJMXc5ZGdldzVXZUJkTmU4TWdjZmpXekROUVhnZldiOV9vSTRxRlY3NVFZNFJHbWF0T0dCOUt5R1ZYbDlOdWd6Z1JHeU1DQW5KZDdYQ0FOUDBJaFd2QjhiZ3dNTkZjRkIwSFFpVlJPckZXcGfSAbMBQVVfeXFMT0RMVTIwZzJadkVBOTlfWGtnblc0dzFPR0FkNFlaYm5NczFVcmtkSkxGSDN5RFpOUkw0WXJWcUdVZEpfdC16TnpscFNJMjV4dlQ2NTlwYk5UalVUUC1rSkZQMDhlWDFNRXNfTDU0LWp0ZFVRTEtIMjZBbTR0YmJGSmV5YjZBVWF5VmhRdTZMNENqY1lpMVA2SzJGU2ZQN1lHaEQ4Ym1QRklGdTBUTTFPLVpuc0E?oc=5",
+     "en",
+     "NASA Astronauts Successfully Replace Cooling Pump On Space Station"
+    ],
+    [
+     "news",
      "Space",
      "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRTZabHNCUHQ4SThEaU9MUjdxM2NqLUoxMi1XY1p5dGhuOW1CQkZ6UmVsNUxJc2Ywc0tHNEhxek51ZHgtX2ZBaVdTa2pXZ0RRNDR4VENRT0tXUmUwbWdmQWt1bnkwSFVSN25nNE0zSGdsTUlUR0RwMTBZdUJjQXhsNFBLcU5CcWdZamg3VjJYeGpLNFg2ZHB0ZEpvQkFpRnVEdFlRWjdZdXZTR2UxTkJTa1NRNWNWS205TDB1ZXpwaUhLdTJYckE3SnNqYkdFM0NVRTlqMlVKR04?oc=5",
      "en",
@@ -1100,17 +1524,117 @@
     ],
     [
      "news",
+     "NASA (.gov)",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUx2bG9TTjdxdTgxSjI2R0pjYXkzYjg2WC03OE9GazFCeFF5QjZ6WFJuUkFPU2tNVU9NbWljc05weHJ0NGJsWEVTQVdoVS02dXd4bHBJY2MtalNxaDEyN1k3NzZ4VEllVGVhUEJOSGo0c2k1OUxpbC05QlFvLW9JbURtUXBFNzBZV3NfVjFKOHQ0cElDaDlhVHBmOHEyanNMYVEzWjU3eWc3M09mLTZHX0pzdHpnUGw2UGVr?oc=5",
+     "en",
+     "Astronauts Complete Spacewalk, Restore Station Cooling Functionality"
+    ],
+    [
+     "news",
      "CGTN",
      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0drRm00QzRfYmFPLVFJZE9KZklwY1JLdjZxdlg1ejBqTEg3VE05ZHdoeWxxMUpFUHJCQTdMT3NFQjNGNVBmeHdlYU5TS0VwOElheHdsQ09ueG5idEVVVTZoM0tORXFrTW5JdDN4NGtranM5VW9IZUpxT1YzVUR4emlleFpCdUZ6cFViekJqbzExdjhONnRLUDlUYmZWdkZ6QkZ1bjBkS1pyY285M18wakhUNVJTai1JZTdRVGFSdnctU0U?oc=5",
      "en",
      "ISS astronauts complete second spacewalk for pump module replacement"
+    ]
+   ],
+   "e": 95,
+   "sig": [
+    "6 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-29T17:29:56Z",
+     5
+    ],
+    [
+     "2026-12-29T21:25:40Z",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "a66ae9b936c",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-29T16:50:30Z",
+   "l": [
+    "en"
+   ],
+   "t": "हिमस्खलन की वजह से कश्मीर और लद्दाख के कुछ हिस्सों का संपर्क बाकी दुनिया से कट गया है। ऐसे में भारतीय वायुसेना ने फंसे हुए नागरिकों को हवाई मार्ग से निकालने और राहत सामग्री पहुँचाने का काम शुरू कर दिया है।",
+   "s": "Hindustan Times (अंग्रेज़ी) की रिपोर्ट के मुताबिक: हिमस्खलन की वजह से कश्मीर और लद्दाख के कुछ हिस्सों का संपर्क बाकी दुनिया से कट गया है। ऐसे में भारतीय वायुसेना ने फंसे हुए नागरिकों को हवाई मार्ग से निकालने और राहत सामग्री पहुँचाने का काम शुरू कर दिया है।। मूल शीर्षक: “From airlifting stranded civilians to dropping supplies: IAF bolsters rescue efforts as avalanches cut off parts of Kashmir, Ladakh”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "हिमस्खलन की वजह से कश्मीर और लद्दाख के…",
+   "en": "From airlifting stranded civilians to dropping supplies: IAF bolsters rescue eff",
+   "keys": [
+    "राष्ट्रीय",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: हिमस्खलन की वजह से कश्मीर और लद्दाख के कुछ हिस्सों का…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — हिमस्खलन की वजह से कश्मीर और लद्दाख के कुछ हिस्सों का…",
+    "हिमस्खलन की वजह से कश्मीर और लद्दाख के कुछ हिस्सों का… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Hindustan Times: हिमस्खलन की वजह से कश्मीर और लद्दाख के कुछ हिस्सों का संपर्क बाकी दुनिया से कट गया है। ऐसे में भारतीय वायुसेना ने फंसे…",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "हिमस्खलन की वजह से…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Hindustan Times",
+     "https://news.google.com/rss/articles/CBMinAJBVV95cUxQWHExVlFjbXh6bXpwZDdUR1o0ZzF2OGk0LU94Tlo0M1dLQ1RHdllObUN1WklHa1lPUk1FdmZYUllmbHp1Q3JXUENnODF1eGFyNjRJazFlN0ZwUm1vUWt5YUo1NWNWZXVWNm1DSFFKQ1FNdzF0d2lteFpCN1ZjaGRaZ2FBZ3JqeVZvRnNFMDRRa2ZqTHJjbjg2dUhneGVzNklQUGdpWk1tNnRSRExObTUyZHUtYjY1SmJPTUFlSjNoUG8tYVItS0tqMlRlc0RSYVQ0Sk1hb0p0eDdjSEtFZklXTjNYemxHT2thZ2JrR040TjFiT1E2S0U5aHphenlra1RLS292cF9oaTF5akhlSkVQNEdoOFJ0ZXFDTnhfNQ?oc=5",
+     "en",
+     "From airlifting stranded civilians to dropping supplies: IAF bolsters rescue efforts as avalanches cut off parts of Kashmir, Ladakh"
     ],
     [
      "news",
-     "NASA (.gov)",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ2lRZFRXcHZHRnpKTGY2VE9KQ2hhUnA5dzd6aWVEbTRoRDd6N3Bfb0lIOW0zTy1WN081b0Y2THpMaVZPZWlvYUplSTBKMy1BU2NkcnVGQVROd3VSTVRrSjFiSTZpV0VhcnNoLW1zNUlzWURKSk9aSDJFX01HR2ZiVlN5TENHdDVieE80TVc5RE9KdUo3VXJ2emNLZWpOalJlcl9MZVFEM05VSTR3ejJrbTUydy0wdkk?oc=5",
+     "The Hindu",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSC1yX2V4X2xOMG14c0VjMlBMdzZNOUhZLUJ5RnoxYzdTd0tOZWVHSExxd2Rhc25SV1FnTXJwNFAwWHhMN2NfSkZjbWtITDdjVDRwYXJ6aW1yV3FFaHdMQ1dQandZZVZLeVFYX0ZMbVM3dFZsRnpYNE5yTy1YNkZobzJUUlQ1a3lLMFdLbVJ5bmM2eE16VWlOcVZXUjFjZDFCQjdUR3p1ZHd4N1cySHZmUXRLZERCTmVtSy1r0gHCAUFVX3lxTE9NWkNXY1FYRTFHS1l4WmE2eTRtdkpxTFQ3N3BUdWxHeU1nRlBZYkRId09FT1ZlNUhHNU02WEV4ZXJlaGJiUFBCRkxiNGR6c2RsQUpaYndDY1VwRzA0SmZNN1JYS0N4MEFzaFlyRHVrdThfTV80SEhKMU91Wk1PalJPcS1MS3VscDR0ZjdXWmtaVWsxN1dFcWJJWjRFcFlvZjREdlpqUUw2NDhLdS1tWXZ2blpreVFkc0Y0YzlPczlQLXJR?oc=5",
      "en",
-     "Spacewalk Begins to Complete Pump Module Installation on Station"
+     "Four soldiers feared dead in Kashmir avalanches"
+    ],
+    [
+     "news",
+     "Telegraph India",
+     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSjJYQWVPVHN6MXNnQWpWZ3hOaktrcUM2a0pGMmVfZjlONEYwQ3RfRU1NbnFUb1pmelJnbW1DbjR3ZWxOVDNEY293UXR3RHFXdzlJNm5zTHpPSGh6OGdISkRMUXRzSzVGSDJTeVNyN28temJqekw5bVIzUWxnaGRlekpocGswLUw0S2NFMGZ0OTZUQzRrMmY2YXlfeHNVVElFTGJMdzgyUmpDQlU4VDkyeGdzVXBRaXVwVEV1Z3RNdUNxbUMzd3l5M0c3aEVFbTBXcnVBV3hHN1VLWGhzVk1v0gHkAUFVX3lxTFBXTVd4alhhUnBPeE1XUVdQWEt5dndyYXhfaEZodUdFME54Z25EYUp0Z2JDQktjT2tmbDNnMkg0b01FYnFabG51eHZ3SW5CaFNxWEpjZDA1d2hGd1MwRmFFT3Bmam1Sc1FpcEh5N2xZelJTTVVEUWZ4WDZnQ2JLUEpkR0dZLTFRNWpuRDVyUW5OYW1PZTNYRHNsY1lDVUd5UzlxOUxtSWV3MXYxeWk2S0VuSlVqWVE2MHc2ZE4xYjduVHZBRXphVjNrWHVZOGNTYTBlSDE4RE1mQVdVSVoxUjdSQ29idw?oc=5",
+     "en",
+     "Four soldiers die in fresh avalanche in Kupwara, heavy snowfall cuts off Kashmir villages"
+    ],
+    [
+     "news",
+     "NDTV",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRFhQZlUtdXlzXzhRUnpETWtzay1rUndWZG43UHlFVGdldUtrZm5MYzlBa01UZXU2a3dRdWdZYTB2TEc4UE1FQWhvekhJdnN6MkM3NTM1UjFCZGFieUx5ZTZSOEMwSlAyUUpzMTJVMWRXdWh6N0FXQmNXR05DbmdQc2RrdmFxQmNFa0hMczk5b1hSZE1WX2xRZjZmbmNzd1BYQ1p3RVpuNFJfYUN2dExqVktzb0ZJUzFGOEo4V2EtRFJXT0NBYnYxcEVQbTI?oc=5",
+     "en",
+     "7-Year-Old Girl's Body Found After Avalanche In Kashmir, Number Of Dead Rises To 19"
+    ],
+    [
+     "news",
+     "ThePrint",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVERocU54eDhVQ0RkT3hkV3E2UUZsZkxVV05YWm1rMV9hSkpBY1JIZHY3a3NEMFBqZWJHU256eFhnTzFHMWt5WlhGODE5UHhPSjY0WXpjY3FBakdESWlLY2thdHhxQ05JcC1PNFA4bWNBaW9uYWsxeWxNckhMY0NWbnQzUDBZeEFKM0JNQ1JR0gGTAUFVX3lxTE5ncVVFTlVoa1dKMFI0M0FSS0EwQVBIamd2dTJnZWh2OWVrZDdXWjNqbE5pU0s1OHVsTjlPQmdUUDJXdEZ6UDlYUjFhc3daejg0ZmZCX2VvWFBDWDZfZVRJYmYwR0ZpODNiRlh3UllZOXpJX3VuZmYzcjFFTE9ZdnZaTjlzbHVIVXFXd1ozcTZFUlV6RQ?oc=5",
+     "en",
+     "Death toll in Jammu & Kashmir avalanches rises to 23"
     ]
    ],
    "e": 87,
@@ -1121,7 +1645,7 @@
    "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
-     "2026-12-29T17:29:56Z",
+     "2026-12-29T21:25:40Z",
      5
     ]
    ]
@@ -1136,7 +1660,7 @@
    ],
    "t": "प्रयागराज में TGT-PGT छात्रों को पुलिस ने लाठी से पीटा: टांगकर ले गए; 3000 छात्रों का प्रदर्शन, आयोग अध्यक्.",
    "s": "Dainik Bhaskar (हिंदी) की रिपोर्ट के मुताबिक: प्रयागराज में TGT-PGT छात्रों को पुलिस ने लाठी से पीटा: टांगकर ले गए; 3000 छात्रों का प्रदर्शन, आयोग अध्यक्.। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
+   "n": 6,
    "v": 0,
    "top": 1,
    "gt": 0,
@@ -1157,7 +1681,7 @@
    "facts": [
     "Dainik Bhaskar: प्रयागराज में TGT-PGT छात्रों को पुलिस ने लाठी से पीटा: टांगकर ले गए; 3000 छात्रों का प्रदर्शन, आयोग अध्यक्.",
     "AajTak: प्रयागराज में प्रदर्शनकारी छात्रों पर पुलिस की कार्रवाई, कई दर्जन हिरासत में, AI से पेपर बनाने का है आरोप",
-    "ABP News: 4 बजे पुलिस लगा दी, लाठियां चलवा दीं, राहुल गांधी ने TGT-PGT को लेकर BJP को घेरा"
+    "Inshorts: प्रयागराज में UP शिक्षा सेवा चयन आयोग के बाहर प्रदर्शनकारी छात्रों को पुलिस ने उठाया | Tap to know more | Inshorts"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
@@ -1189,6 +1713,13 @@
     ],
     [
      "news",
+     "Inshorts",
+     "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPNHV3RGJQTjFIMTNMNjJHWXJfTTBfVW5xX2pjYzd5amFQZnhqSm5xUjJkLWZHNmxobEpqQzZfODNQUXZqY3pFV2ZXQ2M5RlhMb2xLemN1ZlJrTVpFWjVSa3hMYklBSW5sRnZjUUdpbV9RUU0xbGhUalVxVmt5eEg1cU92N2szUEpvUzhVaFBTbUtMeGNSUnJTQ1ROTERyRFVzYVRMNTZOMUk2bnIzekZsemtBRkNmTEROYktFRno0OXcxLWg0SzVacktwbmdXNm9XbzRnMUJVYTRxcTc0RzljaVhKY041UWJQY0IwUTBqaXBqLWZtNmdCUkRWYjFGazRUTTB1el85NVdmTUR4UzZrOXBOaFd5SzYwd2x6SjJST3NXQVh6NTFMTFYwbU9OMlRKMGdtREx3S0lSbHNtYjZaWi0wQk9qeTE0Y3lzZHFwcHPSAdYCQVVfeXFMUExCdURndWJDRXNkN1dmN2JZOWRoVjkyNkRuLVlDYjZBWkNFbkRyWnNKbHhiYkRoTFZXRWVQWXJFZG5LRmMtS3l5SjdreVp2Y3NUSDE0SjNEaGlUUnhVaTZEdHdFM1NkQVZXeWJ6R3VuWGVadGJVVjJabktqdXBUck82TWxBc1pXbDlxdmFoZjhUQ0E4Q1pnend5d0RRNkZUQk01cTY0cHQxSFk5c2ZHemZEZ01ISWtWLXR0WTJ0UW5ZdXk5YURQeGM4SjhWSDhGWVJ2Sm1qa1NBdnZXWU5jdndvQkY0b2UzUUxDQmtzd0lmNGdYbFA2ZkJoS2MwZ2ZoeXJCeXZYeFZpMll0emFQOHpydHdwR3ZlSzRtUWo1QjdDa3h1akhmN21YSmhPZWYyclZLa1psQ2VZZmg1c19Bb0hjTlJnM0l0ZVEwcjNXWHNLM2J4LXNB?oc=5",
+     "hi",
+     "प्रयागराज में UP शिक्षा सेवा चयन आयोग के बाहर प्रदर्शनकारी छात्रों को पुलिस ने उठाया | Tap to know more | Inshorts"
+    ],
+    [
+     "news",
      "ABP News",
      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMnpYSko5QXhHNjd4RTNxQ3VSMTh0V2VfWkx3SXpvTW1ncU8xSTlHbS10MGRFWHFiZkJzTEtrUVRoVW9rN092ckdYaGlIakQtN3VlOXl5SkdTUWF0WUt2WnJnQnJiTjEzTGNBdjZEVFBOWVFGajN6TlJxXzFaMkw3ZktQVXU1YmQtMEtwOXpDd1NJVWdtMEYyUGZRYVNGZkRBZG9BUmZjTV9Ubll5eVhVOWlWMmFhZWZwZ2hYVERxNmk2UdIBxwFBVV95cUxPak9Tdk1NX0M3SzFSUC1nSXo4eVJZMVN6SnFMUEptVHVyeXdnY1BtNXo2cDY1aWpfdDRxaEdhUzRQSjBLOTdUN3hwNU1aTXhWS3pvZ1hxUXFESUJ3R3RhZVpGRTdDWWpuTlh4dVBqb0p6bUEydDAzQ1dLOVJUY081RTFMRm52dGhhVFBWYzlPc3hjNUZRVGhhb3NEOGQwTERnY3ltM3U3aHNwZ1dCc1h2Yl9helYyUXRYLVY2OFpJRDIySHlwVFZn?oc=5",
      "hi",
@@ -1196,10 +1727,10 @@
     ],
     [
      "news",
-     "Inshorts",
-     "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPNHV3RGJQTjFIMTNMNjJHWXJfTTBfVW5xX2pjYzd5amFQZnhqSm5xUjJkLWZHNmxobEpqQzZfODNQUXZqY3pFV2ZXQ2M5RlhMb2xLemN1ZlJrTVpFWjVSa3hMYklBSW5sRnZjUUdpbV9RUU0xbGhUalVxVmt5eEg1cU92N2szUEpvUzhVaFBTbUtMeGNSUnJTQ1ROTERyRFVzYVRMNTZOMUk2bnIzekZsemtBRkNmTEROYktFRno0OXcxLWg0SzVacktwbmdXNm9XbzRnMUJVYTRxcTc0RzljaVhKY041UWJQY0IwUTBqaXBqLWZtNmdCUkRWYjFGazRUTTB1el85NVdmTUR4UzZrOXBOaFd5SzYwd2x6SjJST3NXQVh6NTFMTFYwbU9OMlRKMGdtREx3S0lSbHNtYjZaWi0wQk9qeTE0Y3lzZHFwcHPSAdYCQVVfeXFMUExCdURndWJDRXNkN1dmN2JZOWRoVjkyNkRuLVlDYjZBWkNFbkRyWnNKbHhiYkRoTFZXRWVQWXJFZG5LRmMtS3l5SjdreVp2Y3NUSDE0SjNEaGlUUnhVaTZEdHdFM1NkQVZXeWJ6R3VuWGVadGJVVjJabktqdXBUck82TWxBc1pXbDlxdmFoZjhUQ0E4Q1pnend5d0RRNkZUQk01cTY0cHQxSFk5c2ZHemZEZ01ISWtWLXR0WTJ0UW5ZdXk5YURQeGM4SjhWSDhGWVJ2Sm1qa1NBdnZXWU5jdndvQkY0b2UzUUxDQmtzd0lmNGdYbFA2ZkJoS2MwZ2ZoeXJCeXZYeFZpMll0emFQOHpydHdwR3ZlSzRtUWo1QjdDa3h1akhmN21YSmhPZWYyclZLa1psQ2VZZmg1c19Bb0hjTlJnM0l0ZVEwcjNXWHNLM2J4LXNB?oc=5",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTDYwTUhXVFQxell3cnhMY0VDdGQyOXJ6VEtTaW5POXNvaUNFMWNHUFpTekMtUm9PNmwtbUdrUG1YSTE2S2h2YVU1Rk5KTEtvemFaMV9ma3MtZEZuWGJxT01HNG9Tc3l4eExYRzNaRUdqMk03SWpoVkRiSWNObzJlT284akZCakNSc01acFVsWlBUOWNGSk9lVElNMTBRRUNVY0dpeGVwYWVkX1VSS0VBYlFnZ2R5ckFqX24xUEFZYVdtUkpraUNGaU14UzZPRXlQ?oc=5",
      "hi",
-     "प्रयागराज में UP शिक्षा सेवा चयन आयोग के बाहर प्रदर्शनकारी छात्रों को पुलिस ने उठाया | Tap to know more | Inshorts"
+     "प्रयागराज में छात्रों पर लाठीचार्ज: बैरिकेडिंग तोड़ आगे बढ़ने की कोशिश, पुलिस बोली- नहीं उठाई लाठी"
     ],
     [
      "news",
@@ -1216,16 +1747,20 @@
      "परीक्षा रद्द करने से आयोग का साफ इनकार, AI से पेपर बनाने के आरोप खारिज, 5 जनवरी तक दर्ज करा सकेंगे आपत्ति"
     ]
    ],
-   "e": 87,
+   "e": 95,
    "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
+    "6 प्रकाशनों में, 1 भाषा में",
     "Google News की मुख्य सुर्खी"
    ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2026-12-29T19:36:57Z",
      5
+    ],
+    [
+     "2026-12-29T21:25:40Z",
+     6
     ]
    ]
   },
@@ -1239,7 +1774,7 @@
    ],
    "t": "चंडीगढ़ नगर निगम चुनाव में BJP हुई और मजबूत, चुनाव जीतते ही भाजपा में शामिल हुए करमवीर सिंह संधू",
    "s": "India TV Hindi (हिंदी) की रिपोर्ट के मुताबिक: चंडीगढ़ नगर निगम चुनाव में BJP हुई और मजबूत, चुनाव जीतते ही भाजपा में शामिल हुए करमवीर सिंह संधू। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
+   "n": 6,
    "v": 0,
    "top": 1,
    "gt": 0,
@@ -1259,8 +1794,8 @@
    ],
    "facts": [
     "India TV Hindi: चंडीगढ़ नगर निगम चुनाव में BJP हुई और मजबूत, चुनाव जीतते ही भाजपा में शामिल हुए करमवीर सिंह संधू",
-    "AajTak: चंडीगढ़ निगम चुनाव: दोबारा मतदान वाले बूथ पर जीती AAP, 2021 में 14 सीटें जीतने वाली पार्टी 3 पर सिमटी",
-    "Jansatta: सबसे अमीर उम्मीदवार 117 वोटों से हारीं, दूसरी को सिर्फ 5 वोट से मिली शिकस्त: चंडीगढ़ निकाय चुनाव में कैसा रहा करोड़पतियों का…"
+    "Jansatta: सबसे अमीर उम्मीदवार 117 वोटों से हारीं, दूसरी को सिर्फ 5 वोट से मिली शिकस्त: चंडीगढ़ निकाय चुनाव में कैसा रहा करोड़पतियों का…",
+    "AajTak: चंडीगढ़ निगम चुनाव: दोबारा मतदान वाले बूथ पर जीती AAP, 2021 में 14 सीटें जीतने वाली पार्टी 3 पर सिमटी"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
@@ -1285,6 +1820,13 @@
     ],
     [
      "news",
+     "Jansatta",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMkNlWV9pdWFTRkN1UGZVSFkxRWIxR3JxYm1WSFVhTjFUQjk4OGMtcF9FREVHazJBOXZBampxakJNRm8tRzFIaVFMYW8xSERsZmNHSHBpaF9LT0w4NkxuSUVqRHFoRy1Kb013cXFpM3VZcHNQQ0xOY2pncTZpdXdRNDAwaXJKaHJFQWZEa3A3dFZDZFhIRXNEWDB3M2lCWTNSSjJtbVlLOEFGZVgydVNyNTNEMFNCVXp2SnQ2cm4wUG5EMXAzYklJeUlrdmlGLXItLUJTcU9raG9Xc08taEpuOVpHbw?oc=5",
+     "hi",
+     "सबसे अमीर उम्मीदवार 117 वोटों से हारीं, दूसरी को सिर्फ 5 वोट से मिली शिकस्त: चंडीगढ़ निकाय चुनाव में कैसा रहा करोड़पतियों का प्रदर्शन"
+    ],
+    [
+     "news",
      "AajTak",
      "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMFZmTUt6dEpFQ2RqUklYVnhFYWJQUkhRTGNIdUlYN0RZSW9tV0tpSWNQWXN5R0tVU1YtUHQtdTdsOXd4TDRpMF9NS3Q1VU9KYkVhR2pLZ0FPZk90ZzJzV1pjNGJYelRYb0N2ZnRZN3ZYT1l5ZUJnelp5NXUwTzF4RU5PNUtLclVwQjJyVUc0ZF8tNnZuczB2SmZVV2ZpSlhSbEhTNTY0UmdOMGdKT3BVblAwVjFLSTlHYWo4WU0yZFBiVVZzWVJod3lMbFhBZ2Nwald5ZtIB2gFBVV95cUxQdm1zb05qNlpXdENKQ0tFN3VLZHRETS0yMm9QMnFCYlBHWWdOSm4ySVRLMlVyeUpYTnF0bWEtNWtaM3RjNkl1MVdCZzVyYkE0VXA1R0dOTXowS0tWRGszWDhTZUQ1NHBLUVhrWnVUVnBFaVl6cDFUVEpjY1NiekdKWi02Wk5fanpSUkdxUy1LRzA1WXBFM0VFYWV6Sy10azdVT3JNcWJaYlB2Q2RGekZabDFfZHJwZXpkeHdRS0xybUVFdHhmdG00Nmx6eWMxWmE1VjdMclN6bEU1UQ?oc=5",
      "hi",
@@ -1292,10 +1834,10 @@
     ],
     [
      "news",
-     "Jansatta",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMkNlWV9pdWFTRkN1UGZVSFkxRWIxR3JxYm1WSFVhTjFUQjk4OGMtcF9FREVHazJBOXZBampxakJNRm8tRzFIaVFMYW8xSERsZmNHSHBpaF9LT0w4NkxuSUVqRHFoRy1Kb013cXFpM3VZcHNQQ0xOY2pncTZpdXdRNDAwaXJKaHJFQWZEa3A3dFZDZFhIRXNEWDB3M2lCWTNSSjJtbVlLOEFGZVgydVNyNTNEMFNCVXp2SnQ2cm4wUG5EMXAzYklJeUlrdmlGLXItLUJTcU9raG9Xc08taEpuOVpHbw?oc=5",
+     "ABP News",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmpHRER0RDI4YXFMX2UzQ09TOUZ5cjlHbUJNYnFjM0NRTWFndUhFUEZ6ek9kT2RWcDF6SlFjRHZ0a21wc050M3BKRWE1SEpzRzUwVnVadFdBdktTRG5FbDV0a04wYVFWVk5BeU1LQ1JESWIya1FDUUw1N1gyM3J0NnhUejVGZmowaGFjUXJxdUdmcmJCTzY0ZU0tbWxqVXp1STdNTHlvSVkxQWY0cWMzZUhxRzBCQ0VJ0gG-AUFVX3lxTE1SWXQtdU5KS2JPN1FrdnYxeFZ4M2dqeHZxUjQ2Y3JrTm42YmNrNU8tZXV4ekxGVk5oWklqNS16aGJHWHdZejhNNUxVWlh2ZVhldHUxVTZjazJSZFdPb292S2QxV0l2OWNGRFNoQWRHOEg2aWRnS2hTa0ZrS0ZoNmFrUnlsbFk0clBEeW5RaVVEYkZ0d2lQZC1FblhSc0lXSlFabHpaVjlIanR5NlhJMERZQTdReGoxZGtFTjZsanc?oc=5",
      "hi",
-     "सबसे अमीर उम्मीदवार 117 वोटों से हारीं, दूसरी को सिर्फ 5 वोट से मिली शिकस्त: चंडीगढ़ निकाय चुनाव में कैसा रहा करोड़पतियों का प्रदर्शन"
+     "चंडीगढ़ नगर निगम के नतीजों पर बोले कांग्रेस सांसद मनीष तिवारी, दुर्भाग्यपूर्ण"
     ],
     [
      "news",
@@ -1312,16 +1854,20 @@
      "कमल का बैज, गमछा और चाय. जब नरेंद्र मोदी ने संभाली थी चंडीगढ़ चुनाव की कमान"
     ]
    ],
-   "e": 87,
+   "e": 95,
    "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
+    "6 प्रकाशनों में, 1 भाषा में",
     "Google News की मुख्य सुर्खी"
    ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2026-12-29T20:28:45Z",
      5
+    ],
+    [
+     "2026-12-29T21:25:40Z",
+     6
     ]
    ]
   },
@@ -2282,134 +2828,6 @@
    ]
   },
   {
-   "id": "a1740ed8633",
-   "auto": 1,
-   "c": "टेक्नोलॉजी",
-   "ts": "2026-12-29T16:11:00Z",
-   "l": [
-    "en"
-   ],
-   "t": "Google ने पुष्टि की है कि क्रिसमस के मौके पर हुए साइबर हमले में हैकर्स ने Gemini 4 AI मॉडल का कोड चुरा लिया था",
-   "s": "The Hacker News (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Google ने पुष्टि की है कि क्रिसमस के मौके पर हुए साइबर हमले में हैकर्स ने Gemini 4 AI मॉडल का कोड चुरा लिया था। मूल शीर्षक: “Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 8,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "Google ने पुष्टि की है कि क्रिसमस के…",
-   "en": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "keys": [
-    "टेक्नोलॉजी",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Google ने पुष्टि की है कि क्रिसमस के मौके पर हुए साइबर…",
-    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Google ने पुष्टि की है कि क्रिसमस के मौके पर हुए साइबर…",
-    "Google ने पुष्टि की है कि क्रिसमस के मौके पर हुए साइबर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Hacker News: Google ने पुष्टि की है कि क्रिसमस के मौके पर हुए साइबर हमले में हैकर्स ने Gemini 4 AI मॉडल का कोड चुरा लिया था",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Tech",
-    "#AI",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "Google ने पुष्टि की है…",
-    "टेक्नोलॉजी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "The Hacker News",
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
-     "en",
-     "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
-    ],
-    [
-     "news",
-     "Reuters",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-     "en",
-     "Google says hacker stole code of two Gemini AI models in data breach"
-    ],
-    [
-     "news",
-     "CNBC",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHJVN3RXek1YMVRxemduUG11djU0QlNQRUE4dzRnalI4VlJJT0ljSV81REhTT0V4SkdEd3dSQzVKZVRoSzU0Vm9JbU04bUJWYUY2YW5mWThfS2hDUGRKbFd4UnplN1NaalRGWnM4cWxmdFpXMEJoOWdySGpkdG1RdzNTTTFLNjU0Z0RxclR2NncwMU9sRldSUjJWNGVFeUVLcUhFMlhQY9IBrAFBVV95cUxONUk0dUQwYkxmcXhMTlAyU0hjX1Mwd09ZMUV2VkE5a1cyWGZjZlNLSEpYb2ZMVWtPUWlDOTJLelJjUTFmWEVkUDNkT0VDbk0ydHJpajNOclZhM1RrU0lWOThYaUx3OGpRaFBQRm00UFdvcU9uR1FYcUxZcXRtSHNVRW9pQTlVNHBtcWZ0VzVyeENMZElITjdrdXNTckNXTWZCSTB0QVYzU2NubDl0?oc=5",
-     "en",
-     "Google says attacker stole code of Gemini AI models in cyber breach"
-    ],
-    [
-     "news",
-     "The Guardian",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0J5ZjQ3T3puRkJtYlNuYVBMVU4xY0hxdjBDX1E5ZWNrbGxibFg5ckVhMGctVUpUZW1TMXhfQjRhdEtSRmVZcG5yLTBLX1VNbHNmMTVTVndadmpSeWtHSkJCYVNkWWt0aFM5RWg4R1I0THNtRjgzbjY0NkZMcU9zVHktSkxwcTRfTlh6VDVGUGxHNDJjWlFERFctTk5uQU0xS1c4NjhSY0xzVGtEaFlVV3pyVWdNb19rSnk5a01Xd00?oc=5",
-     "en",
-     "Cyber-attackers steal code linked to Google’s Gemini AI models"
-    ],
-    [
-     "news",
-     "Yahoo Finance",
-     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTzRsTm5lVkp1SndjclNLMDdsUEl2aHF6TWstaFJIN1dDQnFQSXMtbUtkVFpua3lNdHhscjV0bGhzQUFKMGhzSk1hbTdsUmVncGNvWjZTY3IxY3RkSFFETmRQUEhkVm44MENZU2RYa1gtcWJLWnJBUEhsSmdjU2NhU0pCX2VjNHBLMzVJVjNNaHpWSlA0SFMzWGZJcUZydFFJNzVEemI0NTdid0hSaW5KeHRxVQ?oc=5",
-     "en",
-     "Google says hacker stole code from 2 Gemini AI models"
-    ],
-    [
-     "news",
-     "Rediff.com",
-     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY29nYmc3WWFuVFNGOVlSNUNVM3pSTlVBQkJxWm9WMWIzaV9HMzI2Y0NiblIzR3dabUNUa1ZiNjJObFlmcEdNV0U5N29oc2dsdkpveTU4WmRaLVIwOGp3OUpnLTdGaFd5end5NWxZR2lfR1E1NGlROEV0cjFleTJnNUF2N054Vm96TDA5UVRUejBxenFlM0J5dXJxaUF4ZXVDLWV2d3BQSjNKLWUyNXhQWWg0SDI4ckthYTNnVDhnTEdaUlBRR1VIUEJrWlN2Z3Fh0gHTAUFVX3lxTFAxeDEyd3ZKSVpVSnA1dTg5ZmUwUzBSWENrSGxrZ1AwY25udG9HaWlOajE1Y2RjRTQ1OXZnaTl5eUJnREhVZ194MjAxRGM2dUV0OVNUMDdOZXk4UnVabXNCVTlWLTFRbG5wdG9pQjZ0UURNakhEZVBkN1MwUzF0QTc5YWdLaUdwXzZPOWhKanJSbWE0Q3dXRXQzZ1JCcjJVYzFZblliVGZMbVdCcWEtTlBkTmxtbVVSWVdKUjZLUG9hWEdmaV9NUFhPM294bllBcVNkajg?oc=5",
-     "en",
-     "Google confirms Gemini AI code theft in cyberattack"
-    ],
-    [
-     "news",
-     "BleepingComputer",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcENHTUlIOU5ObTFONVR4MVV3X3lKaF81Vk53Yi1vYm5oQk81Z295SjltMDJUaEZ0ZlU4Y1lZenhkQTZEbFVRNGhDRmVBb0FJbUNKVFdTUkd5M3ZrcnNva0VMaDFFMXAtQkNBY2V6c0xsT3JjUS0wVzhEaVhHQXhUcWpyXzE2ZlJHelRXUDBQdWkzQms5SUM4YWZHdmVHaWJ0UXZpN0hqWTFBUk1zOWN3?oc=5",
-     "en",
-     "Google confirms hackers stole Gemini 4 AI model code in breach"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaGR2aGYwd3RXWlJJS1RFd1BOMlhjU2VJRVlYQ3FWckdCSWFRNXhMOVhoVW1GbjkzSGFuUGJ5SlFHTUprTDRFMl9xdE9kTjFHcFBaZmY0R3VIdTVXYjhRUFpHQkRXZ0pwRGpKTWJVRVhPMjAxSlM4eXZEMDhjb0tKbjBHSlppeXZMN0NvNUNYZkJqTkZGbzJBMnlvZEZBdE1ORWduUHd0UFFPSXl3bUpmOUt1dUprSDFIc2ZtZjQxblpKUkE?oc=5",
-     "en",
-     "Google Says Gemini AI Models' Code Stolen. Hacker Used Employee Credential"
-    ],
-    [
-     "news",
-     "Rediff.com",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZktyaVF3MC0zckJZUzR6dGREZnZnWUVMNEpfVEU2RWRrVXVIYUZFNG1JNXVrS1p0eU1JdEgtdHBjX0dwTlctV2tLUnA0T1lBSXotbnNmWlV4U0RHQ1FRQWZoSWtGUzg4WlhhQzM4U2dYV0hWbi1kZWhKUU5CVDNkR2g3dDhWZjBsNng1VUpuckZBY0QyV2FwTFRLOUFBS1ZNQjZlbW16Ymdvc0JXN1E3WENJdjZwaGVZeUMzRWN1QkU5NGN0bE40c1JUeENQd9IB0wFBVV95cUxQMXgxMnd2SklaVUpwNXU4OWZlMFMwUlhDa0hsa2dQMGNubnRvR2lpTmoxNWNkY0U0NTl2Z2k5eXlCZ0RIVWdfeDIwMURjNnVFdDlTVDA3TmV5OFJ1Wm1zQlU5Vi0xUWxucHRvaUI2dFFETWpIRGVQZDdTMFMxdEE3OWFnS2lHcF82TzloSmpyUm1hNEN3V0V0M2dSQnIyVWMxWW5ZYlRmTG1XQnFhLU5QZE5sbW1VUllXSlI2S1BvYVhHZmlfTVBYTzNveG5ZQXFTZGo4?oc=5",
-     "en",
-     "Google confirms Gemini AI code theft in cyberattack"
-    ]
-   ],
-   "e": 98,
-   "sig": [
-    "8 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "8 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-29T16:33:00Z",
-     5
-    ],
-    [
-     "2026-12-29T17:29:56Z",
-     8
-    ]
-   ]
-  },
-  {
    "id": "a1ea0f461b3",
    "auto": 1,
    "c": "स्वास्थ्य",
@@ -2797,163 +3215,6 @@
     [
      "2026-12-29T19:36:57Z",
      5
-    ]
-   ]
-  },
-  {
-   "id": "a3b0174e6d0",
-   "auto": 1,
-   "c": "विदेश",
-   "ts": "2026-12-29T15:44:57Z",
-   "l": [
-    "en"
-   ],
-   "t": "क्यूबा पर अमेरिकी हमले से जुड़ी ताज़ा खबरें LIVE: क्रेमलिन का कहना है कि ट्रम्प ने क्यूबा पर हमले की योजना के बारे में पुतिन को नहीं बताया",
-   "s": "The Hindu (अंग्रेज़ी) की रिपोर्ट के मुताबिक: क्यूबा पर अमेरिकी हमले से जुड़ी ताज़ा खबरें LIVE: क्रेमलिन का कहना है कि ट्रम्प ने क्यूबा पर हमले की योजना के बारे में पुतिन को नहीं बताया। मूल शीर्षक: “U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 12,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "क्यूबा पर अमेरिकी हमले से जुड़ी ताज़ा…",
-   "en": "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of pla",
-   "keys": [
-    "विदेश",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: क्यूबा पर अमेरिकी हमले से जुड़ी ताज़ा खबरें LIVE: क्रेमलिन…",
-    "विदेश से जुड़ी बड़ी ख़बर — क्यूबा पर अमेरिकी हमले से जुड़ी ताज़ा खबरें LIVE: क्रेमलिन…",
-    "क्यूबा पर अमेरिकी हमले से जुड़ी ताज़ा खबरें LIVE: क्रेमलिन… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Hindu: क्यूबा पर अमेरिकी हमले से जुड़ी ताज़ा खबरें LIVE: क्रेमलिन का कहना है कि ट्रम्प ने क्यूबा पर हमले की योजना के बारे में पुतिन को…",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#WorldNews",
-    "#विदेश",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "क्यूबा पर अमेरिकी हमले…",
-    "विदेश"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "The Hindu",
-     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWpGQ0dTV3ppTFBHTElKRmtqQzJlOW5UNEpIc1dTMUVRR0QwUE41blVTcEJES2FkeTFfWlZJM2ZHelR0TnpueXBXYjBJVmNEc01TYVQtQU9ZN29la2FtSjhqLXM2Y0ZfeklKUmtIenk0MG4wc0NvTV9lM2pvTGtyZzZGakNtUVNtaXdtYmxEd2UzS2tUNFFscXFWTnJFOVJUelkwd3puZ3dlTHE2UHlGMk10Ni0yWmxQLW9HMndHOFczZXNvem9MTUVybnRsQzBsaTN5dGlpVnVqX00?oc=5",
-     "en",
-     "U.S. attack on Cuba LIVE updates: Kremlin says Trump did not inform Putin of plans to attack Cuba"
-    ],
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR3ZRNy1FbWpyaDdPVnpQN0kyR3BoeVFUUERBTTBOUlAxcGpsdDUtV3ctZkZMeS1CQ3dmSm1PUV9yb2xUMnl3RUR5Sk4za1lPeE1jVF83UVVKVEQxTDBnU1JoaUlzVm1NMzBIc1hDTzQ1Zldnb0gtcW1XWTRTWUtoazJRaDZvOVVkdGE2ODROam13ekFudmpOMDNHQVBDSml6NFhPNWhSSHdUaDh0TGpGTFo0X252OTVOZlp0bTI4RGZUZlUtRmgwU3AtRVpHTjRXM0FJWWNURURKc1ZDTFpZUEo5bw?oc=5",
-     "en",
-     "‘He got a taste for blood’: The strategy, backroom talks behind Trump’s Cuba attack"
-    ],
-    [
-     "news",
-     "BBC",
-     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wNnpwSWNaNHRkX05BakU3d3Juc3dqR19meE1WU3dZVXo2ZmlBOEk2OUhKY0NXMldCU2UwRmJ5M0ZUc0E3dWg0SkttU1pma1E5cUxGcHNwVDJMZjA?oc=5",
-     "en",
-     "US strike on Havana in maps and images"
-    ],
-    [
-     "news",
-     "WSJ",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT25GeWpQNjZkLWNtZ0ZuQ2hsX3hrcjVFX19IUVJSd1l3V2ZlN2VIZ3YyYndRVTRLazh6c0dhT21RLXgzclVkdUh3Tmhwd0VybXRFMGE3YzdOaExPQlU4VGVFM0NvQk1SbDh1Ymk4Vmt5ZDFlR3YxRjdDQ1NKTmUzSFVDUU9kaUVOM2JZOFc3bE5vQ2w1WURrd0RuRThaMVk?oc=5",
-     "en",
-     "The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba"
-    ],
-    [
-     "news",
-     "UN News",
-     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yWkUwaDlaRzZoY0Rjakk2OEFCTE04bjYyR20xWXFBbmRmR2ZXdW5HX2lmeDlmanFISEFzelREeFBQMjBNRWtKUVo5aHI2cm5HY2RwTDJ3VQ?oc=5",
-     "en",
-     "Security Council LIVE: US attack on Cuba"
-    ],
-    [
-     "news",
-     "Al Jazeera",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGhVNTF2UUYxSENIRE15YUJPUUJqUjZEVVd0cnJfNE1zbWZEZmVKSzB4RXR2czJOVFVWSkRSMUpyYmplZ3puQi02OEtTUC13c1Y2TkZzdmdkc2VSVUN5cVdaNDJsX1hfVUNmVEN0OWtTZklyd1ZRcHliSDRMdGdPeWVYRHRpM2FhX0QwaHRjRzNCTlhTRUxiQjlmNEMxM09RWWdtMFlR0gGrAUFVX3lxTE4tQzBEYkxjR0lxME1TSmY1WTNHWkQ1bVV6dkhUZl9tMnZRRG1wYnU2ZUR6cl9NcExZcENkbkZEOU1pWnJWSGF5YUVaaFRxSjlPOWJ6aWtSMFBiWm8tYzFVbEhsZElONE5sTFd0RDhlWWxDZDZybFV1cldfVWtVT05ZWDdFcDgzSnJCdEcydVBJdlkzMlhqU0xZWG0zeFg5X2ZzWkcxcW0xejFjSQ?oc=5",
-     "en",
-     "What’s driving Marco Rubio, mastermind behind US strike on Cuba?"
-    ],
-    [
-     "news",
-     "The New York Times",
-     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rUG9ybGhLcGFOS2JQc01NWl9PancyOFRHdjFiMzVBdl9mNHh1WWoyOExHNENMeFFlQktGams0LW41VUVLRVpzS3d1Wm5mX2Rpa2prUlU4NTBrSkRnLUl3aUhaWU16bndvN2tuVTlwZjJURDA4RHc?oc=5",
-     "en",
-     "Cuba Live Updates: World Leaders Denounce U.S. Strikes as Trump Warns He’s ‘Not Finished’"
-    ],
-    [
-     "news",
-     "Al Jazeera",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVVPaDFGNjM4c2lQVnVNQlFtZ1Y3WVJMTnNTTWxMZEhPaUg1NHAyeERZREFiUmJtQzYxSWgtWjZDMXpTeVRGZmZNWUpSRWVDcGoxYk1Zb0dqRnV1RlM4MmhQZGROWmpuVW1mMkVXQjl1R2xhY1YwVEVKR0NBeEo3UGs3NGJYWWtIV2pWQ3VfUDZibkR0aVJFS2w3UDVnay1jbTlFRGVlS09GMEZpQ0hrRGRXbjZZTWtCckt4YdIBwgFBVV95cUxOX1QtR3NKY2JmMjRna0lMTUhYLUVlN2h6WVdKSEJZR3Q3Z1JoN3NCamxqZVNqSlpxS3VJeG1pcTVTZHBZWklWb2pmNDE1UzNnU0oxeXBmYVlpdE5yMVgwUnJCRGkzcTZVOXBkbHBVR1B5cUdtYXhOMmFFQndvODZrTE1uV0RDMFlTZWVsa0pQc0VLNTd0M1NBMTRkYjd5ZXVWX2h1VjkyUkpUQmZEak1pZ0hZd2c2aXVKYjBMVnF0b2tKUQ?oc=5",
-     "en",
-     "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit"
-    ],
-    [
-     "news",
-     "Telegraph India",
-     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM29CUks4c3U0TWJ1b2gxcEc5RlhrakdkbXZGRlVybDl1NFU3dTB1WUFmSlZ0d0NENXRkaHRGa1dob1VhQ2tna0I5NmV0QUZNczdjUXRGZkgwUTdfUDJERWhKR284WVM5ZWplOWg3Z2Qyc05sQWtRY1BabTd2WWdkNnBsa2lwaWpyQnMyZkhhemMzdWRXTzMxMjNEQnVHcURwRlJUcXdUMFlCY1pKQlFJVHNmV3JQaW40SmdEdG8yOGlBOHdvX3prbWZsSnE1ZzRKRS1LMTRn0gHbAUFVX3lxTE5sMmpHWVR1NHVyWTV2ZFNTRVo3d1prS1paNHJMMGg4ajBuUHgteENtbGhRRTZvMHZOc1JNcVFDSG5tb2REUUt5QXNNU0ttd2hPWHVlZDlVSHZvb2NDc1pvbXNNY1hkVWVCQzVJTWxDQmNydkNwT2R2eWxSbm5rLWUyS0lNLUxjVnlXZmxBWmQ2MVRtbzdHUkl1YVNlWHR1aFZ2UmxvN1lNTFBiOVdlT0lYZzJpcjJNT29wZUdTYkkxOXByR3VDZ01KTllqbFFsWXJTajFYQmZHSU5lQQ?oc=5",
-     "en",
-     "Drones, missiles, Monroe Doctrine: US President Donald Trump lists reasons for Cuba airstrikes"
-    ],
-    [
-     "news",
-     "Financial Times",
-     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc2hQcHp0UkpWRFlXXzU3ek5EcUpxS2xwT2tyOEVsWUJ3WExqOXZEeHpLX2FwS3pzTkUtY2w0c181cTlKTF9CblZROW5weU1LVVl6U3NocTZYak9zTDluc3ZGY0NpZm9yVzFoQWdYRW1rQWkwaXRGRDlyY1ZSb0psd1d2aDk?oc=5",
-     "en",
-     "World leaders intensify condemnation of US strikes on Cuba"
-    ],
-    [
-     "news",
-     "BBC",
-     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LV1AzbVBDSV9VUEVReEVxWmNCUkZKc3dtRk42ZHlvYW5mdWM0eU1fQUZjOUIyX2tmaE4xVzRCdEk1aUNEaGptbEJOdWg1aXR5UWdoSTdSeTlLZmc?oc=5",
-     "en",
-     "Trump said Cuba's drones and weapons were a threat - what do analysts believe?"
-    ],
-    [
-     "news",
-     "The New York Times",
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN1RhbGJFSG1XNHRVM3JKck5JRUxsbmkxTVlQMnRZLVNUNmoyZ0l3SHRySHo5a1EzZHRRdVBfNm82dXhJMFV6cG1IVkpkLTM5YjZ4Uks4cE5qN3JFdTJjeDF5QzFpc2JfOFpVeUZlUXppZHlBeWNPbEx0d25KUl9mWlFndw?oc=5",
-     "en",
-     "Amid U.S. Strikes, Cuba Has No Good Choices"
-    ]
-   ],
-   "e": 98,
-   "sig": [
-    "12 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "12 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-29T08:29:09Z",
-     5
-    ],
-    [
-     "2026-12-29T09:37:48Z",
-     7
-    ],
-    [
-     "2026-12-29T12:31:43Z",
-     11
-    ],
-    [
-     "2026-12-29T14:33:31Z",
-     12
     ]
    ]
   },
@@ -4024,198 +4285,6 @@
      5
     ]
    ]
-  },
-  {
-   "id": "ab26030536b",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-29T13:45:52Z",
-   "l": [
-    "te"
-   ],
-   "t": "आधी रात को बाहर निकले अभिषेक, यही है युवराज की सजा!",
-   "s": "Andhrajyothy (तेलुगु) की रिपोर्ट के मुताबिक: आधी रात को बाहर निकले अभिषेक, यही है युवराज की सजा!। मूल शीर्षक: “అర్ధరాత్రి బయటకు వెళ్లిన అభిషేక్‌. యువీ పనిష్మెంట్‌ ఇదే!”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "आधी रात को बाहर निकले अभिषेक, यही है…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: आधी रात को बाहर निकले अभिषेक, यही है युवराज की सजा!",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — आधी रात को बाहर निकले अभिषेक, यही है युवराज की सजा!",
-    "आधी रात को बाहर निकले अभिषेक, यही है युवराज की सजा! — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Andhrajyothy: आधी रात को बाहर निकले अभिषेक, यही है युवराज की सजा!",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "आधी रात को बाहर निकले…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Andhrajyothy",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3pta21pYW1jMUFuMjZKSkhVTFRZN3kyQ2VXRGU2T0R2al93YnUwdWhLSVNOZ21KRkEzZDdCZkk5YVZTSEVadjlvVk5jWl9IR3VzUDJhSXpGZU1lcXBVQ1l2Z2ZjSzdhWkZ2WVR5QjZSWGIzbXlCVWZIVGw2QTctMnhqZjNPMlRMQ2ZzSFJEV0Q2QUREWVdOMkdXaEpPc292UGw5MzhsOUdHdHBNck5rSXcyU1ZTZjlMQmc?oc=5",
-     "te",
-     "అర్ధరాత్రి బయటకు వెళ్లిన అభిషేక్‌. యువీ పనిష్మెంట్‌ ఇదే!"
-    ],
-    [
-     "news",
-     "Eenadu",
-     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVzZ3eF85ODFCZTR5bkZqMGZNVE1kMjZZbk9abFNxdEd4NlFkR2gtVGp2bGE4LUdGTERWRy1TXzZHTHMxMFMybzlPMDRoMGdCb1JNekZ2T0JndGh0dW83WEtzazdqMHFVU1YyWjNpOEhBSlJ4N29xTnV0bm1HeXFORGlDdUdQY2tRV210MEpYdzFfLXFFNWxrS3JyZzFPcG85NFpwdEZiY09FTGJ3cTV3ZUhlOVJCZDhyWmRuVl9Zdjg0N1JNMmdHNjFHRmoxMGZNODBTWVdXQmFaT0RhMFozdnJzTDk4MGF4R0tr?oc=5",
-     "te",
-     "Yuvraj Singh: అర్ధరాత్రి ఇంటి నుంచి బయటకు వెళ్లిన అభిషేక్. యువరాజ్ వేసిన శిక్ష ఏంటో తెలుసా?"
-    ],
-    [
-     "news",
-     "AP7AM",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZDd6WlUzaFpjVjFNVzBJY3VsOWJWcEpaa1JvWkFSaTVPbHBTWmxnMTlaX1phSTZvSXRtRjNzYmJ4SzVKSXlkc3gxYk5DZGxlRnhOajIteDhINy1BcU5iTFdfUEhYbkh6UVRfOVZPNThrTEdJVEtDeEVuUmpNM3k5OTF6bUs3UTczT1lvVEx2RWpVbW41VG1TQk1XVVhJX0JHVzRURGxlWVBMd2NrZUh4dQ?oc=5",
-     "te",
-     "రాత్రివేళ దొరికిపోయిన అభిషేక్ శర్మ. యువరాజ్ సింగ్ విధించిన కఠిన శిక్ష ఇదే!"
-    ],
-    [
-     "news",
-     "BigTvLive",
-     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNejdzQlN2TzEwaFBvNHlVOExhdnFHY0pnV2VjbTFKY2d6Q1VSSE1YWnk1TlJBTXRkNW1GSURGV0ZORUh3MnBJVTNfMXFwLUNEcHNXQlUyZ2NubGpfcUJQRjZ2eVdpN0EtV2t2VnZVNEtqaDVkWTlNMjRyWXA1N2loSlQ0UTJubm52SnFFdHh6YmZYODlKUmIxU1ZOZUFIODZJT1Q1c29aUk1WNU5MQmNyeEJ2b2dnUEdERjlCZElTS0t4UW5hd284eVNiTk5wZWZRUFBsSEFQMmRzbkNKVl9LRV9fSng2UVU?oc=5",
-     "te",
-     "అర్ధ‌రాత్రి దొంగ‌చాటున పారిపోతూ దొరికిపోయిన అభిషేక్‌. 3.6 కి.మీలు ప‌రిగెత్తించిన యువ‌రాజ్"
-    ],
-    [
-     "news",
-     "iDreamPost",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxPYS1JM1Bzb2U0SmcwMU1IMnhrQmhvck9MRGJwbW45bVl0R2N4d2piNS0xcXYyU3dmVjFXTkJ6NGhqeWdqalN1NTFOeklOaTdzN0dPYzVqb3JQeVNwOEljYVFrcHp5RW12bFU3a3V5dXBOMFQtZmdLSHRlRTgxRkc3Rngwa1lGbFk2dlpkQ3JXeEt4WFdlcUFpODUwbXN0QdIBowFBVV95cUxOSUhYbFhTMU93ajYyVmFaOE1EMnZLcGZlYmsyeG4wNVFOcVEycnY5MEpqZEtWZFNVdGl5NVFDSUJYOWczeGE5eFF4dEVCZmZmYy1VVVBqRFdGRHVrbURlNXJUem5UWXVRTUJXcXJNQ0VJUFdjTXpFQTRVb3pKYVZ1Vjd1LTQtcXNHdmdNZVhQdXA0X1E0U3ZzeHhTS09qakN1Q0hF?oc=5",
-     "te",
-     "రాత్రి బయటకు వెళ్లి యువరాజ్‎కు అడ్డంగా బుక్కైన అభిషేక్"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-29T18:27:17Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a7eaeb65270",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-29T13:31:49Z",
-   "l": [
-    "te"
-   ],
-   "t": "नाइजीरिया में सड़क दुर्घटना, 41 लोगों की मौत",
-   "s": "Eenadu (तेलुगु) की रिपोर्ट के मुताबिक: नाइजीरिया में सड़क दुर्घटना, 41 लोगों की मौत। मूल शीर्षक: “northern Nigeria leaves at least 41 people dead: నైజీరియాలో రోడ్డు ప్రమాదం. 41 మంది మృతి”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "नाइजीरिया में सड़क दुर्घटना, 41 लोगों…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "ब्रेकिंग: नाइजीरिया में सड़क दुर्घटना, 41 लोगों की मौत",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — नाइजीरिया में सड़क दुर्घटना, 41 लोगों की मौत",
-    "नाइजीरिया में सड़क दुर्घटना, 41 लोगों की मौत — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Eenadu: नाइजीरिया में सड़क दुर्घटना, 41 लोगों की मौत",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "नाइजीरिया में सड़क…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Eenadu",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVFRiNzFia0xhbzlTc2RYc3NMd0RoRG1ockdHV2Q5WWxnYi1NaXdrcXdVNUs3c1ozV3VqbzA2Mjg2WEZQMkcwUmZ5bndBZXlmTDNtNzNZRklvbXhZYUlVOTE5UkZSWlBzVGo0TUNnd29IRGE3eF93SUNSaDhXbmpSdm5YRGlDSXZJM3pqXzEzVElTR1d1MTZVYk9HR1duWlA4N2NOaF82Z2V3WkVJSGV2OGVNS19oZS1mT3Nz0gG7AUFVX3lxTFBUVGI3MWJrTGFvOVNzZFhzc0x3RGhEbWhyR0dXZDlZbGdiLU1pd2txd1U1SzdzWjNXdWpvMDYyODZYRlAyRzBSZnlud0FleWZMM203M1lGSW9teFlhSVU5MTlSRlJaUHNUajRNQ2d3b0hEYTd4X3dJQ1JoOFdualJ2blhEaUNJdkkzempfMTNUSVNHV3UxNlViT0dHV25aUDg3Y05oXzZnZXdaRUlIZXY4ZU1LX2hlLWZPc3M?oc=5",
-     "te",
-     "northern Nigeria leaves at least 41 people dead: నైజీరియాలో రోడ్డు ప్రమాదం. 41 మంది మృతి"
-    ],
-    [
-     "news",
-     "News18 Telugu",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmFpQ2dVaS1FZ2xVUC1LNUtzVmdpWnpPVVZsc0VRX2ZMUDZIMGJKZUFpY1Vxd3pXLXExcVZiUWxYeXpobFVrbkx4bWtBV05pRXZsUFNqbFVMZFcxYjNiRThNX0hUcnhqVUJUMWN4aTlYQm9IZVN1SHdQUkZNamFhdDFtbXExMExoUl91NXRMd2dHbDI2WEw4Wld4UWp6M3BiamN3ZU96NjNkRVpxbGlaWHFtTm81MjNhUGF3djMwWUVKZw?oc=5",
-     "te",
-     "నైజీరియాలో ఘోర విషాదం. 45 మంది మృతి!"
-    ],
-    [
-     "news",
-     "Oneindia Telugu",
-     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRlA5TVVOVWJ2OE5XOW9xSWR3Y0RMa1U4cWgzcXNvWTA4aHNKRm5vT1N1dVJXZXJ0Mks5MlZQMV9wZWRMTndwelhkVnVKd3BPTC16djhBNnlRQWczVnUtcDhVQWVIZlBTaFc4TkhtZ0ZubWs0aFRRYkRYV2tVR3JjUEI5ZlpLbUNHRHBUTjZMRFZuSVE3YjZSSV8ySXg5U2NMejIwR3BXdmc2b3hmRjNTT0VTSC1oZnF3OTBRdXZSNVFtQmZWSGdvenRkZDVPRjNQbVpHbC1paU0wNHVTVHNfZmg2SWNRM2w5NzRz?oc=5",
-     "te",
-     "ఓవర్ లోడ్ తో అదుపుతప్పిన ట్రక్కు. 41 మంది మృతి, 71 మందికి గాయాలు"
-    ],
-    [
-     "news",
-     "NewsMeter Telugu",
-     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSUFBWmJLVmlYdkQ3bXZucnphc25NZHVJNTVHclhUOWVJRV80UjBkbWVoLUt5ZzVJeUNDSWltN3MySXhhS2FUOEVYOGhueDFSVTFoa0hveXZxQ1B6b1ZxOGlJUm1YZGVTTkVvbENhTDZjQW9xOUd1ZFNFMzI2dFpqUjBnMzlmRWRNTTEtQ0ZoeUxBdUwydXctTXR5TkFlM0luQllYd202VUVqZnVaNEJvZGJib3JmczhJN3dSSWVzdEhscWlLRUR0cDhkbmo5bng3cXc?oc=5",
-     "te",
-     "ఘోర రోడ్డు ప్రమాదం. 41 మంది మృతి"
-    ],
-    [
-     "news",
-     "Disha daily",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc1ZEemZ6ZWZEZm01ODZvNjZRRDlSdml4MXNYajdmR3ZwbXVJSGxRVFFlZVhGRXFaZnN3Qkl5RlZXbkR0dmlRdXJHRGFlbDEwa0tERXBGQjdJSE90VXRsemtScFFFdW5WTFpUckdrQm1OWkxiZTAzQVBhSGp2UTNUQmtZR0h2YjhvZVQ4V1lIc2hJdC05ZzhhMDdIWE5zZkhnZGZzRTRIY3VzSFRKMXc5MURsRXRndi01LVRqN2Z2Smt2dw?oc=5",
-     "te",
-     "ఘోర రోడ్డు ప్రమాదం. అదుపుతప్పి ట్రక్కు బోల్తా, 41 మంది మృతి"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-29T14:33:31Z",
-     5
-    ]
-   ]
   }
  ],
  "m": [
@@ -4505,6 +4574,353 @@
    ],
    "l": [
     "en"
+   ]
+  },
+  {
+   "id": "a4c74270f7c",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-29T21:15:08Z",
+   "l": [
+    "te"
+   ],
+   "t": "आदिवासी विरासत का प्रतीक।",
+   "s": "Andhrajyothy (तेलुगु) की रिपोर्ट के मुताबिक: आदिवासी विरासत का प्रतीक।। मूल शीर्षक: “ఆదివాసీ వారసత్వానికి ప్రతీక.”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आदिवासी विरासत का प्रतीक।",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: आदिवासी विरासत का प्रतीक।",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी विरासत का प्रतीक।",
+    "आदिवासी विरासत का प्रतीक। — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Andhrajyothy: आदिवासी विरासत का प्रतीक।",
+    "अभी सिर्फ़ Andhrajyothy की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासी विरासत का…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Andhrajyothy",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRWY0ejVDT3NsNEFQcC1pTE1hMUNFSUhnQWFMUWwwYXZGNk1IakxfOThDd0tHZVphOWtKZ0c1ME14emFlVGRnanJ1UlBoUlVFa1JmMWhQWEJiMVo1a3M5T19JcnFIMmg4RGVTUnh4cWtudlZxVUxPLUFuNG9SdFFya2lyNU82Uk1qbHZjQnI0MUdLNm5JaHkxOVpOZEkwcl92cGlmNTg4REszYUlqVTh1M1ViSU1oNXlMMjgxc0w0ZFZIWEhZUjM2bXNkd2JGc2ZEdHE2UE9DMA?oc=5",
+     "te",
+     "ఆదివాసీ వారసత్వానికి ప్రతీక."
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-29T21:25:40Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a6ac395b164",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-29T21:13:16Z",
+   "l": [
+    "en"
+   ],
+   "t": "छत्तीसगढ़ में आदिवासी अशांति से विकास के संबंध में सीख",
+   "s": "Deccan Herald (अंग्रेज़ी) की रिपोर्ट के मुताबिक: छत्तीसगढ़ में आदिवासी अशांति से विकास के संबंध में सीख। मूल शीर्षक: “Lessons in development from Adivasi unrest in Chhattisgarh”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "छत्तीसगढ़ में आदिवासी अशांति से विकास…",
+   "en": "Lessons in development from Adivasi unrest in Chhattisgarh",
+   "keys": [
+    "आदिवासी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: छत्तीसगढ़ में आदिवासी अशांति से विकास के संबंध में सीख",
+    "आदिवासी से जुड़ी बड़ी ख़बर — छत्तीसगढ़ में आदिवासी अशांति से विकास के संबंध में सीख",
+    "छत्तीसगढ़ में आदिवासी अशांति से विकास के संबंध में सीख — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Deccan Herald: छत्तीसगढ़ में आदिवासी अशांति से विकास के संबंध में सीख",
+    "अभी सिर्फ़ Deccan Herald की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "छत्तीसगढ़ में आदिवासी…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Deccan Herald",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd1FwclJzV0kzdVVGSU9IQlNieEo4R2hyZU9YUXgzLUZwYV85UFBJNVJDSG05MVpvWUx4Y3VfbmRnRDg2MzdmMDQzNTFEOWRRbnE1djhuUG8ySnR1cjdST1dwYTVWb3BGdkRRSHRjNjRXZjROcHdDWEtZQmkwQWxUZ3Y4ZTctbF9LdEU5djBmZEpqTE9NQlNyVzVDSW5Nd3k4TnBwclBn?oc=5",
+     "en",
+     "Lessons in development from Adivasi unrest in Chhattisgarh"
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-29T21:25:40Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "adab518c6d0",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-29T21:04:13Z",
+   "l": [
+    "te"
+   ],
+   "t": "महिला आरक्षण विधेयक का समर्थन करें",
+   "s": "Eenadu (तेलुगु) की रिपोर्ट के मुताबिक: महिला आरक्षण विधेयक का समर्थन करें। मूल शीर्षक: “మహిళా రిజర్వేషన్‌ బిల్లుకు మద్దతు తెలపాలి”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "महिला आरक्षण विधेयक का समर्थन करें",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: महिला आरक्षण विधेयक का समर्थन करें",
+    "आरक्षण से जुड़ी बड़ी ख़बर — महिला आरक्षण विधेयक का समर्थन करें",
+    "महिला आरक्षण विधेयक का समर्थन करें — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Eenadu: महिला आरक्षण विधेयक का समर्थन करें",
+    "अभी सिर्फ़ Eenadu की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "महिला आरक्षण विधेयक का…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Eenadu",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mSjVQSHlDS3VVUUtUX01YclNCMmd6TmFMRTA0Y3JKWmFBMWpXSHlhTlFYVm5JUFBlaTdfMHFraEhMa1RyTldmdjVqSW1PMXd0c3g3dDQ1WFl6dnl5dUUydVBDNFpsZDZuUW5NQ1FqaFJoeV91VXM4Zk1QME0xQQ?oc=5",
+     "te",
+     "మహిళా రిజర్వేషన్‌ బిల్లుకు మద్దతు తెలపాలి"
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-29T21:25:40Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a6f84072a0d",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-29T21:00:28Z",
+   "l": [
+    "ml"
+   ],
+   "t": "'वनवासी मेरा शब्द नहीं': आदिवासी विवाद पर राहुल गांधी का रुख सख्त",
+   "s": "Times Kerala (मलयालम) की रिपोर्ट के मुताबिक: 'वनवासी मेरा शब्द नहीं': आदिवासी विवाद पर राहुल गांधी का रुख सख्त। मूल शीर्षक: “‘വനവാസി എന്റെ വാക്കല്ല’: ആദിവാസി തർക്കത്തിൽ നിലപാട് കടുപ്പിച്ച് രാഹുൽ ഗാന്ധി | Rahul Gandhi”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "'वनवासी मेरा शब्द नहीं': आदिवासी विवाद…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "मलयालम"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: 'वनवासी मेरा शब्द नहीं': आदिवासी विवाद पर राहुल गांधी का…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — 'वनवासी मेरा शब्द नहीं': आदिवासी विवाद पर राहुल गांधी का…",
+    "'वनवासी मेरा शब्द नहीं': आदिवासी विवाद पर राहुल गांधी का… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Times Kerala: 'वनवासी मेरा शब्द नहीं': आदिवासी विवाद पर राहुल गांधी का रुख सख्त",
+    "अभी सिर्फ़ Times Kerala की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: मलयालम मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "'वनवासी मेरा शब्द…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Times Kerala",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVkJUckgycnozemYyUk1fTzVDS3hLZzlKRGZsM0g1U3R6c1ZKS0lDX1FVRkhJRjVwSmhjMnRnUU5JQktaMnZXWEtlQ0pRYnpzaFc4dlhOUDQxdW41M0hYS2N5Vmtmb1ktR0JTUXVFRnE0RUJMYTdyS0tCczJvbHU5dU1EOWVMRmh3Wk5lWXFn?oc=5",
+     "ml",
+     "‘വനവാസി എന്റെ വാക്കല്ല’: ആദിവാസി തർക്കത്തിൽ നിലപാട് കടുപ്പിച്ച് രാഹുൽ ഗാന്ധി | Rahul Gandhi"
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-29T21:25:40Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a99b85a7cb5",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-29T20:49:00Z",
+   "l": [
+    "hi"
+   ],
+   "t": "आरक्षण के बहाने दलित-पिछड़े वर्गों को साध रही कांग्रेस, उदयभान करवरिया के बयान पर भाजपा से मांगा जवाब",
+   "s": "Jagran (हिंदी) की रिपोर्ट के मुताबिक: आरक्षण के बहाने दलित-पिछड़े वर्गों को साध रही कांग्रेस, उदयभान करवरिया के बयान पर भाजपा से मांगा जवाब। 2 प्रकाशनों ने यह ख़बर दी।",
+   "n": 2,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आरक्षण के बहाने दलित-पिछड़े वर्गों को…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: आरक्षण के बहाने दलित-पिछड़े वर्गों को साध रही कांग्रेस,…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — आरक्षण के बहाने दलित-पिछड़े वर्गों को साध रही कांग्रेस,…",
+    "आरक्षण के बहाने दलित-पिछड़े वर्गों को साध रही कांग्रेस,… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Jagran: आरक्षण के बहाने दलित-पिछड़े वर्गों को साध रही कांग्रेस, उदयभान करवरिया के बयान पर भाजपा से मांगा जवाब",
+    "2 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आरक्षण के बहाने…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkJOemxVc0poZGc1bkVoMGhfZ29wbllWSmxCd3V2MmNwaWswUzJzc3A4ZEtGVk5CVFBjMXg0UklCVHIydjVsMVR0R3E4NENvZkowSGNCVUFvQWxWNzgyZWRrNHRlRTBMSjZrUEsxVUVBdTJ1TjFfc0NxU3AtQU9MTUxpdi1ZMWhYY0dIcUFyWkVRekt6RkMxV3pzRkx5MmxWSHhneF96T1laYVJPX2dzYi1VVGxQRWs?oc=5",
+     "hi",
+     "आरक्षण के बहाने दलित-पिछड़े वर्गों को साध रही कांग्रेस, उदयभान करवरिया के बयान पर भाजपा से मांगा जवाब"
+    ],
+    [
+     "news",
+     "Head Topics",
+     "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JYUJGSGE1VGxDY0ZidlFEbTVNNzM4d2xDNGNuRURYTjI1bkFnUGZ1MEotanlUSm1aeFF1ZTdCMnhON1NqUUNfYjl5V25zWE55RnI1TDdzenZUdmlPYVlZZFhtTFZfMWgtTWlUR3BR?oc=5",
+     "hi",
+     "आरक्षण के बहाने दलित-पिछड़े वर्गों को साध रही कांग्रेस, उदयभान करवरिया के बयान पर भाजपा से मांगा जवाब - congress attacks bjp over reservatio"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "2 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-29T21:25:40Z",
+     2
+    ]
    ]
   },
   {
@@ -5229,6 +5645,13 @@
      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS013ZU51TUtCazd6S1hEN2hHT28wN0VJbEhlTHVkcVZvLTdOZlp3eVlzMUMxWTFmQWVxUlJrOFNXb1dyeFRydEE3aEpnV0daRE5CSkdKSzRNclk1R3hHczZSTDFWS1JJcGVKMjFZQTJjMHczUjZkRnhzak96S2MzSHkyWS0yYWNGVmswblB4TmNqZmZxa3gzcFpfMjQzZ2JBOGpQU1BGWlgtX25OUWhGcUJHd21YQdIBuwFBVV95cUxNN0tPLS1odXZxUHZ3Vk50cHExNGdWRFpJMXRuMXkycWktYnJFRktXZm42Zng2Z05RSVBiWklvQ190R3B5clc5ZWFPaGlsUjlXVTVMRmNNcTFveG53QWdGck1uT2JXYTYtaTh4TlppZGlIZlQ5ODBrcEtDanJ3dU1RcDhOVjhySnNlMl9fYkZrX1FNTGUxYmpIc0t0TzRGNXZsel9yUjZzTmNic2lYQVczZHN4UFZRU3lKU2Fj?oc=5",
      "hi",
      "केंद्र सरकार ने पिछले 5 वर्षों में एससी, ओबीसी छात्रों के लिए 1,334 करोड़ रुपये की फेलोशिप जारी की"
+    ],
+    [
+     "news",
+     "Lokmat News Hindi",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLS1jazh6c214TGtDTmxWS1dCRHFjMGcyZnctb3FtTkc2OXhza00wSzdmdm53WWRBS1V5UnV1WU9fQkZHeU5Yb0xOZUdtbTZCYTBMNU9zckhOSE1KMTF1TllhV280WV9zejI5b2V1TGZiQVBkVVlrNlJkeHlJLU9mNGRKa0RpYnBuRjRyTlp3cWV4SFNFWjI2RTNTUkRtZGd5cVRLblJ0WnBaa002TWxFenBqd9IBuAFBVV95cUxPLWJGYzNYN1ZqYjNlME1lYXN3QTFKbWNvbnMtUlhadW5Ka25ZcFBNOXNRaVNVN0VGR3Ztd3U4alZEeTVwVkxMVGVwUVB4VVFOR3VGdml2OGFMdGpCMGxxTGhsanNSdWZPWmY4WkxyaDZIUWJtTm01LUlnMXkxRl9BMFZqYVoyb1VBTi1nbU16N2dRenBwdzVUTTlUTGxVbVhCVlRsTVFMWkRjSjdITUFzaWRPcXo2d0JH?oc=5",
+     "hi",
+     "केंद्र सरकार का बयान: पिछले 5 वर्षों में एससी और ओबीसी छात्रों के लिए 1,334 करोड़ रुपये की फेलोशिप जारी"
     ]
    ],
    "e": 57,
@@ -5676,6 +6099,13 @@
     [
      "news",
      "Dainik Prabhat",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRFVob0loVktid2cxbU5iR044UUlsc01kNDhPVTdKYWg1ckx4ZmdoYVk3TUEyb0tiOTV1ZUhTRGVqczgtTDExQ1I1VnJJSmdoMkdUWTByenFpQ3dya1NtdnUzWEpaV29mNXMxN1BTRnRKdlZSQ0ZwU1VmbHFNaDE1Vzl5TXlhNVlzb2NHOTE5OEZhVW56bUlPb1Y3RXNPZFpjTERHMjYtc2xkRll3QlJudGhBc2R2c0xiR2E4dmVaRXcyeGUySWM0Nm5lSFpydDJMdnliXw?oc=5",
+     "mr",
+     "Harshwardhan Sapkal : आरक्षण संपुष्टात आणण्याचा भाजपचा अजेंडा; हर्षवर्धन सपकाळ यांचा गंभीर आरोप"
+    ],
+    [
+     "news",
+     "Dainik Prabhat",
      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdVBHUTRXVjNJQXloWjN6NmpXN25TZWJGT2N1VUY2alpGNjIzZExvYkl1MTVXeXRBOE81R1RFekV4ZUJMNWREM2MzOUx4a3N0cUc0M2VtcTRleGtPNHg5Q2xaVlBMa3BaVzh2QzI5SkxGakVGd2t5YnRkU3BUOHJnRUVCUUk0Wm5vX0NfRnJlM0d4bGE5dEJxX1lHSk5PQzhhb21VbjFkVEJWR3MteHdDX1ZOWUpCR0RtODdrQ1FfNDdmNWRWdUJjRE5KQ2NYal9pamVV?oc=5",
      "mr",
      "Harshwardhan Sapkal : आरक्षण संपुष्टात आणण्याचा भाजपचा अजेंडा; हर्षवर्धन सपकाळ यांचा गंभीर आरोप"
@@ -5844,75 +6274,6 @@
     [
      "2026-12-29T17:29:56Z",
      2
-    ]
-   ]
-  },
-  {
-   "id": "aecab441d3b",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-29T14:13:57Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी ? | CM Yogi On Reservation | SP-Congress",
-   "s": "IndiaTV (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी ? | CM Yogi On Reservation | SP-Congress।",
-   "n": 1,
-   "v": 19238,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Aaj Ki Baat LIVE | Rajat Sharma…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी…",
-    "Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "IndiaTV (YouTube): Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी ? | CM Yogi On Reservation | SP-Congress",
-    "अभी सिर्फ़ IndiaTV (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Aaj Ki Baat LIVE |…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "IndiaTV (YouTube)",
-     "https://www.youtube.com/watch?v=9oLEa8_WszQ",
-     "hi",
-     "Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी ? | CM Yogi On Reservation | SP-Congress"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~19,238 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~19,238 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2026-12-29T20:28:45Z",
-     1
     ]
    ]
   },
@@ -6240,81 +6601,6 @@
     [
      "2026-12-29T15:33:32Z",
      5
-    ]
-   ]
-  },
-  {
-   "id": "a7dba83849f",
-   "auto": 1,
-   "c": "OBC",
-   "ts": "2026-12-29T13:50:05Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Kahani Kursi Ki Live: OBC, दलित विरोधियों को योगी की फाइनल वॉर्निंग! CM Yogi | Akhilesh-Rahul | UP",
-   "s": "IndiaTV (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Kahani Kursi Ki Live: OBC, दलित विरोधियों को योगी की फाइनल वॉर्निंग! CM Yogi | Akhilesh-Rahul | UP।",
-   "n": 1,
-   "v": 9156,
-   "top": 0,
-   "gt": 0,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "Kahani Kursi Ki Live: OBC, दलित…",
-   "en": "",
-   "keys": [
-    "OBC",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Kahani Kursi Ki Live: OBC, दलित विरोधियों को योगी की फाइनल…",
-    "OBC से जुड़ी बड़ी ख़बर — Kahani Kursi Ki Live: OBC, दलित विरोधियों को योगी की फाइनल…",
-    "Kahani Kursi Ki Live: OBC, दलित विरोधियों को योगी की फाइनल… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "IndiaTV (YouTube): Kahani Kursi Ki Live: OBC, दलित विरोधियों को योगी की फाइनल वॉर्निंग! CM Yogi | Akhilesh-Rahul | UP",
-    "IndiaTV (YouTube): Kahani Kursi Ki Full Episode : हिंदू को बांटने की साजिश, योगी की वॉर्निंग! | CM Yogi On Reservation",
-    "अभी सिर्फ़ IndiaTV (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#OBC",
-    "#OBCReservation",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Kahani Kursi Ki Live:…",
-    "OBC"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "IndiaTV (YouTube)",
-     "https://www.youtube.com/watch?v=QWE03G0u5Z0",
-     "hi",
-     "Kahani Kursi Ki Live: OBC, दलित विरोधियों को योगी की फाइनल वॉर्निंग! CM Yogi | Akhilesh-Rahul | UP"
-    ],
-    [
-     "yt",
-     "IndiaTV (YouTube)",
-     "https://www.youtube.com/watch?v=ne7dMfAZk0U",
-     "hi",
-     "Kahani Kursi Ki Full Episode : हिंदू को बांटने की साजिश, योगी की वॉर्निंग! | CM Yogi On Reservation"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~9,156 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~9,156 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2026-12-29T20:28:45Z",
-     1
     ]
    ]
   },
@@ -6997,75 +7283,6 @@
    ]
   },
   {
-   "id": "afafc854044",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-29T12:24:11Z",
-   "l": [
-    "hi"
-   ],
-   "t": "आदिवासी समाज के हक़ में Sanjay Singh की Fiery Speech | Tribal Dignity Opportunities Inclusive Growth",
-   "s": "Aam Aadmi Party (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: आदिवासी समाज के हक़ में Sanjay Singh की Fiery Speech | Tribal Dignity Opportunities Inclusive Growth।",
-   "n": 1,
-   "v": 7225,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "आदिवासी समाज के हक़ में Sanjay Singh की…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: आदिवासी समाज के हक़ में Sanjay Singh की Fiery Speech |…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी समाज के हक़ में Sanjay Singh की Fiery Speech |…",
-    "आदिवासी समाज के हक़ में Sanjay Singh की Fiery Speech |… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Aam Aadmi Party (YouTube): आदिवासी समाज के हक़ में Sanjay Singh की Fiery Speech | Tribal Dignity Opportunities Inclusive Growth",
-    "अभी सिर्फ़ Aam Aadmi Party (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "आदिवासी समाज के हक़ में…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "Aam Aadmi Party (YouTube)",
-     "https://www.youtube.com/watch?v=t9VddNnXV30",
-     "hi",
-     "आदिवासी समाज के हक़ में Sanjay Singh की Fiery Speech | Tribal Dignity Opportunities Inclusive Growth"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~7,225 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~7,225 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2026-12-29T20:28:45Z",
-     1
-    ]
-   ]
-  },
-  {
    "id": "a20cfa139fc",
    "auto": 1,
    "c": "आदिवासी",
@@ -7200,152 +7417,9 @@
      1
     ]
    ]
-  },
-  {
-   "id": "aa0e546f157",
-   "auto": 1,
-   "c": "पेरियार",
-   "ts": "2026-12-29T11:23:10Z",
-   "l": [
-    "ta"
-   ],
-   "t": "आज का दिन जब पिता पेरियार को जस्टिस पार्टी का अध्यक्ष चुना गया था (29.12.1938)",
-   "s": "Viduthalai.in (तमिल) की रिपोर्ट के मुताबिक: आज का दिन जब पिता पेरियार को जस्टिस पार्टी का अध्यक्ष चुना गया था (29.12.1938)। मूल शीर्षक: “தந்தை பெரியார் நீதிக்கட்சியின் தலைவராக தேர்ந்தெடுக்கப்பட்ட நாள் இன்று (29.12.1938)”।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "आज का दिन जब पिता पेरियार को जस्टिस…",
-   "en": "",
-   "keys": [
-    "पेरियार",
-    "तमिल"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: आज का दिन जब पिता पेरियार को जस्टिस पार्टी का अध्यक्ष चुना…",
-    "पेरियार से जुड़ी बड़ी ख़बर — आज का दिन जब पिता पेरियार को जस्टिस पार्टी का अध्यक्ष चुना…",
-    "आज का दिन जब पिता पेरियार को जस्टिस पार्टी का अध्यक्ष चुना… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Viduthalai.in: आज का दिन जब पिता पेरियार को जस्टिस पार्टी का अध्यक्ष चुना गया था (29.12.1938)",
-    "अभी सिर्फ़ Viduthalai.in की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: तमिल मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Periyar",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "आज का दिन जब पिता…",
-    "पेरियार"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Viduthalai.in",
-     "https://news.google.com/rss/articles/CBMizwJBVV95cUxPNUQ3Y0tHUVhrVWEyR0RKV0NoTTV5TjRVeG5Ydk9uampfb1VMeDQ3R1dDOHRJb3hMSFoxV0dDZzN0YUtlaU54R19XN1dQWnItWTBFOVI5YnNnYUIzUkw1aktaVms4Tkt2TTk0V3dHbl9GaXNKSHhBTHZkUE9aY0I5Qzlyai1nOTJWSUxESmdybmt0RlJTQmhBYWxJQXdZTldhUVR3ZzI3aFpWU2FUSE9QQ1pyYUk3NDVvZm9NUkxwWEpqMk1pYjlpX08tdHVnZnR5UllOMHByVVNVQmQzcFJDaVVRMkxnSGpMcnUtMWxyMGFVZGc3d3JsU2dRZG56b1FhWnFZbFV4OUNUV0NGd1dtZnR5OVhMZFNtdTV3dXgzcndaeHd4QzlxOWZadUpLU1FDTERoVzdBMVdmQ0xOaERFMUpkbFhNWC1iMmpjOW5DUQ?oc=5",
-     "ta",
-     "தந்தை பெரியார் நீதிக்கட்சியின் தலைவராக தேர்ந்தெடுக்கப்பட்ட நாள் இன்று (29.12.1938)"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-29T11:32:46Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "a5d38d3cbce",
-   "auto": 1,
-   "c": "जाति जनगणना",
-   "ts": "2026-12-29T11:22:23Z",
-   "l": [
-    "hi"
-   ],
-   "t": "जनगणना: 34 लाख प्रगणक और पर्यवेक्षक तैनात, 24 जनवरी तक लोगों को खुद अपनी जानकारी दर्ज करने का मिलेगा विकल्प",
-   "s": "Amar Ujala (हिंदी) की रिपोर्ट के मुताबिक: जनगणना: 34 लाख प्रगणक और पर्यवेक्षक तैनात, 24 जनवरी तक लोगों को खुद अपनी जानकारी दर्ज करने का मिलेगा विकल्प।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "जनगणना: 34 लाख प्रगणक और पर्यवेक्षक…",
-   "en": "",
-   "keys": [
-    "जाति जनगणना",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: जनगणना: 34 लाख प्रगणक और पर्यवेक्षक तैनात, 24 जनवरी तक…",
-    "जाति जनगणना से जुड़ी बड़ी ख़बर — जनगणना: 34 लाख प्रगणक और पर्यवेक्षक तैनात, 24 जनवरी तक…",
-    "जनगणना: 34 लाख प्रगणक और पर्यवेक्षक तैनात, 24 जनवरी तक… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Amar Ujala: जनगणना: 34 लाख प्रगणक और पर्यवेक्षक तैनात, 24 जनवरी तक लोगों को खुद अपनी जानकारी दर्ज करने का मिलेगा विकल्प",
-    "अभी सिर्फ़ Amar Ujala की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#CasteCensus",
-    "#जातिजनगणना",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "जनगणना: 34 लाख प्रगणक…",
-    "जाति जनगणना"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR0JwMHJISWNMLUZVYklab1NrcHNuTTdPM29XT1lvRGhyNDhYWDFhSFA5cXprcDhwQ2R3MDVRNkVnQzZybGRXM1dsbVFTVXlpOXNGa3FPdWhxQ3c0bGxOc19NaHRWWGFUTXRjblF5RTNGaTNHa2lhbVV0ejd5UjRkTlY4TUcwemM1UjVaeWpqdnFDX3llcUJxcENLRnN3NWJNNlVzc3RRb3BBNmFKV2pYWXEyNUhKT3lURExISElmell5ZnMyMzFLY2hZc3hpVUJJdFZRdVFkQkNsc1FsQklhUkhpd1ZoZnRmMlHSAe8BQVVfeXFMTXlYa3hIajA0dFFpcU1zMk5JR2tEbHFBNExmMGVRcFpaY0NlTUI5Mi02ZF9sV0EyOGp6a0lVRGZoTVdzeWlFLTRsbnNmZmRralFJTFFoX1JFLWZFMVc3REh4UmdCanB2dThUQkh5SnpOc3J1TUI5R2Fka3k1cGkwcENERC0wT3ByX0lWVW5pZmZJNWNQcDdkaTkzM0EwVTlNcE9lVWJ4emNkbmRYaWNLbG8yX28zb3FPSC1RZ05yY3ZqcE1TTjhyMGJCQWVRb2ZhRTZOUXpzVFUzQmxnLWZvTGxWeVRhcXhLSnVXRGRLX1k?oc=5",
-     "hi",
-     "जनगणना: 34 लाख प्रगणक और पर्यवेक्षक तैनात, 24 जनवरी तक लोगों को खुद अपनी जानकारी दर्ज करने का मिलेगा विकल्प"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-29T11:32:46Z",
-     1
-    ]
-   ]
   }
  ],
  "tx": {
-  "ce281650d842cbaf": "भारतीय रेलवे ने बनाया नया रिकॉर्ड",
-  "b39100952a2c6117": "वीएच ने ओबीसी की जनगणना की माँग के लिए राहुल गाँधी का समर्थन माँगा",
-  "44f5413717b8aa33": "Morning News: सुबह की शुरुआत विश्व समाचारों के साथ; पढ़ें, पांच बड़ी खबरें",
-  "728c0135a5b75215": "ଫେରିଗଲେ ଖେଳାଳି... भारत बनाम श्रीलंका: टीम इंडिया पुणे के लिए रवाना | बाराबती मैच | ओडिया न्यूज़",
-  "b73c2d3c9bb445ba": "सैयद सुहैल | 'गद्दार' पर बवाल क्यों? क्या बोले PM मोदी? | राहुल गांधी | भारत की बात बताता हूँ",
-  "f54f96b95ae7f7c2": "सैयद सुहैल | यूपी CM कमल योजना: योगी बनाम अखिलेश! किसकी योजना में ज़्यादा दम? #ndtv #shorts",
-  "084f461c34230090": "आदिवासियों के अधिकारों की रक्षा",
-  "346b32a2a1ec00de": "देश में 31 प्रजातियाँ विलुप्त, 390 और खतरे में हैं",
-  "839bb406ef871afc": "कानून का उल्लंघन होने पर संबंधित आयोजकों के खिलाफ कार्रवाई करने का आग्रहः आदिवासी क्षेत्रों में क्रिसमस कार्यक्रमों की अनुमति...",
   "16489963b85aa831": "'सांसी गैंग' का सदस्य दिल्ली में गिरफ्तार - केरल पुलिस | गिरफ्तारी",
   "b64fb9e1b8ebfa49": "पंजाब विधानसभा चुनाव 2027: कांग्रेस ने जालंधर की सात विधानसभा सीटों पर अपने उम्मीदवारों की घोषणा की, कैंट और पश्चिम सीटों पर सस्पेंस बरकरार",
   "620094dfc59debf3": "सुरक्षा प्रबंधों का जायज़ा लेने के लिए आधी रात को सड़कों पर निकले एसएसपी खख",
@@ -8836,212 +8910,231 @@
   "c6c3b3a1e46ddc82": "संसद के शीतकालीन सत्र का छठा दिन: संसद में रेलवे (संशोधन) विधेयक पारित",
   "18c1f740c5e5f33b": "Samsung Galaxy S27 Ultra के ट्रेड रिकॉर्ड से पता चलता है कि इसका 5x ज़ूम कैमरा Sony का होगा",
   "693e3f19956d65c1": "ताकत का प्रदर्शन: डीआरडीओ के लंबी दूरी तक मार करने वाले पिनाक ने चांदीपुर टेस्ट रेंज में 120 किमी की दूरी पर मौजूद लक्ष्य को निशाना बनाया",
-  "96fe8f5d7cb40f5d": "क्या आपको तीन साल के शासन पर सवाल पूछे जाने का डर है? - केटीआर #KTR #RevanthReddy #BRS #Congress #TelanganaPolitics #TelanganaAssembly #RTV"
+  "96fe8f5d7cb40f5d": "क्या आपको तीन साल के शासन पर सवाल पूछे जाने का डर है? - केटीआर #KTR #RevanthReddy #BRS #Congress #TelanganaPolitics #TelanganaAssembly #RTV",
+  "044e8cf48b240903": "WTC Point Table: दक्षिण अफ्रीका ने पहली टेस्ट में मिली हार का बदला लिया, इंग्लैंड को दी करारी शिकस्त",
+  "a62f5c7c8cf80cef": "टाटा सफारी ईवी को लॉन्च से पहले बिना किसी छलावरण के देखा गया",
+  "52d5f17e4c3e3797": "क्यूबा पर अमेरिकी हमला: लाइव अपडेट: संयुक्त राष्ट्र सुरक्षा परिषद की आपातकालीन बैठक में अमेरिका और क्यूबा के शीर्ष राजनयिकों के बीच हवाई हमलों को लेकर तीखी नोंक-झोंक हुई",
+  "0fb4e8352a925eea": "Google का कहना है कि डेटा ब्रीच में हैकर ने Gemini के दो AI मॉडल का कोड चुरा लिया",
+  "f952d14acbfb9470": "हिमस्खलन की वजह से कश्मीर और लद्दाख के कुछ हिस्सों का संपर्क बाकी दुनिया से कट गया है। ऐसे में भारतीय वायुसेना ने फंसे हुए नागरिकों को हवाई मार्ग से निकालने और राहत सामग्री पहुँचाने का काम शुरू कर दिया है।",
+  "389f53f42fbefcbf": "आदिवासी विरासत का प्रतीक।",
+  "05b53033f85938af": "छत्तीसगढ़ में आदिवासी अशांति से विकास के संबंध में सीख",
+  "5617f76a7281c9c5": "महिला आरक्षण विधेयक का समर्थन करें",
+  "1288af5e41f31cf5": "'वनवासी मेरा शब्द नहीं': आदिवासी विवाद पर राहुल गांधी का रुख सख्त"
  },
  "gt": [
   {
-   "q": "everton vs man city",
+   "q": "south africa cricket",
    "n": 10000,
    "news": [
     [
-     "(1) Everton v Manchester City: Premier League – live",
-     "The Guardian",
-     "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live"
+     "Rabada, Nortje claim four apiece to sink England",
+     "Cricbuzz",
+     "https://www.cricbuzz.com/cricket-news/141465/rabada-nortje-claim-four-apiece-to-sink-england"
     ],
     [
-     "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-     "Sky Sports",
-     "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
+     "England crumble as Proteas seal big win to level series",
+     "cricket.com.au",
+     "https://www.cricket.com.au/news/4629200/match-report-south-africa-v-england-test-series-stats-highlights-latest-news-root-rabada-nortje"
     ],
     [
-     "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
-     "ESPN India",
-     "https://www.espn.in/football/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma"
+     "South Africa bounce back with a stellar win in Centurion",
+     "ICC",
+     "https://www.icc-cricket.com/tournaments/world-test-championship/news/south-africa-bounce-back-with-a-stellar-win-in-centurion"
     ]
    ]
   },
   {
-   "q": "gerónimo rulli",
+   "q": "quadrantids meteor shower",
+   "n": 1000,
+   "news": [
+    [
+     "'Fireball' meteor shower to end the year and start 2027",
+     "BBC",
+     "https://www.bbc.com/weather/articles/cmewvj7g5k0xo"
+    ],
+    [
+     "A Major Meteor Shower Opens 2027: The Night Sky This Week",
+     "Forbes",
+     "https://www.forbes.com/sites/jamiecartereurope/2026/12/28/a-major-meteor-shower-opens-2027-the-night-sky-this-week/"
+    ],
+    [
+     "First major meteor shower of 2027 could bring up to 100 shooting stars an hour - When, where and how to wa",
+     "The Economic Times",
+     "https://m.economictimes.com/world/us/first-major-meteor-shower-of-2027-could-bring-up-to-100-shooting-stars-an-hour-when-where-and-how-to-watch/articleshow/137111632.cms"
+    ]
+   ]
+  },
+  {
+   "q": "pl",
+   "n": 1000,
+   "news": [
+    [
+     "Historia jednej fotografii z Bazy Zdjęć PAP: 100 lat temu powstała polska flota handlowa",
+     "Dzieje.pl",
+     "https://dzieje.pl/wiadomosci/historia-jednej-fotografii-z-bazy-zdjec-pap-100-lat-temu-powstala-polska-flota-handlowa"
+    ],
+    [
+     "Polska pszenica popłynie do Egiptu bez zagranicznych pośredników. Elewarr rozpoczyna eksport",
+     "XYZ",
+     "https://xyz.pl/polska-pszenica-poplynie-do-egiptu-bez-zagranicznych-posrednikow-elewarr-rozpoczyna-eksport/"
+    ],
+    [
+     "Historyczny kontrakt. Polskie zboże rusza do Egiptu",
+     "Rynek Infrastruktury",
+     "https://www.rynekinfrastruktury.pl/wiadomosci/intermodal-i-logistyka/historyczny-kontrakt-polskie-zboze-rusza-do-egiptu-108035.html"
+    ]
+   ]
+  },
+  {
+   "q": "delhi temperature",
+   "n": 1000,
+   "news": [
+    [
+     "North India flight disruptions: Delhi, Lucknow hit by fog, IndiGo issues passenger alert",
+     "Telegraph India",
+     "https://www.telegraphindia.com/business/north-india-flight-disruptions-delhi-lucknow-hit-by-fog-indigo-issues-passenger-alert/cid/2196598"
+    ],
+    [
+     "4 flights cancelled at Lucknow airport due to fog, low visibility",
+     "ThePrint",
+     "https://theprint.in/india/4-flights-cancelled-at-lucknow-airport-due-to-fog-low-visibility/3138904/"
+    ],
+    [
+     "Delhi's Air Quality Improves After Rainfall, Stays In 'Poor' Category",
+     "NDTV",
+     "https://www.ndtv.com/india-news/delhis-air-quality-improves-after-rainfall-stays-in-poor-category-12522839"
+    ]
+   ]
+  },
+  {
+   "q": "दक्षिण अफ़्रीका महिला राष्ट्रीय क्रिकेट टीम बनाम भारतीय महिला राष्ट्रीय क्रिकेट ",
    "n": 500,
    "news": [
     [
-     "Kudus met nieuwe knieblessure en Tonali ziek tegen Brighton",
-     "Tu Futbolero",
-     "https://www.tufutbolero.com/nl/nieuws/kudus-met-nieuwe-knieblessure-en-tonali-ziek-tegen-brighton-12a29a"
+     "Kapp, Tryon turn on the style as South Africa square T20I series",
+     "Cricinfo",
+     "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-2nd-t20i-1548869/match-report"
     ],
     [
-     "LIVE Premier League | Tottenham ontvangt sensatie Brighton, Manchester City later op bezoek bij kwakkelend Everton",
-     "De Telegraaf",
-     "https://www.telegraaf.nl/sport/voetbal/live-premier-league-tottenham-ontvangt-sensatie-brighton-manchester-city-later-op-bezoek-bij-kwakkelend-everton/166841701.html"
+     "Shafali Verma sets the tone for 2nd T20I in Potchefstroom",
+     "BCCI",
+     "https://www.bcci.tv/videos/s-shafali-verma-sets-the-tone-for-2nd-t20i-in-potchefstroom-q037o"
     ],
     [
-     "LIVE Premier League | Rulli (ex-Ajax) vervangt blunderende Donnarumma bij Manchester City, stuntclub Brighton op bezoek bij Spurs",
-     "De Gelderlander",
-     "https://www.gelderlander.nl/voetbal/live-premier-league-rulli-ex-ajax-vervangt-blunderende-donnarumma-bij-manchester-city-stuntclub-brighton-op-bezoek-bij-spurs~a30ffe95/"
+     "India eye T20I series win in South Africa with a game to spare in Potchefstroom",
+     "Royal Challengers Bengaluru Official Website",
+     "https://www.royalchallengers.com/rcb-cricket-news/news/india-eye-t20i-series-win-in-south-africa-with-a-game-to-spare-in"
     ]
    ]
   },
   {
-   "q": "championship",
+   "q": "tata safari ev",
    "n": 200,
    "news": [
     [
-     "2026 FIDE Blitz World Championships Day 1: Niemann Leads Open, Song Leads Women With 7-Game Streak",
-     "Chess.com",
-     "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1"
+     "Tata Safari EV Spied Undisguised Ahead of Launch",
+     "CarWale",
+     "https://www.carwale.com/news/tata-safari-ev-spied-undisguised-ahead-of-launch/"
     ],
     [
-     "World Blitz Chess Championship 2026: Praggnanandhaa defeats defending champion Magnus Carlsen",
-     "Sportstar",
-     "https://sportstar.thehindu.com/chess/world-blitz-championship-2026-praggnanandhaa-beats-carlsen-round-seven-results-score/article71869694.ece"
+     "Upcoming Tata Avinya X Electric SUV - Design, Specs, Features, Launch & More",
+     "Gaadiwaadi.com",
+     "https://gaadiwaadi.com/upcoming-tata-avinya-x-electric-suv-design-specs-features-launch-more/"
     ],
     [
-     "The instructive rook endgame between Pragg and Carlsen at World Rapid 2026",
-     "ChessBase India",
-     "https://chessbase.in/news/the-instructive-game-between-praggnanandhaa-and-magnus-carlsen-at-world-rapid-2026"
+     "Tata Safari EV Spied During TVC Shoot Without Camouflage",
+     "RushLane",
+     "https://www.rushlane.com/tata-safari-ev-spied-during-tvc-shoot-without-camouflage-12564134.html"
     ]
    ]
   },
   {
-   "q": "omar marmoush",
+   "q": "benfica vs sporting",
    "n": 200,
    "news": [
     [
-     "De Zerbi reflects on Tottenham's home unbeaten run after Boxing Day win",
+     "Jhon Durán wins fitness race for Lisbon derby against Luis Javier Suárez",
      "OneFootball",
-     "https://onefootball.com/de/video/de-zerbi-reflects-on-tottenhams-home-unbeaten-run-after-boxing-day-win-44028560"
+     "https://onefootball.com/en/news/jhon-duran-wins-fitness-race-for-lisbon-derby-against-luis-javier-suarez-44038084"
+    ],
+    [
+     "Benfica vs Sporting CP Prediction and Betting Tips | December 29th 2026",
+     "Sportskeeda",
+     "https://www.sportskeeda.com/football/benfica-vs-sporting-cp-prediction-betting-tips-december-29th-2026"
+    ],
+    [
+     "Palhinha or Altimira? The midfield numbers before Lisbon derby",
+     "jadwallive.com",
+     "https://jadwallive.com/en/news/22355"
     ]
    ]
   },
   {
-   "q": "philly",
-   "n": 200,
-   "news": [
-    [
-     "Where to recycle your Christmas tree in Philly, from feeding goats to turning it into wood chips",
-     "Inquirer.com",
-     "https://www.inquirer.com/arts/christmas-tree-recycling-philadelphia-goats-drop-off-pickup-20261229.html"
-    ],
-    [
-     "Christmas tree recycling: Eco-friendly options in Philadelphia",
-     "Billy Penn at WHYY",
-     "https://billypenn.com/2026/12/29/philadelphia-christmas-tree-recycling-ecofriendly-compost-goats/"
-    ],
-    [
-     "Philly Goat Project Brings Back Christmas Tree-Cycle Festivals in January",
-     "95.7 BEN FM",
-     "https://957benfm.com/2026/12/29/philly-goat-project-brings-back-christmas-tree-cycle-festivals-in-january/"
-    ]
-   ]
-  },
-  {
-   "q": "robert pattinson",
+   "q": "spurs",
    "n": 100,
    "news": [
     [
-     "James Bond Favorite Aaron Taylor-Johnson Reacts To Robert Pattinson's 007 Casting",
-     "SlashFilm",
-     "https://www.slashfilm.com/2359179/aaron-taylor-johnson-robert-pattinson-james-bond-casting-reaction/"
+     "San Antonio Spurs vs Memphis Grizzlies Prediction, Picks & Odds | NBA Tuesday",
+     "Sportsgambler",
+     "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-memphis-grizzlies-prediction-odds-6020021/"
     ],
     [
-     "Marvel Star Addresses Losing James Bond Role to Robert Pattinson",
-     "Comic Book Resources",
-     "https://www.cbr.com/aaron-taylor-johnson-losing-james-bond-robert-pattinson/"
+     "Grizzlies Await Victor Wembanyama Update Before Spurs Rematch",
+     "Yahoo Sports",
+     "https://sports.yahoo.com/nba/articles/grizzlies-await-victor-wembanyama-spurs-194512594.html"
     ],
     [
-     "‘Werwulf’ Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He’s ‘Super Excited’ for Robert Pattinson’s James Bond and Reuniting With Tom Ford for ‘C",
-     "www.wtyefm.com",
-     "https://www.wtyefm.com/2026/12/28/werwulf-star-aaron-taylor-johnson-on-running-naked-on-all-fours-why-hes-super-excited-for-robert-pattinsons-james-bond-and-reuniting-with-tom-for/"
+     "Grizz Weekend, Spurs in Town Tomorrow, Memphis FB Star Returning, Cooper Flagg | Gary Parrish Show",
+     "Grind City Media",
+     "https://grindcitymedia.com/2026/12/28/grizz-weekend-spurs-in-town-tomorrow-memphis-fb-star-returning-cooper-flagg-gary-parrish-show"
     ]
    ]
   },
   {
-   "q": "charalampos kostoulas",
+   "q": "dominic calvert-lewin",
    "n": 100,
    "news": [
     [
-     "‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons",
+     "Calvert-Lewin names Noah Okafor as Leeds United teammate who has helped him most",
+     "OneFootball",
+     "https://onefootball.com/en/news/calvert-lewin-names-noah-okafor-as-leeds-united-teammate-who-has-helped-him-most-44042718"
+    ],
+    [
+     "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run",
      "The Guardian",
-     "https://www.theguardian.com/football/2026/dec/17/brighton-charalampos-kostoulas-interview-panathinaikos"
+     "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report"
     ],
     [
-     "Hurzeler impressed by Kostoulas after hostile Athens welcome",
-     "The Argus",
-     "https://www.theargus.co.uk/sport/26828496.hurzeler-pleased-kostoulas-intense-athens-test/"
-    ],
-    [
-     "Kostoulas Wins Golden Boy Web Award After Brighton Revival",
-     "BeritaJejaring.co.id",
-     "https://beritajejaring.co.id/en/kostoulas-golden-boy-brighton-revival"
+     "Calvert-Lewin claims Hisense Player of the Match with 49% of vote",
+     "Yahoo Sports",
+     "https://sports.yahoo.com/general/articles/calvert-lewin-claims-hisense-player-081400932.html"
     ]
    ]
   },
   {
-   "q": "trillion",
+   "q": "once upon a time in hollywood",
    "n": 100,
    "news": [
     [
-     "Popularity of Japanese anime and manga surges among British teenagers",
-     "The Guardian",
-     "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers"
+     "Once Upon a Time in Hollywood Cast: Who Was Real, and Who Tarantino Made Up",
+     "Digital Boom",
+     "https://adigitalboom.com/culture/once-upon-a-time-in-hollywood-cast/"
     ],
     [
-     "Anime Market Hits Record ¥4.45 Trillion in 2025",
-     "Anime Corner",
-     "https://animecorner.me/japan-anime-market-record-4-45-trillion-yen-2025/"
+     "Two Of Once Upon A Time In Hollywood’s Returning Cast Had No Idea If They Made It Into Cliff Booth",
+     "Cinemablend",
+     "https://www.cinemablend.com/movies/once-upon-a-time-in-hollywood-returning-cast-cliff-booth-timothy-olyphant-nicholas-hammond-interview"
     ],
     [
-     "Anime goes from local hit to global licensing machine",
-     "Financial Times",
-     "https://www.ft.com/content/107515dd-ef63-4cc3-9c85-270fc27402bc?syn-25a6b1a6=1"
-    ]
-   ]
-  },
-  {
-   "q": "meta glasses",
-   "n": 100,
-   "news": [
-    [
-     "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-     "The Hindu",
-     "https://www.thehindu.com/sci-tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/article71864387.ece"
-    ],
-    [
-     "Amsterdam judges slam the shutters on Meta’s smart glasses",
-     "Indian Television Dot Com",
-     "https://indiantelevision.com/mam/amsterdam-judges-slam-the-shutters-on-metas-smart-glasses/"
-    ],
-    [
-     "Did Smart Glasses Ban Just Shift Meta (META) Investment Narrative?",
-     "Simply Wall St",
-     "https://simplywall.st/stocks/us/media/nasdaq-meta/meta-platforms/news/did-smart-glasses-ban-just-shift-meta-meta-investment-narrat"
-    ]
-   ]
-  },
-  {
-   "q": "daniel radcliffe",
-   "n": 100,
-   "news": [
-    [
-     "Harry Potter Red Carpet Fashion: The Most Memorable Premiere Looks Through The Years",
-     "Outlook Luxe",
-     "https://luxe.outlookindia.com/fashion-beauty/couture/harry-potter-red-carpet-fashion-the-most-memorable-premiere-looks-through-the-years"
-    ],
-    [
-     "Daniel Radcliffe & Dominic McLaughlin Cross Over In Epic Harry Potter Multiverse Art",
-     "ScreenRant",
-     "https://screenrant.com/harry-potter-hbo-fan-art-dominic-mclaughlin-daniel-radcliffe/"
-    ],
-    [
-     "Dominic McLaughlin Details ‘Really Nice Chat’ with Daniel Radcliffe About Playing Harry Potter",
-     "IMDb",
-     "https://www.imdb.com/news/ni66168617/?ref_=nwc_art_perm"
+     "Two Of Once Upon A Time In Hollywood’s Returning Cast Had No Idea If They Made It Into Cliff Booth",
+     "Yahoo",
+     "https://www.yahoo.com/entertainment/movies/articles/two-once-upon-time-hollywood-220600124.html"
     ]
    ]
   }
  ],
  "health": {
-  "at": "2026-12-29T20:28:45Z",
+  "at": "2026-12-29T21:25:40Z",
   "ok": 108,
   "all": 108,
   "gt": 10
