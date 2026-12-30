@@ -1,5 +1,5 @@
 {
- "scan": "2026-12-30T19:26:39Z",
+ "scan": "2026-12-30T20:17:31Z",
  "p": [
   {
    "id": "ac88e903f1e",
@@ -147,6 +147,101 @@
    ]
   },
   {
+   "id": "a25594af3fe",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-30T19:14:43Z",
+   "l": [
+    "en"
+   ],
+   "t": "iPhone malware hides data in big company logos",
+   "s": "AppleInsider (अंग्रेज़ी) की रिपोर्ट के मुताबिक: iPhone malware hides data in big company logos। मूल शीर्षक: “iPhone malware hides data in big company logos”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "iPhone malware hides data in big…",
+   "en": "iPhone malware hides data in big company logos",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: iPhone malware hides data in big company logos",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — iPhone malware hides data in big company logos",
+    "iPhone malware hides data in big company logos — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "iPhone malware hides…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "AppleInsider",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmc5WlpiRWl1bXpicURablU5UHc3LTBhMUdEZ3NMVUxjQktLTVltamlsaEprWF80UEd4Vl9LN0s2cmlDcjFwR25LaXdJTW1wZGRlS1NzeW1YTjFaV1ZwOHNxSGxybVRlSW5rRmNzUHdnY1JGV09KQ05JTHJBekJHX1h2cFYwMkJpaU1LbkI4Ym92dF85ZFE?oc=5",
+     "en",
+     "iPhone malware hides data in big company logos"
+    ],
+    [
+     "news",
+     "The Hacker News",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE8tOHRFdHl2bUt2d2lublo3Z1NkNzYtT2VJUXRUOFdSQW9xemtRMUtnRHd6cTdJUDU0eTNRQ3lFVjRHRXBxZ2RCdU5uMVlTcDduWFQ1LXJEdk1tRC1hcS1nTk82dVNGMkNRVmw2M1RiMDdDVzYxaFAxdnB6QkdkUQ?oc=5",
+     "en",
+     "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos"
+    ],
+    [
+     "news",
+     "iVerify",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRDctcXRhS1NPQ1dZMUsxeklpUjJoN0JPSFhyUTBrd3FaOE1OUWVubmFuY1cyYXM0aDNJYlZXbnZXTU1zR0dMeF92Sk9SSWpRQUswQjVCSEtEajlpZEcyN2RoczRFd0VlWElpR2VIdHRlTVE0LWNqQWFPeG1kM3lJdVc2YkRxYUtNZl9GNWs0UUlqbTNy?oc=5",
+     "en",
+     "iPhone Stealer Hides Its Server List in Nike and Facebook Logos"
+    ],
+    [
+     "news",
+     "SC Media",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVVZKdmg2dDBrcUROUHlFNzljOE56MEtJQVBCSWFHc2xRUG1SX1hLVi00cXoxX1lyVElBR3drWUdlQzk5X25TOHNkOHNrM0xkSV9kS280Sk5yS2c0dGJBS2hsUmF2eEU5MG9qdm5DMk1KRDdocC12eVVqQTlTT2FTbU1sWk5CUGhMeTJ0enhyaUVvWHJwOHc?oc=5",
+     "en",
+     "P7 data stealer campaign uses steganography to infect iPhones"
+    ],
+    [
+     "news",
+     "Fox News",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlFmMjVJVjZGRm5nYWY5Yk9WZ3duSkVxd1lVTnRyd0IteDlzYWh0S3VMQ3k4OHdqT3JlNkgtdUFkbmQzZGJuSWRMWVlpTkppMi1fSzFzT3hZYkRSUDVtclkySWdNRWcyT3NZRlhhbThWbW5ydDBIaWZGaFJjUWtyN2ozRlfSAYoBQVVfeXFMT0xoaU5PbWpUNnExb0tlcUgzQnpGZnRLMXQtcTR4TEFNRHpHRWdld0pyeWxfNGpRMkRXM21CZHFET0xTX1J1Q3cwUlFLUUhsQmg2TDhSWmthbkoyWmQwNm9PU25DRXpCUUZ6LWFYMWZwejdNdzFCNGVUYXhPWWtkWUFLWEVmdFBrTDNB?oc=5",
+     "en",
+     "Meta urges iPhone owners to update over dangerous malware"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T20:17:31Z",
+     5
+    ]
+   ]
+  },
+  {
    "id": "acc1c30b88f",
    "auto": 1,
    "c": "राष्ट्रीय",
@@ -224,7 +319,7 @@
    ],
    "t": "केंद्र ने परिसीमन आयोग का गठन किया; मुख्य चुनाव आयुक्त ज्ञानेश कुमार होंगे पदेन सदस्य",
    "s": "The Times of India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: केंद्र ने परिसीमन आयोग का गठन किया; मुख्य चुनाव आयुक्त ज्ञानेश कुमार होंगे पदेन सदस्य। मूल शीर्षक: “Centre constitutes delimitation commission; CEC Gyanesh Kumar to serve as ex officio member”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
+   "n": 7,
    "v": 0,
    "top": 1,
    "gt": 0,
@@ -280,7 +375,21 @@
      "The Hindu",
      "https://news.google.com/rss/articles/CBMijgJBVV95cUxPdnZaeE1ISUlUdFIydFMtRjFpYmstY01oSmpQSmZycEdwR1FHRlgtVVktbExsbFpKVnlyVEludk9hckYwVUVCSTl6cU5VaG01ZDVQS09DT0x1bGt5QWd5RUwzYnNXNVJ3czZyVXF6ek1FOFRodmRKNDM2bFBrZ0hhOWk1d2VnSjR3Yjd5elN3Q05aQUI1dEtIcWFWWllHU2N3R2ZZQzJMX29idnpfTndMOWlRVVRXMGdFX0o5bXFvakZ1OTVZTEtSQjRGcjhuRXpPUjkweUlodjNpUFc4b1VTcUhSSU41Tl9KaGFKN1Fld184akYyZno5US0tVmttSnVsX0d5STMyZTdramotQlHSAZQCQVVfeXFMT3ZEX3lkQW9jQUNkZ0paWjRJTEctSXVRcXlmby15bHk1RHczbmp2Q1NYVUNSeGVNcnc0aUY5ZjByd1VHMVNwaExmRzNyaE5XTWt2cFdkdHV0WkhwOEtiQ1V2RmpUaWN6NnI1Q0ZieE1COUFmeWdINXBwUHI3REdYYzNrN1o0VGNMczV0VDc4Z2FzZVFTVTlxVkM0SHdXbzNHTW9iczc5N0lERmtGNVlLWDFabU5Ga1JzLWFnSllfNEZGY2R3NkRTR2JsQU10Q3R5U3p3N1Q3SkVSanZQcExqUUpuNlRWN2NiSkg5LVB0YnZRWmNMM0o2cHdjWjlwTGJSVmlfcjBnQ2J0RGZveEhkZVQxR196?oc=5",
      "en",
-     "Centre forms Delimitation Commission; former SC judge ‌Satish Chandra Sharma to chair, CEC Gyanesh is Kumar ex-officio member"
+     "Centre forms Delimitation Commission; former SC judge ‌Satish Chandra Sharma appointed Chairperson, CEC Gyanesh Kumar is ex-officio member"
+    ],
+    [
+     "news",
+     "The New Indian Express",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNajJSdmI1X3RaS0ZrX1pLVXNLazBMRXFKVm5QaW80VnlpYjBrT2RST0VGU3dyTVZ1aFNEbHE1VzZOUVVmQW41alQ4U0YtaFZMX3VjZkJGVG5PTEJuV1hFcTY3aDhWM1dqTHp3TlhaSUxzU21OZUh6MkV5TGxaQzFCT0NQVEdYX2FkY1owXy1xSllMX0tvUlZrdDVNeUtKWjRrdkQwVHZ3bW51THlCcmgtR3cyY3AxZnFpRFZsZVhna3NlQ09VYl9oWE1PSUl2aDNLTTlEdkhfRFJzS1JmY0pEN2tn0gHvAUFVX3lxTFBlYkt4ZVYyUXRqU2t2S3pVQ3EzUDJ5ajNKZTVhVmJNTlVIUUpXVTdnWlZ6Zm1NR01ndkdVZVBUVHZJZUc0WmQyNFl1M3JwOWJVSGZxckVyRU1sZF93dEFVdTRrQzg2LWdtdjJaUWxmb2d2b2Q4VTlnNzRlZlowM1FGZnFWdTBWaFA4ZUtrTC14UDQyakFnYWN5czFNREFvalI2U3dmbi1CVzJBQXZkOEc3QzFzekYyWUNoaXgwbVZHWkJOVzlTb3RlMEZHSHNrZW1UVlNlakYwU24xQmFaTzBEN2drMjBzbzIzeVI0MnNZ?oc=5",
+     "en",
+     "Delimitation Commission formed to redraw Lok Sabha, Assembly seats; CEC Gyanesh Kumar among members"
+    ],
+    [
+     "news",
+     "Live Law",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVE56M0hUUnY1QmlDYk1lS3VJY1RGRWVnYUoybmRCeUo1SFJlWFJpdnlwRGEzNGJiNU53M0lNRzQ2VjRYUkdkZlN4S3owdU9pcFhjRDk2dVd2YmJSVG9QaVQzUlZERUFZemFGNXAyV1hFdkk3X2YwbXZWclcweUs1ak5xcGdUSHV6SlFLWTJXOFVGWW9pM2NJeF9GM05ldXlBUlhlMXF0QTJlSEtFUU9wZm1vbElEaEpnYXpTbGRxSWNWbjVKSjIxb0RKNERVd9IB0wFBVV95cUxNRHdsQWM5RWR0UTlRQkVMLWpZTFREdWtrOWlwYnp6ZFRTeS1EN2RmNnQ1Q3oxWTVDUndINHRIdnBQMGhrUXZTZjZxZjhCSE5LbXE1eFJWREdIdjJXV2kzNXNRWUhWRkNTbFZOUEdlRVhmS3ZnSmoySE0wU1NJT196T2VpNjZYTUxuZGoxdFM3NDh1ZEN2NEJ6MlFsODktU1poWmhlTDhBRGdqUUFaTGpsWkZaUVRpOUUyMzhUM1JUUXVUQWt2akJuaFJBdld4NHFKRTB3?oc=5",
+     "en",
+     "Centre Appoints Ex-SC Judge Satish Chandra Sharma As Chairperson Of Delimitation Commission"
     ],
     [
      "news",
@@ -297,16 +406,20 @@
      "India forms panel to redraw electoral boundaries"
     ]
    ],
-   "e": 87,
+   "e": 98,
    "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
+    "7 प्रकाशनों में, 1 भाषा में",
     "Google News की मुख्य सुर्खी"
    ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2026-12-30T19:26:39Z",
      5
+    ],
+    [
+     "2026-12-30T20:17:31Z",
+     7
     ]
    ]
   },
@@ -436,6 +549,101 @@
    ]
   },
   {
+   "id": "a6a27248fae",
+   "auto": 1,
+   "c": "अर्थव्यवस्था",
+   "ts": "2026-12-30T18:00:00Z",
+   "l": [
+    "en"
+   ],
+   "t": "FOMC minutes set to reinforce hawkish Fed expectations",
+   "s": "FXStreet (अंग्रेज़ी) की रिपोर्ट के मुताबिक: FOMC minutes set to reinforce hawkish Fed expectations। मूल शीर्षक: “FOMC minutes set to reinforce hawkish Fed expectations”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "FOMC minutes set to reinforce hawkish…",
+   "en": "FOMC minutes set to reinforce hawkish Fed expectations",
+   "keys": [
+    "अर्थव्यवस्था",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: FOMC minutes set to reinforce hawkish Fed expectations",
+    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — FOMC minutes set to reinforce hawkish Fed expectations",
+    "FOMC minutes set to reinforce hawkish Fed expectations — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Economy",
+    "#Business",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "FOMC minutes set to…",
+    "अर्थव्यवस्था"
+   ],
+   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "FXStreet",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxNSndydnhzRXBCOUEyVUFsMXMzeWFEY0liM1ZKN2ItMU0xY0E3ZkFiTU5fZlBBTmxYRjlNa0RrS3h5cEdtSGo0dTRZWGNiNVluNUFHaHlDZmpYOXRhSXNza3NrT0NSVDU4MjluNzNFenlMVDg2VVB6MkVjcjlEMzM0clRnVlQ5ZHJuT19taTNDa2hFczllaXlkUld4SzNqZw?oc=5",
+     "en",
+     "FOMC minutes set to reinforce hawkish Fed expectations"
+    ],
+    [
+     "news",
+     "CNBC",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5",
+     "en",
+     "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+    ],
+    [
+     "news",
+     "Reuters",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+     "en",
+     "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern"
+    ],
+    [
+     "news",
+     "WSJ",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
+     "en",
+     "Stock Futures Steady as Investors Look to Fed Minutes"
+    ],
+    [
+     "news",
+     "MarketWatch",
+     "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
+     "en",
+     "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote — and the next one."
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T20:17:31Z",
+     5
+    ]
+   ]
+  },
+  {
    "id": "a19cebd4533",
    "auto": 1,
    "c": "टेक्नोलॉजी",
@@ -445,7 +653,7 @@
    ],
    "t": "Ghost Of Yōtei Legends And Kena: Bridge Of Spirits Lead The January 2027 PlayStation Plus Free Games Drop",
    "s": "Game Informer (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Ghost Of Yōtei Legends And Kena: Bridge Of Spirits Lead The January 2027 PlayStation Plus Free Games Drop। मूल शीर्षक: “Ghost Of Yōtei Legends And Kena: Bridge Of Spirits Lead The January 2027 PlayStation Plus Free Games Drop”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
+   "n": 6,
    "v": 0,
    "top": 1,
    "gt": 0,
@@ -497,13 +705,6 @@
     ],
     [
      "news",
-     "IGN India",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR3h3eHdXN1NZUktOSTBJNnpzTXlwNkU5MmFKTHNqYnM5TDJmUjllVzdUX1BWNDVMMS1IbHVlVTBOT2ZFNWhnY3NvWUNGdlNSNkxoWW5wb3FNWURpR2NzcjRIZk94eDB2UlFIZHBzWXVfSERfcVBMNlZxSFozNnZzSFhBeWU5QTlzVjI1Wl9BeFRUOEJmeTBDaTdZVjA?oc=5",
-     "en",
-     "First PlayStation Plus Games for 2027 Confirmed"
-    ],
-    [
-     "news",
      "Gizbot",
      "https://news.google.com/rss/articles/CBMivAFBVV95cUxORmhzUUVWSnQyTHp3bHlwVEw4QkVXRy1aT0FEVHVhbHhHSmlQSFpMRVhLSWZTYTYzc1VLSE1LUUs4S0ZwY190SGRyT1hyUzN6dXVlYXN6ZkhTX3NFeGItQV9qbkczWjJ3UjFGUDlBYWdVRU5nblpLYVk1T1c5bHdrVFlxYzgyZ18wcW9NWHNpNUFUTldRVFB5RWp3MW1JR1FiSy1hQXZueUVldmlWbUFLMWx6M184UGY5Y1NRaQ?oc=5",
      "en",
@@ -515,6 +716,119 @@
      "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVRWTDhZSGw3cGdUNmRlajdLbzFqc0xjLXdWb2hfd2V4bnVwNWlZaDRPWUdtV0FmcVF4MXdqWXlaY3o2Mm4tVEFBMm9PRFhoakZCeHhCUml6eEdGT2xubnBLMXhzU0R6NTYyMndfeERHMk92UVZ0SjRJSmxheDJiZVlBYXVGY2ZjOUhDMmNITUw?oc=5",
      "en",
      "PlayStation Plus January 2027: Should You Buy Stellar Blade for £34.99 or Wait for Sony's Reveal?"
+    ],
+    [
+     "news",
+     "ScreenRant",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oNmU1MXl4OEMyQlhSejRmMHFxS3J3VkZDUGExS0ZFQXdnSnNoUlpzajlyNG5jVklrVGJYVHdqZ3RDemFBWUljYmlRNmVBaFJOQnhOTzB5N0wyLVVaN01IdmpNZ04wRjA2RzVsa1ByQjNOU1E?oc=5",
+     "en",
+     "January 5 Is A Big Day For PlayStation Plus Gamers"
+    ],
+    [
+     "news",
+     "IGN India",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR3h3eHdXN1NZUktOSTBJNnpzTXlwNkU5MmFKTHNqYnM5TDJmUjllVzdUX1BWNDVMMS1IbHVlVTBOT2ZFNWhnY3NvWUNGdlNSNkxoWW5wb3FNWURpR2NzcjRIZk94eDB2UlFIZHBzWXVfSERfcVBMNlZxSFozNnZzSFhBeWU5QTlzVjI1Wl9BeFRUOEJmeTBDaTdZVjA?oc=5",
+     "en",
+     "First PlayStation Plus Games for 2027 Confirmed"
+    ]
+   ],
+   "e": 95,
+   "sig": [
+    "6 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T19:26:39Z",
+     5
+    ],
+    [
+     "2026-12-30T20:17:31Z",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "a711a14a203",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-30T17:31:02Z",
+   "l": [
+    "en"
+   ],
+   "t": "Apple's titanium iPhone 20 Pro special edition could shrink a bit",
+   "s": "GSMArena.com (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Apple's titanium iPhone 20 Pro special edition could shrink a bit। मूल शीर्षक: “Apple's titanium iPhone 20 Pro special edition could shrink a bit”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Apple's titanium iPhone 20 Pro special…",
+   "en": "Apple's titanium iPhone 20 Pro special edition could shrink a bit",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Apple's titanium iPhone 20 Pro special edition could…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Apple's titanium iPhone 20 Pro special edition could…",
+    "Apple's titanium iPhone 20 Pro special edition could… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Apple's titanium…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "GSMArena.com",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZGdVVDZYcEhPQnk5cExOV09VMUpEZEtERXVyVWZ6aTFUS1FmbVlwRWU3MXd4WlV3WHBpVDhqSjNncEQtOGFvQ3dMZHIya2xvRnAxaFNYZ1NBRjd5aUZyZGhSclppRi12c1R4MHJOMFRuVTg2bURBZUFISXZFdW9nRVdrWFoweG10VXFEd1lvWHBNd2NnUEpyMnRGbG9LVHctU2dsdmJKZ9IBowFBVV95cUxPa1MwNXJaMk1PNmRIMEZsREFOb2lIMUZIX1pUU2UyRXNoSmpiaUdPZXhxOFc2U1BxZnFJSXNuNkFnbW9tWEZxU3RLcmpnb09XX3BKaXRXcWYzZTl4cm1QVkZQclVNamI0dzlxa203dVpMWmJMUjloQm1hUlJBcFlVb0VxQVBLbGdvZjN6VmVRSXBsbkUyRG9fLVBkZlEtdHUtSFY0?oc=5",
+     "en",
+     "Apple's titanium iPhone 20 Pro special edition could shrink a bit"
+    ],
+    [
+     "news",
+     "PhoneArena",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHh5TjlFWnBxTk13S29QdmFXNG5neXFiWmJpSTFtTjZRajdGdlR5Sy1ybXRmeFZoZVExVHVLc296QldGdGNpaW1zWmUtN0o0NFVLbTIxN0lIUU56RnYxUnhnUElwcmNkR3JwcTBJUG43eEJJQXE1Q1dUaFJrUE9JLU1zRF9QRExPX0FCM2sxOHk4cnJEM3hwRUtDMEJjNVYxbFJ4eWVGMklGQzN4dkZIZlVBZHBNU2E3UG1WNA?oc=5",
+     "en",
+     "The iPhone is about to bring this controversial design trend back from the dead"
+    ],
+    [
+     "news",
+     "MacRumors",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3R5ZDJwNE1mSnNfZG1rMkFPNHhkUTVmUWZXdzJBMC1oT1R2T3YwLUhXU05sbUwyc3FJa3dqVXN2UXpQLXphSzRTSENra1JidHBRTmZweTBLS1hqdm9iVjlwV0hFamdGTUJiYjRiQmNOOUJvUVZ1ZGRjREpkNTRVY2l5NkNEM0lWZEhn?oc=5",
+     "en",
+     "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries"
+    ],
+    [
+     "news",
+     "NewsBytes",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTN4T3BHRDhlY2d3Z2szM1RyLUVfRmN3WldOMlpSMmp6ZHc3TmlhMDcyU00wS0FLbUhTU3o3VFpUdVd5TGtkX3RIaGFKREI2VVVrWkNLaE5XLWl0QWpyR20zUXRnUHBtRS1idUxORHlrUUl5UWZtcVNEc0xvSk5hVEZnVk02TTh4dUdub2VLZnFjRGw3bmktQTMtV0Z5ak9OUS1v?oc=5",
+     "en",
+     "Curved glass, no buttons? What to expect from iPhone 20"
+    ],
+    [
+     "news",
+     "Digital Boom",
+     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfQ1NSZVNfODR3UENCNFFVT1ZZVUt5aU1CaHB3Zm42aGhSR2IyTDlCSXg1dmJlY0o0VDA1Tjh1bmhfM0J0TW1JTmVFZExtT0w5N1E?oc=5",
+     "en",
+     "iPhone 20: Release Date, Design and What’s Been Scaled Back"
     ]
    ],
    "e": 87,
@@ -525,7 +839,7 @@
    "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
-     "2026-12-30T19:26:39Z",
+     "2026-12-30T20:17:31Z",
      5
     ]
    ]
@@ -554,7 +868,7 @@
     "तेलुगु"
    ],
    "hooks": [
-    "ब्रेकिंग: क्यूबा के राष्ट्रपति: अमेरिका के सामने घुटने टेकेंगे नहीं",
+    "बड़ी ख़बर: क्यूबा के राष्ट्रपति: अमेरिका के सामने घुटने टेकेंगे नहीं",
     "विदेश से जुड़ी बड़ी ख़बर — क्यूबा के राष्ट्रपति: अमेरिका के सामने घुटने टेकेंगे नहीं",
     "क्यूबा के राष्ट्रपति: अमेरिका के सामने घुटने टेकेंगे नहीं — पूरा मामला क्या है?"
    ],
@@ -650,7 +964,7 @@
     "मलयालम"
    ],
    "hooks": [
-    "ब्रेकिंग: पय्यानूर में हत्या की अपील करने वाला भाषण; टी. आई. मधुसूदन…",
+    "बड़ी ख़बर: पय्यानूर में हत्या की अपील करने वाला भाषण; टी. आई. मधुसूदन…",
     "राष्ट्रीय से जुड़ी बड़ी ख़बर — पय्यानूर में हत्या की अपील करने वाला भाषण; टी. आई. मधुसूदन…",
     "पय्यानूर में हत्या की अपील करने वाला भाषण; टी. आई. मधुसूदन… — पूरा मामला क्या है?"
    ],
@@ -1736,6 +2050,101 @@
    ]
   },
   {
+   "id": "a267ebefbe0",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-30T16:03:28Z",
+   "l": [
+    "en"
+   ],
+   "t": "Madurai Central Prison riot: Prisoners leave three jail staff injured",
+   "s": "The Hindu (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Madurai Central Prison riot: Prisoners leave three jail staff injured। मूल शीर्षक: “Madurai Central Prison riot: Prisoners leave three jail staff injured”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Madurai Central Prison riot: Prisoners…",
+   "en": "Madurai Central Prison riot: Prisoners leave three jail staff injured",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: Madurai Central Prison riot: Prisoners leave three jail…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Madurai Central Prison riot: Prisoners leave three jail…",
+    "Madurai Central Prison riot: Prisoners leave three jail… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Madurai Central Prison…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "The Hindu",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR1VIRWtZTHc1dFNDeDctOTVudWh4eER5QUpaY05ZSU5MUi1pZjNtUWl1TUVIM3FhS3lNWWJiQnNQZTA5UU9WOXJwdlB5UFZkd0N3RWNoMlU0OExTZXNqT0dpS2UxMTlaOHBVNVR0cEdwb1FtY0Z1RXRSLWxkbFBzcFFRVHExQ1N0NElzdi1Ua0R5UzlXYmtXMGhHNTE5Tk1kelBmQmNpdzhkdmlyZVQzUDdHVm90eWhJQkwtbHBEb3V5dUhkeUZWX2R3bWZIUUdEeWttTHhSMNIB3gFBVV95cUxPQW5xaUpyOXJjTUNuT21iSWRyaW1fYkJuRmt3MFB1cVJxWFV0NlplckpxN2hXdjluVEtZU2JKeTBFOS1yYW80VnhnRm5DVWY1SThKQ3VVWW9vMzAzVTVWTjA5S3EtdmVJajVidDlkWlRRcURlVDNJTC1ZMl9pVXh0a3l4R2VOZWFyM1ZrSjdHNk1oSGRTWVA5dllrN1VWc2NYRDBLTG5zazdzcXNLU1c0OEhhR0xiRHp5WU13cHdyc0FTT1JKNVRPaE5ON0VJd3NNOXFOTFZncG9WQlpRbVE?oc=5",
+     "en",
+     "Madurai Central Prison riot: Prisoners leave three jail staff injured"
+    ],
+    [
+     "news",
+     "ThePrint",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN0V0UGkzUjJCb3lzaEtNbXUyb0NUUDhRal9PUll1WnFNZ1QyVGNoNGxKWFpBazBFelFkdU9ZU280azJKSFJlZ0RmRFpOU000QlIzUUxtRTJ4c2hfd1k4SHg0X0RZd256R0lwSm44ZGJwNTI4VEM4VmJVeHVBS3h2Wl9xVVNjV3k2YThybmtEdWJYd0NsemFrZVF0bUhSLUlxMFFyUzBJdnhuMknSAbABQVVfeXFMTWtRd2JwLWZ3TmJfV1pNUkgyME5OMjN4bkxhYU10UFF6eUhybWphTVZEMzMwTDVvSmlla1g5LWlGbUYyeWtLTURUcHhuMGtucWFIMGluanVWY3NFZjNqMjUtWmdLbTNQanIwTEdjZHlKX1k1b0hfS1phUnRpY1hBYzRacHFXNHdaZ1IwNVB6aGlzUUFsZDVVRnVnT0hvdEMxMERicVJFa09aM1FIOGU0MFQ?oc=5",
+     "en",
+     "Three staff hurt as violence erupts at Madurai prison; guards fire in air"
+    ],
+    [
+     "news",
+     "DT Next",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObkdIQUJ6N2Z3YTBVY0oxeGxJaUVMZ0pZN0tiNGFDOWlYb0xOVnZsYjUtN29jdVVNSld3LUlYLTJncDh1aEMxRTRPemllc0VPR0VvT0xHSHl3RU1xSG9uVU0zYUpuZFFPWUJjX0hCaUdCekZtSEp5Q1Roa0p4Rk5vVnpCTEtrYnlHc1VYaUpRSUpiajZxZ0ZuWVViWm5NQWx1VFVOZlJDX015eThlVlZ2WkZlUFlib0pqaVhKdENKWmFGVFXSAdABQVVfeXFMTWI0S20xYUcydkliTVlSWW9ydS1PV2k5VldjVkJIYllTUEp0OXAtOHNnRE0xaTF1a2RsbE5HY1NSZzdJWllMUzVIUEc1SkRKaFhZaTdUNjFKSkxSSjJIcURPUk55dlpZLTFwS0FxaXdvV1hjY1k0SkFRcUUzZzBzS3lhRHNDcnk3c0dRM2M1eFVVRlowME5MR1pGeHR3TjZfU0hCMC1UemZPMXctNzhCcWFhNXppc095RW9XQmNaYU5zOF83QXlKR0p3YXZmXzZIQw?oc=5",
+     "en",
+     "Madurai Central Prison inmates go on rampage, attack warden; 200 police personnel deployed"
+    ],
+    [
+     "news",
+     "Rediff.com",
+     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ2Vob3pGMzBybEZpX0hsRHNuNFBXWTBVNmFqUU14SkR0ZDluN0RqMVJiSUFsWmZQejhacDcwcmwzQ2VjbW9Db0lzbVlXZEZYUkxFVzZmTkY5LTc0MFFLbnYwOVBYWEcwMzRhc09yRTRIT01BMG5qOThfdGZIakJoNUZvT014ZE90X0lYa3BnQl9Mcjd4S2I1Ykl5ZWEwblpHODJnZHI4b0JxVkZydWNlanhYdWlYZHRINEJuRTQyM09ab0JoTlo2RUFIWkdPVXA5ZFUxdzE3dlpMR3dLSmdj?oc=5",
+     "en",
+     "3 hurt as violence erupts at TN's Madurai jail; guards fire in air"
+    ],
+    [
+     "news",
+     "ANI News",
+     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNanh6TXo1dmxLRlRqR09rQjZGdXZyT3owYjU5Qk1hM0VzNW0ydnA2TUxEYW9tQ1k3Q0kzbVJxNmpfNU5iaDFENlc1T25ZWWVUNVJ5dlE5NFNTN1lSMDJYVE01Qjl5dkllUlhzd3NqZHdDZlFNODg3QlhCXzBCUENweHB0NXFEZnkxV0N1Wm9fTUFXLTVIMXNSSDhmQUM1aUktS3QwcUpFeGVmX1RYbko1WmZEa3R5dXItZzF1d1owb1VLekNqalcyclo2SnVTRy1vcExwTjhjX0hoeXluS1poM0lKdk5OcU0wWjRVZHpCeFBLbWdBZGF2cUJmdGxpZw?oc=5",
+     "en",
+     "Two injured as prisoners stage protest against doctors at Madurai Central Prison; police initiate inquiry"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T20:17:31Z",
+     5
+    ]
+   ]
+  },
+  {
    "id": "a48088de7e8",
    "auto": 1,
    "c": "स्वास्थ्य",
@@ -1834,13 +2243,13 @@
   {
    "id": "aa2b261540e",
    "auto": 1,
-   "c": "टेक्नोलॉजी",
+   "c": "राष्ट्रीय",
    "ts": "2026-12-30T16:01:01Z",
    "l": [
     "en"
    ],
-   "t": "रिपोर्ट: सैमसंग 17 फ़रवरी को गैलेक्सी S27 सीरीज़ लॉन्च करेगा - GSMArena.com की खबर",
-   "s": "GSMArena.com (अंग्रेज़ी) की रिपोर्ट के मुताबिक: रिपोर्ट: सैमसंग 17 फ़रवरी को गैलेक्सी S27 सीरीज़ लॉन्च करेगा - GSMArena.com की खबर। मूल शीर्षक: “Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "t": "Report: Samsung will unveil the Galaxy S27 series on February 17",
+   "s": "GSMArena.com (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Report: Samsung will unveil the Galaxy S27 series on February 17। मूल शीर्षक: “Report: Samsung will unveil the Galaxy S27 series on February 17”। 5 प्रकाशनों ने यह ख़बर दी।",
    "n": 5,
    "v": 0,
    "top": 1,
@@ -1848,42 +2257,41 @@
    "m": 60,
    "f": 80,
    "q": 65,
-   "kw": "रिपोर्ट: सैमसंग 17 फ़रवरी को गैलेक्सी…",
-   "en": "Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com ",
+   "kw": "Report: Samsung will unveil the Galaxy…",
+   "en": "Report: Samsung will unveil the Galaxy S27 series on February 17",
    "keys": [
-    "टेक्नोलॉजी",
+    "राष्ट्रीय",
     "अंग्रेज़ी"
    ],
    "hooks": [
-    "बड़ी ख़बर: रिपोर्ट: सैमसंग 17 फ़रवरी को गैलेक्सी S27 सीरीज़ लॉन्च…",
-    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — रिपोर्ट: सैमसंग 17 फ़रवरी को गैलेक्सी S27 सीरीज़ लॉन्च…",
-    "रिपोर्ट: सैमसंग 17 फ़रवरी को गैलेक्सी S27 सीरीज़ लॉन्च… — पूरा मामला क्या है?"
+    "बड़ी ख़बर: Report: Samsung will unveil the Galaxy S27 series on…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — Report: Samsung will unveil the Galaxy S27 series on…",
+    "Report: Samsung will unveil the Galaxy S27 series on… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "GSMArena.com: रिपोर्ट: सैमसंग 17 फ़रवरी को गैलेक्सी S27 सीरीज़ लॉन्च करेगा - GSMArena.com की खबर",
     "5 प्रकाशनों में यह ख़बर",
     "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
    "tags": [
-    "#Tech",
-    "#AI",
+    "#India",
+    "#BreakingNews",
     "#HindiNews",
     "#Explained"
    ],
    "thumb": [
-    "रिपोर्ट: सैमसंग 17…",
-    "टेक्नोलॉजी"
+    "Report: Samsung will…",
+    "राष्ट्रीय"
    ],
    "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
    "src": [
     [
      "news",
      "GSMArena.com",
      "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSHd2cFZSbVFZRkdCVG9id2g4TTRqMExSS2JKUUJVUUFQVHdfc1RvNUxzV3BLaTVVWDIwUERycVFDT2xXSTQ4SXVpcl9UcF9teFl0VUZVWGg0RlpTeEt1Ui10TnpGU21IV0VCU3hmTXkyUnNHZFVGeV9IRmhyOHBLMjBraGVfZm1UTWNVSE5jSGo0NC1sVnhMZGE4Rkd2VjdBRzZUUUc5c9IBowFBVV95cUxPUFp6eUZBd0NYYnpaVkMyN2lrNW1BQkNWeGdnTmxZUFdBRE9jRXplSkVDWGlWc3Q3dWJoRWhKTXptYkxkSlBXYjlmQ0xTVi1qbFprUVJCY01FdEtUU2hzVDFPVWdkYmE4YU5HNkFhb3Y4VWppTy1PRGVHMW9VbmFKYTdoVmpUaFJndGxFX0Rvd2RQRm4wdm9LcVNBQWV0WUJvaVlJ?oc=5",
      "en",
-     "Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news"
+     "Report: Samsung will unveil the Galaxy S27 series on February 17"
     ],
     [
      "news",
@@ -1951,7 +2359,7 @@
     "अंग्रेज़ी"
    ],
    "hooks": [
-    "ब्रेकिंग: मंगल ग्रह पर जीवन सतह से बस कुछ मिलीमीटर नीचे छिपा हो सकता…",
+    "बड़ी ख़बर: मंगल ग्रह पर जीवन सतह से बस कुछ मिलीमीटर नीचे छिपा हो सकता…",
     "विज्ञान से जुड़ी बड़ी ख़बर — मंगल ग्रह पर जीवन सतह से बस कुछ मिलीमीटर नीचे छिपा हो सकता…",
     "मंगल ग्रह पर जीवन सतह से बस कुछ मिलीमीटर नीचे छिपा हो सकता… — पूरा मामला क्या है?"
    ],
@@ -2058,7 +2466,7 @@
     "तेलुगु"
    ],
    "hooks": [
-    "ब्रेकिंग: विधानसभा में मुख्यमंत्री रेवंत रेड्डी का गुस्सा। केटीआर के…",
+    "बड़ी ख़बर: विधानसभा में मुख्यमंत्री रेवंत रेड्डी का गुस्सा। केटीआर के…",
     "राजनीति से जुड़ी बड़ी ख़बर — विधानसभा में मुख्यमंत्री रेवंत रेड्डी का गुस्सा। केटीआर के…",
     "विधानसभा में मुख्यमंत्री रेवंत रेड्डी का गुस्सा। केटीआर के… — पूरा मामला क्या है?"
    ],
@@ -2090,17 +2498,17 @@
     ],
     [
      "news",
-     "Andhrajyothy",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFVYajY0MHVQOEFjVUVFSjZncjNEdTYtZVU0TUpuaTJpZ0ZPS3VoWURqN00xTkh4UUF0Yjd1YnRMNjBmakE1RlIydE93RVlIdGpEeEdDcFhqd2d1TlZnd2tJT0hVY21sQnA5ZVB3cjBCQ1h6T3FfMC1FeU05Wl9yU3o1d0Uyc0R3LU5mTDRQcll3RmxBWjZTeHl5TlVpYnFkMmhmUUc1UE1yb3A3YkFvbzcxcDc?oc=5",
-     "te",
-     "కేటీఆర్ చెబుతున్నవన్నీ అర్ధసత్యాలే: సీఎం రేవంత్ రెడ్డి"
-    ],
-    [
-     "news",
      "Eenadu",
      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTE5Tb3ZUa05GLVJrNDV6VWlzT3lFdXdxa1dJUTFpV1ZiWExjLXA4NTJXSWFBX1pyd0FlLW04Tmc2alZ3MTBmUl9kYWcyUTlYYi1pbGlZUUM2NG5sM01FSXdjWFAxOE13cUpOU0ZQZl9reU5Ca2lfMWdmdzBOcktyODFwalAwM0kyRkNLUUVkTDdySHRqdkxkanZB0gGaAUFVX3lxTE5MTlNvdlRrTkYtUms0NXpVaXNPeUV1d3FrV0lRMWlXVmJYTGMtcDg1MldJYUFfWnJ3QWUtbThOZzZqVncxMGZSX2RhZzJROVhiLWlsaVlRQzY0bmwzTUVJd2NYUDE4TXdxSk5TRlBmX2t5TkJraV8xZ2Z3ME5yS3I4MXBqUDAzSTJGQ0tRRWRMN3JIdGp2TGRqdkE?oc=5",
      "te",
      "KTR: కుమార్తె కోసమే సీఎం మౌనం"
+    ],
+    [
+     "news",
+     "Andhrajyothy",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFVYajY0MHVQOEFjVUVFSjZncjNEdTYtZVU0TUpuaTJpZ0ZPS3VoWURqN00xTkh4UUF0Yjd1YnRMNjBmakE1RlIydE93RVlIdGpEeEdDcFhqd2d1TlZnd2tJT0hVY21sQnA5ZVB3cjBCQ1h6T3FfMC1FeU05Wl9yU3o1d0Uyc0R3LU5mTDRQcll3RmxBWjZTeHl5TlVpYnFkMmhmUUc1UE1yb3A3YkFvbzcxcDc?oc=5",
+     "te",
+     "కేటీఆర్ చెబుతున్నవన్నీ అర్ధసత్యాలే: సీఎం రేవంత్ రెడ్డి"
     ],
     [
      "news",
@@ -3835,473 +4243,6 @@
      7
     ]
    ]
-  },
-  {
-   "id": "a9a032242db",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-30T13:51:09Z",
-   "l": [
-    "ml"
-   ],
-   "t": "त्रिशूर के वयानूर में एक हाथी स्कूल के मैदान में घुस गया; छात्र बाल-बाल बचे",
-   "s": "Manorama News (मलयालम) की रिपोर्ट के मुताबिक: त्रिशूर के वयानूर में एक हाथी स्कूल के मैदान में घुस गया; छात्र बाल-बाल बचे। मूल शीर्षक: “തൃശൂർ പഴയന്നൂരിൽ ഇടഞ്ഞ ആന സ്കൂൾ മൈതാനത്തേക്ക് ഓടിക്കയറി; വിദ്യാർഥികൾ രക്ഷപ്പെട്ടത് തലനാരിഴയ്ക്ക്”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 7,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "त्रिशूर के वयानूर में एक हाथी स्कूल के…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: त्रिशूर के वयानूर में एक हाथी स्कूल के मैदान में घुस गया;…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — त्रिशूर के वयानूर में एक हाथी स्कूल के मैदान में घुस गया;…",
-    "त्रिशूर के वयानूर में एक हाथी स्कूल के मैदान में घुस गया;… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Manorama News: त्रिशूर के वयानूर में एक हाथी स्कूल के मैदान में घुस गया; छात्र बाल-बाल बचे",
-    "Kairali News Online: त्रिशूर में हाथी बिगड़ गया; पज़यन्नूर सरकारी हायर सेकेंडरी स्कूल के मैदान में हाथी खड़ा हो गया",
-    "5 प्रकाशनों में यह ख़बर"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "त्रिशूर के वयानूर में…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Manorama News",
-     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcW9vTFN2NmNpTEhfNHJFbTNxTDlBbzRQYmVIT2hWQXQxR2hCcVdlQ1JPZDVPR0I0cUlRRVdUOUZjNjJadmZ4VG43eEktOThhcDhjb0RzbTB4VnpnT1NxeEJESFpoSUtjT3FKbW9Pb0ZBTkV4bTVGLXI3cHdzSWE0bzFLWE9qUEV2N1F2TmhBWWRfbk1jaWlhR285MjBONXpOejNhV05NU25OZThtRExOZy1Lc2hPNnZHaTFRblZDZnpJZE14SFhrX0piNXJPSlBjQldfZjBVUWFrNDdzeWh5MNIB5gFBVV95cUxNVXhyNkQ1WGxGMS1kSHlVZ1BUbF9pcnEwaUZ5MWwyaGhVV3RJb0FvY3BLZzd1WDlVU3RyTEVqWVZZN2hNVU1JcHdTNDRCSndORVZzdWNqRlpRT0pNaW9LZjhNSEJSSDhOQVJTX1h2OEZ0eThjVDZ1dnZYQTdMbWJtbzN0WmhxdGdtM1YzdFZiTzg5dkFLV05sckQxUmhZVlpCbkVIdFpYbDlhdEdiZi1mMGdfd0d3YTlQRVh4VnQ3ck5sRGhZeHZZek42cXFUWGh1czZWdnlZX3M1dnpZc0xGa2lSVDRwUQ?oc=5",
-     "ml",
-     "തൃശൂർ പഴയന്നൂരിൽ ഇടഞ്ഞ ആന സ്കൂൾ മൈതാനത്തേക്ക് ഓടിക്കയറി; വിദ്യാർഥികൾ രക്ഷപ്പെട്ടത് തലനാരിഴയ്ക്ക്"
-    ],
-    [
-     "news",
-     "Mathrubhumi",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxOTWo3ZjZZQ0FFb2dmUG9idlNfc3h3RE12Y1RzMmo5YW9IMFYzSElIZThucUdQejdHZGpRYWszeUdWMnAzeWtlNlZycWY2X1o0RTF0bGtZcFRTX3p0T0dWNXQwam8xVUhTUzRjcXVnb1dyb3J3dktZNVh2WGJPYUVTM2J1WTFjbGNjaUNpd2NGNFpmQjdFZmVmTEdPdnM4UdIBowFBVV95cUxNQ0N3OGNfeDEzU3FSR2NfUXRheGNfcXhqNlllWEZWdmxCTkZmcThNZ0o1d3BRMVpDRjFVdTlDQUIwb19sRU5Id3ltb05RODdDMlotaXY3Y2syczBDdVl2VENVUTBJNVVKNlk5Qnd4MjdGZE1RbE42dWNQSXRZbG8wSTlUa0RyNmpnMmY1ZHo0RTJETkJTS0tZeDNUZWFkWXY4NWNz?oc=5",
-     "ml",
-     "തൃശൂരിൽ അയ്യപ്പൻ വിളക്കിന് എത്തിച്ച ആന ഇടഞ്ഞു; വിരണ്ടോടിയ ആന സ്‌കൂൾ ഗ്രൗണ്ടിൽ; സ്‌കൂൾ ഇതുവരെ വിട്ടില്ല | Elephant Runs Amok in Thrissur, Ent"
-    ],
-    [
-     "news",
-     "Siraj Daily",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamdDVWdFSmhzMnE2S3hKcGdaMEtIMFI4ci1GeXRsQWxDNWh0STBQX3ZkcXZ2MFJZVDBKU25ZQnJmY0o0WGJWd1BoV2JUdzQ2Y1huQXR5ZDBRM3dLWVFmQzVUdVRMMXJTc1B2Y3JlYjkzVjAwV0RvUndUQ2ZfQUdpTS1BSTRNWTdlM282Q2Z3dVdncjdVRVJyN1hBRDJDZGVaZWdpR3Q5V3lXWXhEbUNIclhOaVRrN05DVWc?oc=5",
-     "ml",
-     "തൃശൂര്‍ പഴയന്നൂരില്‍ ആന ഇടഞ്ഞു"
-    ],
-    [
-     "news",
-     "Kairali News Online",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZW83dlFHTHFhTVlDamNxeVE5NnJqX3JlLTJ0SVNYSVIycjZFZmRSX3RCTTRxNVhiWTl2SXNCbkIzU3E4a1oxSGVMaXZJTnRQZWgwLW9leVBNZU93eG42emVpaHNpd1dacFZySE41dkpUeG5rR3FzSUJSbDVZOWN2clNRdng5UG9qWjZqOVR2WUYycFpNNlNGWWJ6VUZMZkhib1Bn?oc=5",
-     "ml",
-     "തൃശൂരിൽ ആന ഇടഞ്ഞു; പഴയന്നൂർ ഗവ. ഹയർ സെക്കണ്ടറി സ്കൂൾ ഗ്രൗണ്ടിൽ നിലയുറപ്പിച്ച് ആന"
-    ],
-    [
-     "news",
-     "Deshabhimani",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNU1RSaU9uMFlnZUhVbUZUaWpsRnZYYi1hdFItVGxRNmIwNWNkUVBLcFMzNEJLWkRudklib1VQS3BYaTl5Q1Zmc19mTDkwaWs3UkZZTWVLZWVqU1BMY0RjVHpfNXlha3RtdUoyY05IRG1Wd3gtUWJaQ3F2ZGc2TkJFSnFVVWpLcmUyU2ppZ0ZZWnE?oc=5",
-     "ml",
-     "തൃശൂരിൽ അയ്യപ്പൻ വിളക്കിനിടെ ആന ഇടഞ്ഞു"
-    ],
-    [
-     "news",
-     "Janam TV",
-     "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFB3WWFOM25MQkZpSWRxak53ZHZCZGVsa0ZGT2hhMUJYdTBQc0FmMUdQaVF0ZTFIM2x3MlR0ZlhaUDBVNG_SAUhBVV95cUxOYmo0MVpKSUkxXzlFMjh3VFFfZWZYZl91U2dKWWtfQnBOUUhHVTBtVWZpdUttcnZoc0EwbFBndUdHZmdHLTRLaXU?oc=5",
-     "ml",
-     "അയ്യപ്പന്‍ വിളക്കിന് കൊണ്ടുവന്ന ആന വിരണ്ടോടി; സ്‌കൂള്‍ ഗ്രൗണ്ടില്‍ നിലയുറപ്പിച്ച് ഉമാമഹേശ്വരന്‍; സ്‌കൂള്‍ വിടാതെ അധികൃതര്‍"
-    ],
-    [
-     "news",
-     "Kerala Vision News",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWJaMTd3YXV5aHdlb3preUhQUnFaNVpIS2F4c3NCMHRhM0EwVHVqcUd5TTJucG9RRlZpMmlVd0I5azVGWmlSb1lLN0RYQ3dVVEhUdnhNbFpDYXRDMXZ3QXVITjM3ZVIyaXdNcmF1bFdUSFlWdTlaNlRHX1Vnd0huUXg1XzZZWHRHM25oamhZbEdtS0YzeWxjRFlUTFJmX28?oc=5",
-     "ml",
-     "തൃശൂരിൽ അയ്യപ്പൻ വിളക്കിന് എത്തിച്ച ആന ഇടഞ്ഞു; വിരണ്ടോടിയ ആന സ്‌കൂൾ ഗ്രൗണ്ടിൽ"
-    ]
-   ],
-   "e": 98,
-   "sig": [
-    "7 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T14:38:13Z",
-     5
-    ],
-    [
-     "2026-12-30T15:33:54Z",
-     6
-    ],
-    [
-     "2026-12-30T16:29:36Z",
-     7
-    ]
-   ]
-  },
-  {
-   "id": "aa03450e9e1",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-30T13:49:28Z",
-   "l": [
-    "en"
-   ],
-   "t": "Tamil Nadu moves top court after HC strikes down quota for Christian communities | India News",
-   "s": "Hindustan Times (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Tamil Nadu moves top court after HC strikes down quota for Christian communities | India News। मूल शीर्षक: “Tamil Nadu moves top court after HC strikes down quota for Christian communities | India News”। 6 प्रकाशनों ने यह ख़बर दी।",
-   "n": 11,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "Tamil Nadu moves top court after HC…",
-   "en": "Tamil Nadu moves top court after HC strikes down quota for Christian communities",
-   "keys": [
-    "राष्ट्रीय",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Tamil Nadu moves top court after HC strikes down quota for…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — Tamil Nadu moves top court after HC strikes down quota for…",
-    "Tamil Nadu moves top court after HC strikes down quota for… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Telegraph India: पारंपरिक मछुआरा समुदायों के ईसाई धर्म अपनाने वालों के कोटे को लेकर विवाद: तमिलनाडु सरकार ने सुप्रीम कोर्ट का रुख किया",
-    "The New Indian Express: तमिलनाडु सरकार ने ईसाई धर्मांतरितों के लिए कोटा खत्म करने के मद्रास हाईकोर्ट के आदेश के खिलाफ सुप्रीम कोर्ट का रुख…",
-    "6 प्रकाशनों में यह ख़बर"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "Tamil Nadu moves top…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
-   "src": [
-    [
-     "news",
-     "Hindustan Times",
-     "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUlRUU21ZbGdZSlpvdjlYYjNldnRreDFvRnhGa29MMG1JV0pqX2Vna3FhZXdxZ2JiODlBYkF4dmR6Yk96NTg1ZU5hR0lGRnVJQ2NTa0RacUJDdC12MS1tVVpua0ZjVEZKNmV5eEpTYlpZblNHVkQyc1BIZUx6QXhtUm1OZ1c4Y2FvTWdLSm9yLVI1ajRWeGxJbEtwcVVFNk9QQW5fdjJzYmZoWHZILW1SVEh3TVd1NmI5Mk0zN181U213TmVqRmFaWjhwbFR0SDlYWTJybEhCblQwX0FsMTVDV2RNTTloREJtTVhNWnZUTGlKQ1ZRMU5rYTlnNHZWb3VZUzhGdlEtb3J1WVdfM3BzRE5JZ9IBmAJBVV95cUxNWVZZbDd5RUxBcmNFM2RqdWlNRzYzMmNCT1dNa0FKYjZ3c1Q1em9UV2tGWW1hS3ZGazM0WGNQLWJ0dG8zdGd6UjVReUZyWGJvcW5QelBScVlJS3haOEc0Wm9Md1pVaGtiT0ptTTVTNzBSWVpIUjg0Z1M2MDRPN2RZTFZwcEVVVzhIWkQtdjk1MjJTNG5HYWlUQW45NEVBc0tVclRWem8xcEpoSFNZV3k1U0h0eWw5WTNDRnNBZGtKM0tNVklGaXAxaTVJZkdGOEt6YmxvM0x2MEVyV3ZkVGpTM1RxOXo5TC1oVHpOcTRCQmxUYkNrYVYtQWNQNUJVd1puUnVnZ29nME5YbmJTaGpMTktFUDJhdUR3?oc=5",
-     "en",
-     "Tamil Nadu moves top court after HC strikes down quota for Christian communities | India News"
-    ],
-    [
-     "news",
-     "The Hindu",
-     "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZWlKMTJBNEhzSjB5ZlNNNmVFMnA5aHNicDZJOUN5cEpFUWNYYTBfdXhVM09SUlVSejcyQTFSNFN0WnNPamhxdUVPamRicG0yQ0J0ZGNqNjNQME1WUmN1d1Fxc0FNc2pSdHR3SFVGVGhxcmkzRmY5QldBdzhHRXVKTnNqN2NKT2dwZmd4TkZNdUJMazB4ME80X3cxdUczbWNhSW5uRnIyN2Q1OWhnTjZ5TG15U2c0Zzh3VzJoM0hSRlpzVVB2V3Q4d2ZickIyRDBpTm5MLUtleUNZOG1wQnhRUy1oQXhWR1ZsdGNyUlpxN1dhYnB4UzZqdlpGdDY2ZDh4S0djRzE4OV9uZ9IBkAJBVV95cUxOUTg1VExCQ2xpY0JsQUpvMFNrYjdBZUR6b0dKc0Qyc1ZlQzFXU2x5em56aTlGdjFGb0JGRHUtMWdPWUN5eXJNNDkyekpBanR3NG9qcFZzMk5IVF9VTHJ3ZTZQUElES0JmcURjNXZ0T3ZLYVF2S2VEbUczbzItLXVXVHpPTktrMC02cTNzMW1HN1NiSkFtSjdvZ0RTUjRiYV9YSEVkQTRjZjFZdXFiRUkzMzJ1NXFhRmlsYlBydFdEeVNBNWplQTF2QlZOWEQ0Z1k4Q1JiMl9NSXI0ZlJsSnEzLWJwMWhSNEdlbUh3dTEtZ2J3elBneVR0b1d4cl9DRWlSSXd0ank3NVRveE8tRGVRLQ?oc=5",
-     "en",
-     "Tamil Nadu moves Supreme Court against Madras High Court order scrapping BC quota for Christian communities, converts"
-    ],
-    [
-     "news",
-     "Telegraph India",
-     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQVVIMl9LN01xcjlxUGJlQXlzNmhkeTFYV3VUYnFKdk5fSUw3WGtNM0QwR2ZNRFJIUnFZMGZXVTFSeTJteklkR25fZkJ6SVpfMC02WG1QOXdIZkEtU3pPZFFzRmdsb0dUcUVxTHFlam5wY0NwLXVKUHN6OHRzTG1OeUNUd0owU1d2Qm9OaDV4ejJpdGdPaFVBVV9LUlZuOTJUVW5IQ0UwdnlRQTR6WHl1anFVdi1qcFNjNDZLd0hxa20tUHBtaW5pMmcwQVJGWDRuTDkwZHFvTk0wS3g0NjJqZm5HOFpkUdIB6wFBVV95cUxQcTdsSktvT0xOcTdVVS1sTUFocVpkdmRZUTJ1eGF1Ny1xbXlEMHh5ZEJNaV94SThDNGtVWURNQXRxMFhDekEwMHUzaXJtaE1MQ2JfNzVsTER1YS1RN2JhcHMyZmptV09LT3JUSVlCeGk3QVBkYlRHWU5leXB5Rm1Fd1BUcERDNzBrWkdVZmNwTDN3c2FGeG5rR1NFanVpcEEwNll1a2N1UWJ4SGc0R2d0YWtrQ1dDMnFyNlJ2U1ptTVRRcUR4YURWbFp3SjRFNUJ2Z1YtTWF4MVlYcEFianZMZ3YyLWF1YXRFdW1Z?oc=5",
-     "en",
-     "Traditional fishing communities Christian converts’ quota row: Tamil Nadu government moves SC"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVlROFdsV1VVOGs4eWxfVUI2QWZ0ZjhSLXpmOWZacG00UmtYUVdFeWV6ZGNwelE4R2xueEx6VEU3NndkYzVrR3RPdVcxdzg0T183bGdZR3ZTZ3dEQ2hla0VYR0ptTjVNdE9RbnNHWU11WGRxQnFnR0NnZXFtSjM2c1dRVzlJc08wYk9GVWR0YnB6d3I2eDdMQ1Nwcms2Ui1sMERyb0FXdGRxUzdScFJVRnFiaDV3elZzaVNEeNIBxAFBVV95cUxQcjFMX2wwRDFSM24zVFcxX0o3cmNuSG5NUklkUHdHOENQTE9LUGlmTzBjS1QyYTlLUlhDOW9CbkF4a2V3cTByeFVMbi1oVE1MMGdXSjV6OUpoT3FRQkxkR3dvbzFWbk5DdlZzYXN3Z2wzTHVnci0yeUdiTlBlS1c2cEFqOEpzZjVfUjNLeTBuN3RlWU9Na0QwQ3V1aEpHSVhWSlVSNHE5bFMzWUZWdnpUNVNKNHBnUUJhZGhYRWs5dkgxNjVm?oc=5",
-     "en",
-     "Tamil Nadu Approaches Supreme Court Against Fishers' Quota Strikedown"
-    ],
-    [
-     "news",
-     "Bar and Bench",
-     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWGRRcDVNNkExS1JaVm1fR1BtNkJITTZVT1N4SWlibUY5SWlGN0xXbU1vc1BwM2JPZXVuMGlPOHlKcU5vM0w1SEVuSkpmaDQySjg3UUxGMzU3R2JQQ05Wdi1lNzdMZGlPRXV2cHg3MTdid3RDTkhWSlRESXJfY0pmN1lUeGNDM1hmZG40M0RtaTllZ3lMbEw4REdhaXJNWlRyb01GaEtiWkhVT0VrbTVrOGZhT0ZncF8ydEZPUXY1NzhoTmtYb0FOQVJyOTJ1cVlyRDNTRWNnUXg2dHcyT0R1eHZ5NXNhWDVfVG5v0gH4AUFVX3lxTE43RlVTYmlVUmMtY1Q5TjkwZWlmdHFxdmNpcnd4TlJib2FXUHhIRzZDVDVxbXM3R0FzNUl1enBVYnBNRTNWc09OaTN6NVRuWnhGbjY5SGF4cmhCOUFYQ0xtb1ZhbHV3dF8tQTQyZVVsT0ZTSTdQNVdpX19SMkxPc0lhNm1oX19jSGlGRFJabkw4SDhJOVBnSlgxZU5VanVZSzVMaTdhVVFNMEdjNFVxVzB1Ty1BenpSNTczb2E3TUlDd2x0Sl9kVE85VWNWZ1U1djQyUEZzWDVwTFFSMXprMXJCWXZZT2kwU1MzdUwycGpySGhHdHpCYXM4?oc=5",
-     "en",
-     "Tamil Nadu moves Supreme Court against Madras HC verdict quashing reservation for several Christian communities"
-    ],
-    [
-     "news",
-     "The New Indian Express",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQzdtY1otWWhaMzQtNFpNQWNuUUtISEJMQXQ0b1piTGN5THA3MU16V2xlVzRfeEdoa2pBZHNUSEwxM0Rta3FkVVNrWkQzZ2sxNlhWeFpxbk1fbUU4UkdYM3JGbElEbDF1VjVwcU9xN2E5b1V4UHNGWGNSX1lxb2RsV3g3eGQ5SlBOS0QzaHZOYnB0NmR2Yy15c1ZRdEV1b2Q0VEEwXzhsTlVXNi10SjlUeUNwNWUyR29BMUY5NmxWRGxzeXZKaGpONFpycFVjMFdjeHJ6cG5zSTh6a2VQcFdIaUhEZ9IB8AFBVV95cUxNSDQ5VW9xSDFKRHdFalJ2cmVwZnBxNHAwUDBrU0pKazE2VVVVUm4wcFhXS0Y0c2MxLVBXdU82RzE1ZkNzNGRDN1lFUWtSZDBzMTZCSURDeXNMak52VEQwSkFKOEZ4MjNTdUtzMTF1VXd3SmJGLTEycTZLaVJKeFhSbDBWT2thM3h1RFFwSmIwcFpVclFuQzFUbGw0QUFGTmpQRmhZcXZqZUh1UmljM0s4V3d1MklGZm9UdHMzbW84dkdzRnlMOFNjQ0JpbW9oRnJub2tOTzFVMDBSTURzaHJ0cTB5QWd2dF9HdVRBYnlZblo?oc=5",
-     "en",
-     "Tamil Nadu moves SC against Madras HC order striking down quota for Christian converts"
-    ],
-    [
-     "news",
-     "India Today",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT2t1TTdpNkFxMDBZa2R6a09kYlg2eFRLdHJ4dVJCM3NTNmc3WmxMb2M4bERLNEtldzcxZC1pajRvS2VuWWhYSXh3MXBiMUhSenBNc1FFZkxTWjQzZEg2VTl2emM5R1FXRmtVbXVvT0JhV2VvczNsSUNPeVR0VW9yVVVocHdjZzBRNTFwRnktck9jQjVJUlFlWk0tenZkOG1uOWtmUndaVFdOaG1SemVBUmZrVENOQ2NEakxwdEp0bXRBZEFnUnVmcW1UZHRlOW9vM3NvM1F6SWtIbUlmWVlMWm9BQdIB6AFBVV95cUxNc0QwMTYzZzVUSkVyOUt0YW9oekVkcEtLeU1KcEVTRVNKMFNtcUpwTnpIYS1XdWtRNzBNLWpaVThvcVFQRDBNekdSZjBkdWlpbXJZdmhHdV9Fak9fLTdDeGF2bURNSElCblp0OWhteTEzT0QtYzFEczZmYUQwQlhPa0NlQVhJQ25rT2Z4MkFKX3FEeGtFTG1pZk8xeEdWY3N3NjVpZGZGTmRITmxMLThNcFdXOVE2cmFZX1ZGOUlGbXZxVGIwVVF3aGttV04ybGNYa2JzRGoyNUd6YnNnX3BJNlM0UzZoUTk1?oc=5",
-     "en",
-     "Tamil Nadu moves SC, challenges Madras HC verdict rejecting quota for backward Christians"
-    ],
-    [
-     "news",
-     "Hindustan Times",
-     "https://news.google.com/rss/articles/CBMingJBVV95cUxPcmo3d1lIcjVrNnN1TFFfVVA4bDMteVV0QWVzdkRLTTlkZkR1Y2lrN2cwQ3czRWtXWnNmU2NWbUZ4UzFEdTBsWUZMQ0xJRnhSY0dEV0VDNzBSdUZrMFF3dEh1amZJa2lSNjBpYmpucW5qOWpYWWJYN2lFZGdQZjUwWXpFRzRkc0cwYktaeXhIYXFWdVdvVEk0dXBHRUJwWnozZ2paOGEtaWYydmlpcFZWVW1LcFNVRVhYb2l0V3BOZEhmejJvUVEwQlZINHZ5WmRXTzl0SHdYeUI2Ylp5b2ZHWVh5Q2lWZXJoeVhqSzNqNkJaZnB0c2tEVUlDWlpWZ1hWZGoxclIzcURHYnhwa3dWY2FfNHoweU80UVU4QzJ3?oc=5",
-     "en",
-     "Caste, conversion and Madras HC's ruling on Tamil Nadu reservation lists | HT Explainers"
-    ],
-    [
-     "news",
-     "Vision IAS",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTENxTWZ2YVpmNXUwc3MwUGQxZERSaklNcGRFcC1yY0hFaFpWZThMVkVlQzhTSE1jU2lOMGRYRE5MNHp3SHpWWGc0SVpsNFJBWmlyUWpMYUEybHRIZGdWTzlFamc5emZRU3ZfM0s2LTJTUVhrSmUxQkMtSnlrZGt1YXRmYlNUOGoxZDRtdHZ3ZlQ1X1B1YTJnM1dtSlRqLXlsM2lJMHVDRGdCeTBVM2N5TWVWcGF1RzBVcjhsVHJPWE12OUVaWkJKREc2WQ?oc=5",
-     "en",
-     "Madras High Court strikes down Christian community entries in Tamil Nadu job reservation lists"
-    ],
-    [
-     "news",
-     "Deccan Herald",
-     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWmFCLWJoSmlTOEpvN0NGSDVkZVVZQmZ1NTB2NVhIQ185V2hJWGNySXFGcngtZWhZLXh4dlZWNlJBdVUxMW9QN2djVE5SX20yUy1DSVlCeXFtUVVJcTFWQ21nbjJtWVVXSmR0dGJKczhIdUVlaWs1VnlkX0tqcXotd3pZVXZURTFTNzRIYlpxSVNkay0yRjJ3MjBXaWFzbHIydlhuc3JZZUZzUkJVV0YtbmEtSnZ2ZTNlVWlzTXdSV0c3UUo3N3pLSHc2M3JSbEtaTThKVXIxSUw?oc=5",
-     "en",
-     "Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Christian communities"
-    ],
-    [
-     "news",
-     "LawChakra",
-     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBam1ESmRzeVItUkY4bko3U29TWVVwbU1FaGIwbXlwMjlSSVIxMnZ0V2d3Y1AyWFFWczFNOU5KNVF3WE8xY21rRTNsbUZiUVRGTFU0bUdfaGhtVEdlV2ptdmtOQTNXT0hLVi1oM0VB?oc=5",
-     "en",
-     "Christian BC Quota: Tamil Nadu Moves Supreme Court Against Madras High Court Verdict"
-    ],
-    [
-     "news",
-     "The New Indian Express",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTjZ3NjlyTnY3YXVjRzI3QUVlajJrd0xxdHJzLU15NVVEWElIdnFZRGxDQkFBR2dYMGhWTXpGNnU2YXdVaDF4SzZQTkY3N3I2MmluYkVfUGpNR1BuVlRqMFRlbWhiUDhjbmRPbDBrSUt2enAyREVsVmpXb2RTNDk1NTJfOGxlMmFKZ1ZuRVZQRDNZMHNsbF92Q3ZrNFJGaWFMcndjTC1WbEY3bUxkQjVfa9IBvgFBVV95cUxQMDAydzZ6MnFmVHRNY241MG96dFhwVW1QWFFuYVZmUl81Q3FBOHVibGpaR1JLeVRxN1IwbDc1bXhUcmJsQlJtZnpDTjBDVENOSGlpWXk0ZDV6aV9vMTJkUXJxN21NOVluOElJTFpxcUxIeHZsM21hM2tiRW5qNVVCeXhGRXJqaU1WRDIyZDRFQkJmT0Exa2s4dnhqUzdJcTZCSXFyTDRXOEZTRXVmbW9PVUtmNDhuTGwtX2h3Zkh3?oc=5",
-     "en",
-     "Madras HC order quashing quota for converts challenged in SC"
-    ]
-   ],
-   "e": 98,
-   "sig": [
-    "11 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "11 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T12:28:41Z",
-     5
-    ],
-    [
-     "2026-12-30T13:44:17Z",
-     9
-    ],
-    [
-     "2026-12-30T15:33:54Z",
-     10
-    ],
-    [
-     "2026-12-30T17:28:19Z",
-     11
-    ]
-   ]
-  },
-  {
-   "id": "a7dc15d7cda",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-30T13:47:44Z",
-   "l": [
-    "mr"
-   ],
-   "t": "31 दिसंबर की पार्टी 'झिम्मा 3' के साथ! दर्शकों के आग्रह पर विशेष शो!झिम्मा 3 हेमंत ढोमे - मराठी न्यूज़",
-   "s": "MahaMTB (मराठी) की रिपोर्ट के मुताबिक: 31 दिसंबर की पार्टी 'झिम्मा 3' के साथ! दर्शकों के आग्रह पर विशेष शो!झिम्मा 3 हेमंत ढोमे - मराठी न्यूज़। मूल शीर्षक: “३१ डिसेंबरची पार्टी ‘झिम्मा ३’सोबत! प्रेक्षकांच्या आग्रहास्तव खास शो!Jhimma 3 Hemant Dhome - Marathi News”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "31 दिसंबर की पार्टी 'झिम्मा 3' के साथ!…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मराठी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 31 दिसंबर की पार्टी 'झिम्मा 3' के साथ! दर्शकों के आग्रह पर…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 31 दिसंबर की पार्टी 'झिम्मा 3' के साथ! दर्शकों के आग्रह पर…",
-    "31 दिसंबर की पार्टी 'झिम्मा 3' के साथ! दर्शकों के आग्रह पर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "MahaMTB: 31 दिसंबर की पार्टी 'झिम्मा 3' के साथ! दर्शकों के आग्रह पर विशेष शो!झिम्मा 3 हेमंत ढोमे - मराठी न्यूज़",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: मराठी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "31 दिसंबर की पार्टी…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "MahaMTB",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMU1vTUR1RU5Od19JY2tGU0lMaUxKdUFrUUE1cGZ2RFZHYk95aTFKTDVOcmg2TGZQcHpKR3VkS2VsblBia2ZIVUN4Y3FXVDA4OU1Dcm05cDlzMG44YmFGX1pSNzlfcTJNNFJXSWFWYzNtNjBGRXRlOHZlOGlmcjJacTllSHk4cWpOZkFvdXp6MUZKcVIwMlJMTnBkQW1qRGlvc2dLR0dnZFRsZW9Z?oc=5",
-     "mr",
-     "३१ डिसेंबरची पार्टी ‘झिम्मा ३’सोबत! प्रेक्षकांच्या आग्रहास्तव खास शो!Jhimma 3 Hemant Dhome - Marathi News"
-    ],
-    [
-     "news",
-     "Loksatta",
-     "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUGhyTkdzc2U5ZWN4UGk0YWNUc1lnZFBZM3B6WDdvNU9FT0lxU3BOVHUtakV3VGt2ZXJ3Z1NBOHpqbXV0dTU4NUd6VkotT1R2NVBKdUQwNk1lU2xJZVR5R3U3Rk9CMFdTREdFcDZCdHNOSUlYZW5iOFFUb1hSc1JzSW9MVjQ5aHdETDhZaXVlNFZqbEp6dGN0ZXduVlN1Y2hCOHZNblQyU3c3S0ZYWVBaNk1DT1hLV3htOU1Ca2wzd3djeFhNN0xWSnFpODBvQzhFd3dYVFBhbzNzMmplOV9WQmc0S0FDOVZmaVZNeENXUndEX0lLb3poV0l6UGpkM1VETksxMUpn?oc=5",
-     "mr",
-     "\"१ जानेवारीपासून अख्ख्या महाराष्ट्राने. \", 'झिम्मा ३' सिनेमा कसा आहे? अमृता म्हणाली, \"क्षिती जोग आणि हेमंत ढोमे. \""
-    ],
-    [
-     "news",
-     "Esakal",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV1BBc2JIWmJ4a3FlUGRTMU9uTjE4bFhlOW9TS3ZrQnRadkdJazltSDl4OExoT29BM3M1NFZIZHM1YlJ5bEsyeGdFZXJ6cGVwZ0RNVEVIejRoSWJyLS14UVRVSG9CdUNOZmFSY1M3RGlqYVJpMHo4SWo1VXp5aWpCXzR4Q1FQU0xCZ2VZM25ZRkFCbVlXcGZrajB4U0psd1pKTFUtS0U2VGVuMzU5al8ycHh5UFJTclpzTEE?oc=5",
-     "mr",
-     "सिद्धार्थ चांदेकर बनला टूर गाईड! 'झिम्मा ३'च्या टीमची राणीच्या बागेत धमाल"
-    ],
-    [
-     "news",
-     "Aapla Mahanagar",
-     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaHlEdzBpSFljaTNtQ1JvTnNlZzNqT2l5QmVpdFh2T3FIN1A1QmEyM3FwT0ZEYnBSM2dVR0x2cHBQVVRLdFNiUWRIaU5rVm9FUnVuY3pUZmVYOExXdl9FczFQUy1MdlR5TGR6TzRER2RiNnNxSDMxUDM4N0pqMUliWUY3NjRaT2JXaHRsV2FITEtlNm55OXJFUi1LWmZZLUZmUDhYeWFIeG55djE1Zmp2Uzd1eTZzUjhnbU11X3duVTZZWWQ2bzgzN19WWTkwa1ZSY1lRa05hZlBiUU8wNkVKU2130gHnAUFVX3lxTE5wN25fQnBBR1BqUE03eTZGQ0w3TkJyR19ZSzRkeTNDR3VLX2ZuZGFxZjdKNlNTc1NNYmZMZGItOFlGTUx5aHpFTWoyOHRHd1AxM25VR2JuREhiQ0NOWXNDWFNPN3E4RXBMcENTckFoNlR1RkxjZ0Z4UXhKNzVFMmJpQjRleTFJZHdON2VCQnkwNjF4U2RBcng4WTlYV09PZmRMaDgzb0xWZmlyS09NdjZES1lkb1RWR0ZtM2pIcHlwdUdDMXpMQkxGY0ZadTNPanFHbGc5aWlmcU1QcThCclM2ZmI1UloxOA?oc=5",
-     "mr",
-     "यंदा 31 डिसेंबरची पार्टी ‘झिम्मा 3’सोबत, प्रेक्षकांसाठी खास शोचे आयोजन"
-    ],
-    [
-     "news",
-     "Navarashtra",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcHJzRlZXeE1va0JHUTJ5d3FwVkJyRlhQa0FxRVVsbjFKUTExeUlMVk5VbXl1ZzBPand1aU5tN0M1UnlXUGI3NXUweE8tQU56bTJDSUo0eUdvS1psSGZsRHlVRnlON2Y5b1FtcWFjUmZhVDhKVzlVMmxteWVOYjUyckFIbFQzbWRWMmN6RWRBYllLNEk4dGd6cTZiT0xobHg5VkVXdEQ0ZjVMLXA2bkxPaUh0RU01SS1UT2fSAccBQVVfeXFMTmYwRkNDRWpKRDdSQmlxeDhWLUVHejFCeEVYZy1YUjlnVW5NU1BQbzI3UndRdlo4RHFfaVhQR1NiQkw3N1pVUVdfQXdnR3NHcWFtTUUxLUtJQ25sQkNkOHJzRXBWLXB6QWZncS13M0VPelBMM203ZVpqMkJqWGpmMUhDVWRvU3BsdkxtQlJMWEJFMU9DQU5YWU5yY28wa2VTZHd4dERPQm56Y1ZwZW52RU9ObFIwTmt4R0JMdUpNcjFDUVQ2aXBwbw?oc=5",
-     "mr",
-     "Jhimma 3 Movie Teaser: मराठी सिनेमाची पहिली श्रीलंका सफर! ‘झिम्मा ३’मध्ये महिलांऐवजी पुरुषांची टोळी करणार धमाल"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T14:38:13Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a5c86269d85",
-   "auto": 1,
-   "c": "विदेश",
-   "ts": "2026-12-30T13:38:57Z",
-   "l": [
-    "en"
-   ],
-   "t": "\"अमेरिका में मुसलमान, पाकिस्तान में नहीं\": धार्मिक उत्पीड़न के बारे में अहमदी व्यक्ति का ट्रंप को संदेश",
-   "s": "NDTV (अंग्रेज़ी) की रिपोर्ट के मुताबिक: \"अमेरिका में मुसलमान, पाकिस्तान में नहीं\": धार्मिक उत्पीड़न के बारे में अहमदी व्यक्ति का ट्रंप को संदेश। मूल शीर्षक: “\"Muslim In US, Not In Pak\": Ahmadi Man To Trump About Religious Persecution”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "\"अमेरिका में मुसलमान, पाकिस्तान में…",
-   "en": "\"Muslim In US, Not In Pak\": Ahmadi Man To Trump About Religious Persecution",
-   "keys": [
-    "विदेश",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: \"अमेरिका में मुसलमान, पाकिस्तान में नहीं\": धार्मिक…",
-    "विदेश से जुड़ी बड़ी ख़बर — \"अमेरिका में मुसलमान, पाकिस्तान में नहीं\": धार्मिक…",
-    "\"अमेरिका में मुसलमान, पाकिस्तान में नहीं\": धार्मिक… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "NDTV: \"अमेरिका में मुसलमान, पाकिस्तान में नहीं\": धार्मिक उत्पीड़न के बारे में अहमदी व्यक्ति का ट्रंप को संदेश",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#WorldNews",
-    "#विदेश",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "\"अमेरिका में मुसलमान,…",
-    "विदेश"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPamkwNjM3OUQzSVpfNXpBeGNCRk53QU5aY0tqeU9ONXFZckE2REhRRW9xYzdCbFJWbmZXZmxOaks2SHMxNjhmMkhDUm1mZkxBSENpX0lsSVBORDd1QW5ENnRiUE9zNGg3b25ZdUJDbXZOQkF1akNNcUtBZExoSzFaRklrQXdZUFZQemRBSVJINjZwRnl3RHVZeExsVmN5LUtQSHQtUlRsVHYwWHFLbEhIcGVUMXRPT3hsalZv0gHDAUFVX3lxTE5Ed0x2cmNYTUJXX0xDNXVvdFA5NGxqT2hsZ3pSaEF2ek9IZUo4VUp5MGdrd2tOVnVZZVE4aXFfbHNmc0hPcEZuVlZDbDlqRTVkSzZyejRjTWZseGc5aTRTQndobjRKcWg0aTZjSVBpTTBxUlQ1WGIyWHhhdWtqOUJieXo3aU9kSC1qNk4tT1JqWG9xUUU3REw4c0hseTZkZDd5cFhPRmhJd0t3Uml2VDIwa3VsZVVCYmpYclFpV3pxLU4tYw?oc=5",
-     "en",
-     "\"Muslim In US, Not In Pak\": Ahmadi Man To Trump About Religious Persecution"
-    ],
-    [
-     "news",
-     "The Indian Express",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmVxdTA1TUZvcnNxX2RoOWNqNXRvNWhvVzRkZDRKdWZqQUFOai1XWTNTbElKVm5QSzZ5VHVlNWVGLTkyUk54aTFLV3d2RzBTWVRsTGFqOUR1X01ISi1TZXV6WXNwYjk5UENCNlczVGJlbVNVak9tWGZkYXVCakEzaUFSbWFTa21sVmM2VmdCTFNXdU1INTUzWTVodXZZa3NNUmQ0cnZJZw?oc=5",
-     "en",
-     "‘I can call myself Muslim in US, but not in Pakistan’: Man describes prison ordeal to Trump"
-    ],
-    [
-     "news",
-     "Moneycontrol.com",
-     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNk9NaVRFa28ycDY0ODByZXVYOFZMeDdHWE5FOU9aUk85a1ZJR1doNTNyMUdWZE5rSXRUYkRITGR2bkdxMWhTQ0hKR1BFVzVRVFNlR3E3UDEwU0dZTXFiaHhwMVkybmdfNEk5YUpFZWp2T0w4d2hZaUIyYXo2ckFDUjdJSDgyNjJqcmhjVldabDRyNmNENW9VZlc1OFE0dXN6NHJzLTg1Zm83TnBOV3VKY2t0cU9GbEotZy1tLWJTS0JOa3ExMThobEthNnVBN0hOZHVSWVhfWmRlMXB5ODNfc1JMR19NMnQtWkhnTG9pZ3LSAfYBQVVfeXFMUEFmUjdtYy1QOVBucnR5bzRrMzU4bDctaFlobUtiQjh5dE44eW9KREM3RThEVTNZOGtLemZBWERxM2pjU1VOb3lIaUZrcHlCMm5QMk5Ea0VVd0c1MEh1SE9ndEFUV0JZRmJ0NW9oME1NMllja1E4QWRaUU1EUjN6bV9VOGJHZFVlcjd4cHpoZ19JRjlHZzd4YTlVQ1N5bUNpMVpVMWpfZDFyX1ZaRGFMRThmVHZKeXR2OW5Pbnhxb3gxQzl6M3puSDJNUnpxRlMtMHd1RS0zVkNfM08yOGtpQS02WDJ4MzRHOENDRGRUVnJpMFlsbEp3?oc=5",
-     "en",
-     "Old video of Ahmadi man recounting ordeal to Trump resurfaces: 'I can't call myself a Muslim in."
-    ],
-    [
-     "news",
-     "News18",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQckdNRzNWZUhlZUUtbkZfbTJXdG1QV0xsTTVud2FzM2V1UXFkRDUzeHBic1NYRmlFX1JHN3ZzNlZDaTF1Rzc1cXFmOVJ2NXpuQ3RabWpQQUNLV1VsMW5Fck9jX0dneVB2MXkwT1NQZ080Y00wdlNSaHpmUE9fS1NCS0s3VkgybHlCNUN3aEhwWmRPSXh5ZHZSR0FWdDVUYkx6NUw1RmozU2ZmRUdTZTJRQlBoSk9vRllCbWtMeE9ZU3RYeW40UEtCb2NRaHU0SUtoWXBn?oc=5",
-     "en",
-     "'I Can't Call Myself A Muslim In Pakistan': Ahmadi Man Tells Trump Of Ordeal On Minorities | World News"
-    ],
-    [
-     "news",
-     "FlipItMoney",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaTRKWGZvUnp1UWtTcElVT0N5NUwtSU8ySjloQUpTal9FM25IY28yQ1NDN05KWWNZYktVT01RTWM0amlZSnpjNUJWSnhzRTdZLWR4c2gxMWI3VV96dGQ4WURBajEzS1VtckU4T0RtN3J3SURNeXNyUFFERXBoR3dCRmd1SGJpaFNoWHpWUWh0YjNnbmdGbTlNMjk1RGN6V0xPcmF5X0hB?oc=5",
-     "en",
-     "Man tells Trump he feels safer calling himself Muslim in US than in Pakistan"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T15:33:54Z",
-     5
-    ]
-   ]
   }
  ],
  "m": [
@@ -4744,8 +4685,8 @@
    "l": [
     "en"
    ],
-   "t": "‘तथ्यों की गंभीर रूप से गलत व्याख्या’: अदाणी ग्रुप ने कांग्रेस के उस दावे को खारिज कर दिया, जिसमें कहा गया है कि 1.5 लाख एकड़ आदिवासी भूमि उपहार में दी गई है",
-   "s": "The Statesman (अंग्रेज़ी) की रिपोर्ट के मुताबिक: ‘तथ्यों की गंभीर रूप से गलत व्याख्या’: अदाणी ग्रुप ने कांग्रेस के उस दावे को खारिज कर दिया, जिसमें कहा गया है कि 1.5 लाख एकड़ आदिवासी भूमि उपहार में दी गई है। मूल शीर्षक: “‘Serious misrepresentation of facts’: Adani Group rejects Congress’ claim of 1.5 lakh acres of tribal land being gifted”। 13 प्रकाशनों ने यह ख़बर दी।",
+   "t": "'Misrepresentation Of Facts': Adani Group Counters Congress Over Adivasi Land Allegations",
+   "s": "Outlook India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: 'Misrepresentation Of Facts': Adani Group Counters Congress Over Adivasi Land Allegations। मूल शीर्षक: “'Misrepresentation Of Facts': Adani Group Counters Congress Over Adivasi Land Allegations”। 3 प्रकाशनों ने यह ख़बर दी।",
    "n": 13,
    "v": 0,
    "top": 0,
@@ -4753,20 +4694,20 @@
    "m": 60,
    "f": 92,
    "q": 65,
-   "kw": "‘तथ्यों की गंभीर रूप से गलत व्याख्या’:…",
-   "en": "‘Serious misrepresentation of facts’: Adani Group rejects Congress’ claim of 1.5",
+   "kw": "'Misrepresentation Of Facts': Adani…",
+   "en": "'Misrepresentation Of Facts': Adani Group Counters Congress Over Adivasi Land Al",
    "keys": [
     "आदिवासी",
     "अंग्रेज़ी"
    ],
    "hooks": [
-    "ब्रेकिंग: ‘तथ्यों की गंभीर रूप से गलत व्याख्या’: अदाणी ग्रुप ने…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — ‘तथ्यों की गंभीर रूप से गलत व्याख्या’: अदाणी ग्रुप ने…",
-    "‘तथ्यों की गंभीर रूप से गलत व्याख्या’: अदाणी ग्रुप ने… — पूरा मामला क्या है?"
+    "ब्रेकिंग: 'Misrepresentation Of Facts': Adani Group Counters…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — 'Misrepresentation Of Facts': Adani Group Counters…",
+    "'Misrepresentation Of Facts': Adani Group Counters… — पूरा मामला क्या है?"
    ],
    "facts": [
     "The Statesman: ‘तथ्यों की गंभीर रूप से गलत व्याख्या’: अदाणी ग्रुप ने कांग्रेस के उस दावे को खारिज कर दिया, जिसमें कहा गया है कि 1.5 लाख…",
-    "13 प्रकाशनों में यह ख़बर",
+    "3 प्रकाशनों में यह ख़बर",
     "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
@@ -4778,12 +4719,19 @@
     "#HindiNews"
    ],
    "thumb": [
-    "‘तथ्यों की गंभीर रूप…",
+    "'Misrepresentation Of…",
     "आदिवासी"
    ],
    "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
    "src": [
+    [
+     "news",
+     "Outlook India",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNGNPRkhrR0hfVERRMENzSmY1djZyR1h3Zm5kOHNBUDlXbHpzUDNaODBIVGhwMGhaVm02T2lWV0EwV1RzTXlVa0o4WTNEdmZTczkyblFhM0xEeE9HYzhNbEN0cENHUHpBaXg0MktDWExUVV90NkhVZzlsQk5nYURKN2FnVXdTSEZ1YzFNR01TRmJTa2xvSmxPTkl1Q25qejlkUUFxYzE0VlZsb01yek8zdXBCUjQ4OFllLVlGT1NoME05UdIBzwFBVV95cUxNQnRzWnNxd0hHZTRlbzRmcnNnYXpidXdBUm10amVtX0d5VjZBdF9zQ1JnRDNGNXF5NXh0T0FXWmlra1pQRDhfLTRCQi11NWJWeGZEa0RQQ1lDWU5xQWZ4VFJHYnFncUJqSDR4QjNrQWFrQmFKWms3a1NNTnJpU3J3dnExTzI3MGVxSGZVMDZNaXYxMjdqdGNPSUoxOVgyTXhUM3c2eENTeldWcF9Uc1VnVW5GdVBrbkVCS0Z6S2tGVDd5LXEzZ2psR2VpaUoyWDA?oc=5",
+     "en",
+     "'Misrepresentation Of Facts': Adani Group Counters Congress Over Adivasi Land Allegations"
+    ],
     [
      "news",
      "The Statesman",
@@ -4860,13 +4808,6 @@
      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR3lTa2k1UnNFZENIcHJ1WDhybFA2Q2NSMnVLQ3B1SjFwMGxISXdCTkh6SERZNVZySlJlTGtheWRHbUs0bUtCY3RDV2pxWUNRaWJYeHl0RHV6eDFuWUhVRVpJUXlQcXNMbVZDWnBDUWg3bkRwcm9kaHl3Q1o0cm1La041blEyeXdGek91a2RhQjZ5WjU5SHFvV3NGdVVKOVlVUy1rRVZMMXk?oc=5",
      "en",
      "Adani Group Rejects Congress' Allegation Of 1.5 Lakh Acres Of Adivasi Land Being Gifted To It, Calls Claims Misleading"
-    ],
-    [
-     "news",
-     "India TV News",
-     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRDNadmtSV1hJRTdPeC1hOW9GNUJhVUtDN3JvMklNUF9qZTVBbWMxanNiY01FakRwNkJPOUlNM0lQWUx4SXRma3dVbUpfQzR3WW5JbU1DZHYyMk5hY2pTcnBodUgzODlQWjdPQTlOb0N0d0dLdkMtWkpTYjBQazdQemJJdE5TcTg5MVhVaTEwdzVteEo4aThIV2xwQWlxWWVpQlRsSGFJUC1lTTJiaXdGN2I0WTljSmh3aGM2UmpPZWtUWktqdHZfVW9LdUhxNkhYd2J3VG0zTUlzeFhaV1JWbWdtMWJ1WjhWYnc?oc=5",
-     "en",
-     "Adani Group rejects Congress' Adivasi land gift claim, terms it 'serious misrepresentation of facts'"
     ]
    ],
    "e": 98,
@@ -5270,7 +5211,7 @@
    ],
    "t": "जम्मू-कश्मीर की आदिवासी विरासत को दिल्ली में मिला राष्ट्रीय मंच: राणा",
    "s": "KNS – Kashmir News Service (अंग्रेज़ी) की रिपोर्ट के मुताबिक: जम्मू-कश्मीर की आदिवासी विरासत को दिल्ली में मिला राष्ट्रीय मंच: राणा। मूल शीर्षक: “J&K's Tribal heritage gets national platform in Delhi: Rana”। 3 प्रकाशनों ने यह ख़बर दी।",
-   "n": 3,
+   "n": 4,
    "v": 0,
    "top": 0,
    "gt": 0,
@@ -5284,7 +5225,7 @@
     "अंग्रेज़ी"
    ],
    "hooks": [
-    "ब्रेकिंग: जम्मू-कश्मीर की आदिवासी विरासत को दिल्ली में मिला…",
+    "बड़ी ख़बर: जम्मू-कश्मीर की आदिवासी विरासत को दिल्ली में मिला…",
     "आदिवासी से जुड़ी बड़ी ख़बर — जम्मू-कश्मीर की आदिवासी विरासत को दिल्ली में मिला…",
     "जम्मू-कश्मीर की आदिवासी विरासत को दिल्ली में मिला… — पूरा मामला क्या है?"
    ],
@@ -5324,21 +5265,32 @@
     ],
     [
      "news",
+     "Jammu Links News",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaTljT2E2WURwMFdyek9iMHg5LVVRMTdhQkg3SFAxM3A0R3U4TEJ2WEUxa0JDV19UTnBSblR0LUtWX2U1c0RGeUZDbG5mSHE1eWFYREVvUHkwZUwzWWo5UFFOWFpTSFkwMHNzMjIyMGxLMVZNRVVWeExKOHdqc1pBR3FqNzhhY1Q0b00waUNiNHZwdw?oc=5",
+     "en",
+     "J&K’s Tribal heritage gets national platform in Delhi: Rana"
+    ],
+    [
+     "news",
      "The Hawk",
      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN1pmSWpFeUFmU1ZtZjNPNkoyYWRxTUdWVUdyQ2xoeUthQUhUYzhBOFlMYzNNSlRpNlk3blZRdGYwTjVtc0ZoaHpBTHJNRjZqdGRTOHlSVVFNX2syN2I4dk5uQ2tobUFzLWJfMDZ6UTdha0lmcjU4RzNialdSdDN0N0RaRnJhS3ZobTczdWM4WmlTd3FiZ08wSTZBM2hUMEhsWnJkTEsyLUFlSWxXSVNIVXByWWRuZEVp?oc=5",
      "en",
      "J&K’s Tribal Heritage Gets National Platform in Delhi: Rana"
     ]
    ],
-   "e": 65,
+   "e": 73,
    "sig": [
-    "3 प्रकाशनों में, 1 भाषा में"
+    "4 प्रकाशनों में, 1 भाषा में"
    ],
-   "w": "3 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "4 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2026-12-30T17:28:19Z",
      3
+    ],
+    [
+     "2026-12-30T20:17:31Z",
+     4
     ]
    ]
   },
@@ -6940,6 +6892,75 @@
    ]
   },
   {
+   "id": "af6e37c0061",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-30T11:30:25Z",
+   "l": [
+    "hi"
+   ],
+   "t": "The Adivasi’s Unexpected Surprise!",
+   "s": "SudhirGoswami01  (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: The Adivasi’s Unexpected Surprise!।",
+   "n": 1,
+   "v": 32184,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "The Adivasi’s Unexpected Surprise!",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: The Adivasi’s Unexpected Surprise!",
+    "आदिवासी से जुड़ी बड़ी ख़बर — The Adivasi’s Unexpected Surprise!",
+    "The Adivasi’s Unexpected Surprise! — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "SudhirGoswami01  (YouTube): The Adivasi’s Unexpected Surprise!",
+    "अभी सिर्फ़ SudhirGoswami01  (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "The Adivasi’s…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "SudhirGoswami01  (YouTube)",
+     "https://www.youtube.com/watch?v=c20Q1_8uBoM",
+     "hi",
+     "The Adivasi’s Unexpected Surprise!"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~32,184 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~32,184 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2026-12-30T20:17:31Z",
+     1
+    ]
+   ]
+  },
+  {
    "id": "a14e5b11df0",
    "auto": 1,
    "c": "आरक्षण",
@@ -7450,106 +7471,6 @@
    "hist": [
     [
      "2026-12-30T08:56:53Z",
-     3
-    ],
-    [
-     "2026-12-30T11:45:33Z",
-     4
-    ]
-   ]
-  },
-  {
-   "id": "a72691c03ad",
-   "auto": 1,
-   "c": "दलित",
-   "ts": "2026-12-30T09:48:55Z",
-   "l": [
-    "hi"
-   ],
-   "t": "'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू विरोधी कहा तो भड़के मल्लिकार्जुन खरगे",
-   "s": "The Lallantop (हिंदी) की रिपोर्ट के मुताबिक: 'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू विरोधी कहा तो भड़के मल्लिकार्जुन खरगे। 2 प्रकाशनों ने यह ख़बर दी।",
-   "n": 4,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "'दलितों के मुंह पर पेशाब किया जाता…",
-   "en": "",
-   "keys": [
-    "दलित",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: 'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू…",
-    "दलित से जुड़ी बड़ी ख़बर — 'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू…",
-    "'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Lallantop: 'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू विरोधी कहा तो भड़के मल्लिकार्जुन खरगे",
-    "Lalluram: 'दलितों के मुंह पर पेशाब करते हैं, घोड़े पर बारात निकालने नहीं देते. ,' मल्लिकार्जुन खरगे बोले- हिंदू धर्म को बचाना है तो छुआछूत…",
-    "2 प्रकाशनों में यह ख़बर"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Dalit",
-    "#दलित",
-    "#DalitLivesMatter",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "'दलितों के मुंह पर…",
-    "दलित"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "The Lallantop",
-     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmI5cE5rYjJnU05Oc2NpYjRXV2hlbDdhWlU4amxJQWZ0SU9QeHhnY3J3UzJYVjZjNVNFMkJ5VnFJbmlwWUZqZ0txN1IzYnQtb3RVb19rdnFfeXBUa0gtOUNuYk0tODJtUDhSNnpEMURDeGRUSW55LU0wQ0JwekwtTmN1YnJqdEFOX3premRCRFhxcmR4NkNUbklrcDFJaTJtOHNNc0l0blVnMEo4TGNXWG5GZkxqNk9fWWs3WHdrVWktNzdNRE56NTg2bWlBcC1xODdraXl1OWRtcHhodHBVTEJhanJUN0dI0gHoAUFVX3lxTE1SYjlwTmtiMmdTTk5zY2liNFdXaGVsN2FaVThqbElBZnRJT1B4eGdjcndTMlhWNmM1U0UyQnlWcUluaXBZRmpnS3E3UjNidC1vdFVvX2t2cV95cFRrSC05Q25iTS04Mm1QOFI2ekQxREN4ZFRJbnktTTBDQnB6TC1OY3Vicmp0QU5femt6ZEJEWHFyZHg2Q1RuSWtwMUlpMm04c01zSXRuVWcwSjhMY1dYbkZmTGo2T19ZazdYd2tVaS03N01ETno1ODZtaUFwLXE4N2tpeXU5ZG1weGh0cFVMQmFqclQ3R0g?oc=5",
-     "hi",
-     "'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू विरोधी कहा तो भड़के मल्लिकार्जुन खरगे"
-    ],
-    [
-     "news",
-     "Lalluram",
-     "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQWkN6a3E0TnpPb0lFRE5HdkJtandkV0U0ZTRnb2NXSU1MUFFfb2pqZHBNVTdBbjFDOWJCNG53LXlPS3Faa1k0LWlqTmMxU2xYeV9yMUlPWmpKMllLVFpLUGdoSHZqVzJ0NzhuZmt0TmhBNEFCc3ZZNEtnZDZuSTZlNERNNmtEZF90Q2x2dW9TYnlOVHB0VjZTbEpIRFkwaURpUlZ4MFBRYzFBT1pyVFl6SnkwZE5DVkhQM0FERWg1VGVWVFh5bUxRWkw4UFk0bFZjQ3g5Y1gxWVp5cEltQnVDcXJHU0hkZUlsX05wYWFjRzlmdHRfd2dWN1YzTQ?oc=5",
-     "hi",
-     "'दलितों के मुंह पर पेशाब करते हैं, घोड़े पर बारात निकालने नहीं देते. ,' मल्लिकार्जुन खरगे बोले- हिंदू धर्म को बचाना है तो छुआछूत खत्म करना ह"
-    ],
-    [
-     "news",
-     "Dainik Bhaskar",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQnhLS2tPb05ZOEo5X0pWS2xMU0hHTktqZHRNUnM0dUw5Ym5JcmVtZ0Juck5QMUdlT25lNnl6bzdRbW9QZkZ5YXdlTDdFaXVEaXdGdGZlanpmbnYyUllVb096dVc2Mm03UmZsNGNVV0MyOFVGZThCeU5McS1nZW1nOVZWQ0JjcHNIWlJfNlZPYmh1ZFFEdVBmTW90ZmJuV3ByOWVuSF9HdnNpS095SGpONTZmbVMtUm9FYURPaEhYeDJXLTFmVXo40gHMAUFVX3lxTE02a2R0TjlSNHZGR3FPak9LYlZxWWV5SVlod19LYTd4YnpwLTZra0MyTWNjcVhhRkJyMU42ekMyUmdZcmhVUHhzNUE0c2VUMm1UblNuN2JjbFR4Z0RYOXNXVE5wMW5YOTdXMzBxWFdQX1o0THQ4QWNjbFNMNVA0bWRlQnpfd1JDODNOQmRhMXNQRFFBRzhaWHRIWGw3bzVmMlpHSnVZd1VXWHU1OThEODlJUTFsTGNXVFd1S01rMkszZnpvUEFJOTF5bEVheA?oc=5",
-     "hi",
-     "खड़गे बोले- दलितों के मुंह पर पेशाब किया जाता है: घोड़े पर बारात नहीं निकालने देते, हिंदू धर्म को बचाना है ."
-    ],
-    [
-     "news",
-     "Dainik Bhaskar",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMGpfSWZWU3dzWUprTzE5RnQ3UXh4czNnMnZtN0FuUFJiZEV2d0gwcTRsWS1USEEzVWM3Y1hOanJwZ1hETldwREtadHdSeHF3QkxkNVhHcXlTeThZNkJ5b1hjUDF1c1VWWlhIVUpuc1VjeWVmODlPTU5jOXN4b0RLSEVhWUZIUnhFVXhZbG9OOTdCejEyR2dlN2pZRXY3SEF1WWNFLXVJTW1LblZLakU1THI5Nmc3OVp6X19qS1pzam9XVWtG0gHKAUFVX3lxTE9obGU0Z0QyUEpEWlVCck5YTEVsMzA3MGtWdHlZeVlPX1l2cHBOSkZEQzhVNmU4MTdaSERmVnFmanJ0ODZaVUkzbWdMd0NpVWd5OGNoYzEtT2hjbzZBX1dsVFIwVFpCekhiTEdCU0pDa0VxbmpDQXV2Z2taY3Y5NmxkM2Q4ZUswNDFQZ1ZKdU5XMnRoLVdEbUZhWjlITWd0SEtfelkwTWNxM3NMSVpzZWpGS3Z5MTBVU3JicVNGMmxOOF9JMVNiWXJYYnc?oc=5",
-     "hi",
-     "खड़गे बोले- दलितों के मुंह पर पेशाब किया जाता है: घोड़े पर बारात निकालने नहीं देते, हिंदू धर्म को बचाना है ."
-    ],
-    [
-     "news",
-     "Lokmat News Hindi",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTzVxQjhyV3lUaEU2Sl9WM2lIbjFrNHY3UmZpa21TcmNyVTNIYmNIUE01cHZDSDgzWTRTbVdGbnN4RWxqUXBBV0EwOUNBUHhmZ05kVE50MllyWTFJR2RENFB6SlFwcFdZODd6QkVGelhUd3FXN2JIQTJnWFVEaXJ2LUlPbk9nSC1faUFXQWpjTHRack82cG45bUJuOVd3eXFweVU3SHh0XzlsNjlRYVFmenVEQ1hPbzlNaUtFUWVYSGlxZjFBY2QxYWNB0gHPAUFVX3lxTE5ZS0hkdWV6SDFYMVZaTmMxbTgwOGh1TFlScWptSDhMaGJlN1pITXduYlZ6SzBsTFFzUWpvaGxWYnd3bjNabDN2T05DRjBHSEM4Qi0zWkhubE4ydGRoZHd4NUo3cUZkVlIzdXNPYzFjand5LXZ0cTMteW1MZ0IyMURwd3RNS1ZYNk9JWkNxeG1mbGFDbmJ4VWFmZVoxS0trWUZpRUFpTnhxYVlLZXpDRmVucHZoVDN3azRoekhpcm50STREZHV3OVpHY3RwQmg4TQ?oc=5",
-     "hi",
-     "लोगों के मुंह में पेशाब किया जाता है: हिंदू धर्म पर बयानों को लेकर मल्लिकार्जुन खड़गे का पलटवार"
-    ]
-   ],
-   "e": 73,
-   "sig": [
-    "4 प्रकाशनों में, 1 भाषा में"
-   ],
-   "w": "4 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T07:53:29Z",
      3
     ],
     [
@@ -9063,92 +8984,50 @@
  },
  "gt": [
   {
-   "q": "new year's eve",
-   "n": 20000,
+   "q": "india women's national cricket team vs south africa women's national cricket tea",
+   "n": 200000,
    "news": [
     [
-     "Kolkata Metro to run late-night services on Blue, Green lines on December 31",
-     "Telegraph India",
-     "https://www.telegraphindia.com/my-kolkata/events/kolkata-metro-to-run-late-night-services-on-blue-green-lines-on-december-31/cid/2196853"
+     "Sekhukhune's stranglehold clinches T20I series for South Africa",
+     "Cricinfo",
+     "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-3rd-t20i-1548870/match-report"
     ],
     [
-     "Kolkata Metro Railway makes security arrangements for Christmas day rush",
-     "The Hans India",
-     "https://www.thehansindia.com/news/national/kolkata-metro-railway-makes-security-arrangements-for-christmas-day-rush-1154583"
+     "Tryon five-for, Kapp 71 end India's 12-match winning run",
+     "Cricbuzz",
+     "https://www.cricbuzz.com/cricket-news/141471/tryon-five-for-kapp-71-end-indias-12-match-winning-run"
     ],
     [
-     "Metro till 11.30pm on Christmas, security beefed up at key stations",
-     "The Times of India",
-     "https://timesofindia.indiatimes.com/city/kolkata/metro-till-11-30pm-on-christmas-security-beefed-up-at-key-stations/articleshow/136984196.cms"
+     "South Africa Women vs India Women 2026 - 2nd T20I",
+     "BCCI",
+     "https://www.bcci.tv/photos/south-africa-women-vs-india-women-2026-2nd-t20i"
     ]
    ]
   },
   {
-   "q": "man utd vs sunderland",
-   "n": 20000,
-   "news": [
-    [
-     "Manchester United vs Sunderland: Premier League preview, team news, stats & head-to-head",
-     "BBC",
-     "https://www.bbc.com/sport/football/live/cm6227gd9776t"
-    ],
-    [
-     "Man Utd vs Sunderland LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-     "Sky Sports",
-     "https://www.skysports.com/football/live-blog/13610550/man-utd-vs-sunderland-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
-    ],
-    [
-     "Manchester United vs Sunderland predictions: Tight encounter expected",
-     "Goal.com",
-     "https://www.goal.com/en-in/betting/tips/manchester-united-vs-sunderland-predictions-31-12-2026/A%3Ablt43a7c208895019cb"
-    ]
-   ]
-  },
-  {
-   "q": "fulham vs arsenal",
+   "q": "premier league",
    "n": 5000,
    "news": [
     [
-     "Fulham vs Arsenal: Premier League preview, team news, stats & head-to-head",
-     "BBC",
-     "https://www.bbc.com/sport/football/live/cqj66z19e67gt"
+     "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
+     "The Guardian",
+     "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live"
     ],
     [
-     "Team news: Guimaraes returns to face Fulham",
-     "Arsenal.com",
-     "https://www.arsenal.com/news/team-news-guimaraes-returns-to-face-fulham-a3S1o4G6jSyE"
+     "Premier League Wednesday Tipsheet: Dave Tindall previews all seven games and has a 12/1 ACCA",
+     "Betfair",
+     "https://betting.betfair.com/football/premier-league/wednesday-tipsheet-dave-tindall-previews-all-seven-games-and-has-a-12-1-acca-231226-719.html"
     ],
     [
-     "Premier League talking points: Alvaro Arbeloa faces Arsenal test, Man Utd chase back-to-back wins and Liverpool visit Aston Villa",
-     "Sky Sports",
-     "https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out"
+     "Premier League live updates: Man United host Sunderland, Arsenal visit Fulham",
+     "ESPN India",
+     "https://www.espn.in/football/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal"
     ]
    ]
   },
   {
-   "q": "newcastle vs nottm forest",
-   "n": 1000,
-   "news": [
-    [
-     "Newcastle United vs Nottingham Forest: Premier League preview, team news, stats & head-to-head",
-     "BBC",
-     "https://www.bbc.com/sport/football/live/cm4gg284p3qjt"
-    ],
-    [
-     "Watch Newcastle United vs Nottingham Forest live today: Who is broadcasting the match on TV and via live stream?",
-     "Goal.com",
-     "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-newcastle-united-v-nottingham-forest/blt5ae22cc616fe269f"
-    ],
-    [
-     "Newcastle vs Nottingham Forest Bet Builder Tips Tonight (7.30pm KO): our 7/1 three-leg pick with Harvey Barnes",
-     "Squawka",
-     "https://www.squawka.com/en/news/newcastle-vs-nottingham-forest-bet-builder-tips-tonight-30-12-2026/"
-    ]
-   ]
-  },
-  {
-   "q": "palace vs bournemouth",
-   "n": 500,
+   "q": "epl",
+   "n": 2000,
    "news": [
     [
      "Crystal Palace vs Bournemouth: Premier League preview, team news, stats & head-to-head",
@@ -9156,132 +9035,174 @@
      "https://www.bbc.com/sport/football/live/c67445zx8kqwt"
     ],
     [
+     "Crystal Palace vs Bournemouth LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+     "Sky Sports",
+     "https://www.skysports.com/football/live-blog/13610545/crystal-palace-vs-bournemouth-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
+    ],
+    [
      "Preview: Crystal Palace vs. Bournemouth - prediction, team news, lineups",
      "Sports Mole",
      "https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html"
-    ],
-    [
-     "Crystal Palace vs AFC Bournemouth - Prediction, where to watch, kick-off time and line-ups 30-12-2026",
-     "OneFootball",
-     "https://onefootball.com/en/betting/predictions/crystal-palace-vs-afc-bournemouth-30-12-2026"
     ]
    ]
   },
   {
-   "q": "coventry vs brentford",
+   "q": "pl",
+   "n": 2000,
+   "news": [
+    [
+     "Prof. Chojna-Duch w Newsmax Polska o finansach państwa: Schodzimy w dół",
+     "Newsmax Polska",
+     "https://newsmaxpolska.pl/gospodarka/aktualnosci/90690/prof-chojna-duch-w-newsmax-polska-o-finansach-panstwa-schodzimy-w-dol/news"
+    ],
+    [
+     "Polskie finanse publiczne na krawędzi. Najgorsze może nadejść przed przekroczeniem progu",
+     "Gazeta Prawna",
+     "https://edgp.gazetaprawna.pl/magazyn/artykuly/11421692,z-garbem-na-klifie-finanse-publiczne-w-2027-r.html"
+    ],
+    [
+     "Pod kontrolą, mówi resort. W dziesięć miesięcy dług urósł o 364,5 mld zł",
+     "https://dzienniknarodowy.pl/",
+     "https://dzienniknarodowy.pl/pod-kontrola-mowi-resort-w-dziesiec-miesiecy-dlug-urosl-o-3645-mld-zl/"
+    ]
+   ]
+  },
+  {
+   "q": "premier league standings",
    "n": 500,
    "news": [
     [
-     "Coventry City vs Brentford: Premier League preview, team news, stats & head-to-head",
+     "Arsenal must use 'special talent' Dowman - Arteta",
      "BBC",
-     "https://www.bbc.com/sport/football/live/cw077gd59gryt"
+     "https://www.bbc.com/sport/football/articles/cm3vvwn7z75wo"
     ],
     [
-     "Coventry City v Brentford team news: Andrews confirms Jensen injury",
-     "Brentford FC",
-     "https://www.brentfordfc.com/en/news/first-team-coventry-city-v-brentford-team-news-mathias-jensen-injury"
+     "Mikel on Fulham and Dowman’s importance",
+     "Arsenal.com",
+     "https://www.arsenal.com/news/mikel-on-fulham-and-dowmans-importance-awtEL3m2GcBF"
     ],
     [
-     "EPL Streams: Premier League Soccer 2026 Live Stream From Anywhere",
-     "Steady",
-     "https://steady.page/en/epltv-live/posts/fc20fcd5-b559-4661-a2a6-848903a1b4e3"
+     "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+     "The Guardian",
+     "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing"
     ]
    ]
   },
   {
-   "q": "fed minutes today",
+   "q": "marcus rashford",
+   "n": 500,
+   "news": [
+    [
+     "Olley: Don't rule out Rashford leaving Man United in January",
+     "ESPN India",
+     "https://www.espn.in/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january"
+    ],
+    [
+     "'It would be far too big a risk!' - Gary Neville warns Mauricio Pochettino against allowing Marcus Rashford to leave Manchester United amid Bayern Munich intere",
+     "Goal.com",
+     "https://www.goal.com/en-in/news/-risk-gary-neville-mauricio-pochettino-marcus-rashford-manchester-united-bayern-munich-/blta52408d4e4ece4af"
+    ],
+    [
+     "Premier League: Should Manchester United sell Marcus Rashford in January?",
+     "BBC",
+     "https://www.bbc.com/sport/football/videos/cmwyydlpp5z4o"
+    ]
+   ]
+  },
+  {
+   "q": "calvin bassey",
    "n": 200,
    "news": [
     [
-     "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates",
-     "CNBC",
-     "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+     "Deal Off: Romano Provides Update on Man Utd's Move For Defender With 107 Premier League Apps",
+     "GiveMeSport",
+     "https://www.givemesport.com/romano-man-utd-move-for-bassey-off/"
     ],
     [
-     "Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes, Santa Claus rally in focus",
-     "Yahoo Finance",
-     "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+     "Man Utd Open Talks With Bassey’s Camp As Fulham Resist January Move",
+     "LEADERSHIP Newspapers",
+     "https://leadership.ng/man-utd-open-talks-with-basseys-camp-as-fulham-resist-january-move/"
     ],
     [
-     "Fed minutes to detail debate over inflation, longer-term economic changes",
-     "Reuters",
-     "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/"
+     "Inter Milan End Interest in January Move for Super Eagles Defender Calvin Bassey",
+     "BSN Sports",
+     "https://bsnsports.com.ng/post/Inter-Milan-End-Interest-in-January-Move-for-Super-Eagles-Defender-Calvin-Bassey"
     ]
    ]
   },
   {
-   "q": "novak djokovic",
-   "n": 200,
-   "news": [
-    [
-     "Djokovic Dominates World No. 1 Zverev And Will Play For $6 Million Prize In Six Kings Slam Final",
-     "Forbes",
-     "https://www.forbes.com/sites/adamzagoria/2026/12/28/djokovic-dominates-world-no-1-zverev-will-play-for-6m-prize-in-six-kings-slam-final/"
-    ],
-    [
-     "Carlos Alcaraz v Alexander Zverev Prediction, Tips and Bet Builder",
-     "news.bet365.com",
-     "https://news.bet365.com/en-gb/article/tennis-carlos-alcaraz-alexander-zverev-prediction-and-tips/2026123014065471134"
-    ],
-    [
-     "Djokovic beats Zverev to face Musetti in Six Kings Slam final",
-     "The Shillong Times",
-     "https://theshillongtimes.com/2026/12/30/djokovic-beats-zverev-to-face-musetti-in-six-kings-slam-final/"
-    ]
-   ]
-  },
-  {
-   "q": "viral video",
-   "n": 200,
-   "news": [
-    [
-     "Man Risks Life For A Shoe, Crawls Beneath Train In Viral Video",
-     "NDTV",
-     "https://www.ndtv.com/offbeat/man-risks-life-for-a-shoe-crawls-beneath-train-in-viral-video-12529288"
-    ],
-    [
-     "Indian man crawls beneath train to retrieve his shoe; bystanders are left horrified",
-     "The Times of India",
-     "https://timesofindia.indiatimes.com/etimes/trending/indian-man-crawls-beneath-train-to-retrieve-his-shoe-bystanders-are-left-horrified/articleshow/137161515.cms"
-    ],
-    [
-     "'People are so foolish': Man crawls under train to get back lost shoe, viral video sparks debate",
-     "Moneycontrol.com",
-     "https://www.moneycontrol.com/news/trends/people-are-so-foolish-man-crawls-under-train-to-get-back-lost-shoe-viral-video-sparks-debate-14114052.html"
-    ]
-   ]
-  },
-  {
-   "q": "fahadh faasil",
+   "q": "malam tahun baru",
    "n": 100,
    "news": [
     [
-     "‘Jana Nayagan’ repeat: Fahadh Faasil’s ‘Asareeri’ faces release delay over censor delay",
-     "Telegraph India",
-     "https://www.telegraphindia.com/entertainment/jana-nayagan-repeat-fahadh-faasils-asareeri-faces-release-delay-over-censor-delay/cid/2196761"
+     "Catat! Rekayasa Lalu Lintas Malam Tahun Baru 2027 di Sudirman-Thamrin Jakarta",
+     "iNews.ID",
+     "https://www.inews.id/news/megapolitan/catat-rekayasa-lalu-lintas-malam-tahun-baru-2027-di-sudirman-thamrin-jakarta"
     ],
     [
-     "Fahadh Faasil's Solo Tamil Debut Asareeri Postponed Ahead Of January 1 Release Amid CBFC Issues?",
-     "iDiva",
-     "https://www.idiva.com/entertainment/arts-culture/fahadh-faasil-solo-tamil-debut-asareeri-postponed-ahead-of-january-1-release-amid-cbfc-issues/18099444"
+     "Malam Tahun Baru di HI Rano Karno Ada Rencana Pak Presiden Hadir",
+     "Republika Online",
+     "https://republika.co.id/page/shorts/yt-tqv8g2100116659/malam-tahun-baru-di-hi-rano-karno-ada-rencana-pak-presiden-hadir"
     ],
     [
-     "Fahadh Faasil’s ‘Asareeri’ Faces Possible Release Delay After CBFC Reportedly Flags Political Resemblance",
-     "The Hollywood Reporter India",
-     "https://www.hollywoodreporterindia.com/features/insight/fahadh-faasils-asareeri-faces-possible-release-delay-after-cbfc-reportedly-flags-political-resemblance"
+     "Polda Metro Akan Terjunkan 3.357 Personel Gabungan Amankan Malam Tahun Baru di Jakarta",
+     "TVRI News",
+     "https://metropolitan.tvrinews.com/berita/tbybp9g-polda-metro-akan-terjunkan-3357-personel-gabungan-amankan-malam-tahun-baru-di-jakarta"
+    ]
+   ]
+  },
+  {
+   "q": "mammootty",
+   "n": 100,
+   "news": [
+    [
+     "‘I cried seeing Mammootty’: Mamitha Baiju’s old clip resurfaces as she chases Rs 1,000 cr in 2026",
+     "The Indian Express",
+     "https://indianexpress.com/article/entertainment/malayalam/i-cried-seeing-mammootty-says-irandu-vaanam-actor-mamitha-baiju-11025039/"
+    ],
+    [
+     "Mamitha Baiju's Emotional Mammootty Fan Moment Resurfaces Online",
+     "Sakshi Post",
+     "https://www.sakshipost.com/news/entertainment/mamitha-baijus-emotional-mammootty-fan-moment-resurfaces-online-484454"
+    ],
+    [
+     "'I Cried Seeing Mammootty': Mamitha Baiju's Old Clip Of Fangirling Over The Actor Goes Viral Again",
+     "NDTV",
+     "https://www.ndtv.com/entertainment/i-cried-seeing-mammootty-mamitha-baijus-old-clip-of-fangirling-over-the-actor-goes-viral-again-12525951"
+    ]
+   ]
+  },
+  {
+   "q": "werewulf",
+   "n": 100,
+   "news": [
+    [
+     "‘Evil Film’: Werwulf Viewers Debate if Movie Should’ve Gotten NC-17 Rating for NSFW Content",
+     "Yahoo",
+     "https://www.yahoo.com/entertainment/movies/articles/evil-film-werwulf-viewers-debate-003050821.html"
+    ],
+    [
+     "How Robert Eggers Mixes Horror With History in ‘Werwulf’",
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html"
+    ],
+    [
+     "The 25 best werewolf movies of all time, ranked",
+     "Entertainment Weekly",
+     "https://ew.com/best-werewolf-movies-of-all-time-ranked-12424463"
     ]
    ]
   }
  ],
  "health": {
-  "at": "2026-12-30T19:26:39Z",
+  "at": "2026-12-30T20:17:31Z",
   "ok": 108,
   "all": 108,
   "gt": 10
  },
  "yt": {
   "ver": 2,
-  "at": "2026-12-30T18:24:15Z",
+  "at": "2026-12-30T20:17:31Z",
   "err": "",
   "p": [
    {
@@ -9289,96 +9210,96 @@
     "ch": "ABP NEWS",
     "u": "https://www.youtube.com/watch?v=h6z5ce1Zre8",
     "ts": "2026-12-30T16:39:58Z",
-    "v": 634426,
-    "vph": 364963
+    "v": 645261,
+    "vph": 177953
    },
    {
     "t": "din bhar ki khabar |news of the day, hindi news india | top | NEET | rahul gandhi | protest #dblive",
     "ch": "DB Live",
     "u": "https://www.youtube.com/watch?v=d8PE9ssVMK0",
     "ts": "2026-12-30T12:50:45Z",
-    "v": 550849,
-    "vph": 99098
+    "v": 658607,
+    "vph": 88448
    },
    {
     "t": "Syed Suhail | UP Election 2027: जून से दिसंबर तक कांग्रेस और SP के बीच क्या-क्या बात हुई? #shorts",
     "ch": "NDTV India",
     "u": "https://www.youtube.com/watch?v=FLwYvtuPrW4",
     "ts": "2026-12-30T12:05:08Z",
-    "v": 517100,
-    "vph": 81834
+    "v": 677738,
+    "vph": 82585
+   },
+   {
+    "t": "Bangladesh | India | দিল্লির কূটনৈতিক চাপে টালমাটাল তারেকের মসনদ? উত্তপ্ত সীমান্ত, অস্থির বাংলাদেশ",
+    "ch": "Calcutta News",
+    "u": "https://www.youtube.com/watch?v=aFaVT0sHkCU",
+    "ts": "2026-12-30T18:54:25Z",
+    "v": 106407,
+    "vph": 76818
+   },
+   {
+    "t": "DECODE Live: Sudhir Chaudhary | Sam Altman Doomsday Bunker House | New Coronavirus | US Attack Cuba",
+    "ch": "DD News",
+    "u": "https://www.youtube.com/watch?v=5RrefUH1Z1c",
+    "ts": "2026-12-30T16:44:26Z",
+    "v": 250449,
+    "vph": 70518
+   },
+   {
+    "t": "Congress Rejected SP's Seat Sharing offer LIVE: कांग्रेस ने ठुकराया सपा का ऑफर | Akhilesh | Priyanka",
+    "ch": "ABP NEWS",
+    "u": "https://www.youtube.com/watch?v=RbhqbYdECpc",
+    "ts": "2026-12-30T14:33:53Z",
+    "v": 302164,
+    "vph": 52758
+   },
+   {
+    "t": "HUNDREDS of LA restaurants reportedly forced to close",
+    "ch": "Fox News Clips",
+    "u": "https://www.youtube.com/watch?v=cxnVhbR57_c",
+    "ts": "2026-12-30T14:00:25Z",
+    "v": 328906,
+    "vph": 52330
    },
    {
     "t": "First Trade 30th December 2026: Zee Business Live | Share Market Live Updates | Stock Market News",
     "ch": "Zee Business",
     "u": "https://www.youtube.com/watch?v=UpZxWs9x7Bk",
     "ts": "2026-12-30T10:41:57Z",
-    "v": 467424,
-    "vph": 60663
-   },
-   {
-    "t": "TGT-PGT Student Protest LIVE: छात्रों पर ‘ताबड़तोड़’ एक्शन! | Breaking News | Police Action News",
-    "ch": "ABP NEWS",
-    "u": "https://www.youtube.com/watch?v=_Dbv7vXnme8",
-    "ts": "2026-12-30T14:58:04Z",
-    "v": 206774,
-    "vph": 60167
+    "v": 469181,
+    "vph": 48909
    },
    {
     "t": "Today Breaking News ! आज 30 दिसंबर 2026 के मुख्य समाचार बड़ी खबरें, PM Modi, UP, Bihar, Delhi, SBI",
     "ch": "DLS News",
     "u": "https://www.youtube.com/watch?v=dqjxXmK8p90",
     "ts": "2026-12-29T22:55:24Z",
-    "v": 983364,
-    "vph": 50478
-   },
-   {
-    "t": "CM Kamal Yojana: कमल योजना का पैसा होगा वापस? CM Yogi ने किया ये ऐलान | UP Elections 2027",
-    "ch": "ABP NEWS",
-    "u": "https://www.youtube.com/watch?v=A-qhJn_mRlQ",
-    "ts": "2026-12-30T00:30:06Z",
-    "v": 871037,
-    "vph": 48654
+    "v": 1005689,
+    "vph": 47063
    },
    {
     "t": "সাংবাদিকদের ওপর চটে গেলেন জামায়াত আমীর | JamaatAmeer | Star News",
     "ch": "Star News",
     "u": "https://www.youtube.com/watch?v=nkhW4Y_QH6s",
     "ts": "2026-12-30T06:44:13Z",
-    "v": 514981,
-    "vph": 44138
+    "v": 589449,
+    "vph": 43485
    },
    {
-    "t": "GOP rep. says Rubio just pushed Vance out of 2028 race",
-    "ch": "CNN",
-    "u": "https://www.youtube.com/watch?v=hGjJaST9cAE",
-    "ts": "2026-12-29T20:00:10Z",
-    "v": 834363,
-    "vph": 37246
+    "t": "TGT-PGT Student Protest LIVE: छात्रों पर ‘ताबड़तोड़’ एक्शन! | Breaking News | Police Action News",
+    "ch": "ABP NEWS",
+    "u": "https://www.youtube.com/watch?v=_Dbv7vXnme8",
+    "ts": "2026-12-30T14:58:04Z",
+    "v": 207428,
+    "vph": 38958
    },
    {
-    "t": "হঠাৎ বাংলাদেশে নিজ নাগরিকদের সতর্ক করল ভারত, নেপথ্যে কী? | Indian Citizens Alert | ATN News",
-    "ch": "ATN News",
-    "u": "https://www.youtube.com/watch?v=Pn5unZHWCNU",
-    "ts": "2026-12-30T04:50:41Z",
-    "v": 399298,
-    "vph": 29447
-   },
-   {
-    "t": "India Bangladesh Relationship | ভারতের চরম কূটনৈতিক চাল ! এবার বড় পদক্ষেপ নেবে ভারত ?",
-    "ch": "Republic Bangla",
-    "u": "https://www.youtube.com/watch?v=QDNgKi4btDI",
-    "ts": "2026-12-30T13:06:59Z",
-    "v": 154797,
-    "vph": 29273
-   },
-   {
-    "t": "🔴LIVE: এইমাত্র পাওয়া Bangla News 31 December 2026 | Bangladesh Latest news| BNP Jamat Bangla News",
-    "ch": "Bd World Desk",
-    "u": "https://www.youtube.com/watch?v=LGbKl6y8kcY",
-    "ts": "2026-12-30T08:00:48Z",
-    "v": 286797,
-    "vph": 27600
+    "t": "Viral News : JNU हॉस्टल में ECE के थर्ड ईयर छात्र की मौत! FSL और क्राइम टीम मौके पर #studentdeath",
+    "ch": "ABP NEWS",
+    "u": "https://www.youtube.com/watch?v=fmrsYyOmrvA",
+    "ts": "2026-12-30T10:48:00Z",
+    "v": 368916,
+    "vph": 38865
    }
   ],
   "m": [
@@ -9387,96 +9308,96 @@
     "ch": "SudhirGoswami01 ",
     "u": "https://www.youtube.com/watch?v=c20Q1_8uBoM",
     "ts": "2026-12-30T11:30:25Z",
-    "v": 269879,
-    "vph": 39127
+    "v": 282738,
+    "vph": 32184
    },
    {
     "t": "Sanjay Singh का रौद्र रूप: आदिवासी मुद्दों पर सरकार को घेरा",
     "ch": "News 24",
     "u": "https://www.youtube.com/watch?v=JNixkcCIzVE",
     "ts": "2026-12-30T07:17:14Z",
-    "v": 170069,
-    "vph": 15298
+    "v": 177258,
+    "vph": 13630
    },
    {
     "t": "#EP 128 जैन हवाला कांड भाग–7 | आदिवासी-वनवासी: इतिहास और पहचान | नेहरू की 97 भूलें भाग–5",
     "ch": "PRAKHAR VAANI",
     "u": "https://www.youtube.com/watch?v=jPyrgYHYE-I",
     "ts": "2026-12-30T09:46:57Z",
-    "v": 111627,
-    "vph": 12947
+    "v": 111629,
+    "vph": 10622
    },
    {
     "t": "दलित लड़की की शादी ब्राह्मण से हुई! Priyanka Kumari | Love Marriage | Brahman #lovemarriage#brahman",
     "ch": "Aazad Bauddh Official ",
     "u": "https://www.youtube.com/watch?v=YoBN9-6tx2A",
     "ts": "2026-12-30T04:30:03Z",
-    "v": 150543,
-    "vph": 10828
-   },
-   {
-    "t": "Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी ? | CM Yogi On Reservation | SP-Congress",
-    "ch": "IndiaTV",
-    "u": "https://www.youtube.com/watch?v=9oLEa8_WszQ",
-    "ts": "2026-12-30T01:07:59Z",
-    "v": 149494,
-    "vph": 8656
-   },
-   {
-    "t": "आरक्षण छोड़िए, Akhilesh Yadav के साथ जाने पर सुन लीजिए Sanjay Nishad का बयान, गजब खेला! SP | BJP",
-    "ch": "News24 UP & Uttarakhand",
-    "u": "https://www.youtube.com/watch?v=ySYwMO6Qhqg",
-    "ts": "2026-12-30T04:48:19Z",
-    "v": 116975,
-    "vph": 8602
-   },
-   {
-    "t": "Bihar Police Vacancy 2027 🔥 बड़ी खुशखबरी | 35% महिला आरक्षण पर बड़ा फैसला | CSBC | Amit Sir #Shorts",
-    "ch": "Study Mood",
-    "u": "https://www.youtube.com/watch?v=oJDIHeg2bjg",
-    "ts": "2026-12-30T11:50:56Z",
-    "v": 42778,
-    "vph": 6525
+    "v": 159990,
+    "vph": 10132
    },
    {
     "t": "चंद्रशेखर की खुली चेतावनी 🔥 आरक्षण पर जुबान संभालिए दरवाजे बंद कर देंगे ताले लगा देंगे #sorts #संसद",
     "ch": "pramod bharti ",
     "u": "https://www.youtube.com/watch?v=8ZErhSzVctE",
     "ts": "2026-12-29T23:30:10Z",
-    "v": 99491,
-    "vph": 5264
+    "v": 185038,
+    "vph": 8901
    },
    {
-    "t": "बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण पर बड़ा फैसला|22010 सिपाही व 5500 ड्राइवर",
+    "t": "Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी ? | CM Yogi On Reservation | SP-Congress",
+    "ch": "IndiaTV",
+    "u": "https://www.youtube.com/watch?v=9oLEa8_WszQ",
+    "ts": "2026-12-30T01:07:59Z",
+    "v": 154204,
+    "vph": 8049
+   },
+   {
+    "t": "आरक्षण छोड़िए, Akhilesh Yadav के साथ जाने पर सुन लीजिए Sanjay Nishad का बयान, गजब खेला! SP | BJP",
+    "ch": "News24 UP & Uttarakhand",
+    "u": "https://www.youtube.com/watch?v=ySYwMO6Qhqg",
+    "ts": "2026-12-30T04:48:19Z",
+    "v": 120604,
+    "vph": 7788
+   },
+   {
+    "t": "Bihar Police Vacancy 2027 🔥 बड़ी खुशखबरी | 35% महिला आरक्षण पर बड़ा फैसला | CSBC | Amit Sir #Shorts",
     "ch": "Study Mood",
-    "u": "https://www.youtube.com/watch?v=Qdgp4Jontp8",
-    "ts": "2026-12-30T11:28:33Z",
-    "v": 35627,
-    "vph": 5142
+    "u": "https://www.youtube.com/watch?v=oJDIHeg2bjg",
+    "ts": "2026-12-30T11:50:56Z",
+    "v": 48881,
+    "vph": 5789
    },
    {
     "t": "मैं आदिवासी हूँ… हमारे गाँव में भी एक मंदिर बन जाए, बस यही इच्छा है।#aniruddhacharyajimaharaj",
     "ch": "Aniruddhacharya Ji Shorts",
     "u": "https://www.youtube.com/watch?v=uc3tGWL9jSM",
     "ts": "2026-12-30T08:15:08Z",
-    "v": 48870,
-    "vph": 4814
+    "v": 58956,
+    "vph": 4897
    },
    {
     "t": "संसद में रखा संविधान अंबेडकर जी ने नहीं लिखा! 😳 फिर किसने? #shorts",
     "ch": "Simplified Samvidhan | सरल संविधान",
     "u": "https://www.youtube.com/watch?v=7JRT4jEp65k",
     "ts": "2026-12-30T01:19:38Z",
-    "v": 81170,
-    "vph": 4753
+    "v": 88406,
+    "vph": 4662
    },
    {
-    "t": "“कुंडा लगा देंगे…”: MP Chandrashekhar Azad’s open threat to BJP over SC-ST reservation",
-    "ch": "ANI News",
-    "u": "https://www.youtube.com/watch?v=g6Mhy6fHTaU",
-    "ts": "2026-12-30T04:19:17Z",
-    "v": 63525,
-    "vph": 4511
+    "t": "जामा आदिवासी बाजार | देशी पेरवा जाडा में पसीना निकाल देगा | Village Tribal Market | Pigeon Recipe",
+    "ch": "VICKY PATWA",
+    "u": "https://www.youtube.com/watch?v=rLKwpmAv4Wg",
+    "ts": "2026-12-30T08:34:32Z",
+    "v": 51197,
+    "vph": 4370
+   },
+   {
+    "t": "बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण पर बड़ा फैसला|22010 सिपाही व 5500 ड्राइवर",
+    "ch": "Study Mood",
+    "u": "https://www.youtube.com/watch?v=Qdgp4Jontp8",
+    "ts": "2026-12-30T11:28:33Z",
+    "v": 37732,
+    "vph": 4280
    }
   ]
  }
