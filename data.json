@@ -1,37 +1,37 @@
 {
- "scan": "2026-12-30T12:28:41Z",
+ "scan": "2026-12-30T13:44:17Z",
  "p": [
   {
    "id": "aa03450e9e1",
    "auto": 1,
    "c": "न्यायपालिका",
-   "ts": "2026-12-30T12:18:27Z",
+   "ts": "2026-12-30T13:25:03Z",
    "l": [
     "en"
    ],
-   "t": "तमिलनाडु सरकार ने ईसाई धर्मांतरितों के लिए कोटा खत्म करने के मद्रास हाईकोर्ट के आदेश के खिलाफ सुप्रीम कोर्ट का रुख किया",
-   "s": "The New Indian Express (अंग्रेज़ी) की रिपोर्ट के मुताबिक: तमिलनाडु सरकार ने ईसाई धर्मांतरितों के लिए कोटा खत्म करने के मद्रास हाईकोर्ट के आदेश के खिलाफ सुप्रीम कोर्ट का रुख किया। मूल शीर्षक: “Tamil Nadu moves SC against Madras HC order striking down quota for Christian converts”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
+   "t": "तमिलनाडु सरकार ने मद्रास हाईकोर्ट के फ़ैसले के खिलाफ़ सुप्रीम कोर्ट का दरवाज़ा खटखटाया, ईसाई समुदायों के लिए कोटा खत्म करने के फ़ैसले को चुनौती दी",
+   "s": "Deccan Herald (अंग्रेज़ी) की रिपोर्ट के मुताबिक: तमिलनाडु सरकार ने मद्रास हाईकोर्ट के फ़ैसले के खिलाफ़ सुप्रीम कोर्ट का दरवाज़ा खटखटाया, ईसाई समुदायों के लिए कोटा खत्म करने के फ़ैसले को चुनौती दी। मूल शीर्षक: “Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Christian communities”। 8 प्रकाशनों ने यह ख़बर दी।",
+   "n": 9,
    "v": 0,
    "top": 1,
    "gt": 0,
-   "m": 60,
+   "m": 85,
    "f": 80,
-   "q": 65,
-   "kw": "तमिलनाडु सरकार ने ईसाई धर्मांतरितों के…",
-   "en": "Tamil Nadu moves SC against Madras HC order striking down quota for Christian co",
+   "q": 75,
+   "kw": "तमिलनाडु सरकार ने मद्रास हाईकोर्ट के…",
+   "en": "Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Chr",
    "keys": [
     "न्यायपालिका",
     "अंग्रेज़ी"
    ],
    "hooks": [
-    "ब्रेकिंग: तमिलनाडु सरकार ने ईसाई धर्मांतरितों के लिए कोटा खत्म करने…",
-    "न्यायपालिका से जुड़ी बड़ी ख़बर — तमिलनाडु सरकार ने ईसाई धर्मांतरितों के लिए कोटा खत्म करने…",
-    "तमिलनाडु सरकार ने ईसाई धर्मांतरितों के लिए कोटा खत्म करने… — पूरा मामला क्या है?"
+    "ब्रेकिंग: तमिलनाडु सरकार ने मद्रास हाईकोर्ट के फ़ैसले के खिलाफ़…",
+    "न्यायपालिका से जुड़ी बड़ी ख़बर — तमिलनाडु सरकार ने मद्रास हाईकोर्ट के फ़ैसले के खिलाफ़…",
+    "तमिलनाडु सरकार ने मद्रास हाईकोर्ट के फ़ैसले के खिलाफ़… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "The New Indian Express: तमिलनाडु सरकार ने ईसाई धर्मांतरितों के लिए कोटा खत्म करने के मद्रास हाईकोर्ट के आदेश के खिलाफ सुप्रीम कोर्ट का रुख…",
-    "5 प्रकाशनों में यह ख़बर",
+    "Deccan Herald: तमिलनाडु सरकार ने मद्रास हाईकोर्ट के फ़ैसले के खिलाफ़ सुप्रीम कोर्ट का दरवाज़ा खटखटाया, ईसाई समुदायों के लिए कोटा खत्म करने…",
+    "8 प्रकाशनों में यह ख़बर",
     "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
    ],
    "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
@@ -42,7 +42,7 @@
     "#Explained"
    ],
    "thumb": [
-    "तमिलनाडु सरकार ने ईसाई…",
+    "तमिलनाडु सरकार ने…",
     "न्यायपालिका"
    ],
    "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
@@ -50,10 +50,38 @@
    "src": [
     [
      "news",
+     "Deccan Herald",
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWmFCLWJoSmlTOEpvN0NGSDVkZVVZQmZ1NTB2NVhIQ185V2hJWGNySXFGcngtZWhZLXh4dlZWNlJBdVUxMW9QN2djVE5SX20yUy1DSVlCeXFtUVVJcTFWQ21nbjJtWVVXSmR0dGJKczhIdUVlaWs1VnlkX0tqcXotd3pZVXZURTFTNzRIYlpxSVNkay0yRjJ3MjBXaWFzbHIydlhuc3JZZUZzUkJVV0YtbmEtSnZ2ZTNlVWlzTXdSV0c3UUo3N3pLSHc2M3JSbEtaTThKVXIxSUw?oc=5",
+     "en",
+     "Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Christian communities"
+    ],
+    [
+     "news",
+     "India Today",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT2t1TTdpNkFxMDBZa2R6a09kYlg2eFRLdHJ4dVJCM3NTNmc3WmxMb2M4bERLNEtldzcxZC1pajRvS2VuWWhYSXh3MXBiMUhSenBNc1FFZkxTWjQzZEg2VTl2emM5R1FXRmtVbXVvT0JhV2VvczNsSUNPeVR0VW9yVVVocHdjZzBRNTFwRnktck9jQjVJUlFlWk0tenZkOG1uOWtmUndaVFdOaG1SemVBUmZrVENOQ2NEakxwdEp0bXRBZEFnUnVmcW1UZHRlOW9vM3NvM1F6SWtIbUlmWVlMWm9BQdIB6AFBVV95cUxNc0QwMTYzZzVUSkVyOUt0YW9oekVkcEtLeU1KcEVTRVNKMFNtcUpwTnpIYS1XdWtRNzBNLWpaVThvcVFQRDBNekdSZjBkdWlpbXJZdmhHdV9Fak9fLTdDeGF2bURNSElCblp0OWhteTEzT0QtYzFEczZmYUQwQlhPa0NlQVhJQ25rT2Z4MkFKX3FEeGtFTG1pZk8xeEdWY3N3NjVpZGZGTmRITmxMLThNcFdXOVE2cmFZX1ZGOUlGbXZxVGIwVVF3aGttV04ybGNYa2JzRGoyNUd6YnNnX3BJNlM0UzZoUTk1?oc=5",
+     "en",
+     "Tamil Nadu moves SC, challenges Madras HC verdict rejecting quota for backward Christians"
+    ],
+    [
+     "news",
      "The New Indian Express",
      "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQzdtY1otWWhaMzQtNFpNQWNuUUtISEJMQXQ0b1piTGN5THA3MU16V2xlVzRfeEdoa2pBZHNUSEwxM0Rta3FkVVNrWkQzZ2sxNlhWeFpxbk1fbUU4UkdYM3JGbElEbDF1VjVwcU9xN2E5b1V4UHNGWGNSX1lxb2RsV3g3eGQ5SlBOS0QzaHZOYnB0NmR2Yy15c1ZRdEV1b2Q0VEEwXzhsTlVXNi10SjlUeUNwNWUyR29BMUY5NmxWRGxzeXZKaGpONFpycFVjMFdjeHJ6cG5zSTh6a2VQcFdIaUhEZ9IB8AFBVV95cUxNSDQ5VW9xSDFKRHdFalJ2cmVwZnBxNHAwUDBrU0pKazE2VVVVUm4wcFhXS0Y0c2MxLVBXdU82RzE1ZkNzNGRDN1lFUWtSZDBzMTZCSURDeXNMak52VEQwSkFKOEZ4MjNTdUtzMTF1VXd3SmJGLTEycTZLaVJKeFhSbDBWT2thM3h1RFFwSmIwcFpVclFuQzFUbGw0QUFGTmpQRmhZcXZqZUh1UmljM0s4V3d1MklGZm9UdHMzbW84dkdzRnlMOFNjQ0JpbW9oRnJub2tOTzFVMDBSTURzaHJ0cTB5QWd2dF9HdVRBYnlZblo?oc=5",
      "en",
      "Tamil Nadu moves SC against Madras HC order striking down quota for Christian converts"
+    ],
+    [
+     "news",
+     "Telegraph India",
+     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQVVIMl9LN01xcjlxUGJlQXlzNmhkeTFYV3VUYnFKdk5fSUw3WGtNM0QwR2ZNRFJIUnFZMGZXVTFSeTJteklkR25fZkJ6SVpfMC02WG1QOXdIZkEtU3pPZFFzRmdsb0dUcUVxTHFlam5wY0NwLXVKUHN6OHRzTG1OeUNUd0owU1d2Qm9OaDV4ejJpdGdPaFVBVV9LUlZuOTJUVW5IQ0UwdnlRQTR6WHl1anFVdi1qcFNjNDZLd0hxa20tUHBtaW5pMmcwQVJGWDRuTDkwZHFvTk0wS3g0NjJqZm5HOFpkUdIB6wFBVV95cUxQcTdsSktvT0xOcTdVVS1sTUFocVpkdmRZUTJ1eGF1Ny1xbXlEMHh5ZEJNaV94SThDNGtVWURNQXRxMFhDekEwMHUzaXJtaE1MQ2JfNzVsTER1YS1RN2JhcHMyZmptV09LT3JUSVlCeGk3QVBkYlRHWU5leXB5Rm1Fd1BUcERDNzBrWkdVZmNwTDN3c2FGeG5rR1NFanVpcEEwNll1a2N1UWJ4SGc0R2d0YWtrQ1dDMnFyNlJ2U1ptTVRRcUR4YURWbFp3SjRFNUJ2Z1YtTWF4MVlYcEFianZMZ3YyLWF1YXRFdW1Z?oc=5",
+     "en",
+     "Traditional fishing communities Christian converts’ quota row: Tamil Nadu government moves SC"
+    ],
+    [
+     "news",
+     "Hindustan Times",
+     "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUlRUU21ZbGdZSlpvdjlYYjNldnRreDFvRnhGa29MMG1JV0pqX2Vna3FhZXdxZ2JiODlBYkF4dmR6Yk96NTg1ZU5hR0lGRnVJQ2NTa0RacUJDdC12MS1tVVpua0ZjVEZKNmV5eEpTYlpZblNHVkQyc1BIZUx6QXhtUm1OZ1c4Y2FvTWdLSm9yLVI1ajRWeGxJbEtwcVVFNk9QQW5fdjJzYmZoWHZILW1SVEh3TVd1NmI5Mk0zN181U213TmVqRmFaWjhwbFR0SDlYWTJybEhCblQwX0FsMTVDV2RNTTloREJtTVhNWnZUTGlKQ1ZRMU5rYTlnNHZWb3VZUzhGdlEtb3J1WVdfM3BzRE5JZ9IBmAJBVV95cUxNWVZZbDd5RUxBcmNFM2RqdWlNRzYzMmNCT1dNa0FKYjZ3c1Q1em9UV2tGWW1hS3ZGazM0WGNQLWJ0dG8zdGd6UjVReUZyWGJvcW5QelBScVlJS3haOEc0Wm9Md1pVaGtiT0ptTTVTNzBSWVpIUjg0Z1M2MDRPN2RZTFZwcEVVVzhIWkQtdjk1MjJTNG5HYWlUQW45NEVBc0tVclRWem8xcEpoSFNZV3k1U0h0eWw5WTNDRnNBZGtKM0tNVklGaXAxaTVJZkdGOEt6YmxvM0x2MEVyV3ZkVGpTM1RxOXo5TC1oVHpOcTRCQmxUYkNrYVYtQWNQNUJVd1puUnVnZ29nME5YbmJTaGpMTktFUDJhdUR3?oc=5",
+     "en",
+     "Tamil Nadu moves top court after HC strikes down quota for Christian communities"
     ],
     [
      "news",
@@ -78,6 +106,13 @@
     ],
     [
      "news",
+     "The New Indian Express",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTjZ3NjlyTnY3YXVjRzI3QUVlajJrd0xxdHJzLU15NVVEWElIdnFZRGxDQkFBR2dYMGhWTXpGNnU2YXdVaDF4SzZQTkY3N3I2MmluYkVfUGpNR1BuVlRqMFRlbWhiUDhjbmRPbDBrSUt2enAyREVsVmpXb2RTNDk1NTJfOGxlMmFKZ1ZuRVZQRDNZMHNsbF92Q3ZrNFJGaWFMcndjTC1WbEY3bUxkQjVfa9IBvgFBVV95cUxQMDAydzZ6MnFmVHRNY241MG96dFhwVW1QWFFuYVZmUl81Q3FBOHVibGpaR1JLeVRxN1IwbDc1bXhUcmJsQlJtZnpDTjBDVENOSGlpWXk0ZDV6aV9vMTJkUXJxN21NOVluOElJTFpxcUxIeHZsM21hM2tiRW5qNVVCeXhGRXJqaU1WRDIyZDRFQkJmT0Exa2s4dnhqUzdJcTZCSXFyTDRXOEZTRXVmbW9PVUtmNDhuTGwtX2h3Zkh3?oc=5",
+     "en",
+     "Madras HC order quashing quota for converts challenged in SC"
+    ],
+    [
+     "news",
      "Deccan Chronicle",
      "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM2hXRi1OdTFWcnFMVE1xNWllTDM1TDN4MkdFMWo1bUtMaWVPdHQwOHJQdVBNSU9BaURsMWxOWXJWWFFTck90ZE9hazNWS0hCZURQSktYZ2xoektaQ3JqWmF6Uk9zZ2JTb3NydGdkRGQ1cEV6MEZvWHdHbi1qNWhwMVV2ZXRtYlZzS0x0Nk9EUXNPcDNkcEt2Mk1fRG9TTF92bmtCOERLMWkzSG9MY0VybEI4Tlpnd9IBuwFBVV95cUxOaUlwVkpYaUJ0SDZmVVJUYjJUbEprczd4djFtcEhfdlBYeUN0VXoxYXBhS0huYUc5bmoxVVgyRXg1czBvUEhYUGtTaDBFLUF3Y002ekdvQUczR1IxUklKNG5TY3FkbTFqWlAwR1hYeUN1NHJhUXItOVRldWRmZ09FSkp3bUNnRXotWmFiNldJU2hxUjNhUldwYXhLZDdybFdFRkRCaXRIdkx5QXYxOEtvMTBRTkhjaDUtdnpV?oc=5",
      "en",
@@ -91,6 +126,277 @@
      "India news Live Updates, 30 December 2026: Tamil Nadu moves SC against HC order striking down quota for Christian fishing communities"
     ]
    ],
+   "e": 98,
+   "sig": [
+    "9 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "9 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T12:28:41Z",
+     5
+    ],
+    [
+     "2026-12-30T13:44:17Z",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "a89ff699cef",
+   "auto": 1,
+   "c": "राजनीति",
+   "ts": "2026-12-30T13:04:09Z",
+   "l": [
+    "pa"
+   ],
+   "t": "चुनाव आयोग ने बीएलओ, दिव्यांग मतदाताओं और पहली बार",
+   "s": "Wishav Warta (पंजाबी) की रिपोर्ट के मुताबिक: चुनाव आयोग ने बीएलओ, दिव्यांग मतदाताओं और पहली बार। मूल शीर्षक: “ਚੋਣ ਕਮਿਸ਼ਨ ਨੇ ਬੀ.ਐਲ.ਓਜ਼, ਦਿਵਿਆਂਗ ਵੋਟਰਾਂ ਅਤੇ ਪਹਿਲੀ”।",
+   "n": 1,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "चुनाव आयोग ने बीएलओ, दिव्यांग मतदाताओं…",
+   "en": "",
+   "keys": [
+    "राजनीति",
+    "पंजाबी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: चुनाव आयोग ने बीएलओ, दिव्यांग मतदाताओं और पहली बार",
+    "राजनीति से जुड़ी बड़ी ख़बर — चुनाव आयोग ने बीएलओ, दिव्यांग मतदाताओं और पहली बार",
+    "चुनाव आयोग ने बीएलओ, दिव्यांग मतदाताओं और पहली बार — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Wishav Warta: चुनाव आयोग ने बीएलओ, दिव्यांग मतदाताओं और पहली बार",
+    "अभी सिर्फ़ Wishav Warta की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: पंजाबी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#IndianPolitics",
+    "#Politics",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "चुनाव आयोग ने बीएलओ,…",
+    "राजनीति"
+   ],
+   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Wishav Warta",
+     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kY3NFWE9ZREYwcHI2VVBEdFFsaEk0SUJiQUNEV2NFeWVrcFNkbEk1NjByWjBxa2hqXzBtYmtNakFPUnRRLUJfLTJMMmNxckNkdEphN1Jn?oc=5",
+     "pa",
+     "ਚੋਣ ਕਮਿਸ਼ਨ ਨੇ ਬੀ.ਐਲ.ਓਜ਼, ਦਿਵਿਆਂਗ ਵੋਟਰਾਂ ਅਤੇ ਪਹਿਲੀ"
+    ]
+   ],
+   "e": 55,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a00e3333f83",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-30T12:58:47Z",
+   "l": [
+    "te"
+   ],
+   "t": "तेलंगाना में 21 आईपीएस अधिकारियों को पदोन्नति दी गई।",
+   "s": "prabhanews.com (तेलुगु) की रिपोर्ट के मुताबिक: तेलंगाना में 21 आईपीएस अधिकारियों को पदोन्नति दी गई।। मूल शीर्षक: “తెలంగాణలో 21 మంది ఐపీఎస్‌లకు పదోన్నతులు.”। 6 प्रकाशनों ने यह ख़बर दी।",
+   "n": 6,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "तेलंगाना में 21 आईपीएस अधिकारियों को…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "ब्रेकिंग: तेलंगाना में 21 आईपीएस अधिकारियों को पदोन्नति दी गई।",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — तेलंगाना में 21 आईपीएस अधिकारियों को पदोन्नति दी गई।",
+    "तेलंगाना में 21 आईपीएस अधिकारियों को पदोन्नति दी गई। — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "prabhanews.com: तेलंगाना में 21 आईपीएस अधिकारियों को पदोन्नति दी गई।",
+    "6 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "तेलंगाना में 21 आईपीएस…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "prabhanews.com",
+     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aUTlpSFFUcjU3US1XMGlQd01ZSGppX0s2OE9MT0hrQ1NwRHUyamdGV042OGFiY2p0ekZlQk5hRnJQR3hjMy1GYk1pUE1NV3lTbGVEYk1IM0ZpMEhYYjMyMTJKc20weTM1UG5QWE1FZ2VsR3VsTXc?oc=5",
+     "te",
+     "తెలంగాణలో 21 మంది ఐపీఎస్‌లకు పదోన్నతులు."
+    ],
+    [
+     "news",
+     "Eenadu",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQT1pvUnhkdEx2dWFGekJvQkhmNWdsSFFLOUdMM3FmRGtreDU0RGJWMFMtYTlUU2p4VHFtd2RTREpVRjh6SXNlZXV4OTdMNUxSMHJGb1V2QUtudHlHUmhhWWRwV1Zxei1Hc2dEUWFZd2lMUlFyazRsNERmSEx6bG5uOTZGSmk3UXpWQS1HbWJ5UlNwNkhQb0VTb1pHcFJtMldQLUg0SNIBpAFBVV95cUxQT1pvUnhkdEx2dWFGekJvQkhmNWdsSFFLOUdMM3FmRGtreDU0RGJWMFMtYTlUU2p4VHFtd2RTREpVRjh6SXNlZXV4OTdMNUxSMHJGb1V2QUtudHlHUmhhWWRwV1Zxei1Hc2dEUWFZd2lMUlFyazRsNERmSEx6bG5uOTZGSmk3UXpWQS1HbWJ5UlNwNkhQb0VTb1pHcFJtMldQLUg0SA?oc=5",
+     "te",
+     "Telangana news: తెలంగాణలో 16 మంది ఐపీఎస్‌లకు డీఐజీగా పదోన్నతి"
+    ],
+    [
+     "news",
+     "Andhrajyothy",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHhocUtHazBZVV9DLTNhVDhjY1FvZlZjMEVGbTVkcWtzWGJBU0s1UTRLSjV6cGMwaEQ2WVlzU2FwUzVpeHFqTFRnMXJ4SkZ1dmVQcUFJVy1uTzZHT01acFA2UnNVTzJzaElpaWVtdVNIaXd2QzdFWi1seGRGaEJYNUpRMmJqVjN2TmtEWC14Tldyc2xkUFJ4d0htT1hiNkFvYWpNUzNuTndMcjVHcWpGMm9tanllUQ?oc=5",
+     "te",
+     "తెలంగాణలో పలువురు ఐఏఎస్‌లకు పదోన్నతులు."
+    ],
+    [
+     "news",
+     "V6 Velugu",
+     "https://news.google.com/rss/articles/CBMidkFVX3lxTE94YldlTjRLRUNjS1RZRlVqeEtrcm9fUXdfRk45OVg1QzVpSk9IRE0tWG5XeXV2aVNxTkRleGFXazdqUEpieTY4WlV3TC0zM1BSREt4MWUyRjBkUlJENVJ5S3hvQjV5TEM1TXFvTTd4a1BxRWl1aHc?oc=5",
+     "te",
+     "తెలంగాణలో 16 మంది ఐపీఎస్ లకు ప్రమోషన్"
+    ],
+    [
+     "news",
+     "Samayam Telugu",
+     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYlp2aWVoNGVGLXB2UmFZMXFvTEtiNGpFN3B5QkpwVVh5UGFiNWgxZDFTMUdhWkkxc0JqeXhqV1NxVXBSYjFocWdIVC1QRVp3bjVZU0tPdVRPa3lyXy1ka3FqaE01cUZVcEwtaUVPVVJEaGpoTEQtZmd2bU5JQmhJOTE3YjJPZUxDNm92dURnYXhza01RWlVTTktyaFV1eU9nUmN4Tk8tSkZObDJYUXZfa09EZ3BQZ045Q18zZlcyblNIYXBkZXoxR0ZsdGRJZWZYZjRQS2llUWdCRUoxRVI1ZUxNVnZYdw?oc=5",
+     "te",
+     "తెలంగాణ IPS లకు ప్రమోషన్లు. 16 మంది అధికారులకు డీఐజీ ర్యాంకు"
+    ],
+    [
+     "news",
+     "Disha daily",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcHI5enlUSWh1TWwzZS1WZDQ0alB6QkFZR2lkYThMQkJRT3JmbHEwSGxQb2VaNU03SEV5cTJ5MlRzU3BOYVhKNmhhTFh2OXBLQUJzLUpka1dNMTRrelpwcFVmaDRidENqMzIzWGl5cDJXaHlOR3U2c1FIN01iNUFpcE5KMzBQVmNmWklReUVKc1phVXhaWGszWHRXZ2lXX0tMbFBrMUl6MmFkb19CbVFxMjZWSzBYZzVnYXhNd1UtRkFDdFBa?oc=5",
+     "te",
+     "పోలీసు శాఖలో కీలక పరిణామం. 16 మంది IPSలకు ప్రమోషన్"
+    ]
+   ],
+   "e": 95,
+   "sig": [
+    "6 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "a6e930f5395",
+   "auto": 1,
+   "c": "राजनीति",
+   "ts": "2026-12-30T12:57:30Z",
+   "l": [
+    "ta"
+   ],
+   "t": "पोंगल गिफ्ट हैम्पर्स के साथ ₹1000 नकद - मुख्यमंत्री विजय की घोषणा",
+   "s": "Polimer News (तमिल) की रिपोर्ट के मुताबिक: पोंगल गिफ्ट हैम्पर्स के साथ ₹1000 नकद - मुख्यमंत्री विजय की घोषणा। मूल शीर्षक: “பொங்கல் பரிசு தொகுப்புடன் ரூ.1000 ரொக்கம் - முதலமைச்சர் விஜய் அறிவிப்பு”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "पोंगल गिफ्ट हैम्पर्स के साथ ₹1000 नकद…",
+   "en": "",
+   "keys": [
+    "राजनीति",
+    "तमिल"
+   ],
+   "hooks": [
+    "ब्रेकिंग: पोंगल गिफ्ट हैम्पर्स के साथ ₹1000 नकद - मुख्यमंत्री विजय…",
+    "राजनीति से जुड़ी बड़ी ख़बर — पोंगल गिफ्ट हैम्पर्स के साथ ₹1000 नकद - मुख्यमंत्री विजय…",
+    "पोंगल गिफ्ट हैम्पर्स के साथ ₹1000 नकद - मुख्यमंत्री विजय… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Polimer News: पोंगल गिफ्ट हैम्पर्स के साथ ₹1000 नकद - मुख्यमंत्री विजय की घोषणा",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: तमिल मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#IndianPolitics",
+    "#Politics",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "पोंगल गिफ्ट हैम्पर्स…",
+    "राजनीति"
+   ],
+   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Polimer News",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS3NZNzhES2FOR0VaZkJiaXNhMTA5Znh6VkE3UHJ1R0I5RTlScHdKeDh0TE1KUU1STUJjLS1zTEFXV0tzX2UtSWVIV3JzTmJYanVoWFFPZDBFOXRDeUVtSk9DMnNFWG54LXVlUXVjYnVraGYwa1B5bXcyNGRMWExJTXdydTRlalUxZzVRc2JSc2l4R3pLb0ZWd0g4X2ZkUGdUbTBiX1AxRWRzMk9IUFhhNG84WlY2bXJlYmQ5VjhyQXNTZjQ?oc=5",
+     "ta",
+     "பொங்கல் பரிசு தொகுப்புடன் ரூ.1000 ரொக்கம் - முதலமைச்சர் விஜய் அறிவிப்பு"
+    ],
+    [
+     "news",
+     "Hindu Tamil Thisai",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGM5bjVKcU1YNG90ay1PWEU3bHdTSjUwNFZFYk14RktFRi1DXzhNckthVENrdjU5VG5WaWY1M09RM2xESDl6NHdZSWxNakg3Q3dYSDQxLWpHQkszM3RXTzZSTzI1NVRURU5nd1kwSmR4QW5QLS1mcmtzd3F6ZjB3NGJWTkt0M0w3VHdldVpOS24wX29DV0pLU1RuTGxGUkwwUVJSMXlSOV84NGfSAbgBQVVfeXFMT0RWcHhBcHIxcU5zNmNSQjF6OW96eW9NUDBDam85a2NEaEp5WmxHUTduMHVadHZLRFZGcnRFenQ0SGozaVg1akpwa2phbG51YnUtWEJYSVFOdXlVamYyTm1iZzhxbjlveFpubmhPbS1pU2JrbzItb2luVHlUR09wMk9fWERLOFVTWEVBclFIalpIQlZsVGxSM1J6MFFuQjVWNlJVQ1U3dHcxUi1COUQ4bmFDSzRHY0pQZw?oc=5",
+     "ta",
+     "பொங்கல் பரிசுத் தொகுப்புடன் ரூ.1,000 ரொக்கம்: முதல்வர் விஜய் அறிவிப்பு"
+    ],
+    [
+     "news",
+     "Dinamalar",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORlRfbndMelM0amExOVROREdpc1lNWGs2VGZFOW5VMnhEOU5hUDUwdGY1NEo1cnBRQi1zTWkxQTB5aGVNR1pZaDVJNjk3WC1ZbnJQSVdMZEZHS0QyUm4wVHpfSWtIMjFFNEM0SlprNUhuZUFneWpBWHpGTUJoX2U1eVhZYnZ1YmJJUE9xNnB5dFZkR1poVFpDdUZXb0stTWl3YjFDdWFhdl9MRVVhc2l3QkY4RzRwYVdiWldpVndKQVBtRzFZdzhKZkpoOTRQUXc5aUllLQ?oc=5",
+     "ta",
+     "பொங்கல் பரிசுத் தொகுப்புடன் ரூ.1000 வழங்கப்படும்; தமிழக அரசு அறிவிப்பு"
+    ],
+    [
+     "news",
+     "Daily Thanthi",
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSUtJYzlxN2VGbU5jdWhBZ1hKOU9uNGw2ZzJtWGNaeUtoc2JjOE10d2NNNmVXSkJBdlZkVVhPcW1haFZRd0NvWkZ3c01NSVFhQXNGY3I5eVFpQ2p5YzlpZTFZUEx3M2ZlNkJJczZubF9kbndGQXBxenFvVFRoSGFCUlRWWjhJNllWMUNmcmhZMGJNVDRMUVVBU19TZEdWWnN5SXdQZVdwOHU2RFhqLXNmdFJZNWRtNjJWNFpsYUEwOXloaXB3ZDRaTFJvaU41MUhDdjZrN3Vyc2U2d25V0gHqAUFVX3lxTFAzdUZUQTFoUXREX0FoYXRwVG5Fd2J6UUxEcnA5U2ExQnRQcXNxck9kQ09kT3FfM2htNUZHUUFkeHpFNmZ3NnhiM3Z4T1ZpZFBEQzlEMkIxZWNMcS1NXzhSSTVxVmFfOTYxeFNkcy1uRlNleUJvLWFNS1RHTWk2aFROTURIQnNnV0J0d2UybnpCaFdkNzJ6NVdYSWN3emlWa3d5RFRDS1A5eGYzakphTXJsQlpQTmJMMjhDNDFXV0lEZFUxZUQ1b1ZZdXFwejBpdDhoT0JQMnl5cjdTZ3NTcW9qNUk1V2pfWWhlZw?oc=5",
+     "ta",
+     "பொங்கல் பரிசு தொகுப்புடன் ரூ.1,000 வழங்கப்படும்; முதல்-அமைச்சர் விஜய் அறிவிப்பு"
+    ],
+    [
+     "news",
+     "Thanthi TV",
+     "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOWk9ZTEt2LVdyQmdKLTV2RlM5YkpBRkNubHBsSW81bGN3V2Vmb1ZUOHd3c3FLYUdzYnlMeTZlc29OU0l3ZE11UjBqRFRkS0dpS0h5STBSczh3QnBwQkRWU3lLZ2twaDBaa3VZd1g4M0FWZGhnY3QyUUYwQ0Etd3pvdHQ2V2JwNTVOYWpvLVRDdGxBRi11WWFLRmhzUnBYUnVkUXlZbEI4X05pMVhZMl9uNV9ZaXJBRWhLZkFwcEFlUnlUV2JScDgtYXp4VTJ6WlFSR1N1UThNS1d3NEZzVEQxdHVGdkFiSG9mWU1ObXFmdVd5VnhRTjJQMmdJSjRsNGNHam5kbklPck5rVmtkT2pYYVk1OHpjaVZaeFBPT21lRlNzQW9jbjFOTkRucVQtUHMyNVJkQllsdWI2MEVzdkR2aTVWa1RCVmVvSGhFZzlLamVmcUt6aU9xMmtnd2kwTG9zbGFFajRCc21FRnl5OFVXSFJYVVI2QzRJR2ZBN3R4Mzg3SGFUUGd6X2p1d9IBmANBVV95cUxQT0hLM1BIZ1doZnlnV3JlSlJtdW15cExKUG1VWmxTWmI0bjFvZE9CUHNOLU8wOFEwSXZGRmJrS1lNeW1YbGxQWW5yUjhadzZ5T2xReG5aXzZ6d3pLcmJCTWt0dnJNQm9GWFRGZXlPb3JiUk5ETkZheFY1ek5lZk5EQ18xZFoyOXdYSHZSMmg2Z05PMlpFTzJONXRuMUxmNWo0dTg3SW1LZ3E0Qzk5b3o1T1hzMG5Mc3VGVlVpN195OVFWMGd2dlg4QXpVXzZIZTJaVHFBZmo5UklMRlpLaXU2NjQ4clg1NlZrWmNEYXNkSG5pRjZQcUZYUkZJUUxnbk9EMmwxaUs0bkhlajFVbVMyRkhoWDVqcC03ZmN2cHFmN1RZQ1NxYlNoNlZvaGtDZ3p1eVcyUWJ3bmROUzR3VmM1OUpIRU5RMmZuakhnTGZfbWFXREM3T1JEejdYQmh0SU9TZWlqQVdyNzFTb2otWWFhRUFVeTd3UzhqSVZFYlNyM2FCMzRQVnJKT0VFRGRZTEhJRmoyRVp1RXk?oc=5",
+     "ta",
+     "BREAKING || தமிழகமே எதிர்பார்த்த பொங்கல் பரிசு - அறிவித்தார் CM விஜய்"
+    ]
+   ],
    "e": 87,
    "sig": [
     "5 प्रकाशनों में, 1 भाषा में",
@@ -99,7 +405,199 @@
    "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
-     "2026-12-30T12:28:41Z",
+     "2026-12-30T13:44:17Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a7ffdef8d2f",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2026-12-30T12:54:00Z",
+   "l": [
+    "ta"
+   ],
+   "t": "क्यूबा पर अमेरिकी प्रतिबंध की निंदा",
+   "s": "Dinamalar (तमिल) की रिपोर्ट के मुताबिक: क्यूबा पर अमेरिकी प्रतिबंध की निंदा। मूल शीर्षक: “கியூபா மீதான அமெரிக்காவின் நடவடிக்கைக்கு கண்டனம்”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "क्यूबा पर अमेरिकी प्रतिबंध की निंदा",
+   "en": "",
+   "keys": [
+    "विदेश",
+    "तमिल"
+   ],
+   "hooks": [
+    "ब्रेकिंग: क्यूबा पर अमेरिकी प्रतिबंध की निंदा",
+    "विदेश से जुड़ी बड़ी ख़बर — क्यूबा पर अमेरिकी प्रतिबंध की निंदा",
+    "क्यूबा पर अमेरिकी प्रतिबंध की निंदा — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Dinamalar: क्यूबा पर अमेरिकी प्रतिबंध की निंदा",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: तमिल मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "क्यूबा पर अमेरिकी…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Dinamalar",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQk1rS2VQVFZaSzZ2elN3LXlIZDMwMm12U2xfcE5zN29Kb2k0Uy1WYjUzUTR2d0I4REY3RzFIX2k3dUhQY3R4Z3BzMXRiUHdQUEg0OGRZUTIyLVFpcFV6bnk5Yk5EeVVESHBOaUFsRkpZVVU0ZGdNV3hraWFudTBoWVplWU9zZlVuem5nbFhYOXVoTFZYODI5TUNOa2NtbHhhUzRvMkVOODM?oc=5",
+     "ta",
+     "கியூபா மீதான அமெரிக்காவின் நடவடிக்கைக்கு கண்டனம்"
+    ],
+    [
+     "news",
+     "Hindu Tamil Thisai",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODg4UHhleEhhUEo5MGdybnJmSWUxVG5NYS01SlRvMXZtZVpLN0tlTzE2UlY1cURCUEplMGNPVXpwNmVnczJpQkYtRWMtMGJpdzgzZkZ3TDVDVlpzOTNHcTU2Y05mMXJra1o1MUJYc3BiTVBpaFJuY1BmZVlQaXhJeF90NGZ3ZkpDd0k3bG5lZEU3d9IBnwFBVV95cUxOdEJpN2VOaEZ0X0RkQmIxeGFFTlRxemxvQml5bEFfV1QyWTdtdkNxSnliSUFZZ2NHVXByUzc5SjJEOWZwcXRzTlVqQ3g1NS1KRFM1eXRlUFJHbEhMbEd5RGdXQW02VEUxS29naEc4NWFZS1ZhLXY0bUIzNVg3dHVWYV9VS3FQVjBlZGVwSjR4VUlFaUo0TXlsS1JoWDV3VTA?oc=5",
+     "ta",
+     "கியூபா மீதான தாக்குதல் பின்னணியில் அமெரிக்காவின் ‘கணக்கு’ என்ன?"
+    ],
+    [
+     "news",
+     "Daily Thanthi",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd05VMXIyT3hiRXFackkzM1gzd3Y3RTU3aUdNTXhYNWRsckdYdTZKRmxJZUFFXzBpYUlNMGhQS3Z4bGEwaWJDenZOM0lsem94VGctcHNLZVdKbGJhSnNncGZlZEdPblBJX25naFh3Q2JJN2xoX3IwcmxLanpwdU1qYlhIamdNdEhVVmhsbXBoY3RkZ29YTklIZzZsSUxJZGcyaFFyRVVGR3hoT1lBbVg1NDhjV25lX2g5MUNqekVsRlhCUdIBzwFBVV95cUxPWElvMGlmNnJNeFVySHhzZTJiS0FRWGtURENBWEU1VnA4YkdPMERMX2pfLW13OVZmdUNQV2lzTzZpZlZLWDZCdkRKSnhjUHhkdkxEUWFxY3Qyc0JCcmhGZzYxUVBjdHA0XzBTcDROeUlvMjZGSXdTV3o2UnlLYTJLYTJ6dnlWeHRyaENSVGwwbG4yU2NjVXdVYkdSVUdPcVdCNkNZOUQ4ZjNleHp2cGNkenY1Y041UmtoUWhjUVdzMldSYkNXQjFYcnItaXN0Znc?oc=5",
+     "ta",
+     "அமெரிக்கா - கியூபா இடையே உடனடி பேச்சுவார்த்தை நடத்த வேண்டும் - போப் லியோ வலியுறுத்தல்"
+    ],
+    [
+     "news",
+     "DinaMani",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdC1PakgycS1KZWZUZmR5N0NwVDNSb1Q5WXBQdjFrSG8yZXJtbGlyWjBRM1IzcXlOcWQxNWRGNVM3bEp0ZEJSLVV6ZFh1ZklmZzJ3ZzB6OFU3ZzMtMGJINEFFZFhFSHltb0FXVmxzcDcxcUE0LWlCQXBnaGdLaXFsY0RReU5DTXdTY2Q4ZXFCek1YeGFCWTdSZGROTkh3M0JRcXhRN3Z2STJzOWxFLVB0Z0wzRUMxTHdmUndZTU9JSlDSAc4BQVVfeXFMTjJUbmJlRmdqY1duaG5jc2QtZ3J2SEtjZ2Rwb0ZNNzBwbFVCc0diczRqUjVodEJUVTR1Q3V1dDFOSFpRUmd5S3hCbW80ZUJMQWttdlhqcUdLNlA0TFBzMENERHBheWFybnltRTU1a1hrbThhbUU2dnhHQWZFWTRwazFxRHdJVzBQOEpLQkVPUENNVGtVMy1WeVJkUEZidWlxY1B1LVhsOEJtYWFFeHZmdkJUc2dTd3RDSVd2R3NvZEI0ZGNPdXZJNmRuSW53SkE?oc=5",
+     "ta",
+     "கியூபா மக்களின் நலனைக் கருத்தில் கொள்ள வேண்டும்! - போப் 14-ம் லியோ வலியுறுத்தல்!"
+    ],
+    [
+     "news",
+     "Maalai Malar",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxONzhPNHQxYVlaWUI2a1ZaRG92aW5LNDQtLTUyeGdaOW1IU2Y3Sko0aGtEMkNoYTYwZzZoNjE2MXR2anVwb1UtV2p4dEFSNkxucXlhbFl4VXhETzdoSkU3YUtseFYtTGhOZk0zbTZPQlVVREU2QTZaMGM1Nk9OSVpzcmZrZFcwME1HbnpzUVpERFNVejlnZnBpVl85dktLZm54U1RSVUFGbUpwbTdYTW02MHRxNUlDN3hybEFfeHZUbnZMSU0zVXp4M3E5QmZGUdIB2wFBVV95cUxOVEhRMjM1RWMtd2JpV2FITDl3YmpiVVhCWGNKNThuYUxnNEVwYm1tQXFaWGJtWlQ5TUkzZjJCM3lscmdMTzQ5SVpfUW1vY2VLWGlYN0xiSHhCdjVPRkE4dzBsb0FtQlRncHh6WVd6UVVwMldMMndRaHBJNUxncXBYNVFaQVFVekNHTTZqS1l0RWViejFhazItVUJrVUpJVGVzMDlSZ1hLdHQtcmgxLURwU21HN25qQjlxY3M1WVhEeXY0ODdXOGRPQ0o3VVpLaVpHeE5QNlVLbWRHRUU?oc=5",
+     "ta",
+     "மக்களின் கவனத்தை திசைதிருப்ப டிரம்ப் எடுத்த பொறுப்பற்ற நடவடிக்கை: கியூபா மீதான தாக்குதலுக்கு கமலா ஹாரிஸ் கண்டனம்"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "aa071b26245",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-30T12:28:51Z",
+   "l": [
+    "te"
+   ],
+   "t": "घरेलू उपयोग के 'गैस सिलेंडर' की कीमतों में वृद्धि पर। पेट्रोलियम विभाग की ओर से घोषणा। क्या कहा गया है?",
+   "s": "Samayam Telugu (तेलुगु) की रिपोर्ट के मुताबिक: घरेलू उपयोग के 'गैस सिलेंडर' की कीमतों में वृद्धि पर। पेट्रोलियम विभाग की ओर से घोषणा। क्या कहा गया है?। मूल शीर्षक: “గృహ వినియోగ 'గ్యాస్ సిలిండర్' ధరల పెంపుపై. పెట్రోలియం శాఖ నుంచి ప్రకటన. ఏం చెప్పిందంటే?”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "घरेलू उपयोग के 'गैस सिलेंडर' की कीमतों…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "ब्रेकिंग: घरेलू उपयोग के 'गैस सिलेंडर' की कीमतों में वृद्धि पर।…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — घरेलू उपयोग के 'गैस सिलेंडर' की कीमतों में वृद्धि पर।…",
+    "घरेलू उपयोग के 'गैस सिलेंडर' की कीमतों में वृद्धि पर।… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Samayam Telugu: घरेलू उपयोग के 'गैस सिलेंडर' की कीमतों में वृद्धि पर। पेट्रोलियम विभाग की ओर से घोषणा। क्या कहा गया है?",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "घरेलू उपयोग के 'गैस…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Samayam Telugu",
+     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQR0tORDQ1eGtrX1RZdFNCMGtGNTdwcUtSTFR4NXMzLTNFUXJCdkpwSXRyVjk2YUhRTFdhclkxY09rblFpVnctTldubWV2SElkci1ueC1saDlwQjRtNUNxVm5kVlUtTFZGck84RFRJdC0tR0hjeGgzcTBUV2Z6Y3Z4RHBFQ0FRMTFaYTF0NjdrQmktbC1IaTNUZXNBUjFYZFo2RURsazlzY3pLQzBxLTNPdE56NmkyNU9EZmc2UGpKVlZ2M2xXSEc3ci1nZ3ZRZXowSVdIT0NKVXk0MU1tVHAyYW5hOFhpT2JkV3ZhS3pkMlRvUEVlTDBWNNIB_gFBVV95cUxNTGFRTzJSc0kyRzdtQm1YUW1HbEk0dXppT3dlck9tYjJxeEw3bHNVWW9jYzBzNVU3Q2RnSnA3eXBZUTBfOS1IVUtOUXdoNEZrWXJCMG1qNFl6SmN3d211bUZBYUR3RDQ2NmR2UmZUNEo0Y2Z2bVhtYlZrNzQ5X0xwTUR5akNjRk03S0JhUUxmcWZQSUs3V1MtMEU1ZlI3WkpFblVEQXdPMVR5anNQSWFTRHdXLUprS05MaWU4WnBwQWNNWjBuTHZZOWhsS0VDV0JDYXFUSk00WUktc0xSd2Y5NWtldzFVM0RiYjVlQ0FQTlZHWEJsaW9IQjUtV3RFZw?oc=5",
+     "te",
+     "గృహ వినియోగ 'గ్యాస్ సిలిండర్' ధరల పెంపుపై. పెట్రోలియం శాఖ నుంచి ప్రకటన. ఏం చెప్పిందంటే?"
+    ],
+    [
+     "news",
+     "TV9 Telugu",
+     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTlRqNE9NWUpJcTgwb0YwTjZ6M0tRZVRISWVKRlN0ZE1KRTIzbEhVYTY4UWlub2FFTzUyejJac21jZG5neG9UT1NhT2hzSmdzbzZaSXp0MEpRODZuaExlN1I2XzBkdndCNVNyYnFyd1o4Vk04dlFHVWtfRTBnNHpxR1ZzUHIyLVQzNTBLNTN4MGRNR3Y0Y2ptTWtPdFVQZ05lTjE3V1VsNk9PU2dxTF9OZVhXX1dpMThCZko1ZFpRNmxfel9QY0tfMVVIM0d5Nm1QQXUycHYwMWhpXzZ1LXkzZTU1dnNkYnNrU1d5Z1JDSdIB9AFBVV95cUxOUE0wcS0wT1hyZnJKNHRoZ0J3Y3RRclZ0b19GYlREQi1Uc016LUo2S1d3TEN0d0V6MFQzOXNPVGg4RkdjeFdSVldRQloxUEx1VTE5RklvQVlYSkdDZlR5NnRHdEI5SEVlM3BlaW5EbDhvM1hETVpYWXMxVk1kLS1qdk00bE9FQVlrMWpEbl9xaG4tU3E5YndoVHk0THdRQVZDTUtSbGVVQ1ZEZzBzaHBoeHZ4bzM5cmVScU84MVB2T3gzbnZ0ZUJBc2Vtd1hXUDUzbllDakdQODZwM3ROOFNHMUNpdFpFMHBxcnJPNHY5UlhYWWxU?oc=5",
+     "te",
+     "LPG Gas Price: గ్యాస్ సిలిండర్ ధరలు భారీగా పెరగనున్నాయా? ఇందుకు కేంద్రం క్లారిటీ. !"
+    ],
+    [
+     "news",
+     "Oneindia Telugu",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbXZmUTVybmRmcXFwRlZ0TWhGNlI5YmhXS0hmNE1QS0xtazNPUl9aeDJMNGdrdW1IdTRSLW1mX1hoWXRsSEF6S3VGejI3eUNMOFVuU2I2bExVT0dtb0tiMHN3LTAxcmhJZWR0bXBSUXd6V1JLbl9od2piTnZZV0RLbGp5NjhZa0RCSGNYOWJhRlBLTGhuU21XYzktdU1YSWcyOUN3TjVNYVN6empZUDM2d2hoLWRyd0VLRTM5Rl9wbWNlelUyX2xodjlvUmg1ckkxamc?oc=5",
+     "te",
+     "కొత్త ఏడాదిలో గ్యాస్ సిలెండర్ల ధరల పెంపు?- తేల్చేసిన కేంద్రం. !"
+    ],
+    [
+     "news",
+     "AP7AM",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWtoME03ZmJFRTE0Zmk5QlhMd25uQ3NqMG1FRzdSN0ZNeVpXR2dySEI1aS1oV1BudXVFc1AwTDN3SEQtRTJSaFp3TlZ2eGpfVDFFeTBvRU8tWTVMempjajhYX3RmRS1QZmVMMlVBTlRlUkRCTkhOY3otb2ZYNDZSV3poN1RXWXZtZ2xZcHB1d0h6QXRWYnRoUC1CUQ?oc=5",
+     "te",
+     "గ్యాస్ సిలిండర్ ధరల పెంపు ప్రచారం తప్పుదోవ పట్టించేదే!: కేంద్రం"
+    ],
+    [
+     "news",
+     "Disha daily",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWjBCQUJiVThTb0JLNV85NGNNSEtQR2Q5OFhzcHZnRmVUeVA1bUVONmJCNTBFdWFhcVN5TERIN0I1emNvOEh4ZzI2VUYwWXVHc2t0UER6TXgzZV93WG1ZQkVsazdLTDdUZlB1QU51RW9OMzhoeTFqR0xtRHlpaEo5czFxbFhXem9aSWF5LW5mMzNMYkljbTgybmdqYlF3SE5vWmhsa1l3bzY1Qk83V1QtMkZHY1hKMkp2VnJGb3NGN1BtYVVxY0tIUEYwRUt0RTNW?oc=5",
+     "te",
+     "గ్యాస్ సిలిండర్ ధరల పెంపు వార్తలు. కేంద్ర ప్రభుత్వం సంచలన ప్రకటన"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
      5
     ]
    ]
@@ -219,6 +717,102 @@
    ]
   },
   {
+   "id": "ab269e1135d",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2026-12-30T12:00:00Z",
+   "l": [
+    "en"
+   ],
+   "t": "Samsung CES 2027 में नए Odyssey गेमिंग मॉनिटर लाइनअप का प्रदर्शन करेगा",
+   "s": "Morningstar (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Samsung CES 2027 में नए Odyssey गेमिंग मॉनिटर लाइनअप का प्रदर्शन करेगा। मूल शीर्षक: “Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "Samsung CES 2027 में नए Odyssey गेमिंग…",
+   "en": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Samsung CES 2027 में नए Odyssey गेमिंग मॉनिटर लाइनअप का…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Samsung CES 2027 में नए Odyssey गेमिंग मॉनिटर लाइनअप का…",
+    "Samsung CES 2027 में नए Odyssey गेमिंग मॉनिटर लाइनअप का… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Morningstar: Samsung CES 2027 में नए Odyssey गेमिंग मॉनिटर लाइनअप का प्रदर्शन करेगा",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Samsung CES 2027 में…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Morningstar",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQUxGYmRCalZBUnVmQmlzQnJ1UmI0VndRTXpqWDZBWnNvMUhJQlVtTGZRQTFUZWRsdVM2UkpzQmwxUEZDTmxxdEJWRXhqcFZ5S0FzTTJxdVo0dWVRTjhSYVo4LU5rdFRVMUs3eVhsRlMzMldTTHk2bmI3Q1RDaXhHUW5FeHlmd21qN3NLZjI3b0ZHN3ZraERTNkV5ejdtc3Nyei1GUzBST2VDQzBwUTA1ODg3RFZzdHlTNlNubzBUOUZuNGlM?oc=5",
+     "en",
+     "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027"
+    ],
+    [
+     "news",
+     "Samsung Display Newsroom",
+     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0Z3dXVE1oN3hwVmVjQnc4cnNxdzIyTTB5aGlCVEpXRzJyZEZXRVFUYkllcHFuenhURkh4VlAzNU84VDBWRUZmdER4MFdjbXhL?oc=5",
+     "en",
+     "Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027"
+    ],
+    [
+     "news",
+     "Gizmochina",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjIyTkhmakRWUkhMZ0pqaWdHQnA4bWQ1TXhDdXdaX3EzeDJPNUhGWmFLSC1yV3NKaDROTHpBMEYzVzY0MHdUVDJMMWZFVUloS1o3N2h2djFyN3FKMGtFSGNkTGprLUJMb28zbjJUZWtCM0p6Umw3UHhkMnlINjlFQmEyN0lmajBIdTBwWg?oc=5",
+     "en",
+     "Samsung Display unveils 1,100Hz QD-OLED gaming monitor panel ahead of CES 2027"
+    ],
+    [
+     "news",
+     "Notebookcheck",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeUtJMU9CQXFTVW8zaUhXNFpQV2xkcENfQk56TEE3YlNzN3JIYW0xYm5xT1NlUWM3RHR0RmRBb0xtaVI0ei1KZWFUQkh1NzRjcm92SENKZ2VUcnVpOUZXeUxKcGswZFdDcDBsZlRlVEpkMHBUdDVUbElEWndrdUx0VFJuUHpCV09sSU1kZmU4Q1gwQ3E1dy1nMlZEZkc1OEM3YVgxMmJyd3pMUG5veVBvUWU5WUdCWHRydkhFU2VqdXNVa0dIbEtsWkRCVmI?oc=5",
+     "en",
+     "Samsung announces two 45-inch OLED gaming monitors with Razer and a new 57-inch Odyssey"
+    ],
+    [
+     "news",
+     "FlatpanelsHD",
+     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UMDZ0aXFHVVNqcXQwdXNCSF91ZTVITTVURWEyVDJnUW1Ta1R4MFdObmllRm9lZ1l2OGlfcjAzSTl3UmNkVUo2ODZETTkxT1FZOElVRlhRNWdrRkt6b25xREluVGc0YkI0RU1QRGhhODdNR09wZjl1UnlB?oc=5",
+     "en",
+     "Samsung announces additional 2027 QD-OLED and WOLED monitors"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     5
+    ]
+   ]
+  },
+  {
    "id": "ae215d1a4cd",
    "auto": 1,
    "c": "मनोरंजन",
@@ -228,7 +822,7 @@
    ],
    "t": "Dada Movie: बालकृष्णा की 'दादा' फिल्म आपदा की ओर बढ़ रही है। अगर आप जानेंगे कि कितने करोड़ का नुकसान हुआ है, तो आपके होश उड़ जाएंगे!",
    "s": "News18 Telugu (तेलुगु) की रिपोर्ट के मुताबिक: Dada Movie: बालकृष्णा की 'दादा' फिल्म आपदा की ओर बढ़ रही है। अगर आप जानेंगे कि कितने करोड़ का नुकसान हुआ है, तो आपके होश उड़ जाएंगे!। मूल शीर्षक: “Dada Movie: డిజాస్టర్ దిశగా బాలకృష్ణ 'దాదా' సినిమా. ఎన్ని కోట్ల నష్టాలో తెలిస్తే ఫ్యూజులు ఎగిరిపోతాయ్. !”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
+   "n": 6,
    "v": 0,
    "top": 1,
    "gt": 0,
@@ -288,6 +882,13 @@
     ],
     [
      "news",
+     "Namasthe Telangana",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvNjBFWDkyeDBScWhyU2VRejNiMEI1VG9qWXBUQ2NyYjNXeTc4dVdrcC1HLUFJSkNaRGpwR2pnOFFEZzhjdGlSN1VXYmhaTldLNGMtdU01TlBvUFRkLTNsVTlla0k2OGNCbWNrMERWUndXM1VXcDUwemo0eThndw?oc=5",
+     "te",
+     "DADA | బాలయ్య ‘దాదా’కు షాకింగ్ రిజల్ట్. రోజురోజుకూ పడిపోతున్న బుకింగ్స్,అభిమానుల్లోనూ నిరాశ!"
+    ],
+    [
+     "news",
      "Filmy Focus",
      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWG5KUHdhZktobGVGT0JXZGd5cEx6R3NwaEpUaXliQmc0c3FLaHpmUVlPSTNXdEdzSGgtSXdjQVZtNGtIRVhyUG95MU9UOHpyX3VPY0F1VGJ1Z2cyWWVMd3NCUHJCaWVzT05YVmhxalJoVzAxNEJqU0ZzTHM5NnBNalpXV0puam5qZ083TWwydEZ1Zl8yR29xSUstUdIBmwFBVV95cUxPWG5KUHdhZktobGVGT0JXZGd5cEx6R3NwaEpUaXliQmc0c3FLaHpmUVlPSTNXdEdzSGgtSXdjQVZtNGtIRVhyUG95MU9UOHpyX3VPY0F1VGJ1Z2cyWWVMd3NCUHJCaWVzT05YVmhxalJoVzAxNEJqU0ZzTHM5NnBNalpXV0puam5qZ083TWwydEZ1Zl8yR29xSUstUQ?oc=5",
      "te",
@@ -301,16 +902,174 @@
      "'నన్ను ఎంత తొక్కితే అంత స్ట్రాంగ్‌గా వస్తా'. 'దాదా' రివ్యూలపై గోపీచంద్ మలినేని ఆసక్తికర వ్యాఖ్యలు!"
     ]
    ],
-   "e": 87,
+   "e": 95,
    "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
+    "6 प्रकाशनों में, 1 भाषा में",
     "Google News की मुख्य सुर्खी"
    ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2026-12-30T12:28:41Z",
      5
+    ],
+    [
+     "2026-12-30T13:44:17Z",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "a24e5973eb4",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2026-12-30T11:56:43Z",
+   "l": [
+    "en",
+    "ml"
+   ],
+   "t": "दुबई-तेल अवीव विमान को गिराने की कोशिश का मामला; यूएई ने फ्लाईदुबई के सह-पायलट के खिलाफ मुकदमा चलाने का आदेश दिया",
+   "s": "Thejas News (मलयालम) की रिपोर्ट के मुताबिक: दुबई-तेल अवीव विमान को गिराने की कोशिश का मामला; यूएई ने फ्लाईदुबई के सह-पायलट के खिलाफ मुकदमा चलाने का आदेश दिया। मूल शीर्षक: “ദുബൈ-തെല്‍അവീവ് വിമാനം തകര്‍ക്കാന്‍ ശ്രമിച്ച കേസ്; ഫ്‌ലൈദുബൈ കോ-പൈലറ്റിനെ വിചാരണ ചെയ്യാന്‍ യുഎഇ ഉത്തരവ്”। 10 प्रकाशनों ने यह ख़बर दी, 2 भाषाओं में।",
+   "n": 13,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "दुबई-तेल अवीव विमान को गिराने की कोशिश…",
+   "en": "",
+   "keys": [
+    "विदेश",
+    "मलयालम"
+   ],
+   "hooks": [
+    "ब्रेकिंग: दुबई-तेल अवीव विमान को गिराने की कोशिश का मामला; यूएई ने…",
+    "विदेश से जुड़ी बड़ी ख़बर — दुबई-तेल अवीव विमान को गिराने की कोशिश का मामला; यूएई ने…",
+    "दुबई-तेल अवीव विमान को गिराने की कोशिश का मामला; यूएई ने… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Thejas News: दुबई-तेल अवीव विमान को गिराने की कोशिश का मामला; यूएई ने फ्लाईदुबई के सह-पायलट के खिलाफ मुकदमा चलाने का आदेश दिया",
+    "Al Jazeera: यूएई ने फ़्लाइदुबई के सह-पायलट के खिलाफ़ हत्या के प्रयास और विमान अपहरण के मामले में मुकदमा चलाने का आदेश दिया",
+    "10 प्रकाशनों में यह ख़बर, 2 भाषाओं में"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "दुबई-तेल अवीव विमान को…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Thejas News",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbUlzYUpld2lLaXQ1Q3Z3cjRLdk1faGd4NERSTllFdGluZXpnZkx6VUYtdkZ0b0o3RHRGQXJDazBISV80cXZxd091M2g0bndNNmxuanFIMFVCek5qQ190cXRHY1NDcnRQaFdNdUpqNGVaV0NjMENzeTlwYkViNXFyOS12V3gweF82eFN1UEhNSkVGbXBuRUtSdkhwWmFBc205SlFubmtMY1ROT2xJTndGRFp4ODNULVZZQS1jbdIBwgFBVV95cUxNZkI0dHQtWXJobWZFS1NUcTFMWWhWNjRjd1d2VnVsVndubWhZTzA0QWJUbzZ5aXNBM2xnbUpudnJsTm1TdWJ4VlJaY0V0elFOTXBkR3MzcGVYU2JTTnczXzdQeU1udmZXSTQ3U1JNMTNfSi0yUmdudG03UTJaa1Q3Yk5XWFBkM1U5dHVyM1JpVXB6bTU1SHYtNEpSWmFFX1pwT0lEMm5JN3JvTmRPUFFMNWhXTTI1djlpWGFDZUctOThIUQ?oc=5",
+     "ml",
+     "ദുബൈ-തെല്‍അവീവ് വിമാനം തകര്‍ക്കാന്‍ ശ്രമിച്ച കേസ്; ഫ്‌ലൈദുബൈ കോ-പൈലറ്റിനെ വിചാരണ ചെയ്യാന്‍ യുഎഇ ഉത്തരവ്"
+    ],
+    [
+     "news",
+     "Manorama Online",
+     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM0ZkSHFIWWZGWERCVTdkaFVwNmJ4dXRmazlRVG5admpqLWVYTUVEdlUxcXFkSU8tSUo5TUYyQTFPMWdKeno5Z3ZNVTZiNlRxZVJNV1ZPNzRTV0U3M1dmOXZMZktTQzBQMEtTQlBDck5yQlEzb2VWb0hNdzBkLV94Z0t1d2lSMHNnTkM2aVV2b3dibkF1eHhLWmZ0cTZOWDRkdmhsS2FobWprd01fU2RRcHNmNmt3cjU3cVptbHA3cmp2eFgtZXhFWE9hcVg3UHc?oc=5",
+     "ml",
+     "ഫ്ലൈദുബായി വിമാനത്തിൽ പൈലറ്റിനെ കുത്തിയ സംഭവം; സഹപൈലറ്റിന് ദുബായിൽ വിചാരണ"
+    ],
+    [
+     "news",
+     "Media One",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTXljb2lHSlZOcGd2T3Z0dVFMOUtMRnM1Y0d2OUxqaWJMT2JqTWZFX2VDTnlJMzhpejdjX0NqLVpxRFE3c3ZOdl9HVFhfbDl0bGpSU2Rqa1RqbG1KcXVYRWtXc1FuSVBoOFVrMjhTVlhlSFZscmZVR2ttRkVOdkRhX0MxbmJJbkpFSk1MTVdvOEp6QUhfbkZGUVI2RdIBoAFBVV95cUxOTjgzaDN2dUdJdzJNT2cyZnNleUwyckVmOV8yNjlNdGpFWGp0aHpYRi12dk9lX1RULW1oUzFVWGNrbGxsQWFIZHFQRGMzdWgyQ2hjQk55Z2tSeWJhOUducEo4Y3N5aHpBNjhEWEd3a0tTQjZrWF9SMW1MOWJLaTlGOTZpSzlRQk8xZ0gyYTkzd2JTSklSUDF5eTdfNDNTazFj?oc=5",
+     "ml",
+     "ഫ്ലൈദുബൈ സംഭവം: പ്രതിയായ സഹപൈലറ്റിനെതിരെ വിചാരണക്ക് ഉത്തരവ്"
+    ],
+    [
+     "news",
+     "Times Kerala",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ3dGT1RHd2tkVU1tSk4tUk9FUXUwSzhzSjRfT1NKT1J2VFJYVFQyWk1hams5QU9xMFktTnBGMnR3Mkg1dVEyMURsN0RfQ3hJbHYxT2IxeUZjeE4yMllnZGZ5M2s2SXh0cTVhelI2TVg1eHpraHdDN2VETEVSeno1amFvZ2Z3NlhleVN1RWZnNzlkZTEyM3pSOHV1cENJZlZXYUhZVml3TDRiVTdFTVJUNWpBcW1TYWNxMTVIOA?oc=5",
+     "ml",
+     "ഫ്ലൈദുബായ് വിമാനത്തിലെ ആക്രമണം: പ്രതിയായ സഹപൈലറ്റിനെ വിചാരണ ചെയ്യാൻ ഉത്തരവിട്ട് UAE | Flydubai Hijacking"
+    ],
+    [
+     "news",
+     "Deshabhimani",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPR1ZsN1lMdVZhaDZlN2hVdFFKOGdwX2pRUzVSMGdfMGhJc0pBVEdFS0xva3BXNkJWb1FwLVdFaDZFTmZ0ZlBvQUhaNWhmZlNLUTFUWWlhNkp4VUZ5NUVqRWlwc3RYZGFvYXF4dlRKNVg2a0xzODJ5dHBHYVBldnhxTmhhVkVvZFdpa055SUNZd29ldS02ODN3?oc=5",
+     "ml",
+     "ദുബായ് ടെൽ അവീവ് വിമാന റാഞ്ചൽ ശ്രമം, സഹപൈലറ്റിനെതിരെ ഭീകരവാദ കുറ്റം ചുമത്തി"
+    ],
+    [
+     "news",
+     "Al Jazeera",
+     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTA5bFotUFoxVXBWeWxyUjd2ajRONVQxRmI2Vnp6bkwzQzB1MHNkVzVDd3ZmN1RhMmhIaFB0V1piUzc3X1M4Y3hTTnFMRzlnM3VLT3hEdzhJVElqdS1ORFpkWXRpeFNjS2dYMExCWmU2M3F2ZzhkTjY4WHd5bTdTZ2lfYzVhd0JudHgtenh6ZlUtckI4dFZYSElPa1ZOMmRmWFl5LUF4YnJtczNyN29YRWFiMFTSAboBQVVfeXFMUDE2clEzUFZ5MGpJQnNDQkUzclJaOXFoX1d2RmxIdXo1UmR3VTZPazZSSWh5a1hsNzJzYVRVMmZGek5HcTZUZ0RNbEduZG81ZEVyUUJ6dmpIZzdFYUlKd2xaa0E0YlM1bEd6WkkzUjVXd0sxZVBzSW90T1M0VHVNLTktck5CMGZvYVdoUXdKbmRucmFxa2hVcFVyREZMT1V1TFJuV1NlRW4tS21GVUQwS0twV1VkaEdkQWRB?oc=5",
+     "en",
+     "UAE orders trial of flydubai co-pilot for attempted murder and hijacking"
+    ],
+    [
+     "news",
+     "Rediff.com",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeFd3ZXV2M2xnWkk0VzFwQXlSbHE4aVZUM0VkS0NZRDlVRkYtbkJ2SUl3a3VCZHF1cHdJeDdWa3pYdFpwcVlaQzF3RjZSbUZSVGxvQWM1aFRwRlREcmFPWUVJR1RoYnR6d1dKVVNEQWtsdmN2b1p5dnNRa0YzNzFUQTlzVDBVV3dTUGdlVDRuVlhyR04yb1p4NmJHaWxQZDRuRGw3WGx2TGo5a0lENXd6QnQzQUVmMkw10gG-AUFVX3lxTE9Jc3pGZDI4X1luOHFVOUxicy16NTVlaUlZUm50c0hpNHhRb2otMUxwVnNGT0FHSG40Q04wRHFKa29Mbl9MS0d5UE8zaUdLYmVKQ1BlOGxpa3ZjOEF2ZG9nYmt4RmpEdVEzeDQ0V3RMR3FtMFJ4UmNHUTVJd2kzLVJtM1J3bllaekxSLTVUSHJUVlJpQ2FJX1BGRm9nc0stSUR0RlVqY3YxcW1RZlp3UDI5aUpWRjNPR0tmRFd5aUE?oc=5",
+     "en",
+     "Co-pilot faces terrorism charges over Dubai-Tel Aviv flight hijack plot"
+    ],
+    [
+     "news",
+     "The Times of Israel",
+     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tZmZYQVA0UFJZbWZGcnFnTkh0OHhJdDA2ZWY5cGZ5V2Frdm5sNWItX3NmVFExMmhSbnBHVlJwWEpSWFZXRVlSOWUtc3NnQW83aVZnMnFfUE1DM0ZYZ0w4SmtDUWgtSzTSAWxBVV95cUxQal9pSUJtbDdxWGh1UGNOWXpBNDYwOUtzUTRNLVhSTUxkMV8tS2FZRFF1TGJiaGN5Q0dNX29TMWh2YW82UjlpeXRGTHI0TEZzd2RDNTM4bFJsbEpEeUtkWFNWWEg0bVBfS182RjQ?oc=5",
+     "en",
+     "UAE orders terror charges against copilot who tried to hijack, crash flydubai flight to Israel"
+    ],
+    [
+     "news",
+     "Telegraph India",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2w2b0hrUlBlWjFWWG5neU1xS1BRUGdtRjJuWTY2WWo3UE9TZTEwV2xtYktTWXA4ZmI2WWFOQS04Q1o3OVNwWlRYT2ZsTWw3MVNKRHlJc2w5NEJXMjNTVTJVLXVkUFZaNjlCNVRXbnhCWkNFdmZtUGFqVWtIUXBRWXRGNlZpTUZ4NFRRWVlQMWh2anR4RE9KdEJIYzZVZmpXbnZOd3dXNzNWQXl2ampXOWxrWFl3T2ZSTEVZZ0NlVUFDaUR6QXROOFhpbTLSAdIBQVVfeXFMUFRWUUxCVzRESXd3ZnFMdThjcDFzZ0J2MzcxeU9uZUNBb1BtbXlQeXQ2aTB5ajBtMzkyYzhsMHpDcTRreHVNSHhHSklKVUhZTGk1OEIyWGxhdFFBckY3TXJxTmJTejZ3eHM4aFkyakF4d1RRTWIzMGJFOWRRS3ItbFNoNDdmZHh3UlJGclNJMkY2ZjNPT185V0hCNVEtSzBya1FyN0NEYkgxdXZudjFHLUMya1hqSFg5RHJ6ZzFhU1lnbGdRS2RQTFVpOFlSTVdnZ1Jn?oc=5",
+     "en",
+     "Flydubai co-pilot faces terrorism charges in UAE over alleged plot targeting Israel"
+    ],
+    [
+     "news",
+     "NDTV",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUV9oQUp0Qy1yZ0toWDBxVEIyajNBeWN0dTVRWDUxOG5FVlFBQ0N4QzFuNWc4M2YwSW1tNUZnSHFGMUxjNW9XeUxndGRMYWw5U3dvSHFXcy0yamJud3J2Q1hXR3hDb1poMmNSb2ZxLXJzTUhIUHZSS2E0RXNnUXowU0syeGM5dEZYcnpKRml2Qk5La2xSdG9YYWdkT3p1b01nNWtjLUc1T3VjdjZPY3Y5dlpCVHNnSGV5ZXhIdmFLcVRacnBqNjRKcC1PbzBweVptbGo5Yg?oc=5",
+     "en",
+     "UAE Orders Trial Of flydubai Co-Pilot Who Attacked Smit Machchhar"
+    ],
+    [
+     "news",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVWtwRUowT3dYMXBlczJjVnltRGhHU2pwWlNzOUE0cHV1bjZSeHpWSEZkUHZ4ZTZxNjRuNjBiWUZVbUxTVGxVRnp0akdha2xlNFBQQ0hhakdJRVZvUldZdFFycE1pVHNOVThfdTBvRmJXd1BYY2RMRFlzWExZUHU5elFtczdOMjdUa2xDcU1FMHFRZjEzX1ZUck9vZFdaNjB6S1JzS0hnM2VXYjQzYzRSNjJVV1R1ZTNDdjF0VVV0dDBDMWpNRjBrUWV6ZDZwWDNpbjI5VjZHOFpZYVhqTjhBT3dNYlc?oc=5",
+     "en",
+     "UAE orders criminal trial of Omani pilot for hijacking flydubai flight"
+    ],
+    [
+     "news",
+     "Khaleej Times",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0JhMWdKVEZfMGpoVjdVODV2ZUt3VTVNcUljeDZhWG9rYmNqWkNzMEFNZzFCMml6WkVWdkpwRkluV1NCMzdmc1FSY0ZSME9IX1Z3S1VBcGVUNm9XdFN4U2hTYUY1bF91YVVGR0tkTDNiR2ctY3lZclNBSUtVLVN1VElKNlVxYW9RNjhyRDZLNHhvS0NNRGlmNXM2SdIBowFBVV95cUxPakM2VzJjSGtRQkVDNllwcmVPb0lIZ3ZDT29XaEpwcmhscWNvcnd4NWZxbk1haldIUkpwaXhHZFdPeG9OeHhtSWkyZkV6VHBLZ0Q5elg5UGlOS05qSzhkajc1eXdCSXo2VHlnTkNQN3pXcVlIVjAzY3lxb2JUVlJhQnlnRm43QWJkczZEY1FMZmY0SWgxbVlpanFKM0NOMERVWXBR?oc=5",
+     "en",
+     "Flydubai hijacking suspect to stand trial on terrorism charges"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "13 प्रकाशनों में, 2 भाषाओं में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "13 प्रकाशनों ने यह ख़बर दी, 2 भाषाओं में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T11:45:33Z",
+     5
+    ],
+    [
+     "2026-12-30T12:28:41Z",
+     6
+    ],
+    [
+     "2026-12-30T13:44:17Z",
+     13
     ]
    ]
   },
@@ -603,6 +1362,102 @@
    ]
   },
   {
+   "id": "ae9c01d3ebb",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2026-12-30T11:34:00Z",
+   "l": [
+    "bn"
+   ],
+   "t": "साल के अंत में अयोध्या की पहाड़ियों में 'शाही' दहाड़! वन विभाग के कैमरे में कैद हुआ 'बंगाल का बाघ'",
+   "s": "Sangbad Pratidin (बांग्ला) की रिपोर्ट के मुताबिक: साल के अंत में अयोध्या की पहाड़ियों में 'शाही' दहाड़! वन विभाग के कैमरे में कैद हुआ 'बंगाल का बाघ'। मूल शीर्षक: “বছর শেষে অযোধ্যা পাহাড়ে ‘রয়্যাল’ গর্জন! বনদপ্তরের ক্যামেরায় ধরা দিল ‘বাংলার বাঘ’”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "साल के अंत में अयोध्या की पहाड़ियों…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "बांग्ला"
+   ],
+   "hooks": [
+    "ब्रेकिंग: साल के अंत में अयोध्या की पहाड़ियों में 'शाही' दहाड़! वन…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — साल के अंत में अयोध्या की पहाड़ियों में 'शाही' दहाड़! वन…",
+    "साल के अंत में अयोध्या की पहाड़ियों में 'शाही' दहाड़! वन… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Sangbad Pratidin: साल के अंत में अयोध्या की पहाड़ियों में 'शाही' दहाड़! वन विभाग के कैमरे में कैद हुआ 'बंगाल का बाघ'",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: बांग्ला मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "साल के अंत में अयोध्या…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Sangbad Pratidin",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2xNZUJ0VlhSN1Q5UGNpalMxYmRuMU1zUkNsQW9UT2FCcnpFZDU4YXlGZUFuMlV6RVV3SDNTQUZNelNJZXQybmdyS3h2NDFxNXZneXJ2MjN2cElWNEY4LVFuOWxRc3plRDZwOVZxeXRHVTJaUXVyaEtHQnJ5dlRfYlU4SDFwTmZEV3hXYWpKNDVLYWk2OFJ1dF9QQzdqVk1uN3dicFdpZVVfNzhYaTNGLWVaUWtBVjFSTjJ0M3VpTXppUEZwZ1A0M1hhZEw?oc=5",
+     "bn",
+     "বছর শেষে অযোধ্যা পাহাড়ে ‘রয়্যাল’ গর্জন! বনদপ্তরের ক্যামেরায় ধরা দিল ‘বাংলার বাঘ’"
+    ],
+    [
+     "news",
+     "Ei Samay",
+     "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSnlndHhwVU5oTXY3ZUduMEE4Tk95Q1h5cll6anJ6ZS1JbGg3ZEdTcmdNdDR5S3ctVDFqMlRWTjBpYTdmbmxZZmJsZFJYc3dpOExUX1RJUm9SaXFIU1BEWVFaOUxYd2JqNXBna3pRRnVGOVBwRHVKcEYwNHVtUlVrVDZoUmp3cWpUY1RDVEhVUE1Dd005MlFhWExSRGxuVTdGNVZZbEpPSlNjYnRzT1d2b3VsR0FXc0tvaTlVdTl4STRwZmlxeDRtQUFvSVVrRHp3MEp0ZkptYlJKZ1AyT1dvdnhSODZJVlA0Yjl4T29oSWM0QXpSdEhYX09HZW04NHJSckpyY0pR0gGTAkFVX3lxTE04ZkRoSjZPNFBEZ0FaNTRVVTRjdU5ZaDhPYUNPdHdFQlI0X254SGNmZTNhNWFYVmdSNElKV0c5UDJzbUN2UHBQMy1lTmNVQWQ3SEp4Y2dGOWdOZUUyWE8wMU95OWdIRlRWQnd2MnBIZWpuT1BpbG9JTzU3YUl4Q0JFX0V4Uk5BWm1nYUlpT1BWOWNWZVA1THpGUVFrWlRDRG04S2RsbElmLXpjMDlja2NFOGo3bTRyaGM4YjhfMnRaTmNHSkl1LVNVYmJmUmFrbE5Rem50c1Y5VmFwdTFEUC03SlltbEF2T3B4MWlTS210SVpZUS1BSVBzeTQ5R1Nic3c3XzdnamEtTmNYaUN1b2xHelVv?oc=5",
+     "bn",
+     "পুরুলিয়াতে ফের বাঘ, ধরা পড়ল ক্যামেরায়, ভয়ে কাঁটা গ্রামবাসী"
+    ],
+    [
+     "news",
+     "TheWall",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSzJKdkp0TS1jUWNVWVQtdl9leThnVXg0bzFFakdRczkxN3Y2UUY2UDBjOUh4M1VoTVpuOFA0bnh4WG8zNmx0MXR6RS1FOXlMR1hITmdmaFRSWWIwS2RacjF2bkdTNmxndkZJbnc0RFYydlp3QzF3emhtT1lNaDVMZnhqNkh4M2pVaVlxeFVCVlFUcUNZSVdpZWJuSjZ5cE5OaXFMZnRyTVNMa0MzM3pYODZwUjRTQXV1TVlR0gHAAUFVX3lxTE1sUld4NG9kQnBPS0NhaVh2TkhFMS1JMlV0QUwxNFVWYnlmN3ZveU1FWm54ZjlFYjExMWxnX3BwNlN4OHRNUG9zcW1na2JRT19EaFIyQld2YWE3bF9aYnZ6VHhzbE15STY1b29hYTZJN3N6YjNoamEtcEVwNEllZjZhN0ZTUXFoeV9sRlhTTHhvd0Z4NHFLbGMxUURkNjJtUGlQaDItUkpid25tbWdsVDkxTHJtM3lPLXNfd0F1b2tSOA?oc=5",
+     "bn",
+     "বছর শেষে অযোধ্যা পাহাড়ে রয়্যাল বেঙ্গলের গর্জন! ক্যামেরায় ধরা পড়ল পূর্ণবয়স্ক বাঘ"
+    ],
+    [
+     "news",
+     "AajTak Bangla",
+     "https://news.google.com/rss/articles/CBMirwJBVV95cUxQRmdySGpHNDFXZGtuYmpJNE00clpCNTNPU0NkZVRPcXM3VTJFeXIwSm44aHdsM0Z4TXpqMmpmaWw0V05fYk1qaVY4UjNnWm40UkhUOHQzX3AzdXBWQjNnNll4OGdTMEdxcHFUaDVjdjdDN19hakhLOGhqTjRiY1ZXZllQVkVld3ROamZWcVp0VTlJNUJPaTI0SzR4ZGd1NEw0bmE5ZXRCNXpucVpvYko4WVp6cmZ1U1lMQWZKMzkyU08wWlZmOW5pMmhiV1NIQThQYVFCUWpjZkowS09SWXhWSlpVWEpxS0ZvbXZ1eGxmWmxsZGhsZ3RXUVl0U1VWdWJvenkwVUlxLVRaR3dMOWlSMFJFM0pzenRjN1h4ZXM3dV83UXYtczZzMUx5TDFiX1HSAbQCQVVfeXFMUC10NkJORWpCZVlBZzluYkN3dHJ4TWFDNmFrckpYeFhoUENiemctdDlDYjNEY1htMFJtQURUdnZadUpMYkVhdTdfd3lXYXdibjZmLWhXMnk5WEhjLWNsLUZreWc5RVBkbG5QbC03azVLdHlPMnllSURPNU5WTHpBczNOdUpkYnRDMEJXMnpSck9Hbjg3OWxlTEF6Qnl4VkxvbjdlMW5vNnd5elhBYnVJY2l3REdjcnY0U25TUFVuNEI1NThOVUNKSW1WUHJ6UFZ2UzlHdXNha0pScWhMUEw3cDhMc19wT3hSTVNiQ2pKZVBOYjNjTUxJQW5kRGprNFpvczRJZElucEhvY3J5RFp5RE1RTHh2Vm5VR0Rab1J0cFE3TFQ2bEJmMDg2RzBnWmJsaGZYVl8?oc=5",
+     "bn",
+     "Royal Bengal Tiger at Purulia: বাঘমুন্ডির জঙ্গলে বাঘ, বনদফতরের ক্যামেরায় ধরা পড়ল বিশাল রয়্যাল বেঙ্গল টাইগার; VIDEO"
+    ],
+    [
+     "news",
+     "Hindustan Times",
+     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQm5ocmZOZF9oaXZUUlp6TXFyOHY4aFRoYXZzQ18tWnRyN04xczlReXhJa0lidURKbWVKcU00Mmp4T3lVNy0tXzNuQU43M1lxQVM3YWNhWU1IbjB4Q2sxbjNhMXctWlUxYzhXWVFJbEJNazFjRGdBcFNUb2dUdVJabzZSbTRrSzl5UHB1X0E4a0VucVZjX3lxWXVpMVdrQlRVaGpWUHRCVkt5T20yRHVLYUhHdHNSRV9UQ04xQUN6cC00WlpPUUdwNFBxOEpmTnlmM3lmQ01JUEZTM3lyZ0R3V0ZNYjdtMHEzWC0zY01sUQ?oc=5",
+     "bn",
+     "পুরুলিয়ায় বাঘ? পর পর গবাদি পশুর ক্ষতবিক্ষত দেহ উদ্ধারে ঘনাচ্ছে রহস্য"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     5
+    ]
+   ]
+  },
+  {
    "id": "a14514dd42c",
    "auto": 1,
    "c": "राजनीति",
@@ -701,6 +1556,199 @@
    "hist": [
     [
      "2026-12-30T12:28:41Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "aec541de31b",
+   "auto": 1,
+   "c": "स्वास्थ्य",
+   "ts": "2026-12-30T11:24:37Z",
+   "l": [
+    "en"
+   ],
+   "t": "NUS के वैज्ञानिकों ने कैंसर पर प्रतिरक्षा प्रणाली के हमले को तेज़ करने के लिए स्मार्ट नैनोकण विकसित किए हैं",
+   "s": "The Indian Practitioner (अंग्रेज़ी) की रिपोर्ट के मुताबिक: NUS के वैज्ञानिकों ने कैंसर पर प्रतिरक्षा प्रणाली के हमले को तेज़ करने के लिए स्मार्ट नैनोकण विकसित किए हैं। मूल शीर्षक: “NUS Scientists Develop Smart Nanoparticles to Boost the Immune System’s Attack on Cancer”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "NUS के वैज्ञानिकों ने कैंसर पर…",
+   "en": "NUS Scientists Develop Smart Nanoparticles to Boost the Immune System’s Attack o",
+   "keys": [
+    "स्वास्थ्य",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: NUS के वैज्ञानिकों ने कैंसर पर प्रतिरक्षा प्रणाली के हमले…",
+    "स्वास्थ्य से जुड़ी बड़ी ख़बर — NUS के वैज्ञानिकों ने कैंसर पर प्रतिरक्षा प्रणाली के हमले…",
+    "NUS के वैज्ञानिकों ने कैंसर पर प्रतिरक्षा प्रणाली के हमले… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "The Indian Practitioner: NUS के वैज्ञानिकों ने कैंसर पर प्रतिरक्षा प्रणाली के हमले को तेज़ करने के लिए स्मार्ट नैनोकण विकसित किए हैं",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Health",
+    "#HealthAlert",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "NUS के वैज्ञानिकों ने…",
+    "स्वास्थ्य"
+   ],
+   "fmt": "डॉक्टर/सरकारी बुलेटिन के हवाले से 5 पॉइंट वाला एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "The Indian Practitioner",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUWVWSFhUOW1QaV84ek9vTEtnY3c3Nzh0OGJUd1QyRUJfSVhuM005RXFTaVZfejFtcS1aU1o2SUlUdlNZc2Yzd1RwRGsxNzhKTVFHZWhCRlFIcjFQdVA4NlpXS3JkazhfQzIyRXNUblh1Qk4tTEMtd1NDOXdyN04tbGxmYWJQd0VfcEc0bC1XNUJzN3BkcXdMd0g0dFhRcV9IV3dPRVB1WEdNVVNXRTlMZmtSang2cmhVQ0Z5dU1Tdw?oc=5",
+     "en",
+     "NUS Scientists Develop Smart Nanoparticles to Boost the Immune System’s Attack on Cancer"
+    ],
+    [
+     "news",
+     "Medical Xpress",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeU9BVHJwOEdfNDlhX2UyRzhEXzhOLTQ1bl9FWUV3T0Foem1sSGp0TTZub0JPRjlXS1VDeHFWUVFxNWdWWVRfdHV3N1V4anF4SGg3WDFOWV8tVlFVZjZKTmR1aVBhTTVwa2NPNklLY2o3RVpxVWM5d2VIWjd6TjJCdUJVWlJDWnhubUpRQVNDbXI1bF9KbHc?oc=5",
+     "en",
+     "Scientists develop nanoparticle treatment to activate immune attack on cancer"
+    ],
+    [
+     "news",
+     "Medical Daily",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbHltNzJLdC1QcC1KUkFTR0pxc1hDWFUzT3VTRXNGUXRBa3VDLU1ZVHEyaHNLYnN0TzZZS1czNWxIa21acEdXVFdybWRxMHRvaXN4U0QxV25vNGRWcTNQYWkwcjI5eGlMS2dyMW1HTzF5Zkw2YWQxX2RxOU1xS21JOEc1aWtKV3VRajJwQmI3ekI2OGti?oc=5",
+     "en",
+     "Breast Cancer Tumors Slowed in Mice After Nanoparticles Formed Inside Cancer Cells and Primed the Immune System"
+    ],
+    [
+     "news",
+     "The Pharma Letter",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmc5TFM2Znp3dmNEVFBuVWd5cXpNTVNVdXRuMXZEOEVBMDN2SEV2bnliVzVZbElVNTdPZkdiZU5xdXJyRnh5OGk4SkpFeTNwTUJZWks4ZDhjVkVBTXV4cjdIeGNhSFFrYWR6TDMtQlkyRjNxcDN6emhlUzRxUjJ3Zk5QT1VqSmlIX2taQldJdEtWQUU5dGdsck5xMDk0WUVUYVdfMjRzeUVJZnBid2o2M1pubkM0MW8ycWlobnZIcw?oc=5",
+     "en",
+     "Singapore develops nanoparticle treatment to activate immune attack on cancer"
+    ],
+    [
+     "news",
+     "The Straits Times",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1B5a2xTdkZDb1FrOUdPVV9fcTVhekN5b3oxWEZlSnRUUXQzSXdxeW9wNTJQUlRSV0tpaUZaY2NqV2IxcHBpaTJna2NDYk9KbzMwUUFWeF9uYVFLTXFIamNLUU5xS1Z4TXFaNFkyWTJJMkVPS3NOTTdpT2pVcGtqcTlSbW9QMTBkazNHb2Z5YzBpT18tS19vdi15aHBtbGZkejdMUk56YUlRMWJMVkxncXQ2eEdlX0dZZWlGaWRONzZ2bEpkaUNCazhwWWYzSUhoVDZYdm5Sc09sQQ?oc=5",
+     "en",
+     "NUS finds way to strip cancer of its invisibility cloak, allowing immune system to attack tumours"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a6cd5dc850f",
+   "auto": 1,
+   "c": "खेल",
+   "ts": "2026-12-30T11:22:31Z",
+   "l": [
+    "te"
+   ],
+   "t": "क्रिकेट के इतिहास में एक ओवर में 66 रन।",
+   "s": "Andhrajyothy (तेलुगु) की रिपोर्ट के मुताबिक: क्रिकेट के इतिहास में एक ओवर में 66 रन।। मूल शीर्षक: “క్రికెట్ చరిత్రలో అద్భుతం. ఒకే ఓవర్‌లో 66 పరుగులు.”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "क्रिकेट के इतिहास में एक ओवर में 66 रन।",
+   "en": "",
+   "keys": [
+    "खेल",
+    "तेलुगु"
+   ],
+   "hooks": [
+    "ब्रेकिंग: क्रिकेट के इतिहास में एक ओवर में 66 रन।",
+    "खेल से जुड़ी बड़ी ख़बर — क्रिकेट के इतिहास में एक ओवर में 66 रन।",
+    "क्रिकेट के इतिहास में एक ओवर में 66 रन। — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Andhrajyothy: क्रिकेट के इतिहास में एक ओवर में 66 रन।",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: तेलुगु मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Sports",
+    "#Cricket",
+    "#खेल",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "क्रिकेट के इतिहास में…",
+    "खेल"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Andhrajyothy",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWhkbnZDaUZBUnQzQklUNGhwZmVrSnQ0ZlVrY2JadkFrOE5mMkV6ZTREY3hVS2dzT3dINEVHLVBmMlhIRnpjMno0Q0pBUGs0YzRDdGxxcXdKVTczTzM2VXRvVjh4RmNCWTRHZEdHZzFwR0FxZTgzdW1DNVAzTVA4Z3VKREpIcHhiMHFYcGZ5UG0xb0RCVDJVMjFmUzYzeWRITkstSm9XYVFPY25ER3p0NVJ5YmRuVnc?oc=5",
+     "te",
+     "క్రికెట్ చరిత్రలో అద్భుతం. ఒకే ఓవర్‌లో 66 పరుగులు."
+    ],
+    [
+     "news",
+     "Eenadu",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZzFaMnRvYm1oVHl2TjNzLW1aNHN2bVMzcTVBNmg2QUw2alBuQkZHOTVpUVNYZVhuZGJFZ3JxQTZEVFFwZEtrQTlQbTlnWmJSTUltMXFvZ2FuZE5mWnRFbHk5VENQWVJ5TjlIQzBDRDBnXzFSTU1NUll0U294NkZSRS1jMlQyR1RpLWw4M2ZURTN1VWx3T1R2cEF0aWU3QXdHYmVzVWFNSTlUcVJzanlUZ0t2bmQ3SU5HV1RyZzJSY3V2OGs?oc=5",
+     "te",
+     "Namhey-Mittal: ఒక్క ఓవర్‌లో 66 పరుగులు. బౌలర్‌కు చుక్కలు చూపించిన 14 ఏళ్ల కుర్రాడు"
+    ],
+    [
+     "news",
+     "V6 Velugu",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ1pHeU5BTHM4alJ5d0dYOWNtZEFFS19CQUhTTEdxMHE4VDBQdVE0YS01M0wyeXFieFJBbUhWMW1BTUZHUGQ5WTgxak5DMTFyNVV3cWp3Ml9wcFpacHRaVjVHV1dLVEFIZ1NwOVBKYzhBc1RzMzVUUWFBWGxUTm5mX0ZHbzIyN3FyTE5wT3VGLTRZd25QMGxjTWhvM0M?oc=5",
+     "te",
+     "6 బంతులు, 8 నోబాల్స్ : 7 సిక్సులు, 4 ఫోర్లు. ఒక్క ఓవర్లోనే 66 పరుగులు!"
+    ],
+    [
+     "news",
+     "NTV Telugu",
+     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEdQWmdodU9ZOFRQYi1YZS1wLUtqSFVjLTVzclQ0SUc3aXFfMUlka2h5cWswSzhwbHdmS3FrTUphNEdQVEVTaDVTaEQwaWFrYWRjRDFZUkRYdWhWRG1hdVRsVWhSbEg1emZQNkVfejNMRG9qcUx5N25QaGkxUk9yWUNwUnU5Q2lmTUdnU29YcDBsQnk0OC1wbU9mSzBfdzg0aWpwMmlSXy1WZ9IBrwFBVV95cUxOZldjblJGeUc5d3A4UG9BS3Q4VUV6VFNHSGdNZ2pOOHR6VW9MWk45aFB5RE5YT3BwSS1GX0U5eEVjMW1RbWJ4eWFubW4xZHdjSy1yMDZaaGYtUk5VMzV4Z1VJckEwMFpZcy1MaGdxRk1mRW1QbUdwemcyQXVlTFR3TVo0ZE0zak1oOHduVDQzRHJRcWdtaDRSOEdkdXVZVjR1dG1sY1YwLWlkZXNCRXVN?oc=5",
+     "te",
+     "Namhe Mittal: \"వైభవ్ కంటే చిన్నోడు\". ఒకే ఓవర్‌లో 66 పరుగులు బాదిన 14 ఏళ్ల కుర్రాడు."
+    ],
+    [
+     "news",
+     "AP7AM",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcUtZWjgtUDBOWG9tQ0NJY1lCVjdkT1RGT1BMeU9jRUQ0VThfVXFtb2hEMFBBaVFsVGJVa1dOaDRJT1lxNXh5c24ycmxMRXZaa2piSmY1elBHaXRRTmdMbGdHcGFqRHg1SFZTWnF0QnlJa19nT0thb0xhazBqUVZBMmZxbkxPT1ZzdWgxcmsxV1JyZF9vNGdNbGJZV0RpV1BkblRaR3NXYw?oc=5",
+     "te",
+     "బాబోయ్, ఒకే ఓవర్‌లో 66 పరుగులు. కుర్రాడు కుమ్మేశాడు!"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
      5
     ]
    ]
@@ -996,6 +2044,234 @@
    "hist": [
     [
      "2026-12-30T12:28:41Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ac7e4d3139e",
+   "auto": 1,
+   "c": "अर्थव्यवस्था",
+   "ts": "2026-12-30T11:09:00Z",
+   "l": [
+    "en"
+   ],
+   "t": "सुमितोमो मित्सुई भारत के यस बैंक का नियंत्रण अपने हाथों में लेगी",
+   "s": "WSJ (अंग्रेज़ी) की रिपोर्ट के मुताबिक: सुमितोमो मित्सुई भारत के यस बैंक का नियंत्रण अपने हाथों में लेगी। मूल शीर्षक: “Sumitomo Mitsui to Take Control of India’s Yes Bank”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 9,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "सुमितोमो मित्सुई भारत के यस बैंक का…",
+   "en": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+   "keys": [
+    "अर्थव्यवस्था",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: सुमितोमो मित्सुई भारत के यस बैंक का नियंत्रण अपने हाथों…",
+    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — सुमितोमो मित्सुई भारत के यस बैंक का नियंत्रण अपने हाथों…",
+    "सुमितोमो मित्सुई भारत के यस बैंक का नियंत्रण अपने हाथों… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "WSJ: सुमितोमो मित्सुई भारत के यस बैंक का नियंत्रण अपने हाथों में लेगी",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Economy",
+    "#Business",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "सुमितोमो मित्सुई भारत…",
+    "अर्थव्यवस्था"
+   ],
+   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "WSJ",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1FGRkF1bXdnNG9wbWxxZE93c1ExSVFKdkxrVkQwY1RBSHZrT2lpbTRaTnNjMGVwd0hOa3BSSzU5NWFPUnBGN18tZXVIeENaNmIwYUN2b2lnb0VYckdyQ2pfelctb2FYY2puVVNGYldrRC1QT21xSkE0eDREYjBEdnJNU19tVXpKQVVxV21xcWc0TlNZNUwxc2dnMA?oc=5",
+     "en",
+     "Sumitomo Mitsui to Take Control of India’s Yes Bank"
+    ],
+    [
+     "news",
+     "Business Standard",
+     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT3hVT0ViYndqbjlUVDVYQ05PNjFza2xoVDFmc1dWS0MwU09PMFNtVVNIb0hyd0x6cE5pRzJDUGJuMjhCMG55dzJIVU5vSjJJRHhuRFczWVJsUU5JRjh0T3o4dWNtSnkyYXlFc0lJbTNwQW1iR0xfTUZFTVhpWklqemtHanpMbGR0TTdwRURHeF8xdmdQV2Y2NGQ2eU1IZXZYM0MzUERxQkVULVFjMmRKMVZfWHhUQ2dhQnNEcDZlUHNPQ1hUNktxaERZY0ZUdnhNdzZSQjVRWVdqaUxFNTBNTVlFMWQ5RTgxUVFDR2FwZFlYZw?oc=5",
+     "en",
+     "SMBC to acquire 62% stake in YES Bank in landmark $7.5 billion deal"
+    ],
+    [
+     "news",
+     "Telegraph India",
+     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWm12ZmkyLUEyVHN2NERjVTNCWWNNRGpfRmRTX25oRGRMNVU0MlptQnZuLTZRaHlLbXFoNm9zc1BRdWkxYjE0cGZQeFYybmNjc2NNOWRaVnk0TnFJbnd5Q2FZeHY2d2l4NUZPdUlOMldYdG1YLXFsaW9LVDFJQlZpNU95blF5V090bGY1ajhuVnNDdm81RkdvajJWQVlVYy1NMERIakZNZ0k4eHMxdm9xSXg2WkFuTHBBSlFiYmR1bTd6Q280d0Q1R0F5dVNjMzVVNUF1OTNTMVdwY0FwdmxWc09Vb2RDcm9yZnhpeTVhN2VzVVQzTFHSAfsBQVVfeXFMT2J5Vzc5dEJjY25GZ0c2emxOU3JhdllxREZwam0tZGdLVzdpcktaMUJCWFdzVlZkRkRSSkxOZE5saXhiSnZ0dmlXdUxubllyZmhaUFdxY3RNZ0hVVXU0enhaMjZFLTFNbjU2SG91bjdmVWIwR2pmVlNMTDAyclVTUGdGcFBjaHNQd0w4enNPbXZncklhdDUzbVo1d3owUGNDZVNfcnJydXl2SXVQVjlidDF2OGdkVW5DUE0yWnZhVExNaGlxbUFfRmtac0JYSXo4bzhYVHctUmNiODQ1b0Z0ZHhqYl9uZ2N5YXdkR1J0aXZRMTlFcnNwSjhvZzg?oc=5",
+     "en",
+     "Japan's SMBC to become Yes Bank promoter with 62% stake for Rs 53,180 crore"
+    ],
+    [
+     "news",
+     "bfsi.economictimes.indiatimes.com",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaEpWTjdwaTQtenlqakZGMk45TTBFc3VwaXp6RDBJZFFyOGN3aktzX1V5THFIVTk2VWZLYV9qZVR3bnZaU2t1OTItRzJWZlV1bXFnM3FJRjZaRDhRNU9tWjYtSHk0N3JyVUdwVHdEdndTTXZSVGVRQ0w1eW1tOXl2Sy1JRWxtTjM2YUpLTEpsZG5pdEFoUFNRaDgwZ0M2a2g0bFFNdFQ1SUYycWd4RVhTelpEQmVLTlVaR093SmZSWkdaN3MyUVlzcS1SU293YlB6dXREcnhGV2VmMV9YRng4N1Vn0gHnAUFVX3lxTFBzMEVpbHlGbWoycTB2cVlrcDQ1bFhac2owVlZBMTk3NjAwcExQREVsSXJSdHNna1F3dVBtTDF3dXFneDVZdEpFVEQxZ1dNV0IwaU9QdUFQTGF0UFVUZjFpSUx1MXZxblRXX0FXeUh4ZG5DTFFJM1FSNWU5MExqSW5TaE43ZFItekxSQWRPUExJT2cyeVA4T2dFU3V5T3BmX1puazNNRTlKbm9NZHNrX1BoY0FTUHo3X3RjUUtLSm5HaUtvN2gzOU50RHZkQlM3TjNFczZxRDBDTGRWQ0pYU2doY3otal8wWQ?oc=5",
+     "en",
+     "YES Bank board approves up to Rs 53,180 crore investment by Japan's SMBC, targets 62% stake"
+    ],
+    [
+     "news",
+     "The Economic Times",
+     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2RrTEszWHc1N2pYWWVCaGJWY1ZGM1c4NGd6eWduMm5BOEE3R0pESFZSdmFXdWNoZ2hudmE4bExKaEkyOFhRMmJUcGQ2U0JBRlhKOGVCZDFpRGRVZnIyVmhBTUZ0dWRuNzlYdXJZRC1nN3luUW1zczlqbFd1cVMtZWswSkRLVUt1LWwwQkdDV0Jha3FtNlF2bVZRN19ITkxLN0hzYkhtMnpnY0hiM21YbDJFNXh0X3pFd2lmSVYwUzNkYXVpYlFGclFOSVNWQkxHQzFzcHp3N2laRFY0RlpEYjNTSUhRZjI1ekhOVkdRYVp2MmtSdHfSAfsBQVVfeXFMUGRwSFE1cW9HeTJMN3Z4QW83dThCQ1NKX2hFYXF6Slp0YjBXNUJCdXJ3bHZmT3gwTG56Y2lzTk95ejAwSDQ4c0dCX0lYLWVZMlI4LVF3SGh5a0N2eFItYW1paV9VS1ZWcXhIem1fdWtfbmFieTFOOUVwQ3VfSDlFWDAwNW12OGJNMGFOT2I3YkstdGZfYlVueTB3eFNieUg1ZHNpY0RZem8tS0FGR080bFNiUjJGbkRsSTgyaEt2RWJUOURWZ0NEdUlkMG5lMjIzTXNhYlhMZThvcTJOaE1hUGE2OS16VFhydzNQb3dxN19VQlFENVRQemlTSjg?oc=5",
+     "en",
+     "Rs 69,928 crore deal: SMBC to take control of Yes Bank, proposes open offer at Rs 22.1/share"
+    ],
+    [
+     "news",
+     "CNBC TV18",
+     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMmp3aGZ0M2RaMjZXOGM0QUhPRXBtdDJnQmtzbHpTejVaVkxFakFLN0FvZ0otaFZpWDdjdzhYSnA3Qy0wUWRmRlVxYUFQaWJFa1pmcE9xM3lHc2hOcGtCZ2lRZjhhM3BwN2tlYmFDdlVhUFRJQ1ROZ1EwcHUwMnZMUnVIazB0cG5maVBmYXlFWXlDeWNCYUZ6RDFTTnJBS1JOemU3MWRtcFh5dmF3c2pUV2tkNWx4alFDdHJQTDc0MkZ5dURoU2tidjJNWF9aQlZrby1CUzg3Z2p3cUp3SzVwUjFsWHhmRkNJc1dYSXBaME9fVzFU?oc=5",
+     "en",
+     "Yes Bank board approves ₹53,180 crore SMBC capital infusion; Open offer price at ₹22.1 apiece"
+    ],
+    [
+     "news",
+     "ANI News",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZGtITTJJSnZoNS1GY1VkOGo4R0VYdUdiZEFNUUtueFp0Vzlmc2hxUmpUZDk5UzMxamdsc2p2NTJKTW9WdmhiemFud09QczNKT09wTGRacG1JeXE0dmo1bjRMaEVkQ0lTRTQxQ3Q0MXdVbzdZU0NRMnRQY3BvVUlZVVNIWVFVbGxwUnd2YU1EbEZvUTM3V1RlSk4xS3FmOFU4V0htTWhjbkhoV1BjU1FybUhuVWJPaERTYUhWTzhMRjFrZTVQRFliQW5aWGh5Q2tYRm10VW1B?oc=5",
+     "en",
+     "YES Bank board approves up to Rs 53,180 crore investment by Japan's SMBC, targets 62% stake"
+    ],
+    [
+     "news",
+     "ET BrandEquity",
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQlRCNlFwSTFRNjdwcU5melp6a0IyQUktLTRxTGdaaWUzM3owbkdNYnBOOVZrRDhDbTFTMG5NUUVyeG1sVDlCeHA4MVBkOUlnbWpqRWhaTms1VEpZazh1V2dfS0o5SGtRQ0V6am9QSXNyS216VERKZmpaODc2VnR5WG8tbG9MeUIyX2dBM2RzNkZmWE1LWnQtanNvUHFnbVhLU09ZNHVUVGRDYUhIVFNUYk05cGV6UkxrT0tCR2hRZHRiZTRQd01aODRXZVJaMl8ycFVaRURFLVBtb2dZ0gHiAUFVX3lxTFA4Z2pkZjdGbDFxaFJGa3lIMmd6Mk9OZTZPcTBzbWxIYnZYa2VUVllibHlkR0JTVXQtV1VoMFk4dEV2R3BPZ1dJLVljN3FkangyeDdXcnhhbHhPVGZ5SktTdU1qODBYM3hCRm84bWVuamZDM1FrX2lfaXRwdlY4RVN6VE02RTRQWFJhQ050X1dYcDRqZVR2MEhMOVg5UDN2cXVxR2pVRThacGFGS1RlV3o1NERsU1dlS1BiNlFYRmhlUDAtRjY1SEFPWnU0VDlhQ054WjEtQW9QdjhHa3JWaW1yQnc?oc=5",
+     "en",
+     "Japan's SMFG confirms considering additional stake in Yes Bank"
+    ],
+    [
+     "news",
+     "rajasthan.economictimes.indiatimes.com",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOelhpdm05czRTOTNuQ2lNMXZyWEpWUU9YZHJ5NDdiS3BGeGZkU1htLUVfWUhYRENXT2lOV3ZYZFhQdGtyYXZxcm1hTWJtd0wxWnZ2Mzdvd3N6dkZhdVctcGtxcTgxR3hucHZWSW82QnlabHN2NEcwS05uNXNQQTd5V0NSSUhmZXBKSTM3bG53d1pqRVJVMGN3QXJCT290bHU1VS1wdXVoeFdVZHpZUjI4OTJMODJQNVZwdGJEVllJWUxuRl8xVXpZWExMc1hjUWp0ZE1FM19R0gHbAUFVX3lxTE1HQ2VCTEJyMnViVUxwcEpCYjdTTzFQWFdrY1JPa3hMZXZFYXMwYUlPVFN5LV9LMGpXR3EwZ0VCbXJReTJUVV9xaDlhYjQ2WlA5OUVmaEExa2dUZnNNWDdJTmxIMDJMRnBQMm1DS1YyaWtGUVBRWi04bzZZUXl1aFh5eW9XeUxzSU1waS11WDBaYlJoY0xLMmVKc3F5NERDTGE5QUJuYUVLaVBWMk9naHVQcDZNeXhMU2FfRnJNTU5jSHlDYmRiSlplZjI3S3cyT2JnSElTMEFna0pXWQ?oc=5",
+     "en",
+     "SMFG weighs open offer to lift Yes Bank stake to 51 per cent"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "9 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "9 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T11:45:33Z",
+     5
+    ],
+    [
+     "2026-12-30T12:28:41Z",
+     7
+    ],
+    [
+     "2026-12-30T13:44:17Z",
+     9
+    ]
+   ]
+  },
+  {
+   "id": "affc19b2aef",
+   "auto": 1,
+   "c": "अर्थव्यवस्था",
+   "ts": "2026-12-30T11:02:53Z",
+   "l": [
+    "gu"
+   ],
+   "t": "2026 में बैंकों पर साइबर हमले दोगुने हुए: 384 मामलों में ₹419 करोड़ का नुकसान, 1 जनवरी से RBI के नए नियम लागू।",
+   "s": "Divya Bhaskar (गुजराती) की रिपोर्ट के मुताबिक: 2026 में बैंकों पर साइबर हमले दोगुने हुए: 384 मामलों में ₹419 करोड़ का नुकसान, 1 जनवरी से RBI के नए नियम लागू।। मूल शीर्षक: “2026માં બેંકો પર સાયબર હુમલા બમણા થયા: 384 કેસમાં ₹419 કરોડનું નુકસાન, 1 જાન્યુઆરીથી RBIના નવા નિયમો અમલમાં.”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "2026 में बैंकों पर साइबर हमले दोगुने…",
+   "en": "",
+   "keys": [
+    "अर्थव्यवस्था",
+    "गुजराती"
+   ],
+   "hooks": [
+    "ब्रेकिंग: 2026 में बैंकों पर साइबर हमले दोगुने हुए: 384 मामलों में…",
+    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — 2026 में बैंकों पर साइबर हमले दोगुने हुए: 384 मामलों में…",
+    "2026 में बैंकों पर साइबर हमले दोगुने हुए: 384 मामलों में… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Divya Bhaskar: 2026 में बैंकों पर साइबर हमले दोगुने हुए: 384 मामलों में ₹419 करोड़ का नुकसान, 1 जनवरी से RBI के नए नियम लागू।",
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: गुजराती मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Economy",
+    "#Business",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "2026 में बैंकों पर…",
+    "अर्थव्यवस्था"
+   ],
+   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Divya Bhaskar",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVUg5c05kUXpSOUh1LUNUUlg4WUE5em4xbFFxQ0tWV2pIVV9IT2RpM2hBLV9HQWNRZHNRQVZkSVlPeXBLUVIwalVBRHFib3A5OC1zSF95TG40M3ktUFpFNFV4WGR0TXlCM19jMHctMHdOV1Fza3VEbXJ6aVhxaVdaU2YwU3lDbzlYQTlwNWZFUExvVU9YOU9JS0QtTXNtbU3SAaQBQVVfeXFMT3dGQkdRTEgwdlNYU1h0aHRuLTAxYUlMSlcyeVY1UTdUSW1RRU9qTkc2MVdTSHBmdW1lN08tOC1QNkQ2eHZMSnRzOGRuQnM4QXg3WVViNGhKUGxXaVJaSnh6TTJYVHBCaXk4Z05BOHhJYUZhcXQ1UFhiYjI2U2NUZ0NDVmlQNlNaVEJxTzZfSTBrN2toSTQzT011anFoZzdJeVRIQTQ?oc=5",
+     "gu",
+     "2026માં બેંકો પર સાયબર હુમલા બમણા થયા: 384 કેસમાં ₹419 કરોડનું નુકસાન, 1 જાન્યુઆરીથી RBIના નવા નિયમો અમલમાં."
+    ],
+    [
+     "news",
+     "News18 Gujarati",
+     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZlY1Z2V1T3VGUFphM05yN2FqRTBhOEdIcGtPV3Y5d0JZM2RZc3hLYkVjR25ZQjlEQjF0MEU3czdaMzdvX3R3NkpveHJaRDRuYlV3X2FQNHRMbkhqOWc3YjhPQ1hrcTRtU3Yyd1hBT2xZOXhlemxDdHl3dnExVGhNR0cxYzJocmJPSFpoX0dIUFZMNUJEY05vN2ZNb2dpSm1rOUEwMVlCUjA1Y01JOGZ3b01XSVdTVXJkMFdaelZFWTdhN0VieVRINXJseWx1cTJvZHJnZkdrZGxVSTJMaHFHOUlsS25FWl9aZXNzR3NBQQ?oc=5",
+     "gu",
+     "Axis બાદ હવે બંધન બેંક પર સાયબર ઠગોની બગડી દાનત, બેંકે ગ્રાહકો માટે જાહેર કર્યું મહત્વનું અપડેટ"
+    ],
+    [
+     "news",
+     "Gujarat Samachar",
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMUYzMkpiVmdoTjNzbDRfeVNFWG8wRUNPVTVZdW1aMm5hSkxFYUNOTGI0dmtRbloxQ0JTOTQtbDJndTU3dVhIZkR0VGk0WEtELWJsVnRKbGVSOV85MXlwWldobHBNdG1SckV3S1M4TjNfTkR2OC1qMWNaME9tZ1JleUFMRW9kajdMSVJ1S3NwWjFEcmhHUU9aakMxMFMzZENyUDBtTEQyNUdOOVdiTXlsNU43Yko5V19VLXpOMlJ1WVRRVnhkR2dpTmR0Y1BVa3ljR25NUFhXdnI?oc=5",
+     "gu",
+     "સાયબર ઠગોએ બૅંક ઑફ ઇન્ડિયાને બનાવ્યું નિશાન! 67 એકાઉન્ટમાંથી ઉડાવી દીધા ₹5.22 કરોડ"
+    ],
+    [
+     "news",
+     "GSTV Gujarati news",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd1FteHNERXJFck5OdTRfRGdtRUx3d0hnRDd6ZmFIdkhuSHN2SHB2eUQ1X0hDTHlwMEZFRFZrckpvdzJwVkc2bE1GTlpVOFdBdkRxWjI2Vm1RYVZucjRvSGZIMWo0QTl2OThnN0hmdVUxa3l1bnBQeEl4NU1NUWdtUXZacWQ4X1FpOWk3OC0tY1ZxOE5yQjJ0Z2hBR1RLR2FUYXlSMElwTFhwajJZRkJCekEzQ3ZNNGpLUk9wQ2hseXpEZlNKc1AtZQ?oc=5",
+     "gu",
+     "દુનિયાભરની બેંક-પેમેન્ટ કંપનીઓ હેકર્સના નિશાને! 14 દિવસમાં ભારતની 9 મોટી બેંકો પર સાયબર એટેક, લાખો લોકોના ડેટા પર જોખમ"
+    ],
+    [
+     "news",
+     "Abtak Media",
+     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYmRHcXA4YmFtMUgtN2Rma3NjVy1TVmpUWmdvZGd5Q091TWZ1ZGtqM3pyMUpTekVnT0VCeWpaaGdoREF2TFVSOXlYX3E2cmZCeG1NUDh0MWhDb1RJX3ZfNmJlN3ppTUJPSFM1VmNYMzJjem1EQ2I5SkZFZHlpQTRJSEdrTTRtbzBUbDNZV01ZcDhPUU5yZTZZWmstUWh4XzEyLWM0cGxIcm9JSnc3UmMtcGRkeV9CazhkMWxpRHM3cXVtLXYxMUNDNW00bFVGTk02Qkxub1hXOThPdG5wTjA3OXZEM000a19Pd3NMeld2ZXFoZEd5RWNaNw?oc=5",
+     "gu",
+     "AI આધારિત સાયબર હુમલા વધ્યા: બેંક એકાઉન્ટ સુરક્ષિત રાખવા ભારત સરકારની ચેતવણી, CERT-In એ જાહેર કર્યા 6 મહત્વના નિયમો."
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
      5
     ]
    ]
@@ -1478,113 +2754,6 @@
    ]
   },
   {
-   "id": "a24e5973eb4",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-30T10:28:51Z",
-   "l": [
-    "en"
-   ],
-   "t": "फ़्लाइदुबई के को-पायलट पर यूएई में हत्या की कोशिश और विमान अपहरण के मामले में मुकदमा चलेगा",
-   "s": "NDTV (अंग्रेज़ी) की रिपोर्ट के मुताबिक: फ़्लाइदुबई के को-पायलट पर यूएई में हत्या की कोशिश और विमान अपहरण के मामले में मुकदमा चलेगा। मूल शीर्षक: “flydubai Co-Pilot To Face Trial In UAE For Attempted Murder, Hijacking”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 6,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "फ़्लाइदुबई के को-पायलट पर यूएई में…",
-   "en": "flydubai Co-Pilot To Face Trial In UAE For Attempted Murder, Hijacking",
-   "keys": [
-    "राष्ट्रीय",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: फ़्लाइदुबई के को-पायलट पर यूएई में हत्या की कोशिश और विमान…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — फ़्लाइदुबई के को-पायलट पर यूएई में हत्या की कोशिश और विमान…",
-    "फ़्लाइदुबई के को-पायलट पर यूएई में हत्या की कोशिश और विमान… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "NDTV: फ़्लाइदुबई के को-पायलट पर यूएई में हत्या की कोशिश और विमान अपहरण के मामले में मुकदमा चलेगा",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "फ़्लाइदुबई के को-पायलट…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUV9oQUp0Qy1yZ0toWDBxVEIyajNBeWN0dTVRWDUxOG5FVlFBQ0N4QzFuNWc4M2YwSW1tNUZnSHFGMUxjNW9XeUxndGRMYWw5U3dvSHFXcy0yamJud3J2Q1hXR3hDb1poMmNSb2ZxLXJzTUhIUHZSS2E0RXNnUXowU0syeGM5dEZYcnpKRml2Qk5La2xSdG9YYWdkT3p1b01nNWtjLUc1T3VjdjZPY3Y5dlpCVHNnSGV5ZXhIdmFLcVRacnBqNjRKcC1PbzBweVptbGo5Yg?oc=5",
-     "en",
-     "flydubai Co-Pilot To Face Trial In UAE For Attempted Murder, Hijacking"
-    ],
-    [
-     "news",
-     "The Times of Israel",
-     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tZmZYQVA0UFJZbWZGcnFnTkh0OHhJdDA2ZWY5cGZ5V2Frdm5sNWItX3NmVFExMmhSbnBHVlJwWEpSWFZXRVlSOWUtc3NnQW83aVZnMnFfUE1DM0ZYZ0w4SmtDUWgtSzTSAWxBVV95cUxQal9pSUJtbDdxWGh1UGNOWXpBNDYwOUtzUTRNLVhSTUxkMV8tS2FZRFF1TGJiaGN5Q0dNX29TMWh2YW82UjlpeXRGTHI0TEZzd2RDNTM4bFJsbEpEeUtkWFNWWEg0bVBfS182RjQ?oc=5",
-     "en",
-     "UAE orders terror charges against copilot who tried to hijack, crash flydubai flight to Israel"
-    ],
-    [
-     "news",
-     "Telegraph India",
-     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOR2w2b0hrUlBlWjFWWG5neU1xS1BRUGdtRjJuWTY2WWo3UE9TZTEwV2xtYktTWXA4ZmI2WWFOQS04Q1o3OVNwWlRYT2ZsTWw3MVNKRHlJc2w5NEJXMjNTVTJVLXVkUFZaNjlCNVRXbnhCWkNFdmZtUGFqVWtIUXBRWXRGNlZpTUZ4NFRRWVlQMWh2anR4RE9KdEJIYzZVZmpXbnZOd3dXNzNWQXl2ampXOWxrWFl3T2ZSTEVZZ0NlVUFDaUR6QXROOFhpbTLSAdIBQVVfeXFMUFRWUUxCVzRESXd3ZnFMdThjcDFzZ0J2MzcxeU9uZUNBb1BtbXlQeXQ2aTB5ajBtMzkyYzhsMHpDcTRreHVNSHhHSklKVUhZTGk1OEIyWGxhdFFBckY3TXJxTmJTejZ3eHM4aFkyakF4d1RRTWIzMGJFOWRRS3ItbFNoNDdmZHh3UlJGclNJMkY2ZjNPT185V0hCNVEtSzBya1FyN0NEYkgxdXZudjFHLUMya1hqSFg5RHJ6ZzFhU1lnbGdRS2RQTFVpOFlSTVdnZ1Jn?oc=5",
-     "en",
-     "Flydubai co-pilot faces terrorism charges in UAE over alleged plot targeting Israel"
-    ],
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVWtwRUowT3dYMXBlczJjVnltRGhHU2pwWlNzOUE0cHV1bjZSeHpWSEZkUHZ4ZTZxNjRuNjBiWUZVbUxTVGxVRnp0akdha2xlNFBQQ0hhakdJRVZvUldZdFFycE1pVHNOVThfdTBvRmJXd1BYY2RMRFlzWExZUHU5elFtczdOMjdUa2xDcU1FMHFRZjEzX1ZUck9vZFdaNjB6S1JzS0hnM2VXYjQzYzRSNjJVV1R1ZTNDdjF0VVV0dDBDMWpNRjBrUWV6ZDZwWDNpbjI5VjZHOFpZYVhqTjhBT3dNYlc?oc=5",
-     "en",
-     "UAE orders criminal trial of Omani pilot for hijacking flydubai flight"
-    ],
-    [
-     "news",
-     "Khaleej Times",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM0JhMWdKVEZfMGpoVjdVODV2ZUt3VTVNcUljeDZhWG9rYmNqWkNzMEFNZzFCMml6WkVWdkpwRkluV1NCMzdmc1FSY0ZSME9IX1Z3S1VBcGVUNm9XdFN4U2hTYUY1bF91YVVGR0tkTDNiR2ctY3lZclNBSUtVLVN1VElKNlVxYW9RNjhyRDZLNHhvS0NNRGlmNXM2SdIBowFBVV95cUxPakM2VzJjSGtRQkVDNllwcmVPb0lIZ3ZDT29XaEpwcmhscWNvcnd4NWZxbk1haldIUkpwaXhHZFdPeG9OeHhtSWkyZkV6VHBLZ0Q5elg5UGlOS05qSzhkajc1eXdCSXo2VHlnTkNQN3pXcVlIVjAzY3lxb2JUVlJhQnlnRm43QWJkczZEY1FMZmY0SWgxbVlpanFKM0NOMERVWXBR?oc=5",
-     "en",
-     "Flydubai hijacking suspect to stand trial on terrorism charges"
-    ],
-    [
-     "news",
-     "Gulf News",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOakJkbEdKVHlwRk1DZ244M3UtTGV3cXNwQTRxcXdQeDNEWVg0MTdacmV4NDhSb1ctVU9zZE9NZVdqV2JUcWVsLVYtTkE5OVhJSUJlWFNrdjhhOS0waXBtNFdVdlJWNEVDemdTcFg1cERzZHgwcFZsYnBZeGFPdnFsbkFnRWxJQzYwcGNJTWFWN3BfVjdheGlCWFNVMFRaOXJDam9sMVRKdmNSakxQaTNOSko1U0HSAccBQVVfeXFMTkFUTUcxRzRQTmdUOVA2Z0c0UmRybjV0bjJSZVF3T3BHM29vdUJUSV8tbG1OSnpSRDVBRzBINXR1WUxoTHlrYkpxMFFRZzVMeDVIQVVHVzNoaWNMQ3FOWndXMC1Rc1g2aFUxYnk0aGI1bUtzc0hrMmk5c0ZLM0czem91MnM5bHFfTFhFd0FmN1BqTEpDTC1TY2NhNlVuOVlZTjN5Tzh5MHdvaVB0b090alZ1aUhlOVZPRjRRMDMyR3NvZG81QlJWWQ?oc=5",
-     "en",
-     "UAE orders trial of flydubai hijacking suspect over alleged terror plot"
-    ]
-   ],
-   "e": 95,
-   "sig": [
-    "6 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T11:45:33Z",
-     5
-    ],
-    [
-     "2026-12-30T12:28:41Z",
-     6
-    ]
-   ]
-  },
-  {
    "id": "accb013d9c7",
    "auto": 1,
    "c": "राष्ट्रीय",
@@ -1745,120 +2914,6 @@
     [
      "2026-12-30T11:45:33Z",
      5
-    ]
-   ]
-  },
-  {
-   "id": "ac7e4d3139e",
-   "auto": 1,
-   "c": "अर्थव्यवस्था",
-   "ts": "2026-12-30T09:56:54Z",
-   "l": [
-    "en"
-   ],
-   "t": "येस बैंक के बोर्ड ने ₹53,180 करोड़ की एसएमबीसी कैपिटल इन्फ़्यूज़न को मंज़ूरी दी; ओपन ऑफ़र की कीमत ₹22.1 प्रति शेयर तय की गई",
-   "s": "CNBC TV18 (अंग्रेज़ी) की रिपोर्ट के मुताबिक: येस बैंक के बोर्ड ने ₹53,180 करोड़ की एसएमबीसी कैपिटल इन्फ़्यूज़न को मंज़ूरी दी; ओपन ऑफ़र की कीमत ₹22.1 प्रति शेयर तय की गई। मूल शीर्षक: “Yes Bank board approves ₹53,180 crore SMBC capital infusion; Open offer price at ₹22.1 apiece”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 7,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "येस बैंक के बोर्ड ने ₹53,180 करोड़ की…",
-   "en": "Yes Bank board approves ₹53,180 crore SMBC capital infusion; Open offer price at",
-   "keys": [
-    "अर्थव्यवस्था",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: येस बैंक के बोर्ड ने ₹53,180 करोड़ की एसएमबीसी कैपिटल…",
-    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — येस बैंक के बोर्ड ने ₹53,180 करोड़ की एसएमबीसी कैपिटल…",
-    "येस बैंक के बोर्ड ने ₹53,180 करोड़ की एसएमबीसी कैपिटल… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "CNBC TV18: येस बैंक के बोर्ड ने ₹53,180 करोड़ की एसएमबीसी कैपिटल इन्फ़्यूज़न को मंज़ूरी दी; ओपन ऑफ़र की कीमत ₹22.1 प्रति शेयर तय की गई",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Economy",
-    "#Business",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "येस बैंक के बोर्ड ने…",
-    "अर्थव्यवस्था"
-   ],
-   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "CNBC TV18",
-     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMmp3aGZ0M2RaMjZXOGM0QUhPRXBtdDJnQmtzbHpTejVaVkxFakFLN0FvZ0otaFZpWDdjdzhYSnA3Qy0wUWRmRlVxYUFQaWJFa1pmcE9xM3lHc2hOcGtCZ2lRZjhhM3BwN2tlYmFDdlVhUFRJQ1ROZ1EwcHUwMnZMUnVIazB0cG5maVBmYXlFWXlDeWNCYUZ6RDFTTnJBS1JOemU3MWRtcFh5dmF3c2pUV2tkNWx4alFDdHJQTDc0MkZ5dURoU2tidjJNWF9aQlZrby1CUzg3Z2p3cUp3SzVwUjFsWHhmRkNJc1dYSXBaME9fVzFU?oc=5",
-     "en",
-     "Yes Bank board approves ₹53,180 crore SMBC capital infusion; Open offer price at ₹22.1 apiece"
-    ],
-    [
-     "news",
-     "Telegraph India",
-     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWm12ZmkyLUEyVHN2NERjVTNCWWNNRGpfRmRTX25oRGRMNVU0MlptQnZuLTZRaHlLbXFoNm9zc1BRdWkxYjE0cGZQeFYybmNjc2NNOWRaVnk0TnFJbnd5Q2FZeHY2d2l4NUZPdUlOMldYdG1YLXFsaW9LVDFJQlZpNU95blF5V090bGY1ajhuVnNDdm81RkdvajJWQVlVYy1NMERIakZNZ0k4eHMxdm9xSXg2WkFuTHBBSlFiYmR1bTd6Q280d0Q1R0F5dVNjMzVVNUF1OTNTMVdwY0FwdmxWc09Vb2RDcm9yZnhpeTVhN2VzVVQzTFHSAfsBQVVfeXFMT2J5Vzc5dEJjY25GZ0c2emxOU3JhdllxREZwam0tZGdLVzdpcktaMUJCWFdzVlZkRkRSSkxOZE5saXhiSnZ0dmlXdUxubllyZmhaUFdxY3RNZ0hVVXU0enhaMjZFLTFNbjU2SG91bjdmVWIwR2pmVlNMTDAyclVTUGdGcFBjaHNQd0w4enNPbXZncklhdDUzbVo1d3owUGNDZVNfcnJydXl2SXVQVjlidDF2OGdkVW5DUE0yWnZhVExNaGlxbUFfRmtac0JYSXo4bzhYVHctUmNiODQ1b0Z0ZHhqYl9uZ2N5YXdkR1J0aXZRMTlFcnNwSjhvZzg?oc=5",
-     "en",
-     "Japan's SMBC to become Yes Bank promoter with 62% stake for Rs 53,180 crore"
-    ],
-    [
-     "news",
-     "ANI News",
-     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZGtITTJJSnZoNS1GY1VkOGo4R0VYdUdiZEFNUUtueFp0Vzlmc2hxUmpUZDk5UzMxamdsc2p2NTJKTW9WdmhiemFud09QczNKT09wTGRacG1JeXE0dmo1bjRMaEVkQ0lTRTQxQ3Q0MXdVbzdZU0NRMnRQY3BvVUlZVVNIWVFVbGxwUnd2YU1EbEZvUTM3V1RlSk4xS3FmOFU4V0htTWhjbkhoV1BjU1FybUhuVWJPaERTYUhWTzhMRjFrZTVQRFliQW5aWGh5Q2tYRm10VW1B?oc=5",
-     "en",
-     "YES Bank board approves up to Rs 53,180 crore investment by Japan's SMBC, targets 62% stake"
-    ],
-    [
-     "news",
-     "Business Standard",
-     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT3hVT0ViYndqbjlUVDVYQ05PNjFza2xoVDFmc1dWS0MwU09PMFNtVVNIb0hyd0x6cE5pRzJDUGJuMjhCMG55dzJIVU5vSjJJRHhuRFczWVJsUU5JRjh0T3o4dWNtSnkyYXlFc0lJbTNwQW1iR0xfTUZFTVhpWklqemtHanpMbGR0TTdwRURHeF8xdmdQV2Y2NGQ2eU1IZXZYM0MzUERxQkVULVFjMmRKMVZfWHhUQ2dhQnNEcDZlUHNPQ1hUNktxaERZY0ZUdnhNdzZSQjVRWVdqaUxFNTBNTVlFMWQ5RTgxUVFDR2FwZFlYZw?oc=5",
-     "en",
-     "SMBC to acquire 62% stake in YES Bank in landmark $7.5 billion deal"
-    ],
-    [
-     "news",
-     "ET BrandEquity",
-     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQlRCNlFwSTFRNjdwcU5melp6a0IyQUktLTRxTGdaaWUzM3owbkdNYnBOOVZrRDhDbTFTMG5NUUVyeG1sVDlCeHA4MVBkOUlnbWpqRWhaTms1VEpZazh1V2dfS0o5SGtRQ0V6am9QSXNyS216VERKZmpaODc2VnR5WG8tbG9MeUIyX2dBM2RzNkZmWE1LWnQtanNvUHFnbVhLU09ZNHVUVGRDYUhIVFNUYk05cGV6UkxrT0tCR2hRZHRiZTRQd01aODRXZVJaMl8ycFVaRURFLVBtb2dZ0gHiAUFVX3lxTFA4Z2pkZjdGbDFxaFJGa3lIMmd6Mk9OZTZPcTBzbWxIYnZYa2VUVllibHlkR0JTVXQtV1VoMFk4dEV2R3BPZ1dJLVljN3FkangyeDdXcnhhbHhPVGZ5SktTdU1qODBYM3hCRm84bWVuamZDM1FrX2lfaXRwdlY4RVN6VE02RTRQWFJhQ050X1dYcDRqZVR2MEhMOVg5UDN2cXVxR2pVRThacGFGS1RlV3o1NERsU1dlS1BiNlFYRmhlUDAtRjY1SEFPWnU0VDlhQ054WjEtQW9QdjhHa3JWaW1yQnc?oc=5",
-     "en",
-     "Japan's SMFG confirms considering additional stake in Yes Bank"
-    ],
-    [
-     "news",
-     "The Economic Times",
-     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ2RrTEszWHc1N2pYWWVCaGJWY1ZGM1c4NGd6eWduMm5BOEE3R0pESFZSdmFXdWNoZ2hudmE4bExKaEkyOFhRMmJUcGQ2U0JBRlhKOGVCZDFpRGRVZnIyVmhBTUZ0dWRuNzlYdXJZRC1nN3luUW1zczlqbFd1cVMtZWswSkRLVUt1LWwwQkdDV0Jha3FtNlF2bVZRN19ITkxLN0hzYkhtMnpnY0hiM21YbDJFNXh0X3pFd2lmSVYwUzNkYXVpYlFGclFOSVNWQkxHQzFzcHp3N2laRFY0RlpEYjNTSUhRZjI1ekhOVkdRYVp2MmtSdHfSAfsBQVVfeXFMUGRwSFE1cW9HeTJMN3Z4QW83dThCQ1NKX2hFYXF6Slp0YjBXNUJCdXJ3bHZmT3gwTG56Y2lzTk95ejAwSDQ4c0dCX0lYLWVZMlI4LVF3SGh5a0N2eFItYW1paV9VS1ZWcXhIem1fdWtfbmFieTFOOUVwQ3VfSDlFWDAwNW12OGJNMGFOT2I3YkstdGZfYlVueTB3eFNieUg1ZHNpY0RZem8tS0FGR080bFNiUjJGbkRsSTgyaEt2RWJUOURWZ0NEdUlkMG5lMjIzTXNhYlhMZThvcTJOaE1hUGE2OS16VFhydzNQb3dxN19VQlFENVRQemlTSjg?oc=5",
-     "en",
-     "Rs 69,928 crore deal: SMBC to take control of Yes Bank, proposes open offer at Rs 22.1/share"
-    ],
-    [
-     "news",
-     "rajasthan.economictimes.indiatimes.com",
-     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOelhpdm05czRTOTNuQ2lNMXZyWEpWUU9YZHJ5NDdiS3BGeGZkU1htLUVfWUhYRENXT2lOV3ZYZFhQdGtyYXZxcm1hTWJtd0wxWnZ2Mzdvd3N6dkZhdVctcGtxcTgxR3hucHZWSW82QnlabHN2NEcwS05uNXNQQTd5V0NSSUhmZXBKSTM3bG53d1pqRVJVMGN3QXJCT290bHU1VS1wdXVoeFdVZHpZUjI4OTJMODJQNVZwdGJEVllJWUxuRl8xVXpZWExMc1hjUWp0ZE1FM19R0gHbAUFVX3lxTE1HQ2VCTEJyMnViVUxwcEpCYjdTTzFQWFdrY1JPa3hMZXZFYXMwYUlPVFN5LV9LMGpXR3EwZ0VCbXJReTJUVV9xaDlhYjQ2WlA5OUVmaEExa2dUZnNNWDdJTmxIMDJMRnBQMm1DS1YyaWtGUVBRWi04bzZZUXl1aFh5eW9XeUxzSU1waS11WDBaYlJoY0xLMmVKc3F5NERDTGE5QUJuYUVLaVBWMk9naHVQcDZNeXhMU2FfRnJNTU5jSHlDYmRiSlplZjI3S3cyT2JnSElTMEFna0pXWQ?oc=5",
-     "en",
-     "SMFG weighs open offer to lift Yes Bank stake to 51 per cent"
-    ]
-   ],
-   "e": 98,
-   "sig": [
-    "7 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T11:45:33Z",
-     5
-    ],
-    [
-     "2026-12-30T12:28:41Z",
-     7
     ]
    ]
   },
@@ -3023,1020 +4078,6 @@
      5
     ]
    ]
-  },
-  {
-   "id": "a9de446cf34",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-30T08:55:00Z",
-   "l": [
-    "ml"
-   ],
-   "t": "घर में घुसकर महिलाओं को चाकू मारा, आरोपी की मौत हो गई",
-   "s": "Manorama Online (मलयालम) की रिपोर्ट के मुताबिक: घर में घुसकर महिलाओं को चाकू मारा, आरोपी की मौत हो गई। मूल शीर्षक: “വീട്ടിൽ അതിക്രമിച്ച് കയറി സ്ത്രീകളെ വെട്ടി പരുക്കേൽപ്പിച്ചു; പ്രതി മരിച്ചു”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "घर में घुसकर महिलाओं को चाकू मारा,…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मलयालम"
-   ],
-   "hooks": [
-    "ब्रेकिंग: घर में घुसकर महिलाओं को चाकू मारा, आरोपी की मौत हो गई",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — घर में घुसकर महिलाओं को चाकू मारा, आरोपी की मौत हो गई",
-    "घर में घुसकर महिलाओं को चाकू मारा, आरोपी की मौत हो गई — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Manorama Online: घर में घुसकर महिलाओं को चाकू मारा, आरोपी की मौत हो गई",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: मलयालम मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "घर में घुसकर महिलाओं…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Manorama Online",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd1dNRTRKRmtlaHpFamNnVmxscjZkSUV4VjlYUVZUMGt4Mk5kYzc3NXhsRXZoQ3ZYM3RVY3JVdnl6Z0hPeHFVMlVQbk5BVU5hcFZISjJYb1NiMWNqbTZDUUJvUGxmR2NId1ZLSGdFams2dVVwQmVtUlVHSkhaclZyVDJwSW5reVhvZGE3M3dqaUFBZWVwV1lfQjJ2eGRpb0hNMzlzRXhIS0NIc1B0bHJEd1R4eW5wQQ?oc=5",
-     "ml",
-     "വീട്ടിൽ അതിക്രമിച്ച് കയറി സ്ത്രീകളെ വെട്ടി പരുക്കേൽപ്പിച്ചു; പ്രതി മരിച്ചു"
-    ],
-    [
-     "news",
-     "Deepika News",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ2hfX01nVGJNWDBlRUhUVXFia0Exbm1SVFUybjIyVjVUMVp4REpPRzhHZEE5X3l2a1dfdHFHY0JXUUtlU0pkZDY4cTJzeFUtN0xtVmdsN2p2Vm5OazR4ZFZPcWtQV1E1bUplUWUyR3p4dFlBd0JlX2xwMGJ1ZzFGLUhfQUFNb1hlZmlmOGhkS21VMzNBY1RxNmVJQVdVRmF6MjZod1RKV1pCUWg3UlJTN1g3emlTNnFpbVg2SzFB?oc=5",
-     "ml",
-     "കാ​ഞ്ഞി​ര​പ്പ​ള്ളി​യി​ൽ വീ​ട് ക​യ​റിയുള്ള ആക്രമണം; പ്രതി മരിച്ചു"
-    ],
-    [
-     "news",
-     "Express Kerala",
-     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZlk3Zm1WaWJVaVllNnlTT2V1OHNYUWtfWnV3V1h2RWlHdzVCSXd0SnZ2ODVER2M2S3JyWjlUdDh2cWZWeWU2YXZOa2l0Z093YTh1THM5dVQ3QkY1Rjl1VE53NDAzY2NHVkdKakxPc2hsdjd0bzBUekpRbkZPYlNUYktmWWlrc29zYUZ4S1J1bllEQXktMXFOdUh0X0h6b2dIbWVuUDhoMkZkYllGTy1vOUFMMjh5NnZVdGhMYTloMTZuaWMzeC1tUE5LdjVLVzMyUDhqWGdjWDU0SUxYUkh2RWhoSGVPUHc5QmNxbHJn?oc=5",
-     "ml",
-     "വീട്ടിൽ അതിക്രമിച്ചുകയറി 15കാരി ഉൾപ്പെടെ മൂന്നുപേരെ വെട്ടിപ്പരിക്കേൽപ്പിച്ചു; അയൽവാസിക്കെതിരെ കേസ്!"
-    ],
-    [
-     "news",
-     "Media One",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTm1Jd1VJaDg3aWNqT1IzMjY1VW9KY1liRjFteC1pTzJyX1pXTlZEOFhOMm0wQzJlUGNwQkFHNkg1M3ZSWjJGRXFMb3F0UDd2dElJamN0Z3lVTVdXYkhnLTZMNnUyNlhvU2ZmankxbGFISm5OYlpTcTd5cnh0R1B4S1JsdkJuYTJzLUpvX0VFamwtVDBocXktbtIBngFBVV95cUxQSTFwVHdHX2ZqbTY3aElHeWFjaFpRMUQyQ09IcEJBTmVqdmpWVmNCOHk4TTVOZEdoN3RPTlN0UHFqSDZ1UTZNdU5fZGg2dFJIWG1XLUVUUERsUGxiQU9VNTVrVkhaWmlNMlc4dXpjY1I1YXYwMzVZTzFpQmthdDRfMVRoS0dfdmtUU0FnX0U0bHA0cWJ1MnhqN2JwTDJxQQ?oc=5",
-     "ml",
-     "കാഞ്ഞിരപ്പള്ളിയില്‍ വീട്ടില്‍ കയറി യുവാവിന്റെ ആക്രമണം; മൂന്ന് പേര്‍ക്ക് വെട്ടേറ്റു"
-    ],
-    [
-     "news",
-     "Mathrubhumi",
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWwwRlU0NlBYY3hKTWdRVEFyX21EbkJJaVl2ZlB3YXZuU29Gc05Sb3AyNVpYaXEzM1B5OXlnWDVTbmNGX2NuTW04TnhqMGt6N0dvelZzTGl3V1BiMDZrQzVXclFUMUYzVExSUWc0T3I1VWozTWZuQkk5a1U0Z3EtUExPcjRpQTJxM0lLNmhvY01NZ9IBlwFBVV95cUxNUXBDUVVGUTNkMUV5SXprZXpvTkVPY29yRzE3ZlpVTEEyS0Z1Yjk2eWdoSTlCMXdYZ2xKX2RaeVNhZG1oVXVMSUhKNnA3aldjX1dkUGIta2xjbXk3bHMzb0dhMTVpSDNBNFQyVl84NVEtNFhGMkp5dWZ2VGV5SV9IbDdTUlNfVHFza2YtdDlmUExLV2o1d0c4?oc=5",
-     "ml",
-     "വീട്ടിൽ അതിക്രമിച്ച് കയറി വീട്ടമ്മയെയും മാതാവിനെയും മകളെയും വെട്ടി പരിക്കേല്പിച്ച യുവാവ് മരിച്ചു | Youth intrudes home in Kanjirappally, att"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T09:53:22Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a8fd92f4b0a",
-   "auto": 1,
-   "c": "अर्थव्यवस्था",
-   "ts": "2026-12-30T08:52:24Z",
-   "l": [
-    "en"
-   ],
-   "t": "भारत की प्रमुख रणनीतिक पहलों के सूत्रधार, राजनयिक पवन कपूर ने विदेश सचिव का पदभार संभाला",
-   "s": "ThePrint (अंग्रेज़ी) की रिपोर्ट के मुताबिक: भारत की प्रमुख रणनीतिक पहलों के सूत्रधार, राजनयिक पवन कपूर ने विदेश सचिव का पदभार संभाला। मूल शीर्षक: “Pavan Kapoor, diplomat behind India’s key strategic engagements, takes over as Foreign Secretary”। 6 प्रकाशनों ने यह ख़बर दी।",
-   "n": 6,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "भारत की प्रमुख रणनीतिक पहलों के…",
-   "en": "Pavan Kapoor, diplomat behind India’s key strategic engagements, takes over as F",
-   "keys": [
-    "अर्थव्यवस्था",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: भारत की प्रमुख रणनीतिक पहलों के सूत्रधार, राजनयिक पवन कपूर…",
-    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — भारत की प्रमुख रणनीतिक पहलों के सूत्रधार, राजनयिक पवन कपूर…",
-    "भारत की प्रमुख रणनीतिक पहलों के सूत्रधार, राजनयिक पवन कपूर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "ThePrint: भारत की प्रमुख रणनीतिक पहलों के सूत्रधार, राजनयिक पवन कपूर ने विदेश सचिव का पदभार संभाला",
-    "6 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Economy",
-    "#Business",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "भारत की प्रमुख रणनीतिक…",
-    "अर्थव्यवस्था"
-   ],
-   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "ThePrint",
-     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0lWb25fblRpZnpMOWRzdUZhbmpSdGV2YWNsWWc2UloxYjNvLXBPZ3RHNm1yRjI5NlhrR2xiZFFtakR2bXc0ekZ6UmRRVUhzTFY1M0w5LU8wNlRodk8zRzVKT0ZnWDhuOS1jTHhRRUN2MG01OE0ycWJWTXZxWFgxakVOVG5jYXpvSWtsQjAzTzdQZ0tHdlMzMUQzZE5rQUFXcXJEeGFIdmg3c0ZPUlVMVWhuX2xuZnBJT3dXVzVhb3J2UjFJbk8tZjkyQWnSAdIBQVVfeXFMT0hNaEstd2xSTUFaaFRTS3QtYTF3cGhRVUFzZGRiY29FcFFha19fTVJuaFdsdjE3YVM4UUdkYWVZYUJ6RW01blplUjNXOElZQ2FjSzRDWjB1YXFGSGU1VWNHbExlSlpkX24yNUdQTDltMWJlTkthRkJMMmNTYXRFYm1jT2QyakMyMXBXLUFPYmdZSE5icFN0eDBwS2l2T0pGeU5ocFVSTUdkWUcwWEtfczgzVENpRDlsam9oWExYVkxCMVJtdFozeVFteU9IcDZQU2ln?oc=5",
-     "en",
-     "Pavan Kapoor, diplomat behind India’s key strategic engagements, takes over as Foreign Secretary"
-    ],
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUHZXWDRLZmNmSEpHSVM1d2duV3RNNDl2ODgwYmJ5bHh2S1Jsb21fZzAyb0NaUlZVV3hFa0JHejdoTDhqeVpUQlgwTHotWTJGZEYtU1gtampTQWJUcHRobm1oYWp3ZHZfelZhTWdkeG02WU5JWm1yamI2U1hFaVhWa0EydWtuMFFWc29IM2NuamZYaldSWEhMemVYZzJxNWIzWV9HVnNKcmg4amMzZldzRFc0UXo2Z1Q4elFWVVVBM1VndlRPY2NVcVRxN2ZYRl9ZdDhyUTBnTkhiMjd6eWduV3J2YTdwdw?oc=5",
-     "en",
-     "Who is Pavan Kapoor? India's new foreign secretary takes charge, succeeds Vikram Misri"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNnIxeGh0S1ppUFFnQm5UQThrLWlZQWxjRklPTWN2ZUN2aXJjR3RrYk95Ym15Q1k4OWZyZHdsQzljbHA4SG1DUXlNYjg1WHhWZWFreW1KQzhIYXFib0JfRUN3ZGVWQXZ4RHVTY0dmOEY0T0FrQzdUUEJ3amFTdHNNT3RTSnJ2TGdjTjYxYUFIekczWjY1YVFfY9IBoAFBVV95cUxOOG5vSEMyVGNpUXFwUkV3WnFtcG1wU3M5ZmFPOGhQU1gxV2VNYUhEVUQ0NWdDWXcxOFNYVVpTMG5CWnZqdDluazIxSVF3Q1pzRURzems4YXl6TmJaT0NuREhuRDdyVFItOURqTnA0ZnlOWUZ5bFpHanRPOGRNZXZRd1FIMDIwU0FrRHRIMk05YU9aMjhQWDNRakw1S0wzUnBm?oc=5",
-     "en",
-     "Pavan Kapoor Assumes Charge As New Foreign Secretary"
-    ],
-    [
-     "news",
-     "The Hindu",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMXJobXI0d1lNUEk3YlZWQnhjU1RScF92T1V1UFdBeWtjY2dDQm93TktiVmNva3lsVkV0ZlBQNmRXZjdudHo5Y19xb0xPdFI2QzJoZXZvdzFwaWRUMVkwVURGXzZlUDZjWklDQk05S2M4OHFBczdMQU9vRlhEY1FNYmZlZFFQdGJHMlN1MlgzdkVMWUZ2NFdzcWVhU21leDF0M1ktTHhrYl9yMlBUYWNJa9IBtwFBVV95cUxNcmUzLWRMc0VyQm0wS3ZfU3pEV0JMY1lnUEtmWWR5bjFtMHVlWDVSTUtsb1pnMEktS2h6dTJxOEdGZ1lxcnRtWUZhNERTRU9XX1lTYVlMZjBPc0ZQdWg0OXItcWJPOFlzbEZvVzZXVmZLQ2JFMnQ0UFNBcmt2ZXNtOTFOSGpGUC13WEtfaHlUeFZPUXNwRUhzemhEMzRSZF9MS2RqR0t5OEtMU0xXMWRnYVJ4NWlMVXc?oc=5",
-     "en",
-     "Pavan Kapoor assumes charge as new Foreign Secretary"
-    ],
-    [
-     "news",
-     "ANI News",
-     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTU90MnNqOFpFb0Y4NVRsOTI4djNTeXNaT0JFMDJzUW9Kb1NiQnNlWUhyaFRvRzA3QjFKVDNOazQ1REFqclB6YkY3TzdpVkllaTFQV2dPbHhkYWlFeHFkRkxoNVUyeENLSmkxWHlGSHZ6NE5fNEFBdGlyZ2xJRF9Yd2kyWEhESGt0SDQtNVBkTFZ6M19HSkV6R1JLd0hZTlFydm1oaDNST2NxVV85Z0RaNzVjT3Y5WDFUdTF4QWZJaGFFeC1LQzZDZld5Y2pMU01Ia2VEak42MzhRcUk5cWRLWlprNWI5THZIX3Flbw?oc=5",
-     "en",
-     "EAM Jaishankar lauds outgoing Foreign Secretary Misri’s contribution during turbulent global period"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczlycUVhT0JtdGo0cDR5SjMzMzhSei1VbGtxb1dhdnBldzdyc1ppM3FOQkc3YTFJSWcxS0x3bkYxWHdPQ3hGUlVTaTVmVWxOMDZmS25ha2dCWE1WNTlvTlpPYy0zVVVxMk1UTzRQUGlQMWpWRTVKcmN3OVN3Vm9kLURKczBTUmdJSEtxNVpuVFMtUW5rX2E2MlFXdkJncXFaeVNwZEh6RllUT2dSWUFN0gG3AUFVX3lxTE1wYzFUQVctWXF1VF9FRFQ2Sm0tam93VWRUcW1peFk2aW1ucEtFWTA2WkNaVXFOWmFndGRMb05WTTRZbXFkREYtUHZTdFJsLW82WXNhOTVuT1JKbm9jMEVSU1JUa3dsT0F6LWNJOWFJdXdxbVpESVZWbVh3ZzVEOW1yZ25EMGRmUkFiVXlRclkzbXhqc3E3SEFJRTJMVUVyVElvbUtMdkZKTU5iQnd1bncwdzlqVm1VQQ?oc=5",
-     "en",
-     "3 PMs, 3 Decades Of Diplomacy: Vikram Misri's Journey In Foreign Service"
-    ],
-    [
-     "news",
-     "The Indian Express",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQmFpUFZVRG00eF9abzNrazZReVpkZWtPODJpcXVCSkNHbERLa0dXMXR6THJER2tIRkdyTUMzTXM0M1NNZVV6eWVuYVQwcmpMMV9iVVc0WDVDVzBWRFJ0UnYwbGpDbmJpUDhldmlaWEl0cHpFcm9CRFlGbFRHRUhIS0Ewc1dZdXdVbHFnNEpaMWlOd1cySDhHOGVYWWtQU3pZaVJJcFEyR2Rxdk1nRy1Ic1p3NjZVQlVqM2xTX3hNLWU1bnNZWUt3?oc=5",
-     "en",
-     "New Foreign Secretary may bring back predictability in MEA’s global bureaucracy"
-    ]
-   ],
-   "e": 95,
-   "sig": [
-    "6 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T09:53:22Z",
-     6
-    ]
-   ]
-  },
-  {
-   "id": "a57e0c51377",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-30T08:46:20Z",
-   "l": [
-    "ta"
-   ],
-   "t": "तमिलनाडु के 30 जिलों में गंभीर सूखा!",
-   "s": "DinaMani (तमिल) की रिपोर्ट के मुताबिक: तमिलनाडु के 30 जिलों में गंभीर सूखा!। मूल शीर्षक: “30 மாவட்டங்களில் கடும் வறட்சி! தமிழக அரசு அறிவிப்பு”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "तमिलनाडु के 30 जिलों में गंभीर सूखा!",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तमिल"
-   ],
-   "hooks": [
-    "ब्रेकिंग: तमिलनाडु के 30 जिलों में गंभीर सूखा!",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — तमिलनाडु के 30 जिलों में गंभीर सूखा!",
-    "तमिलनाडु के 30 जिलों में गंभीर सूखा! — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "DinaMani: तमिलनाडु के 30 जिलों में गंभीर सूखा!",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: तमिल मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "तमिलनाडु के 30 जिलों…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "DinaMani",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWkVmQzlYaHRmM3RtT3FTeUgtelAtbkdzSy00QU9iMjBxMWJ1WVM2aFNNeElvbHY3YlBKT1d1amN5anFXa01zbjJVbHZGQV9XQlhFd1dwYklUV3FUSGxKNkp0TnhlT0pSdGsyVTRmVUNZWU9lTUloX0QwcU15T1c2RHZjRnE3NWw3WEh2Q3N3S0EyZzV6YVZsYjFNWkVsSEXSAawBQVVfeXFMT0dDTjM1c3pyWnVBMGxYbDV3akZCN0F0R2hEOGJldG5xZEMzZnJGRDdlSXJhOWZWdkZOWXM0R2pEU0JzWUt1TXJsZFpEZHhPV1FhUU4zUFdUSVgzVnBSaGtEb1FCeWFwM2hQdFRMQXFKalhacXJGeUxETXUxVzZ0a0FXNWx1OWxXNzBMMzRiNExFZEo3QU5UTkV4YkJUdDFENUZ3Z0hTMDFhMXo3MQ?oc=5",
-     "ta",
-     "30 மாவட்டங்களில் கடும் வறட்சி! தமிழக அரசு அறிவிப்பு"
-    ],
-    [
-     "news",
-     "Polimer News",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYkRFOTJfbEY5S3NRVjY3ckxBRG13Ty1vODFJc3RrSktqTzBQTFVKdXh2ck9pUmJhRGREYWltVVlDa0RMYXNRc3ozd3dNZGNWek5ucVFwQ0dBMFlFOHBSY3JKdVNCODVJbkJWLTFTUWNXS1ZMZEZBU05VeTk1OFhpQ1RueHo1bkFwV2xWSW01Yk9EV3hTMXdLZnk4WEJnenJhRk5PLS14UDUyUjQxaVIyVDFBd0pycTNQOE5hNzFaQld4V0k?oc=5",
-     "ta",
-     "30 மாவட்டங்களில் கடும் வறட்சி; 8 மாவட்டங்களில் மிதமான வறட்சி - தமிழ்நாடு அரசு"
-    ],
-    [
-     "news",
-     "Hindu Tamil Thisai",
-     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGlrUFVTR3pTYTJNUm1GVjZPVk5nODlHOWtoa3ZUalpFc1RYZlU3TlpIOFlPc2tiV1ZzYjlRUjFRdGxoQVg0ckpGaVZ2ZXRvZWNtNGNtNVRWZmNjZVZfbUdNaHNGdVlGVnZla0NITkgwS194T2JOc01nNVVXUVFlNF9kWlllUUVNQ09tadIBmgFBVV95cUxPTV9zQ05hZDRuRFhpb3lBanRlRU9odXVMZEtaQW1KVFZsQ0J5S2tPYW1lVk50enNQZWNOQTBtaE1yT2J3ZFpsWGZjN19XQzYyTW9PZFdrSXlmU0h0NzdERlFaYTFHUDNSTVd4bnc5b05HenItQ0pKWFhmaFZzdXQ5RGtXeHVWdFVWdWM1RFo0R2pNZnhVVDVValp3?oc=5",
-     "ta",
-     "தமிழகத்தின் 38 மாவட்டங்களும் வறட்சியால் பாதிக்கப்பட்டவையாக அறிவிப்பு"
-    ],
-    [
-     "news",
-     "Thanthi TV",
-     "https://news.google.com/rss/articles/CBMitwNBVV95cUxNWkJaanFaTEdRM2JXWTJWS2N2MlhGb3pHU2VtZlJmV1pidjJxajJDWnd6Zk8wdXNrd0dGUzhBdWdKOGNYb2NjdS13WE5IT3h1b2hsbmE4bW5XbU9EM2VtcFRsVnhabWlqRzlMTm5IaHdZdE5XOW1vU2dDckFqcm1QMHJDMmpmNWdtUlVleldZc1JzLUViVkdRM3ZMaW5MbUtibWdDNVRCWHVuaXFGdjdGSGpnRDZHa25UaWpicGNadmU5eV9xWExDZHl5YlNTNHdHYmJuZ255YmtGaUNRNEpyTHBpM1lNakQ3RWpqU3c2Mk45QXFpb0QxbGMwQmRUbERpTVpSY2RZLS1HU0Ffakx6X3Q2WHFjQk9oOS1xemRfZDJvWFB6Vmw1RlAwcDZkaEJ0MVY3d0xzOEJuenhxVmpkb3VFbENjWTQ5RWNyVWp6Y2xDNHE2ejFLM2ZUUGRZbm1Jb1BLaGVicEtCNUJlNzdBX3lMb2VQV0tpT3J2SFVSN0FBX1VMU1lia0cxdmNjVVpIaVZsUG9xUGNSYTAyR1VoU3c4b3hsSkhndERJS2lWeVdsQXZLdHdV0gHEA0FVX3lxTE96LVJaQk5BalVfMW9ub1U0eFA0NGFBYlpsZjdfOWExU0VuSDZoZ3RoSjZHbk94OHVMSThnRHNqY1Z5VE5VZ2YyQXRZYldaWHh3VG1FejhHX0RzclZGYXhkZ0plZVVLZWVqT2w3WWhoYUpRdHZvMV9UbVBndHB3bndKeGFYUVduSFFEanNZSWQ5WDlWc1lvTXNBWmFkV1BqOXdNMFcyWG9mMmJBT1VHSWh3bEpSWV9XU3JxYkU2MWcyLTdhUlZrYTN3MXp6UnZwbkNwaUY5aHlEaWFLN1kzMmU1VTJwaUF4eWp0eW13UFg2UkI2dUQ5aVZ6bzRHazVzMkktTUtYVjJxcWpmQkFlRk5DWlgtSDJNNnJTU0VLTUlQWVVaWmd2c2JVU05SV0puNmF6WnFiX0xzcTRzNDA2TkRaV2N2NVZfU24zY3d3eFlWV3RZVm1PRUg4YkZiLWV3WmdYY3RXdEdZTU9qaVlVM29fRjYyaThTeXJhRXBNenlKUWVyNjV0VWRPZzRKZzU0T2dkcGN5WXQxalRzdC1wNUNod2dhNmdWb0c5MFhTX1dzOEhMNEI2aGVwS0l1NzBhVkQ0SkJv?oc=5",
-     "ta",
-     "Chennai தமிழகத்தின் அனைத்து மாவட்டமும் அறிவிப்பு. சென்னை இருக்கும் நிலை? Detailஆக அறிவித்த அரசு"
-    ],
-    [
-     "news",
-     "Daily Thanthi",
-     "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQjJBY0d2azJWYV9jODdjU2FyOUJNS3N5RnRoc2I5MFNSUF9PVzA2TXBMQlUwUWNxQ1ZDUVM4d3Z6bkgtVTRUVWdTYVBHdGdaTkF0UEp2NU9tSjczQTNiSkZEdm43ME9JQ1FSQVp4cnJCWkI5dVJzWTRBVy12ZFdoekN1VVhMbmIyOEtrbFpfaURIOEFweUF4UFNWbFNfWkF6a1pDMXE0dmpuNjQ3aThPVkZxdnZrd0ZqQ3I4VGZfdGs1MnRsOEh4bWp6TWhOeU1ZUG1zNmp5V2dXcTFMYVpPRzVpWnJwbXI2a1IxSnJPYmxfa0FpT0hOUDdyWFpaMlVwQVJtM1NR0gGTAkFVX3lxTE9fVVJ0VWg3VmRKbXktcGpmcVo2SGt1dDdKZEJNVnE0VENEcUZiRkVITTN3VmgwejhCM3ZYSVV0d0dHb0RULW4xalBNek5wZnFQSkg2NTFseThYZmRvZ3o1aWtRYzc4RWVUbklLYVl1UzVNbTl3bGpVeVNRZ0tVRlRzb2M0MGsyQ2NBdlV3Zy1yUDVPMW1WT05HQ1Zvbzc2cXJoU0UtUHVONnBPNlllMmJhaFNQc1dUbDY3T1dNQlBBSG5GcDk2blM0UTN0V25neUFhdkE5OW1tQTRBdXlxRzVlUEpRQXZuM3h6Y0o5WjZrYTVkcUxueng5ZmVCcml4ZVh6M3owYnBxUkJXcHRuV2FPYmtz?oc=5",
-     "ta",
-     "வறட்சி நிவாரணம் போதாது. உயிரிழந்த விவசாயிகளின் குடும்பங்களுக்கு ரூ.25 லட்சம் இழப்பீடு, அரசு வேலை - அன்புமணி வலியுறுத்தல்"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T09:53:22Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a21044a4ef1",
-   "auto": 1,
-   "c": "राजनीति",
-   "ts": "2026-12-30T08:45:39Z",
-   "l": [
-    "en"
-   ],
-   "t": "संसद का शीतकालीन सत्र, 7वाँ दिन, लाइव अपडेट: संसद की कार्यवाही अनिश्चितकाल के लिए स्थगित, सबसे छोटा शीतकालीन सत्र समाप्त हुआ",
-   "s": "The Hindu (अंग्रेज़ी) की रिपोर्ट के मुताबिक: संसद का शीतकालीन सत्र, 7वाँ दिन, लाइव अपडेट: संसद की कार्यवाही अनिश्चितकाल के लिए स्थगित, सबसे छोटा शीतकालीन सत्र समाप्त हुआ। मूल शीर्षक: “Parliament Winter Session Day 7 LIVE: Parliament adjourned sine die, ending the shortest Winter Session”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 11,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "संसद का शीतकालीन सत्र, 7वाँ दिन, लाइव…",
-   "en": "Parliament Winter Session Day 7 LIVE: Parliament adjourned sine die, ending the ",
-   "keys": [
-    "राजनीति",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: संसद का शीतकालीन सत्र, 7वाँ दिन, लाइव अपडेट: संसद की…",
-    "राजनीति से जुड़ी बड़ी ख़बर — संसद का शीतकालीन सत्र, 7वाँ दिन, लाइव अपडेट: संसद की…",
-    "संसद का शीतकालीन सत्र, 7वाँ दिन, लाइव अपडेट: संसद की… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Hindu: संसद का शीतकालीन सत्र, 7वाँ दिन, लाइव अपडेट: संसद की कार्यवाही अनिश्चितकाल के लिए स्थगित, सबसे छोटा शीतकालीन सत्र समाप्त हुआ",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#IndianPolitics",
-    "#Politics",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "संसद का शीतकालीन सत्र,…",
-    "राजनीति"
-   ],
-   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "The Hindu",
-     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxORk44VDlZbE96dFJRNnVYazkxakhFTGZlbEdtekoySndraExHRnpOZUQ0LUFNNTB2Sl9Lemp2Zml1ZmtTTC1TWlMyNFo5SEozY2Y1OE53dTVtRlN6VlZFNFFBSnZSOUZOVkNTUW91akdiNE1TWUtET3E1T3RGcXdxbGFEU085N0tNR25rQlBkSTR0Z19UWm9JZzhfR2NiS1NfSXFPYThyWWlHb2RlODJabi1ZcFFHaWV5ZlNuOUgyMzYyMUQ0eU9xaEdUWksxbDloeGc0S2xHTWMxMTZ5N1ptclVOS3FXOFJTZDhLcmRZTTEzYnc?oc=5",
-     "en",
-     "Parliament Winter Session Day 7 LIVE: Parliament adjourned sine die, ending the shortest Winter Session"
-    ],
-    [
-     "news",
-     "ThePrint",
-     "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EeEJqYU1BeGtIdXU5dFBwOE5weFpwUkhzQy12amZQaC1ZSXBaYnVKUHFwZW1xWU9DZ3UyZVg3b3d2QThqSzgxQTZiTlRWTl9QYUN3aktNbnBmNnZIeEg3TUlTSm9rM1czc0w5X3JwbDlPZ0hRLTNN0gF8QVVfeXFMUFdfUk1xaFpWRlpIelRQclMzR0JvU0FmbjQ5bEhEdE4zQUswb3NfcFJNVlhTSGJMY3ZBUmtuZ043RGJSYVFUTEtxYVpCdWxnd2J2TG9TeGJNQ0lEWFhiOHhGcU5kUlFmX2YzWlctcnQwc1VHQTdNSklRRHB4Sg?oc=5",
-     "en",
-     "Rajya Sabha adjourned sine die"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMilAJBVV95cUxQR29FOFZULS0zQ3k1Qzc2dXFRR24tdGNWLWNGcVBRcVpyQ0IwYnRCel9XanBzRDhxVzRZN3NjcnpWdFZDTzlGNnppazdhQ2NuWERob05OMUZQdTJnaGFacmxET29NYk1kRFBMTnNPaWZETWhLMjhjT2t0eXgwbU1hYlBGRXhfaEMxUHlKMnpocGZFc280OGRwU3RaZlg0aVBzX1kxQndwQ1I5alVaVGhHWXFjRG9xbnp4ZEdpbzlVOEl1NGFxcExNSF9Na19KLVlGV0lFTnlCdVVmMjNiRWhSNUF5Wk5tMkxZdktLTkxldE9US2lzNDYweDlnVFYzY3lMUlhJWTdMQTVZQkZKc2Ixb0lVNi3SAZwCQVVfeXFMUDc0QUdIcWQxWEJrUTdYRjkxVHpIZ2xZZmRfZENNVHdDaW1sMnNJWXcydTljb2szcUlMYTE1Qnh6R0VzSDhjVmJmci1mVkpHMEExRWtHOWdOWFM1a04xc0gxWTFWT3BCTk8xNkdka2hWVURaSWhpR3huWnFaWlpQczhEbGFOdS14UmgzOVk1eHlleWNtRDFaTllrelhBSERUOWFnMkpwZ2ZFc19XTFFrWnRjdFljTXJXdmtVaGpPOEp4YTNYbzBmQ0pJS2Fpakd5RVZXUmNROFlhY0ZydXBLZ0xfaU1yNWZNMGRnMWhlRFR1aXhYSjV4b2VfVkUxVDQ3T25DZjMtSlZ2dUZoUUNOR19wMktjTDhtZkQ0S3g?oc=5",
-     "en",
-     "Parliament Winter Session 2026 LIVE: Lok Sabha Adjourned Sine Die, Functioned At 141% Productivity In Winter Session"
-    ],
-    [
-     "news",
-     "Business Standard",
-     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeVVYVnJaU2l0ZDNFcDNPYVZHcjdwZHdqelc5T1gycE1CYjVwQU11SXBzN2ZQVjkwNVFFOUw3MG9TLTlrSnNmZUdxeHQzZVZEOHFudE1EZzJucG1wUkhKOXRmNTBsMDV2NjlYeW1waGRjUWppNlFBemFXbE9mTm84UHN1ZnVPNV9PTDNXeUduSzNRSDM0MDd4QlhQcUNDcXI0SDR2TWpRWnlha0hGdXVxTXBjUjRhQ3NCQXhkX0lCYXJmRTRQeGlVUHdvc2lHM3hN?oc=5",
-     "en",
-     "Lok Sabha adjourns sine die, records 141% productivity in Winter Session"
-    ],
-    [
-     "news",
-     "cfo.economictimes.indiatimes.com",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaW9xT292X1BQdWlFMDlGeVJCa3ZvT2Rxb0RPaUJ6cS1rRUxNNDZnRXREWVlGZWRmMjJycE5fNzNhTTJ2TEVWZWhmelUxeExSbVhvYlgzWElaR29mT1R6dEJmSW4wUFVpV1B0eGpqY2o1dnFLbjdVazRtQmhTQWVWQkNXLVhPRXNqb2xaTkYxc3Zuc0FRSUhrTHQtWThQRmZyZFZWU0ROM1RiU0pGNVhrVdIBtgFBVV95cUxQdnFXa1Y4WEhvNkRvaGM4UUhMUXhIWnlhMURrekZSZnZoM2s4R0FUZFNGZW5jQ2xuR1ZfV3Y4dmI3eXUyNFRscUlWSFlXZmtPNmREMHctSTM3WWtuclJYZUxjNDhZenpUdFpnTE83a2VaOVFCOGJrU051THM0RDZvd1F2ck9jY3pad0Z1NUJSdUh1UGdBNGh2bElvTm9WeG4zWkZGaWlEWXdxZndLcU9iYTVzMkpodw?oc=5",
-     "en",
-     "Parliament's Winter Session set to conclude today"
-    ],
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWEZLYTVJVUNWVWNNX2hFMVdwU2kzQzdNUTRUT0tLREtxSGIwcDJWaWdZb1o2Z0Z4TUxDSGhFa2JnMFoxcDZjbW85V3h1bUV1OWViSHlFbHNSVlBtYV9WYWMwc0JkTWMzclVCNUxvOTZKVVhHZmYyWGRWRmRrejkxYVFqZ2szV29tZ2VTUjhBeHpaWnA2d2lYNF9WeTZkQUFpMENqMTVBN3E4Wnc4X25DekQ2QS1NeWo2XzZyTG9nMm85bDZTenRteVlKRExCQnF0MUNTZ1BmWXpQTEVGenJpcmJUSm9CWGhOVEdjckJMZ1JLNUJHei1DTTlxNlk4QmNESkFmTVVuei15Zw?oc=5",
-     "en",
-     "Parliament Winter Session 2026 Live Updates: Opposition boycotts Om Birla's tea party; DMK's Kanimozhi, NCP(SP)'s Supriya Sule attend"
-    ],
-    [
-     "news",
-     "ThePrint",
-     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnh1cUVhbE1SQXZyWHlReDNTOXpnNUpkNERsRnFPWmZZaWtvZUFRNGZRZHZDZ0tOaDlfOGt3eUpxRmtZSF9TSEJEcWlRd1ZncDJSLXF1cGpoVmY2cG1qbm9RYWQ1ZnFPQU9TSFhoa05JUXRUWFVVeDFwcnVsOFVvR3F5cUVlZm1kc1ZiVENHOUhMcmYtMnZsclltVE1oVU81Mkw1UE1sNU1mZnpOd0dzRUZTV0TSAboBQVVfeXFMUGRFXzcyVXNobk1YeFo1X0xnbEhvdGh1VjBXMDJPbmlVaEVqWDE2bjBpdUJ0MTU3aTVOa3lEdFE4M09OVjU2NG5RbFpyLWpGNWc5RUdOdC1ZVzFlWFR6cE53M3lNM3hobi1DTnhXZkR6ajBhNWZSV0RQalFpbEQ1czNQRGtzUVBCVWpUWTJDT3F5ay16X3V4eDYzNUVyYnZCVU16YXl1cjFGUmg4cGZveUlpX0lhX1lJYUxR?oc=5",
-     "en",
-     "Lok Sabha adjourned sine die, records over 141 pc productivity in Winter Session"
-    ],
-    [
-     "news",
-     "The New Indian Express",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPLVV3R1FMNWtnUmpPZDV5S0NSSTIzdmRVSHlhbWswbkhTZXlkTzh4UVNaNDRneE5zWGU5MklJUVNGR2k4SXJiTWxMNTZQNmk0djFpX3JadUhwWWZGRVdQTXBPTWhvUzJaX3gyZUh1VGlFdFh4VzFJSmJBNHdEX3FDYnA5dHJfdGVoQUlva24wTFdwQXY1M1o5bTRTM203c0NwMm1yeFRvV2cxTkpsanZlUWFYNGtZMEY4cWl1elhpcVBET0HSAdABQVVfeXFMUFk1aHBkVTRKTlJsZUJRajgxTjlCVEpyRnR1aTBhdlF4bmVYd011RU1NdzNHNjREdVRzOXdHOXNVa05pRTItUmhDcFdtVVEwdWF5NXJGS0t5SDJKekJwOExXWjZvN29wZzJ1SFI4bGJLbFJ4SzZGNktTb0g1YlBrcE1YRkUyMjZHMlQ0cUU2OV9yR1BVSTBuOGd1dVlSNXdUbUZrTUhLaXZISzZSZm04clljaHJIaG41WU9SRU45SEx6WG5lbGhpaDZwOFp5ZFo4SQ?oc=5",
-     "en",
-     "Lok Sabha wraps up Winter Session with 141% productivity, passes seven bills"
-    ],
-    [
-     "news",
-     "Deccan Herald",
-     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNMWIyUzNiXzcwbzdZRzE5eXc0RksyQzQtbW1FNHpyYjVJSEJLMmZHQnJ3OUZ4NExHbnEzcGZCMDR1QS1XLW53LTF1ZlYxeGVuTkY4N1RlWHZWRzQ3dFF0VG9hMl8xYTRyNUhKQWVwS28tVlNBRWRfc0ZiUkJQRERCaVNSbXI1MXoySEtnQmtlTmliMko5aElYb0NlZEhDbGV3djF1eHFjRVJmcGtkcGxOd19lbVRNdk9VNkRGRWVrX09CZWNISEVrWDZZT3VkbUNrSG5WUlRiaGk5RWhMUFBaQk1nb1hZcFpuektSeHROdEo5Y0RBMkRhVVB1R2pzcXNjQTFzbkdPUkQ?oc=5",
-     "en",
-     "Parliament Winter Session Live Updates | Both Houses to reconvene today at 11:00 am"
-    ],
-    [
-     "news",
-     "The Economic Times",
-     "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZW1RLUZnSUNGdHI4aE5oSFN0Rm1qbzVjSFpKZGx2OG43YjJUSHdOakdDZElEQ1EwLS1XTEd5Y1hxSXFDQXdWQ1NXVUw1bURDanBEbmNRQUwyTVo2XzBWUU5OcFZoaWlDZ0tVSTF6S2xoaWljZEpvVEZLcy1HQlhic1V4Q0lHdE5yN29kczd2eTBvd1ZTWkpoSkhoWGVUV01KWXlHdFFmN3RpM0MzYm54Y0V6czVkUnBoNXVVV2EyUWQtUXJPc0dZYnlRUW9nNTNobXFucEVJcnVNZ0FUckQxeTk1Mlo1TFRfUkVZaWxpNHh3M2ZMMjJOZ1BGajR6RS1hSGNSZFVHeTFiUdIBjwJBVV95cUxOV0kxa2pDUE1YeFNTTmtYaXpZc0F1dXFtbkMtdm5KYmVzOGlOckdkd0xnUU1DQm1ublBCQmpPQ05BWE1VNEdheC1ITmlzRHRHU2NCWDFIeWJ5VEpmbE9ybHhtTENvUHRnbkNDSmw1X3RfRE9WUkM4Vk82N0V0UE9id3Uxa0xaWjVnQzBrN1UwaElDWXBFZ2NtR3RxaF8xWXl1YjdvVGdzRnZtc050bXNRYTR6dGtHWFVpcVFqM3JlcVBULXhWREFEazkyWFlyRTV2LVczQnY5bnlHNUxuRHpWSkExVXplM2RzSFZyanhsNVZYY1BrdlJtWDJkWExZRF84TlJjM3M5RlhpSzAtbUtF?oc=5",
-     "en",
-     "Parliament's Winter Session final day: Piyush Goyal to move Tobacco Board Amendment Bill in Lok Sabha"
-    ],
-    [
-     "news",
-     "The Hindu",
-     "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeDhwbU91Qi1mN1lWTThFaWRVajNIc0Faak1Vc1dDV2gwc2FHZUhJVHVabG1ZOWhIaVJTTUcyX2drMFBLdUVMVmJDRnRkLWFwS3UwZVM2LXpmdTMtY0tSNVNESFBCYlA3SHdzTWVZLUZRU3ZnanVGaVNKdGVwR3JYQ0VGVkRndnZtXzBHWW9aNzU2TTlpUTE5OFc5My1HODhUSy1oMndzUGk1WWlZRGc5MGFENlhZRk5pQVpBbzFrSU1FT3FiVUt3YWF6VXJlT2U5dlNjVF9HSUlXV1hjX0hPNk4teGVZcHc4UmNtb2o1QTdaUTQ?oc=5",
-     "en",
-     "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in Parliament"
-    ],
-    [
-     "news",
-     "The New Indian Express",
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYWxUSVlRLTYwSFJzUU5lT2FtX3NOUlpwbTlseVB5M25IUkM0TGI5STdsakN4WFpvbFdrdVVWS2NZYTYyNmxnd2xoWnZscm50Q2NNQ1hjdVQzN2hFQktNZS1rVFFNUDF3RkxreGpSU1NtOUM2TW5oZ2ZMcXh5cHhzSHk0Q0lBbmhiRDlBTzdPcU96YngyTWVGaEFBRFR4dkh3S2FRaTZ0T09iZVZobEJ4bEJXeGUxYUlTakFXbzByZl9sM0lSNTYxRzI4LVM2NEZTbmpzbVZPeHRWd9IB5wFBVV95cUxQVWdwREVTc05DVW5GUUgyRWhxV2hUa1FPZmZHd09zYU9XZ2c0Q0hKOWVTRWZyS1JnWmhxYXYxUWhscENGQ25aMm1lQTk0dTlSaFBWT0hQS2p2MVZKZW1ldFREN1FYRTdZbXNldWNoTEd2eHFwNm14TlRtRDA1Q0NGSEtNcTU5UFk3ei15RWN6U0w5cXpTRVoyREI2UFJpT0M3aFNzTVBpa1I2djJDQ1VzdmtxaGpJU21CQy1ONW1ZV1RIaVJ2c2ZBemVVNUp3c2lkV0hxOG9odXpqaGRUQXBDNm1oWFV4RzA?oc=5",
-     "en",
-     "'No question of privatising Railways': Vaishnaw after Parliament passes Railway Amendment Bill"
-    ]
-   ],
-   "e": 98,
-   "sig": [
-    "11 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "11 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-29T08:29:09Z",
-     5
-    ],
-    [
-     "2026-12-29T11:32:46Z",
-     8
-    ],
-    [
-     "2026-12-29T13:46:46Z",
-     10
-    ],
-    [
-     "2026-12-29T20:28:45Z",
-     11
-    ]
-   ]
-  },
-  {
-   "id": "ae4c4adffbc",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-30T08:40:00Z",
-   "l": [
-    "gu"
-   ],
-   "t": "LPG अंडर-रिकवरी ₹74,000 करोड़ के पार: सिलेंडर की कीमतों पर क्या असर",
-   "s": "Jamawat (गुजराती) की रिपोर्ट के मुताबिक: LPG अंडर-रिकवरी ₹74,000 करोड़ के पार: सिलेंडर की कीमतों पर क्या असर। मूल शीर्षक: “LPG અંડર-રિકવરી ₹74,000 કરોડ પાર: સિલિન્ડરના ભાવ પર શું અસર”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "LPG अंडर-रिकवरी ₹74,000 करोड़ के पार:…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "गुजराती"
-   ],
-   "hooks": [
-    "ब्रेकिंग: LPG अंडर-रिकवरी ₹74,000 करोड़ के पार: सिलेंडर की कीमतों पर…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — LPG अंडर-रिकवरी ₹74,000 करोड़ के पार: सिलेंडर की कीमतों पर…",
-    "LPG अंडर-रिकवरी ₹74,000 करोड़ के पार: सिलेंडर की कीमतों पर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Jamawat: LPG अंडर-रिकवरी ₹74,000 करोड़ के पार: सिलेंडर की कीमतों पर क्या असर",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: गुजराती मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "LPG अंडर-रिकवरी…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Jamawat",
-     "https://news.google.com/rss/articles/CBMifkFVX3lxTE5weGM3d3YtbFdURnVvT25HV2Vwc0VlTTFFdTJiVm4xSGgwenRPRzZqb25KcTdQcEdHXy1yQ1daVWJPX084cmdsdnVjMHZFcS1aNFpsVWhYT3JtNzJvZzJGZG9hbFEtWHFKZERaNjZsM2ItbjFrVUphSVBuVDFCdw?oc=5",
-     "gu",
-     "LPG અંડર-રિકવરી ₹74,000 કરોડ પાર: સિલિન્ડરના ભાવ પર શું અસર"
-    ],
-    [
-     "news",
-     "Gujarat Samachar",
-     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeDJxZmhQMFZwd0VVRDNreEVpVTBtZlNnYURNT3k1R25sX2xLNzFoZ3A1WU91QXo2cTNQaFpKLTVlQkpIei0xNzhhMXk1ZFlvb1NIU3dTQW5DSzk4cGFvWnVMU2llSElzd2N4MF9UQm00eEhxeHlmTmZEdzI4WGdKRGh5Z2oxY2JqQVhuNjlXLVpMVGdmazlhT1pLMkpUa2VwempOcWlFZUJlNUU5YlJBdktBQTNkaTB4RGktazVyekxQSGphX0JaTEpTV3lKQ1FM?oc=5",
-     "gu",
-     "ઘરેલુ એલપીજી સિલિન્ડરનો ભાવ 942થી વધી 1600 થવાની શક્યતા : સૂત્રો"
-    ],
-    [
-     "news",
-     "TV9 Gujarati",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTVVPaWRlYURmVnVtNFptaFJUWmR2UU5ZRm9aWmp2c0NVeWdhaVcyS09oelZITFRsaUV5WWwzYmhwWGNmYWVnWXVITHBXZ1hjcEpzYlhBLVBCMC1jU19HaktQZTh4NmsxU1doYXozYXdNRk1lQTN3RXkxbk9JVlJkZ2w4V2dLZzlzd2czWFVOdTZwTGpXYWZKV0N6a3huc1dtRG5UYWFKcC14dUlKaVhOOUQ2Ry1IOUHSAbwBQVVfeXFMUDdXN0ptd3lyVDRLTDRCSWpaS2VwakZnTWw0UGVLVmNzRUx0cFRDT3RQSkwxU2t6QXdaN2xJb1hYa3ZERkFDLW9xT2tucXZGdXFibC1pWlJZQnBrbkZmdEdyS2FjZEg0YzIzbk5udjQzYUxuMnRkQjd0YTdsYjZPOHdRdTVqUlNYTThkZEhYbEY2NTFWTzVZWnJDcUM5aU05ZXZQMVpnTVNfWlE4ZWdaakZUTDBHV25TRGh6UXU?oc=5",
-     "gu",
-     "સામાન્ય લોકોને નવા વર્ષમાં લાગશે મોંઘવારીનો વધુ એક ઝટકો? ગેસ સિલિન્ડરના ભાવમાં થઈ શકે છે વધારો"
-    ],
-    [
-     "news",
-     "Khabarchhe",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRnZvMUMxSHhzNnR1VUpjTmhHaFdfaEg3ay04QTFTTTdodXVwYTlzdzBDeXFvWG9uWmxIUnJWd0tIV01oblpmUm92MU5vUVhlTV84dDdzaGx2Q3BwYjhBTEdiZ0Q5bk0zRkpWTS1SeU9sbktoSmVFSVlEY3U0bjFJNlRFQzBLQWZHYllraW93TU1ZWUNIYVlQd3NrTV9KWTl6Qzl4MVJCTXNKMkJoZUZXVmUzWU9ubXhhbGF4Qlp1TEZGMjhOcm5mM3BR?oc=5",
-     "gu",
-     "10 કિલોનો LPG સિલિન્ડર 14.2 કિલોના સિલિન્ડર કરતા કેમ અને કેટલો મોંઘો પડે છે?"
-    ],
-    [
-     "news",
-     "VTV Gujarati",
-     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUGt2SVRBUFpaSlJWczAzTElsYTBUQ3g3LXBrcU5tWXVnelhac0lUcVkwVzAxd3lMUHpzdnJfelAwd2I4Tm41OEVjdzhJOGEwVzdjdjFjZ3BCZUo3MnJKMXY5ZmNaeWJvZWp1OHVPQWtnYnNYVXJQcGxKdGtCNm1hNUlyWUFSQQ?oc=5",
-     "gu",
-     "Update / શું ન્યૂ યરમાં LPG સિલિન્ડર મોંઘો થશે કે સસ્તો? સરકારે આપ્યા આ સંકેત"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T09:53:22Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a962d3c0754",
-   "auto": 1,
-   "c": "विदेश",
-   "ts": "2026-12-30T08:27:36Z",
-   "l": [
-    "hi"
-   ],
-   "t": "'परमाणु की वजह से हम सुरक्षित हैं', क्यूबा के सपोर्ट में उतरे किम जोंग उन",
-   "s": "AajTak (हिंदी) की रिपोर्ट के मुताबिक: 'परमाणु की वजह से हम सुरक्षित हैं', क्यूबा के सपोर्ट में उतरे किम जोंग उन। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "'परमाणु की वजह से हम सुरक्षित हैं',…",
-   "en": "",
-   "keys": [
-    "विदेश",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 'परमाणु की वजह से हम सुरक्षित हैं', क्यूबा के सपोर्ट में…",
-    "विदेश से जुड़ी बड़ी ख़बर — 'परमाणु की वजह से हम सुरक्षित हैं', क्यूबा के सपोर्ट में…",
-    "'परमाणु की वजह से हम सुरक्षित हैं', क्यूबा के सपोर्ट में… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "AajTak: 'परमाणु की वजह से हम सुरक्षित हैं', क्यूबा के सपोर्ट में उतरे किम जोंग उन",
-    "Amar Ujala: उत्तर कोरिया: किम जोंग उन ने दी अमेरिका को खुली चुनौती, परमाणु हथियार बढ़ाने का एलान; ट्रंप को लेकर क्या कहा?",
-    "हिन्दुस्थान समाचार: किम जोंग ने ट्रंप काे अमेरिकी नीतियों पर दी चेतावनी, की क्यूबा हमले की निंदा"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#WorldNews",
-    "#विदेश",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "'परमाणु की वजह से हम…",
-    "विदेश"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0NyejJEZGwyVTV5UG1sYm4zM0FKeG1vb1Zfa3lzLVlCdzV6eGlpZEtOaWozcU9wU1FhUnkwbHJTaGFrUmZkS0ZCdi1RQ2xxaU1RWmwxU0JmOGlWcldRM05feU45dk00bHAzTWpzck5OQXo3TEE4SkllOEU0NkxoaERJLWlaQUVaN0taalowMnFEYWdrYkhRejJ1SjEzS1AwUThkdTFZWURmSHFxX3JNTjBfVXdWUVVHVlZUdG9xYm1GbjdOLUtTakY3c0RDZUXSAdQBQVVfeXFMT0gtc0xCUVhBSnBPUm1Pa2NpV1YyNWVSLXJoZTBkeF9KY21kbGdGYjJrcVRPSy1TSW5rWnhzdkdlajMtYzBwT05XTkh4Z2JVR1c2aks0NFptVnZaX2RiWFh1Ym84NmhMOUFpU2pVYlc4WGlVcDJlZ2dKNXJObF9tNzdiNWcwQmhPQ0QzSWdRaEsyVzdSb2hjOTZieXpSd2tJRXllWkR0T1pBU25wWGNOOUpFNWpOWmRKeU5ZQXhWMWtDMDllZkI0c0FkN1R2ZjJRb1JpOFc?oc=5",
-     "hi",
-     "'परमाणु की वजह से हम सुरक्षित हैं', क्यूबा के सपोर्ट में उतरे किम जोंग उन"
-    ],
-    [
-     "news",
-     "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVE8wcVk4emUtN29hY0JxN1BncDZCcWFVLUhiWF85NGd6ZzJSOGs3YTFoZDhySXVseHRPNFR6dDZYMGlzcGZZZmprV3psTEcxbnFRempzeGwyTXN4VHJXV0l3S2RHaFJBamQ1M0xhRUotdm9yQ3NncW9Bckt0UC1IYnNhRVJNYW9IVXduVW9vLTlac1R6Z1NzRW5rdU5mZzJQUEd6dThXVUR2dEFUOU9YaTFoQ1QyMVJqVkV5Q3lwMlc4VnZNbE9EeEYwcVA3R3k2a201bDhEY0lUUlds0gHiAUFVX3lxTFBjdnhXZ0VTU3N0WWZMeGppTEMwSUlncnNtSk84dE1QRGZUQzdYRjZTYUhlM2pIWkdXU01CWjByby1YcE9EYW50WWJ3bVp3dXdyLUJTekxpbU1Dd3VrbVdFdkxBcERSUGN3M0pvVTBPZjlKcVlBaUxZMUN0UjhlRmJWQ0VnUzhGWXBqWmNCT1IxRnREeGF3S3JzMmJ1YjZZMUpucV90Mnhkbkw3TWZaYjRhek5ISUtERGc0NEIyZzZSdmlBdHRxR1g4MG02VUhfRDZUY25XdGdUT2JlYWFoRVpQU3c?oc=5",
-     "hi",
-     "उत्तर कोरिया: किम जोंग उन ने दी अमेरिका को खुली चुनौती, परमाणु हथियार बढ़ाने का एलान; ट्रंप को लेकर क्या कहा?"
-    ],
-    [
-     "news",
-     "Prabhat Khabar",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdUFKaUdwWGxsTGRSMkwyRFFHM3czV0MwVXNNdzY4a2NyYW56cXpEaklWRTBpU1V1NXBuNkNlUDFkYVRqWEZQTG9DckFWeENKLUFBNWNTYTY5bUs1YnpuLW5wYXdZUW5nZ0JqdjlVeFBSVTFhdUtsM19OelhKOGhTcVJZa0tSTm9ZUnVPSTVxMFFGTlFpR2VzcUU5ZmY1QktTR3JFZzNPUllheW5TbFdzVldKSlRIZw?oc=5",
-     "hi",
-     "किम जोंग उन का परमाणु हथियार पर जोर: अमेरिका को चेतावनी"
-    ],
-    [
-     "news",
-     "हिन्दुस्थान समाचार",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZVhYbU1aR3dad2g5aWJ2SktycXhEVk1sZUZleFBZeEN6aXRrczl4VllGaGt6d1VLUlZpSzZDUFNvZlN6cWE5anVlY2xaOUdfOW8wS3IyVlJVbmo1dC1kTm14a2lsSHhUMENWZmhxZFExeldHVE1BZWg0SjBHSThVRUZnaGpURDk3bUlBWFlMZXNWSUdDOC1jQTdZUlUycUdwX0JSU2ZlUjE?oc=5",
-     "hi",
-     "किम जोंग ने ट्रंप काे अमेरिकी नीतियों पर दी चेतावनी, की क्यूबा हमले की निंदा"
-    ],
-    [
-     "news",
-     "JK 24x7 | News",
-     "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSzBnVlUyb0Q5TGFSZzFLdlZnQTJCZkU1YzdLY3NmTm9vREZLNkxZdTBFdGZObnZ1Tm0tOUV6ZjJuTlZlWWFoMEJTc2xmWExDR0dDSzVwUkVrbnQ0bmJnUU1Lcjk1NTE1QWdsQVFhTDM5c0ZJalB6WkVuTi1hOTNVQWxfTUd5aU55dlVTMW1UUnNLOFdVcWduUkduUU5nVm5sa0ZPeE54VVVtNVRFVktIV3h5YWMyT0FERF9SSElGWWpSRVRTdXJiR0pFOUNRbVFnNmQ1UTVTLUpHUlE0OXY0YUF5Yl9QTVJOUGVIc01IOWc2Smhna0hkLWd4QVk3SkVfdTVocHFsS3J4c2JETWRHekhFd1dyNEhtOW5GS2lfZzBvbWc2TTNqUFFiS3BBcjkzcV9zcmVtZ0MzSmFncHc?oc=5",
-     "hi",
-     "किम जोंग उन का मिसाइल मास्टरप्लान! अमेरिका तक मार करने वाली परमाणु ताकत बढ़ाएगा उत्तर कोरिया"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T09:53:22Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "adc0542d8e5",
-   "auto": 1,
-   "c": "विज्ञान",
-   "ts": "2026-12-30T08:23:24Z",
-   "l": [
-    "en"
-   ],
-   "t": "शानदार क्वाड्रेंटिड उल्का वर्षा 2027 का स्वागत चमकीले अग्निगोलों के साथ करेगी",
-   "s": "NDTV (अंग्रेज़ी) की रिपोर्ट के मुताबिक: शानदार क्वाड्रेंटिड उल्का वर्षा 2027 का स्वागत चमकीले अग्निगोलों के साथ करेगी। मूल शीर्षक: “Spectacular Quadrantid Meteor Shower To Welcome 2027 With Bright Fireballs”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "शानदार क्वाड्रेंटिड उल्का वर्षा 2027…",
-   "en": "Spectacular Quadrantid Meteor Shower To Welcome 2027 With Bright Fireballs",
-   "keys": [
-    "विज्ञान",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: शानदार क्वाड्रेंटिड उल्का वर्षा 2027 का स्वागत चमकीले…",
-    "विज्ञान से जुड़ी बड़ी ख़बर — शानदार क्वाड्रेंटिड उल्का वर्षा 2027 का स्वागत चमकीले…",
-    "शानदार क्वाड्रेंटिड उल्का वर्षा 2027 का स्वागत चमकीले… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "NDTV: शानदार क्वाड्रेंटिड उल्का वर्षा 2027 का स्वागत चमकीले अग्निगोलों के साथ करेगी",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Science",
-    "#ISRO",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "शानदार क्वाड्रेंटिड…",
-    "विज्ञान"
-   ],
-   "fmt": "विज़ुअल एक्सप्लेनर (आधिकारिक तस्वीरें/वीडियो, स्रोत सहित)",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUdsNDVZQjdkS1NVY2lISHBWbENFeUpHWGJWTjZ1d2lNdXV5SEtfUkg4UUtMQUhMcE9WYTF3LV84YmE2YWc3anFpZ1NsbTd1T01vTHZIMUhPRS05WVVuVFEzNHhtWDMzSWRVc1NVLWV1RHJxeVVycVhIbDRrMFF3TnVPT2ZoWEh2d2FJdGpJdGthRHlzUHZfbVdxeE5zTTJZdjFmcTgxTlVsYTlBVlFVMVRB0gG6AUFVX3lxTE9wTzRLaGp3eXltVUwwWk51ZmZRNXJQbVE2YnN3bmEzVVBJMnczUWhVVkRqdm5PNlItekxoclJqdzlqMzJpX1QtOTNOMmF1VmFhOFZzM0dZaEN4REl4THZweUtQWHUyM05pVlJEai12aUs5bDlQSmptZE5CM1lSbVl0WWRBWnNpMllPTjdMMjhoMUZJOXJfanppREZheUIyVmpTZ0Q4OUVHZDBHeGJraEVFT3FCN1JMX0JxQQ?oc=5",
-     "en",
-     "Spectacular Quadrantid Meteor Shower To Welcome 2027 With Bright Fireballs"
-    ],
-    [
-     "news",
-     "BBC",
-     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rYkZ2WjlUNVBnY0x5RjRabEdOM0liTm9oeWRoUEFuNmNMN05KYTZoUjI0RDFTczNHemYyM0R5Szk5NUIzTHFuQjA2bUJlSU4zd2dWSEktcE5FZk96ZjI4?oc=5",
-     "en",
-     "'Fireball' meteor shower to end the year and start 2027"
-    ],
-    [
-     "news",
-     "Palestineherald.com",
-     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX0ZDUzg4dGlNcDJOdVBoZFBZM3hsWFBObXhRNDlqVWZDenM5aVNjcm0zVnFnVFZTRmJ5bS1hTm1PRWNnZWlxaDRjU2JpdnVCaFZSZi1EX0dYWjhfXy1VUjVjaVY3MjlSZTBkdHkzbTNNcnQxUlFlVEV4a3pSbWF1SDJnSXRVYWFxQ0JZZXFOOFN3S3MteVVhTVBhTkV6a0o3Um83Z3dxWmE2UWZTVVVyRTNVR1BPRHUxNjJjSTY3eFJlRkg1LXN0RHdUc0h2dWVDUUV4UDZBX1YwaHo3cHBZZVU3SFMzUFBRWXczVktYVUc?oc=5",
-     "en",
-     "COLUMN: Catch a Falling Star: How to watch the Quadrantids this weekend"
-    ],
-    [
-     "news",
-     "The European Magazine",
-     "https://news.google.com/rss/articles/CBMitgFBVV95cUxONkpXUzYyLUZFSElLVC1hTEJqRWIzUFZkVlRvUUctYTUwQ05lX1lDYVlaU0gwMkhxS0YyVlhDM1hVY2g1a3hweG9pOS1BeHhLWHNwdVFyanBacU4wVEZ3U3JZZndRd1ZaM08ydHJjcDhkU05rLWdBalc4VHppTnA3VmNNdTNrRTdUSE5PaF9yQWFVUko2QVVhdFlBdlVmYXhOSFdldmtmZmxJdnRPWUI3bGlvcGlhZw?oc=5",
-     "en",
-     "New Year fireball shower to light up Europe’s skies – when and where to watch"
-    ],
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQY1hQWlVMandfZkx6VDVLNWFOV0oxRE5rX3RmbWFKOEVaVzZvQnJkV1RtX1dBRFZhOU1yLTZFcnJPUW5FdzBiNDZlVHZNd3VXX0lkMVVUeW1sekJfQTR2MERwQlJhNElmWWw3YU9RVkx3ZGhaN0gycHIwMWNIOWxMemtjWHJvT3lOVFBBanFPdHZoeE1xTHE4YTV1aDVHRU1OQVpENFpoZS1yTFNIbHlOVDlsRlJGVW50QnFmcm83OWpZNVdmdDR5NG1kNHhITG4wMGtGOVRwNTI5S2FDcXd6Q0IxejdRMTVyWWRJZDlrRmJRZ28xTjdPVmlxenRoaWd6bGxyUExLd1VzbTc5QkpDNXRReGpXV1EyUnlkSlZGT3N1anpabDRFcUlBVHNKZEVpUEpfMk52d3Z3azF4YjZCbExQTHdYT2dzSTVJTVJZX1dDUmthVUZ6bjBkZFo0dUxveFBvV252VzVwTE94ZDNTaTN6X2c2eU1GVUZfWQ?oc=5",
-     "en",
-     "The first big meteor shower of 2027 peaks on the night of January 3 to 4 under a thin crescent Moon, but its burst of fast, bright meteors l"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T08:56:53Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a2a59411f93",
-   "auto": 1,
-   "c": "राजनीति",
-   "ts": "2026-12-30T08:09:50Z",
-   "l": [
-    "pa"
-   ],
-   "t": "बीजेपी को बड़ा झटका, तीन नेता कांग्रेस में शामिल",
-   "s": "ABP Sanjha (पंजाबी) की रिपोर्ट के मुताबिक: बीजेपी को बड़ा झटका, तीन नेता कांग्रेस में शामिल। मूल शीर्षक: “BJP ਨੂੰ ਵੱਡਾ ਸਿਆਸੀ ਝਟਕਾ, ਤਿੰਨ ਆਗੂ ਕਾਂਗਰਸ 'ਚ ਸ਼ਾਮਲ”।",
-   "n": 1,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "बीजेपी को बड़ा झटका, तीन नेता कांग्रेस…",
-   "en": "",
-   "keys": [
-    "राजनीति",
-    "पंजाबी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: बीजेपी को बड़ा झटका, तीन नेता कांग्रेस में शामिल",
-    "राजनीति से जुड़ी बड़ी ख़बर — बीजेपी को बड़ा झटका, तीन नेता कांग्रेस में शामिल",
-    "बीजेपी को बड़ा झटका, तीन नेता कांग्रेस में शामिल — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "ABP Sanjha: बीजेपी को बड़ा झटका, तीन नेता कांग्रेस में शामिल",
-    "अभी सिर्फ़ ABP Sanjha की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: पंजाबी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#IndianPolitics",
-    "#Politics",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "बीजेपी को बड़ा झटका,…",
-    "राजनीति"
-   ],
-   "fmt": "ग्रीन-स्क्रीन पर ख़बर की हेडलाइन + दोनों पक्षों की प्रतिक्रिया",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "ABP Sanjha",
-     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRldXSjU3MXladDlPX29SdkZ1Vjdna19pTWlwMXdLWUxiY2p1V2NNM0ZkdXBhMlRPX2VRR3NNN1E0aGUxUnVpUlVvNXlEbkpJcWZhUU5wTF9xaUlQaEJualNGOGtERHlWc1c0VXo3dlp3WlM4QlhORmlyR1lQalNpTWNabWNDcWhQMHUydlh3ZDBSd9IBkgFBVV95cUxNRldXSjU3MXladDlPX29SdkZ1Vjdna19pTWlwMXdLWUxiY2p1V2NNM0ZkdXBhMlRPX2VRR3NNN1E0aGUxUnVpUlVvNXlEbkpJcWZhUU5wTF9xaUlQaEJualNGOGtERHlWc1c0VXo3dlp3WlM4QlhORmlyR1lQalNpTWNabWNDcWhQMHUydlh3ZDBSdw?oc=5",
-     "pa",
-     "BJP ਨੂੰ ਵੱਡਾ ਸਿਆਸੀ ਝਟਕਾ, ਤਿੰਨ ਆਗੂ ਕਾਂਗਰਸ 'ਚ ਸ਼ਾਮਲ"
-    ],
-    [
-     "news",
-     "ABP Sanjha",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRHladlVRV0NfSTlienRPOE5oaldJRjlfYkpiUEtRYVhkNkV3NFdtY1QydXdubC1haG5FSUtFSFM1ZVRwTkgzLXQ3am5jMEpTbnZvcUxPU2JaZmsyQ2dNTm5rbWZDMG1MTTJCTC12U2RFaFdYVXk3RDBiMzk0c0kxbGZCN25YSEY1ZEVaeWdCZlNLSWs1RmlCbnk1TFYtZVlmRC1HVTVB0gGrAUFVX3lxTE1PV1NYZUNpOGhHR0JNNU1ldzJTVGgzbDRFRlNqMHRMcXR2MmdNUzZyVV9Wazg5QXBQY1ZPRTFCaUM3SzhYUTB5YnBCSHpVekUta1ZpdXJSY1RISmRRMzcyYWJuLXdyNmhyT2xkSDZqS1VvRkdXUWtpX2xMWW1wUDNlMXZUVV9DVDB0R1NwLTdEUDB4WnJGZWM4ZVhRN3NHeG9SR2lFaWY1LWs1dw?oc=5",
-     "pa",
-     "BJP ਨੂੰ ਵੱਡਾ ਝਟਕਾ! ਅਵਿਸ਼ਵਾਸ ਪ੍ਰਸਤਾਵ ਤੋਂ ਪਹਿਲਾਂ ਤਿੰਨ ਮੈਂਬਰ ਕਾਂਗਰਸ ਚ ਹੋਏ ਸ਼ਾਮਲ, ਅੰਦਰੂਨੀ"
-    ]
-   ],
-   "e": 55,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-30T08:56:53Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "a6725f743e3",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-30T07:41:00Z",
-   "l": [
-    "mr"
-   ],
-   "t": "रोहित पवार: रोहित पवार अलग राह अपनाएंगे; क्या वे शिरडी में नई पार्टी की घोषणा करेंगे? दो दिवसीय शिविर में क्या होगा?",
-   "s": "Lokmat.com (मराठी) की रिपोर्ट के मुताबिक: रोहित पवार: रोहित पवार अलग राह अपनाएंगे; क्या वे शिरडी में नई पार्टी की घोषणा करेंगे? दो दिवसीय शिविर में क्या होगा?। मूल शीर्षक: “Rohit Pawar: रोहित पवार वेगळी चूल मांडणार; नवीन संघटनेची शिर्डीत घोषणा करणार? दोन दिवसांच्या शिबिरात काय होणार?”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "रोहित पवार: रोहित पवार अलग राह…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "मराठी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: रोहित पवार: रोहित पवार अलग राह अपनाएंगे; क्या वे शिरडी में…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — रोहित पवार: रोहित पवार अलग राह अपनाएंगे; क्या वे शिरडी में…",
-    "रोहित पवार: रोहित पवार अलग राह अपनाएंगे; क्या वे शिरडी में… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Lokmat.com: रोहित पवार: रोहित पवार अलग राह अपनाएंगे; क्या वे शिरडी में नई पार्टी की घोषणा करेंगे? दो दिवसीय शिविर में क्या होगा?",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: मराठी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "रोहित पवार: रोहित पवार…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Lokmat.com",
-     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeVAwRzFTcjJudW9rMDV0T1V3UFlFeDYzWGxnU2Q3V0J1Z3RpRkZjWFBJU3ZSN2lCQkdYbFdNNGtVS19NeGhWRzhKSWNZQWZhdEFrOG9rVXhlSk1fMjRFbW84UXVFUGJ6UWc2c1MzZkd3QVJYeTI4a3FkRDU4eWhVOWpmZ0wwdHVwNVMzMm9jZ1JJX3pLbFRiS1pxbTBZbEhjdHpkaldZb3VDaXZHTjVDQzBtSTRaNXdxdDktZ1U4ZnpDdlZFR0l0Rk5KQmUyWkczYWdUS3QxUQ?oc=5",
-     "mr",
-     "Rohit Pawar: रोहित पवार वेगळी चूल मांडणार; नवीन संघटनेची शिर्डीत घोषणा करणार? दोन दिवसांच्या शिबिरात काय होणार?"
-    ],
-    [
-     "news",
-     "ABP Majha",
-     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNclRCY2JBZmI5eGdRMXltOTZGQVFjbEVacFJMbGV6Y01qc1ZJZUlkdDh5N1lRTHdJVGZaak01dzAxcHpyNEVtV2VKdEdlTmoySURkT1RoNXRGemVEMlk2MXJHM2l5Vkh3UmZpbFlSa243U29aOGl0RUx1WWZOaGIxaGlQS2ltUVBCMDFRd3huWDdrSHRmR0NpWE1YVmhyY3IweGJ1NmtJT1BWUE1saGtyNlFPWE0wS21qcjZ4ZWRWeHU1Q1FPcHVtU2wzekxYd0xhV09qNXV3Q2JBcTFWR2VzTVdCdVZnRTjSAewBQVVfeXFMTXpMLWhGUE9KSmU0Z2xEVWptbW9nREN3TjA4TV92ckQ2SkFWRy03MGNVWUpibjhrVjZScUNMUENqSmhJSmd2TXF3UkdrcGtOdHhrR2FkTUhITGZyUUZ3Z2Fvd1JXSGJPLUpjQ3NZWXc1SDkyOGpCMGhVajgyeDEwNU42UzV2Q0sySHh4QTdxLWgtTVRDUUUtRmdxcWtUalBHek9nQXZMajZDLW1WZjJzaEJ5UEd2WmlwUVZaVm5YY1BkSjR2R0tLS3d6cUIzOVFza0JwS1ozeVczUGJCZjQwek5KSzdVREg3U1NwR3I?oc=5",
-     "mr",
-     "Rohit Pawar New Organization मोठी बातमी: रोहित पवार नवीन संघटनेची घोषणा करणार महाराष्ट्राच्या"
-    ],
-    [
-     "news",
-     "TV9 Marathi",
-     "https://news.google.com/rss/articles/CBMirAJBVV95cUxPbWFVQWtBdjA1UmExeHpFaHU4TXlIbEpncE83V3p1dlkwejIwLThyUUZuUmJWWTlEQ0hwWE12aHpvQW1lMUI3VVJmZnZMOW81cHJndDFYTl9IYTJvYzBtVVFOeTN6eGJQX25Ob00wYkJyTzV6RHB1bHY1YTJ5V3QxR2NCWmVFc19uNk12MzBLNlI3bV9lREFSb1dBSTVWTHZoLUs5ZDVkV21pakVnejdXLXhmY3lRWnlsYm1yUnlRaW13eXpxX0ZJc3ptTExWLWxTRVlSQXo3OWo1SWZ4YUpRaEFWLWxtRFVaaUYzV1dyeE5CbzJlelZ6NE1YbGxVR2FmQlVHc2pUdEVoa1ljemVLUUxUaG1uTEdNZUVQMzFqVEVYTnFvcy1tVkQ2ZHPSAbICQVVfeXFMT2xDQkE4T0NmVmhFN3BJbWtNVGQzQ0piT0U2d0Mzb21DelotT0dqbGVNamNkTEd0dFROVVBMSjE5N28wMGEwbDI3Wm5OdmYzSU9aZzRyT2Zoc3d0ejBSZXZobDl4ZjA0NVE0eFdELTlvNzhhMDNrSWVFMFRJMWhWVjB3RE5yOGZ4ZjJtS0RTaldUSWpfRFhSTnVTVFpNOW0xVmQwZVZrMHdzd0xpWXd1enBNQlhoSjJ2XzV3SDZLSWVqajJfNllmSjU3Ry04LUFMeXRTcHNWR051ZEpYY3d6WHhVbzl1Y2ZDRmVWMk0xX1BNTHRkd0FHc28yZi0yQmlYb3FNVllWS1V0WXVMdjZSRHRtRW9UUTFUaUFzODY3R0FaMTRnYk9HcmNMYmNpQkJpdU9R?oc=5",
-     "mr",
-     "Maharashtra News Live : रोहित पवारांचा शरद पवारांच्या राष्ट्रवादीला दे धक्का? थेट नवीन संघटनेची घोषणा"
-    ],
-    [
-     "news",
-     "Marathi Jagran",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUWNIT1I2OXd5YVJvYlhGUU81UmtLS1k1d2dEc05ZRGd5R2VqaXZFWm50Sjh4X1JqdWEyeG9nSWFQMmVaVk5RMDFfZjR0RGc1QnpMdkYyU3d5aE9ad0NPVDhOeEZBZkRuSllWbmV0M0dCcjU5RHRnQTBBUG9wU2phSnZnWFd4akhwanlkdDE3RjBtbkhRYjVUNXpqQ05wNVBBcmJHRkpldXprbGpCM2VmaFk5a3B2ODN3Smw1QzlLOWU1ZDczeTZRY1ZWYjRNRDdIRFZSMA?oc=5",
-     "mr",
-     "Rohit Pawar: रोहित पवारांच्या मनात नेमकं काय? राजीनामा दिलेल्या पदाधिकाऱ्यांसोबत 2 जानेवारीला बैठक"
-    ],
-    [
-     "news",
-     "Dainik Prabhat",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONkJTU3QzYW04NnRKa1pLQnZkX0ppNHhfMlhpVUtNU191U0tGYnNRc2MwN1RjSjRtcTdLNWd1X083cnJNQjdiWFVyS2J0ZEVsVmxsTjViVzNocTlkRXlUU3Eza3Q0RDBQRGpNZjRmM0JkUzBSSTVrdE5yNUFUWGdIUFhMMTZXNTFURFYweDZiOU9DM2FRdGJiQUxnX21HWlJSWDExdW1OWGx0NDhtcGoyNTZ3UUxPTlp1THZj?oc=5",
-     "mr",
-     "Rohit Pawar : महाराष्ट्राच्या राजकारणातील सगळ्यात मोठी घडामोड! अखेर रोहित पवारांनी निर्णय घेतला?"
-    ],
-    [
-     "news",
-     "TV9 Marathi",
-     "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPczFscTBlcDFweElDTF9GSHE1UnRGY1EycGp0d0V3WVBhV2Jna1RLOXNmX0lEODM5MFUwMmZQZnZpOVlsS1l5bk5jQy1xbVBGdW9leG1kdjBjY0I1T3BSUjF6b1BsTXpJeVIyVkc0UEpfVzZmb28tckV2dmY1ajlBRXpwZTJ0Tnp6dXY3MFp6QmlGT3p0bHNocHFaUFppYjdRQW9BS0RzajlHbXlfTWVhZVNSY20wZWpMMmdtWDVjdXRZcGdWR1J3VzN3YmNUZHdWSzNuMFNraFEzVl9SRGxURmdNSzVyNlQ0YXBZWkg4d1VmTVphaEZjTU5wMUd1VkktRnlKb19Wd21VdU0wSV8yYWtfdG9zaDJqMm5pNkxnSU1OelAwX3RTUTdxYXNFQXVjdTFpRzM5TGt6QXPSAcACQVVfeXFMUHd6UlBabmNIMUJyOGVGaklETEJMalE3elNuMGM3NHBtUlAwdVBxOEhJcGZqZS05dFRuODNscVJQVkp3Sk5rU0lWajh2YnB6TEpkZkhjUVRxRXBZV1phY0FpbHVhRHlBaUMzX1lmRFEyRkhpUHpNR0Rsc0dDdHlnUFFHQ3Itc2RxbVI3YmVUX1RjSUVud3RjcVg3SkV1bHpGMzdwZzI0WTJtRlhsZFpjU2RKMXdYaHc5Mk9DZjdId0d0dS1BUjJ1R0F0VnhraVQzYjV0dGRUUHRLNHpfeW9KWllTZlN5LWtROVFWb090SXRDcVh3SWZEdklMXzgyVlpnekpwVWw0MUhnNlVBdUk4c0xHOHJ0OUFNMjdqOFd6R1FSME5nMmlkWWVMVExFc2dmRXRxdTE5Z3dIcmlVSlF2NG0?oc=5",
-     "mr",
-     "Rohit Pawar: मोठी बातमी, रोहित पवार आजोबांच्या पाऊलांवर पाऊल टाकणार? 1999 साली राजकारणात जे घडलं तेच."
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T07:53:29Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a97fb2cc393",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-30T07:40:34Z",
-   "l": [
-    "bn"
-   ],
-   "t": "हावड़ा फायर न्यूज़: हावड़ा में बंद बर्न स्टैंडर्ड फैक्ट्री के रेल गोदाम में भीषण आग, मौके पर दमकल की 3 गाड़ियां",
-   "s": "দুরন্ত বার্তা (बांग्ला) की रिपोर्ट के मुताबिक: हावड़ा फायर न्यूज़: हावड़ा में बंद बर्न स्टैंडर्ड फैक्ट्री के रेल गोदाम में भीषण आग, मौके पर दमकल की 3 गाड़ियां। मूल शीर्षक: “Howrah Fire News: হাওড়ায় বন্ধ বার্ন স্ট্যান্ডার্ড কারখানার রেল গুদামে ভয়াবহ আগুন, ঘটনাস্থলে দমকলের ৩টি ইঞ্জিন”। 4 प्रकाशनों ने यह ख़बर दी।",
-   "n": 4,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "हावड़ा फायर न्यूज़: हावड़ा में बंद…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: हावड़ा फायर न्यूज़: हावड़ा में बंद बर्न स्टैंडर्ड फैक्ट्री…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — हावड़ा फायर न्यूज़: हावड़ा में बंद बर्न स्टैंडर्ड फैक्ट्री…",
-    "हावड़ा फायर न्यूज़: हावड़ा में बंद बर्न स्टैंडर्ड फैक्ट्री… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "দুরন্ত বার্তা: हावड़ा फायर न्यूज़: हावड़ा में बंद बर्न स्टैंडर्ड फैक्ट्री के रेल गोदाम में भीषण आग, मौके पर दमकल की 3 गाड़ियां",
-    "4 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "हावड़ा फायर न्यूज़:…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "দুরন্ত বার্তা",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR2xkR1k4MEZFUUhxV3RtbEZ5S2tuWUx5cDB4UFotZ01IM1loZXhfRUYxeWlwald3ZkxGUFVWWmp2WnpuWWJ3TXRheTFBbFkwaFhWdlRZSWpYRmQ1bDQ4ek9fVl9NRnUzTTNJUkk2X3MwRHdsYVY0cXJvOFJablJNalNvNUlBQzdOSmNUMWdHOHI0d0hWcGVic0s3ekJBTDZsdU1r?oc=5",
-     "bn",
-     "Howrah Fire News: হাওড়ায় বন্ধ বার্ন স্ট্যান্ডার্ড কারখানার রেল গুদামে ভয়াবহ আগুন, ঘটনাস্থলে দমকলের ৩টি ইঞ্জিন"
-    ],
-    [
-     "news",
-     "Aaro Ananda",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHJWQTdwVldwcE52VlQ0eVF3a0VtM21UYVhnUU9EWk9mX3B3aU11d1l5UkRVaHpuZkRaRnI1ejRIZHhEMU81WDZQSDk5REdPczQyWUdkSGFyUHRuNWJmLXBKQzVvcDBtR3BYRllRVEhjODlaZHAtUnNhdFdHV2NhMWJmOWdvQ21PT2FfcnpSNEhmR29hZVlJZTZqOV9rdnN6elgtTF82NUJGWUQxb1hLUjRn?oc=5",
-     "bn",
-     "হাওড়ার বন্ধ বার্ন স্ট্যান্ডার্ড কারখানার গুদামে বিধ্বংসী আগুন, ঘটনাস্থলে দমকল"
-    ],
-    [
-     "news",
-     "Ei Samay",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd29sZ2VEc0Z6X2lEQnF6MjJaRDJ4YUJVaHItZVowV0ZaN2RzSV9IcVZQSnN4ZjJjTFlxbkxORmtLaWZjZVo3VTd2QWpZSWpKUThVVC04cFhSZDkzMWJ6aVBhRGVQd2d2VlNOMk84eFN6WmZCU1B4NGhKaXhOeU5JN2lDTlRIeDN5Vm9VTHVheEhKRmNMazZ0ZFY0bGdvMFpTb2pRYUhacHFmVzdjUnlfb9IBvgFBVV95cUxOZmVSMUxfWllfWHBiV3VYbndEcng0emxnRUl3aG8yaG9xd1dRLWlmQXFkLXJuWV9TeW5BR1FCeS01WUpRTlB6YjBiNENYQUxiSnQ0WFZBdmYyT1hrVUtzTmlJbWtnOEZJazhNMXJqMTJVX0VjN2FhQzNfWk85TFFuTUNYeDhoMm1vNHNnX1haQTZ2ZXdPRWpreC12MS0ySTkxazVoYXVmM2c5RGl4eUg5RlI4MFIyNkJVYk5DemhR?oc=5",
-     "bn",
-     "হাওড়ার ডোমজুড়ে কাপড়ের গুদামে বিধ্বংসী আগুন"
-    ],
-    [
-     "news",
-     "Sangbad Pratidin",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaU1RVVJsaS10a1huTGpxR0RhZXB6bDU1clJCc1hjbDV2ekpyNHlZaEVHbDdwUTBMbjhNWlFWZzhsZUF6ekg5YmFrTDRPekVlYkthXzY5YTNkamlyM2VRdjZpMjM3bE1LN2ZfZ01HQnpqWnc2M3JJN25kdUFZQ0J2VUZVR19CZnNwMjI4UVVGeV9EZ0ZVWHR3Z3NIMEluUXh5UU1naUZ5bEZ3QXlMYWsxak5wakR4bk14elVDdGFLOWRVY00?oc=5",
-     "bn",
-     "ডোমজুড়ে কাপড়ের কারখানায় বিধ্বংসী আগুন, যুদ্ধকালীন তৎপরতায় কাজ করছে দমকলের ৬ ইঞ্জিন"
-    ]
-   ],
-   "e": 79,
-   "sig": [
-    "4 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "4 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T08:56:53Z",
-     4
-    ]
-   ]
   }
  ],
  "m": [
@@ -4326,6 +4367,81 @@
    ],
    "l": [
     "en"
+   ]
+  },
+  {
+   "id": "a48e2540550",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-30T12:59:26Z",
+   "l": [
+    "gu"
+   ],
+   "t": "उनावा सरपंच की बैठक में ओबीसी के लिए आरक्षण की मांग: उच्च स्तर पर किया गया प्रतिनिधित्व, अगर नियमों के अनुसार निर्णय नहीं लिया जाता है तो अदालत जाएंगे।",
+   "s": "Divya Bhaskar (गुजराती) की रिपोर्ट के मुताबिक: उनावा सरपंच की बैठक में ओबीसी के लिए आरक्षण की मांग: उच्च स्तर पर किया गया प्रतिनिधित्व, अगर नियमों के अनुसार निर्णय नहीं लिया जाता है तो अदालत जाएंगे।। मूल शीर्षक: “ઉનાવા સરપંચ બેઠક OBC માટે અનામત રાખવાની માંગ: ઉચ્ચકક્ષાએ રજૂઆત, નિયમ મુજબ નિર્ણય નહીં લેવાય તો કોર્ટમાં જવા.”।",
+   "n": 1,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "उनावा सरपंच की बैठक में ओबीसी के लिए…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "गुजराती"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: उनावा सरपंच की बैठक में ओबीसी के लिए आरक्षण की मांग: उच्च…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — उनावा सरपंच की बैठक में ओबीसी के लिए आरक्षण की मांग: उच्च…",
+    "उनावा सरपंच की बैठक में ओबीसी के लिए आरक्षण की मांग: उच्च… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Divya Bhaskar: उनावा सरपंच की बैठक में ओबीसी के लिए आरक्षण की मांग: उच्च स्तर पर किया गया प्रतिनिधित्व, अगर नियमों के अनुसार निर्णय नहीं…",
+    "अभी सिर्फ़ Divya Bhaskar की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: गुजराती मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "उनावा सरपंच की बैठक…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Divya Bhaskar",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa1Q5cUFEdnJsRVotWG5ia0VCdmFyMTQtNWtpWC1QT1ZJWXVXRFg4eDFRQUVybVhNcGlXXy0zbUJtVEh1X1lhSV9TUW9SaXRfQ0pndHdWZzF2U0x6YktVRmV6RHpMT3VCTG9tcVZiYi1yY3RBVS0yWDBURXhHRGVwbXA1b18zLVY2QTFoTy1hbk1EY2dBVDJ3aUk3X1pvR3lyVjZWZkhtUExnZllOck10Nk1OS2FaSUFYS3dxUDNsenZNMURCTHVhWXFfWk5VZWNT0gHWAUFVX3lxTE5lcGpDVURjNjd6RWxPaVo4SG9lQmFveVJncmJqNVREX2hGVXdOS09lcXhTVEFIbU9HT1Qtb3FPSk1lVXpQUk1JTDN1MEd1M21memhFRUI5eHJfbVhhYnliSFIySzhTUmctMmloVmRCeV9zOXB0TndMVFIxMW1GOGlJZUNGdkRfdnozc1NnNmtLTmgyZ0xmUkVPeUg4amtCblozUzM3OEVEdkNpZ3QtUWxseldjbElZMWljWkQtUFZ0VThoOXl1ZDRLSnBBTWVmRTk0aFJSbEE?oc=5",
+     "gu",
+     "ઉનાવા સરપંચ બેઠક OBC માટે અનામત રાખવાની માંગ: ઉચ્ચકક્ષાએ રજૂઆત, નિયમ મુજબ નિર્ણય નહીં લેવાય તો કોર્ટમાં જવા."
+    ],
+    [
+     "news",
+     "Divya Bhaskar",
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYS1wZVFtY29lejFoTVRBbkhYa29FcVY2TnhsLU8wT3lQSmd0VFhBMDFqdTZtNm9IM3RBRlJJQ3BJZTVLMGRkMWNEa01MUVNuU25pSkJDSUd0WUxvOTk4TTBHWG9DMXZOd3VsRE9odXdDdElwTzQ1dlc3RFV4VWIzS0d5NnNPZF9tMUE1V2V0aWNYTGFtVm01QWZXVXIxWDlEVHFyLUxKRVdaNkZBLVNTN0p0YzkwT3daZkhhcDhONkJZZXc0VzhNVG1pRVlqSXZIYzRVMlpDNkJMaHRVbGdhMg?oc=5",
+     "gu",
+     "ઉચ્ચકક્ષાએ રજૂઆત, નિયમ મુજબ નિર્ણય નહીં લેવાય તો કોર્ટમાં જવાની ચીમકી"
+    ]
+   ],
+   "e": 49,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     1
+    ]
    ]
   },
   {
@@ -4691,6 +4807,75 @@
     [
      "2026-12-30T12:28:41Z",
      3
+    ]
+   ]
+  },
+  {
+   "id": "a87eb165f03",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2026-12-30T11:28:33Z",
+   "l": [
+    "hi"
+   ],
+   "t": "बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण पर बड़ा फैसला|22010 सिपाही व 5500 ड्राइवर",
+   "s": "Study Mood (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण पर बड़ा फैसला|22010 सिपाही व 5500 ड्राइवर।",
+   "n": 1,
+   "v": 3171,
+   "top": 0,
+   "gt": 0,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "बड़ी खुशखबरी!Bihar Police Vacancy…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण…",
+    "बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Study Mood (YouTube): बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण पर बड़ा फैसला|22010 सिपाही व 5500 ड्राइवर",
+    "अभी सिर्फ़ Study Mood (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "बड़ी खुशखबरी!Bihar…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Study Mood (YouTube)",
+     "https://www.youtube.com/watch?v=Qdgp4Jontp8",
+     "hi",
+     "बड़ी खुशखबरी!Bihar Police Vacancy 2027🔥| 35% महिला आरक्षण पर बड़ा फैसला|22010 सिपाही व 5500 ड्राइवर"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~3,171 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~3,171 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     1
     ]
    ]
   },
@@ -5144,7 +5329,7 @@
     "अंग्रेज़ी"
    ],
    "hooks": [
-    "ब्रेकिंग: अलग मंडप, अलग बर्तन: गुजरात के गाँव में जातिवादी खान-पान…",
+    "बड़ी ख़बर: अलग मंडप, अलग बर्तन: गुजरात के गाँव में जातिवादी खान-पान…",
     "दलित से जुड़ी बड़ी ख़बर — अलग मंडप, अलग बर्तन: गुजरात के गाँव में जातिवादी खान-पान…",
     "अलग मंडप, अलग बर्तन: गुजरात के गाँव में जातिवादी खान-पान… — पूरा मामला क्या है?"
    ],
@@ -5237,7 +5422,7 @@
     "हिंदी"
    ],
    "hooks": [
-    "ब्रेकिंग: 'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू…",
+    "बड़ी ख़बर: 'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू…",
     "दलित से जुड़ी बड़ी ख़बर — 'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू…",
     "'दलितों के मुंह पर पेशाब किया जाता है', BJP ने हिंदू… — पूरा मामला क्या है?"
    ],
@@ -5378,6 +5563,81 @@
     [
      "2026-12-30T09:53:22Z",
      1
+    ]
+   ]
+  },
+  {
+   "id": "a41ac939fef",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-30T09:42:30Z",
+   "l": [
+    "en"
+   ],
+   "t": "पप्पू यादव ने आदिवासी अधिकारों के मुद्दों को उठाया, कहा - राष्ट्र को मज़बूत बनाने के लिए आदिवासियों को मज़बूत बनाना ज़रूरी है",
+   "s": "www.thehawk.in (अंग्रेज़ी) की रिपोर्ट के मुताबिक: पप्पू यादव ने आदिवासी अधिकारों के मुद्दों को उठाया, कहा - राष्ट्र को मज़बूत बनाने के लिए आदिवासियों को मज़बूत बनाना ज़रूरी है। मूल शीर्षक: “Pappu Yadav flags tribal rights issues, says need to strengthen Adivasis to strengthen the nation”। 2 प्रकाशनों ने यह ख़बर दी।",
+   "n": 2,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "पप्पू यादव ने आदिवासी अधिकारों के…",
+   "en": "Pappu Yadav flags tribal rights issues, says need to strengthen Adivasis to stre",
+   "keys": [
+    "आदिवासी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: पप्पू यादव ने आदिवासी अधिकारों के मुद्दों को उठाया, कहा -…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — पप्पू यादव ने आदिवासी अधिकारों के मुद्दों को उठाया, कहा -…",
+    "पप्पू यादव ने आदिवासी अधिकारों के मुद्दों को उठाया, कहा -… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "www.thehawk.in: पप्पू यादव ने आदिवासी अधिकारों के मुद्दों को उठाया, कहा - राष्ट्र को मज़बूत बनाने के लिए आदिवासियों को मज़बूत बनाना ज़रूरी…",
+    "2 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "पप्पू यादव ने आदिवासी…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "www.thehawk.in",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeUdaeWVhMWxCOEJBVU8wMEpmU1VtMkFhcjhXMEd1MmxFT1lfcFVQU2FPT3FxOGpyOF8xYW1FLXl6OGZqZzcwclk4YjBhQ2d5dlpyb1BTQ3libUs0bTFlZnM2ZTJYRDNSNjZlWC1SaURmYjFaajh3WTVKUGxDOUpQV3lnVUhreVF1dzFZTnR0WXY5TVdTN1dGclY4V25ZZlhNX0tCWXB1TVpZVEpTUWYxUXJpVEMyVmNJS3ZhN1k4eVlkNlFpZTVaWlB3?oc=5",
+     "en",
+     "Pappu Yadav flags tribal rights issues, says need to strengthen Adivasis to strengthen the nation"
+    ],
+    [
+     "news",
+     "Social News XYZ",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNkg1VDBHc3kxbzNMZTRueHBNYTZJdGlBZjVtdVBuREdiT2Q2VTdsQUhZS3o5Q05sQ2laSTJRX1Bya1MxWXlnUDlmM21vcVh5YldkNXJLTVZXVDF4aUpaeVJRQTdOOFdFaVRMSWRoakpnNlcyM3FWb3BCU2Vfd3hLYnBkTHRyWlM0NXN1M2dZVGFvMnA4ZWtMTXFwa2NoSkJTeTVLU0NydGV3cEgtNnhpZnZvbXNTT2JkckxURWozUlU2RFFUelFyeFNSSHRxejFiUlJmZDF30gHWAUFVX3lxTFA2SDVUMEdzeTFvM0xlNG54cE1hNkl0aUFmNW11UG5ER2JPZDZVN2xBSFlLejlDTmxDaVpJMlFfUHJrUzFZeWdQOWYzbW9xWHliV2Q1cktNVldUMXhpSlp5UlFBN044V0VpVExJZGhqSmc2VzIzcVZvcEJTZV93eEticGRMdHJaUzQ1c3UzZ1lUYW8ycDhla0xNcXBrY2hKQlN5NUtTQ3J0ZXdwSC02eGlmdm9tc1NPYmRyTFRFajNSVTZEUVR6UXJ4U1JIdHF6MWJSUmZkMXc?oc=5",
+     "en",
+     "Pappu Yadav flags tribal rights issues, says need to strengthen Adivasis to strengthen the nation"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "2 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     2
     ]
    ]
   },
@@ -5595,6 +5855,75 @@
     [
      "2026-12-30T09:53:22Z",
      2
+    ]
+   ]
+  },
+  {
+   "id": "a008620fcf5",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2026-12-30T09:17:16Z",
+   "l": [
+    "hi"
+   ],
+   "t": "Kharge Vs Rijiju In Rajya Sabha: राज्यसभा में आदिवासी बिल पर खड़गे और रिजिजू में बहस | Tribal Issue",
+   "s": "News State (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Kharge Vs Rijiju In Rajya Sabha: राज्यसभा में आदिवासी बिल पर खड़गे और रिजिजू में बहस | Tribal Issue।",
+   "n": 1,
+   "v": 2814,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "Kharge Vs Rijiju In Rajya Sabha:…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: Kharge Vs Rijiju In Rajya Sabha: राज्यसभा में आदिवासी बिल…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — Kharge Vs Rijiju In Rajya Sabha: राज्यसभा में आदिवासी बिल…",
+    "Kharge Vs Rijiju In Rajya Sabha: राज्यसभा में आदिवासी बिल… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "News State (YouTube): Kharge Vs Rijiju In Rajya Sabha: राज्यसभा में आदिवासी बिल पर खड़गे और रिजिजू में बहस | Tribal Issue",
+    "अभी सिर्फ़ News State (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "Kharge Vs Rijiju In…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "News State (YouTube)",
+     "https://www.youtube.com/watch?v=uOvp7micAs0",
+     "hi",
+     "Kharge Vs Rijiju In Rajya Sabha: राज्यसभा में आदिवासी बिल पर खड़गे और रिजिजू में बहस | Tribal Issue"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~2,814 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~2,814 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2026-12-30T13:44:17Z",
+     1
     ]
    ]
   },
@@ -6758,311 +7087,9 @@
      1
     ]
    ]
-  },
-  {
-   "id": "af91d86dac3",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-30T06:27:34Z",
-   "l": [
-    "hi"
-   ],
-   "t": "प्रयागराज में आदिवासी, दलित और किसानों ने निकाली अधिकार रैली: वन विभाग के कब्जे से गांव समाज की जमीन मुक्त .",
-   "s": "Dainik Bhaskar (हिंदी) की रिपोर्ट के मुताबिक: प्रयागराज में आदिवासी, दलित और किसानों ने निकाली अधिकार रैली: वन विभाग के कब्जे से गांव समाज की जमीन मुक्त .।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "प्रयागराज में आदिवासी, दलित और किसानों…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: प्रयागराज में आदिवासी, दलित और किसानों ने निकाली अधिकार…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — प्रयागराज में आदिवासी, दलित और किसानों ने निकाली अधिकार…",
-    "प्रयागराज में आदिवासी, दलित और किसानों ने निकाली अधिकार… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Dainik Bhaskar: प्रयागराज में आदिवासी, दलित और किसानों ने निकाली अधिकार रैली: वन विभाग के कब्जे से गांव समाज की जमीन मुक्त .",
-    "अभी सिर्फ़ Dainik Bhaskar की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "प्रयागराज में आदिवासी,…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Dainik Bhaskar",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUmlxNHplVEF2QmJnWGhJNTQ3Mi01cTVRdWw2NnpyRkQwbThyRlFoTDJ4YkN1djlLMFdJNnB4ZFhqX3hHdGJXRHAxek5RUmE1OGwzWjg2UDM1NGJLNWx2OXlqT3Bfd01xOVFRSi1ZRDd3ak5OckhHS1hVXzlWaS1yZEpzblhiOFlDQXdGVy04dEJVbk04MVpvel9Mdy1oazEtcmozTVljeFZDVzV6UFlxSHFOR09Cd1FfTWRYczNSbGFwZzROTjFlWkw2WTRLMWNLNTFj0gHYAUFVX3lxTE5WX0RVMlhZX3N2Sm1qWTFiNzMwTzRSSWhZenpnZHozSzV6LVo0bWpPWDh0clRwNkNuUDk3M28xYUYybUlwRkFLY01iQ2FfYXhlNjlQWWJTUndvR0FXVmdtSnpPeWo5dWtlMk5BYmQ1NnByc3ROY3g1VHlNdXdfbjdQM3ZfTzBNMlFBZ3NNbFp0Y1Q1a1lkZEx2VWtJd0JEUUtLYWJjMkxsWVNveXM3NnFNRTY4d19WTEh5cTcxQmxEQ1hickxpX01vdmJlLXZYOEJYMWlERVVRcA?oc=5",
-     "hi",
-     "प्रयागराज में आदिवासी, दलित और किसानों ने निकाली अधिकार रैली: वन विभाग के कब्जे से गांव समाज की जमीन मुक्त ."
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-30T06:39:28Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "a47b117c4e8",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-30T06:22:56Z",
-   "l": [
-    "mr",
-    "ml"
-   ],
-   "t": "प्रधानमंत्री ने अर्थशास्त्री शामिका रवि की पुस्तक भेंट में प्राप्त करने पर प्रसन्नता व्यक्त की; विधायिकाओं में महिला आरक्षण के लागू होने के साथ ही इस पुस्तक की प्रासंगिकता पर बल दिया",
-   "s": "PM India (मराठी) की रिपोर्ट के मुताबिक: प्रधानमंत्री ने अर्थशास्त्री शामिका रवि की पुस्तक भेंट में प्राप्त करने पर प्रसन्नता व्यक्त की; विधायिकाओं में महिला आरक्षण के लागू होने के साथ ही इस पुस्तक की प्रासंगिकता पर बल दिया। मूल शीर्षक: “अर्थतज्ज्ञ शमिका रवी यांचे पुस्तक भेट म्हणून मिळाल्याबद्दल पंतप्रधानांनी आनंद व्यक्त केला; विधिमंडळांमधील महिला आरक्षण प्रत्यक्षात येत असताना या पुस्तकाची प्रासंगिकता केली अधोरे”।",
-   "n": 2,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "प्रधानमंत्री ने अर्थशास्त्री शामिका…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "मराठी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: प्रधानमंत्री ने अर्थशास्त्री शामिका रवि की पुस्तक भेंट में…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — प्रधानमंत्री ने अर्थशास्त्री शामिका रवि की पुस्तक भेंट में…",
-    "प्रधानमंत्री ने अर्थशास्त्री शामिका रवि की पुस्तक भेंट में… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "PM India: प्रधानमंत्री ने अर्थशास्त्री शामिका रवि की पुस्तक भेंट में प्राप्त करने पर प्रसन्नता व्यक्त की; विधायिकाओं में महिला आरक्षण के…",
-    "अभी सिर्फ़ PM India की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: मराठी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "प्रधानमंत्री ने…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "PM India",
-     "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOQkNIa3U5WENTM0wzWHpxXzg0MFNrNmtTdjZFTFdkWm4yYWluUzcwYnV0VWRSemhPMnliODQzczdVcUJnRzNhSGVub2FzaVNLZW4xQ2VlOFFaUHNvZ19BX3hDYXFBVGc4YldveENMdFFiQWJOWU53Nll3ZzM0U3VqSmlzajBJdzYzM0dwSjk5UDlvN3IzaUZnNHM2ODZGT3Brc3JnNk9Ob2lTV1h0MmdUMDhFc2xlSG5QX2N1bHZsSk93TkY5Y2Mza0xaWUFLTGFUUGt3YmdRcGNQMFRvWmZBTEZPYzlDZWlPQW1KRFdlV2pvbDVjSGFVcWh3dzN1Yk5odjJVR0VJc2JuQ0lWNEVWZ1JjRVd2LWtjM0p5TmxSRE9rSkdURkRlaGxQUC14TWlsN1M1U0tVeE9LVEVuUkJaZjVZUVh0TjFQRm9GaFlZMjVGanNGaEJucFNCOHFuckE1SHg3eGxLVFJpOVNK?oc=5",
-     "mr",
-     "अर्थतज्ज्ञ शमिका रवी यांचे पुस्तक भेट म्हणून मिळाल्याबद्दल पंतप्रधानांनी आनंद व्यक्त केला; विधिमंडळांमधील महिला आरक्षण प्रत्यक्षात येत असतान"
-    ],
-    [
-     "news",
-     "Sathyam Online",
-     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LSkl5RXRobzFIcWU4SlUwcFU1VlFuZTBkN0I0djJHZUtseFprUFVuWXVyUi1ic0F6X1lfeTg5TFVRcUllTDBTVjFRMVJqbEU1RThNN2xueTdCMEJ4ZkdhdkVQN1ZKaDJHTlpr0gFrQVVfeXFMT0tKSXlFdGhvMUhxZThKVTBwVTVWUW5lMGQ3QjR2MkdlS2x4WmtQVW5ZdXJSLWJzQXpfWV95ODlMVVFxSWVMMFNWMVExUmpsRTVFOE03bG55N0IwQnhmR2F2RVA3VkpoMkdOWms?oc=5",
-     "ml",
-     "സാമ്പത്തിക വിദഗ്ധ ഷാമിക രവിയുമായി കൂടിക്കാഴ്ച നടത്തി പ്രധാനമന്ത്രി നരേന്ദ്ര മോദി; വനിതാ സംവരണത്തെക്കുറിച്ചുള്ള പുസ്തകത്തിന്റെ പകർപ്പ് ഏറ്റുവ"
-    ]
-   ],
-   "e": 63,
-   "sig": [
-    "2 प्रकाशनों में, 2 भाषाओं में"
-   ],
-   "w": "2 प्रकाशनों ने यह ख़बर दी, 2 भाषाओं में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-30T03:38:13Z",
-     1
-    ],
-    [
-     "2026-12-30T06:39:28Z",
-     2
-    ]
-   ]
-  },
-  {
-   "id": "a008aea12e0",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-30T06:20:47Z",
-   "l": [
-    "te"
-   ],
-   "t": "RTV Digital. महिला आरक्षण का समर्थन। लेकिन, माँग है कि इसे परिसीमन से न जोड़ा जाए! #तेलंगानाविधानसभा #रेवंतरेड्डी #महिलाआरक्षणबिल #सीमांकन #सीमांकन2026 #दक्षिणभारत #तेलंगानाराजनीति #106वांसंशोधन #ताज़ाख़बरें #RTV",
-   "s": "Facebook (तेलुगु) की रिपोर्ट के मुताबिक: RTV Digital. महिला आरक्षण का समर्थन। लेकिन, माँग है कि इसे परिसीमन से न जोड़ा जाए! #तेलंगानाविधानसभा #रेवंतरेड्डी #महिलाआरक्षणबिल #सीमांकन #सीमांकन2026 #दक्षिणभारत #तेलंगानाराजनीति #106वांसंशोधन #ताज़ाख़बरें #RTV। मूल शीर्षक: “RTV Digital. మహిళా రిజర్వేషన్లకు మద్దతు. కానీ, డీలిమిటేషన్‌తో ముడిపెట్టవద్దని డిమాండ్! #TelanganaAssembly #RevanthReddy #WomensReservationBill #Delimitation #Delimitation2026 #SouthIndia #TelanganaPolitics #106thAmendment #BreakingNews #RTV”।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "RTV Digital. महिला आरक्षण का समर्थन।…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: RTV Digital. महिला आरक्षण का समर्थन। लेकिन, माँग है कि इसे…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — RTV Digital. महिला आरक्षण का समर्थन। लेकिन, माँग है कि इसे…",
-    "RTV Digital. महिला आरक्षण का समर्थन। लेकिन, माँग है कि इसे… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Facebook: RTV Digital. महिला आरक्षण का समर्थन। लेकिन, माँग है कि इसे परिसीमन से न जोड़ा जाए! #तेलंगानाविधानसभा #रेवंतरेड्डी…",
-    "अभी सिर्फ़ Facebook की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "RTV Digital. महिला…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Facebook",
-     "https://news.google.com/rss/articles/CBMigAdBVV95cUxOaktheHp4akNWTll1UVUybUMyQnAxX0hsZXVKUFR1Z0tCWmFUOTRSd0dlWHFBaTNGdExDa2swYnVGYkdtcXNYcl9IQm1OS1ZHQXRHWmcyTGlSeTNMb2dPUm9IbnlQYmZBT2QyVGM5OTQ3S0ZjUVllVnRrUE9FdDNIYVgybEViZHA1T3JWYWZRcGk5Mm9aQ2xGbHN4TXFYTXROb01zOVhyb2UwaUswUFNJZmdxMWFyZ25NQVZwVjV4V1JBQVpNYTBvTllfWlAydTUwSElxUEh2a2VldzJxYUZiYXlHN2RIRHhUa0F6YWwtdkMwNXI1cHJTb2ZfVjFoVmlyRXkxMFV3ZktnWC1xUnMwcF9DaWpGTGowbFhISi1BV1lDRGdHZjZ6QWV3ZHo4VlJpbVZTNHFvSE40NE5meDdQdjV3cmpkTjZDWTYyTVNrTUVFN0g2OVdabDFOZ1RsaXpobU5HNDBxWlVkT1laYVAxT01aOHE4TnpFVjVPaVY4aEl4dXZja1hob25iTXR3RV9xSlpzdm5EU0lJczUzT3psZkhtRFo0SktHVldNX0ZjX0RoZnYtZkhVWmhxMldsajhBREJfWkwyZjdld3ZuU2lWRVYyZkNiTEs4WXdleEN4OWhFNVJGanlUeWZFMmIyei1kSmJveW1fQW9ZTWwtSmdnMXlMajRxOWtfb2VsLVlSbTdubzMzaVpsX3pJblBWSVI4NXYzM2NqWUNpak1SU3VuTThRWUhGdEhtTTNZYzB1R3lIQjYwdWp1czgyd1NjM0pDNEdsc3lpaENVZ0NuNEVScjZYZUJfUGxUaHp6dzlHcmVNRnYyTEdpQm53WjEyRkZGei1NTkdBRzhIUEZpWUVHV0ZwcHNnYncwTlZVTGtHZVd1TTZuc29uUWVkOHhlQWZWOWlVNFY1eVg1YzBVUHBtM1c0UU5IMkwtMkF3a0pEakZvUHA4aTgwaGpqLVlNN3F0TlpwWHR4R244UHRaUWJKYnVDMmZIZFR1Z1MzbEw3VDhNX3FWT0pZMW5CTlV1amJQUno0RFVGQ0FMcnp3NlFOX3dvcFlTSGNwLWZNVUVhLVdydFhUd2FPcjR1YTJNVEN4YmtHWHBlbXJqZzBIaTRBUjVid184eHRwYTlxR0hybzhpMFZUNVJxS1A0TkJ4QTVMSXZwUjZadzJIZkxQd2ZIbg?oc=5",
-     "te",
-     "RTV Digital. మహిళా రిజర్వేషన్లకు మద్దతు. కానీ, డీలిమిటేషన్‌తో ముడిపెట్టవద్దని డిమాండ్! #TelanganaAssembly #RevanthReddy #WomensReservationBi"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-30T06:39:28Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "a93b1518392",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-30T05:04:43Z",
-   "l": [
-    "te"
-   ],
-   "t": "महिलाओं के आरक्षण को प्रभावी ढंग से लागू किया जाना चाहिएः सीएम रेवंत",
-   "s": "Eenadu (तेलुगु) की रिपोर्ट के मुताबिक: महिलाओं के आरक्षण को प्रभावी ढंग से लागू किया जाना चाहिएः सीएम रेवंत। मूल शीर्षक: “మహిళా రిజర్వేషన్లను సమర్థంగా అమలు చేయాలి: సీఎం రేవంత్‌”।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "महिलाओं के आरक्षण को प्रभावी ढंग से…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "तेलुगु"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: महिलाओं के आरक्षण को प्रभावी ढंग से लागू किया जाना चाहिएः…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — महिलाओं के आरक्षण को प्रभावी ढंग से लागू किया जाना चाहिएः…",
-    "महिलाओं के आरक्षण को प्रभावी ढंग से लागू किया जाना चाहिएः… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Eenadu: महिलाओं के आरक्षण को प्रभावी ढंग से लागू किया जाना चाहिएः सीएम रेवंत",
-    "अभी सिर्फ़ Eenadu की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: तेलुगु मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "महिलाओं के आरक्षण को…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Eenadu",
-     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nalNMUXJLbTVqRmN4dmxra3hnQndhWjB4ZmlPSU5tR1VuOGxhblQtNzhiMU15aHdLWHlYNDNUbG5GVnRJOGJtLWg0cmZNM1JGRkdLYl9IU1VKQQ?oc=5",
-     "te",
-     "మహిళా రిజర్వేషన్లను సమర్థంగా అమలు చేయాలి: సీఎం రేవంత్‌"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-30T05:39:31Z",
-     1
-    ]
-   ]
   }
  ],
  "tx": {
-  "4b9b67ebeeb355c8": "निजी अस्पतालों को चेतावनी! अपशिष्ट प्रबंधन नियमों का उल्लंघन करने पर होगी कानूनी कार्रवाई! कलेक्टर की चेतावनी!",
-  "45aaf671ae6090cf": "तृणमूल कांग्रेस ने कोयला मंत्री से आसनसोल, मेघालय में हुई खदान दुर्घटनाओं पर संसद में सवालों के जवाब देने की मांग की",
-  "5197ea7f1746e0bb": "'तिरुपति मॉडल की जरूरत नहीं है; सबरीमला मॉडल को ही संशोधित किया जा सकता है'; मंत्री के. मुरलीधरन",
-  "18c8bb126225a22f": "किस स्थान को भारत का खिलौना शहर कहा जाता है?",
-  "47ed6c209c10aacf": "भारत-ब्रिटेन मुक्त व्यापार समझौते का क्रियान्वयन साल 2026 में संबंधों को नई ऊँचाई देगा",
-  "b688da063be9da2b": "'जूनियर मोदी; बेटर केसी थे'; मुख्यमंत्री की पोस्ट के नीचे व्यापक आलोचना",
-  "a454acba5efe36fc": "स्पीकर की पत्नी शैलजा को श्रद्धांजलि देने वाले पार्षद मल्लिकार्जुन गौड - आंध्र प्रभा | तेलुगु न्यूज़ डेली, लेटेस्ट तेलुगु न्यूज़, लेटेस्ट तेलुगु न्यूज़ और लाइव अपडेट्स | एपी और तेलंगाना में ब्रेकिंग न्यूज़ | टॉप स्टोरीज इन",
-  "7749c43899b1caae": "मद्रास हाईकोर्ट के जज फिर आरएसएस मंच पर; बोले- आरक्षण मनचाहे तरीके से नहीं दिया जा सकता",
-  "e1679a94f3238352": "महिला आरक्षण पर चर्चा में महिलाओं की हिस्सेदारी सिर्फ 19%: यह पुरुषों की संख्या का एक चौथाई है, बोलने वाले 167 सांसद...",
-  "131b1a93cf110205": "‘लोग सड़कों पर उतर आएँगे’: मायावती ने कांग्रेस-भाजपा-सपा को आरक्षण को कमजोर करने की कोशिशों के खिलाफ चेतावनी दी",
-  "2d38cc24a50b7e91": "वायनाड में आदिवासी युवती को शराब मिलाया पेय पदार्थ पिलाकर दुष्कर्म करने की शिकायत; ऑटो चालक गिरफ्तार",
-  "ca1cc37090e52430": "आदिवासी युवती को शराब पिलाकर दुष्कर्म करने वाले युवक को गिरफ्तार किया गया | सुल्तानबथेरी में आदिवासी युवती से दुष्कर्म करने वाले आरोपी को गिरफ्तार किया गया",
-  "aea57f236e835c78": "वाकड़ के आदिवासी लड़कियों के छात्रावास में आधी रात को हंगामा, वीडियो वायरल; पुलिस में शिकायत",
-  "4089299962153c48": "आरएसएस मंच पर फिर से हाईकोर्ट के जज; जस्टिस जी.आर. ने कहा- आरक्षण को मनमाने ढंग से नहीं दिया जा सकता",
-  "41d16fe6ad5c3fff": "मायावती ने कांग्रेस, भाजपा और सपा पर आरक्षण को कमजोर करने का आरोप लगाया",
-  "1a15e6b4dd42ccd3": "आदिवासी युवती को शराब पिलाकर दुष्कर्म करने का आरोप; ऑटो चालक गिरफ्तार",
-  "d9d9761609d1444b": "अखिलेश यादव ने जूनागढ़ में कहा कि परिसीमन में उत्तर प्रदेश के साथ 'धोखा' हुआ, जबकि गुजरात को सीटें मिलीं",
-  "0b9d9e76803eedab": "तलाक की याचिका लंबित, युवती गर्भवती, अदालत का बड़ा फैसला, गर्भवती युवती को राहत, मामला क्या है?",
   "e043d4dffadcf525": "तमिलनाडु में फिर से बारिश शुरू! अगले 7 दिन कैसे रहेंगे?\n\n#ज़ीतमिलन्यूज़ #तमिलनाडुबारिश #TNमौसम #बारिशअलर्ट",
   "9066d5a16d73df6b": "लगातार छुट्टियों के साथ यादगिरिगुट्टा में भक्तों की भीड़..",
   "bbdb7f359ec94b44": "Karunya KR 781 Lottery Result: कान्हांगड में बेची गई टिकट पर एक करोड़ का पहला इनाम; करुणा लॉटरी के परिणाम घोषित",
@@ -8544,213 +8571,247 @@
   "012c0d5ee4209205": "वीआर पुरमः कलेक्टर कार्यालय में आदिवासी शहीदों की प्रतिमाएं स्थापित की जानी चाहिए!",
   "2110660f3fc9d58a": "तमिलनाडु सरकार ने मद्रास उच्च न्यायालय के उस फैसले को सुप्रीम कोर्ट में चुनौती दी है, जिसमें पिछड़े ईसाई समुदायों के लिए आरक्षण को रद्द कर दिया गया था; इस कदम ने दस कानूनी प्रावधानों को असंवैधानिक करार दिया।",
   "659c9a71b92008f2": "संसद का शीतकालीन सत्र समाप्त, लोकसभा और राज्यसभा की कार्यवाही अनिश्चितकाल के लिए स्थगित",
-  "baafc0f525e10085": "मुकेश राठवा ने आदिवासी पहचान पर विपक्ष को घेरा: राज्यसभा में कहा, आदिवासी समाज के दिल में राम विराजमान हैं; आस. . ."
+  "baafc0f525e10085": "मुकेश राठवा ने आदिवासी पहचान पर विपक्ष को घेरा: राज्यसभा में कहा, आदिवासी समाज के दिल में राम विराजमान हैं; आस. . .",
+  "16b849f833460191": "पोंगल गिफ्ट हैम्पर्स के साथ ₹1000 नकद - मुख्यमंत्री विजय की घोषणा",
+  "e801241996a9ecab": "तेलंगाना में 21 आईपीएस अधिकारियों को पदोन्नति दी गई।",
+  "d82131fdef07df16": "दुबई-तेल अवीव विमान को गिराने की कोशिश का मामला; यूएई ने फ्लाईदुबई के सह-पायलट के खिलाफ मुकदमा चलाने का आदेश दिया",
+  "bf76454ad08f3297": "साल के अंत में अयोध्या की पहाड़ियों में 'शाही' दहाड़! वन विभाग के कैमरे में कैद हुआ 'बंगाल का बाघ'",
+  "520fce0fc17a622b": "चुनाव आयोग ने बीएलओ, दिव्यांग मतदाताओं और पहली बार",
+  "7e67b23a39d41a13": "2026 में बैंकों पर साइबर हमले दोगुने हुए: 384 मामलों में ₹419 करोड़ का नुकसान, 1 जनवरी से RBI के नए नियम लागू।",
+  "297cbe5b546e8bb2": "तमिलनाडु सरकार ने मद्रास हाईकोर्ट के फ़ैसले के खिलाफ़ सुप्रीम कोर्ट का दरवाज़ा खटखटाया, ईसाई समुदायों के लिए कोटा खत्म करने के फ़ैसले को चुनौती दी",
+  "831e442289b803a1": "क्यूबा पर अमेरिकी प्रतिबंध की निंदा",
+  "3f97073eda3255f8": "घरेलू उपयोग के 'गैस सिलेंडर' की कीमतों में वृद्धि पर। पेट्रोलियम विभाग की ओर से घोषणा। क्या कहा गया है?",
+  "32be8d160c1844d2": "Samsung CES 2027 में नए Odyssey गेमिंग मॉनिटर लाइनअप का प्रदर्शन करेगा",
+  "456f3fae0a658df2": "यूएई ने फ़्लाइदुबई के सह-पायलट के खिलाफ़ हत्या के प्रयास और विमान अपहरण के मामले में मुकदमा चलाने का आदेश दिया",
+  "855137b1408edf7c": "NUS के वैज्ञानिकों ने कैंसर पर प्रतिरक्षा प्रणाली के हमले को तेज़ करने के लिए स्मार्ट नैनोकण विकसित किए हैं",
+  "a2e5f6c9c2e43adf": "क्रिकेट के इतिहास में एक ओवर में 66 रन।",
+  "a5c4c66d70c08acc": "सुमितोमो मित्सुई भारत के यस बैंक का नियंत्रण अपने हाथों में लेगी",
+  "aaff5a9dff6afde5": "स्केटिंग प्रतियोगिता में पदक हासिल करने वाले टैगोर गवर्नमेंट कॉलेज के छात्र",
+  "48990820501561c2": "कांग्रेस ने आदिवासियों के लिए कुछ नहीं किया: अर्जुन राम मेघवाल",
+  "1923cd7d00c11090": "उनावा सरपंच की बैठक में ओबीसी के लिए आरक्षण की मांग: उच्च स्तर पर किया गया प्रतिनिधित्व, अगर नियमों के अनुसार निर्णय नहीं लिया जाता है तो अदालत जाएंगे।",
+  "567dbcea290d207d": "पप्पू यादव ने आदिवासी अधिकारों के मुद्दों को उठाया, कहा - राष्ट्र को मज़बूत बनाने के लिए आदिवासियों को मज़बूत बनाना ज़रूरी है"
  },
  "gt": [
   {
-   "q": "sydney thunder vs perth scorchers standings",
-   "n": 10000,
-   "news": [
-    [
-     "Gilkes' 99 problems leave Scorchers Thunder struck",
-     "cricket.com.au",
-     "https://www.cricket.com.au/news/4629246/match-report-perth-scorchers-v-sydney-thunder-bbl16-stats-highlights-latest-news-warner-marsh-sams-green-morris-connolly"
-    ],
-    [
-     "Finals hero returns to BBL as surprise mid-season signing",
-     "CODE Sports",
-     "https://www.codesports.com.au/cricket/sydney-thunder-sign-t20-cult-hero-eight-years-on-from-last-bbl-appearance/news-story/1db24b5d29bb1e2867b4fd19e968c114"
-    ],
-    [
-     "Perth Scorchers v Sydney Thunder Prediction, Tips and Bet Builder",
-     "Sports & Betting News - bet365",
-     "https://news.bet365.com/en-gb/article/cricket-perth-scorchers-sydney-thunder-big-bash-prediction-and-tips/2026122914534754084"
-    ]
-   ]
-  },
-  {
-   "q": "कुंभ राशि",
+   "q": "क्रिकेट",
    "n": 2000,
    "news": [
     [
-     "Shani Gochar 2027: शनि का महागोचर! 2027 में खुलने वाली है इन 3 राशियों की किस्मत",
+     "उत्तर प्रदेश चुनाव में मोहम्मद शमी एनडीए के लिए कितने फ़ायदेमंद साबित होंगे?",
+     "BBC",
+     "https://www.bbc.com/hindi/articles/cxr552gmy58zo"
+    ],
+    [
+     "सेलेक्शन में हिंदू मुस्ल‍िम! सपा नेताओं के बयान पर मोहम्मद शमी बोले- ये तो सेलेक्टर्स से ही पूछो",
      "AajTak",
-     "https://www.aajtak.in/religion/news/story/shani-gochar-2027-rashifal-growth-opportunity-in-jobs-career-shani-in-mesh-rashi-tvisu-dskc-2732888-2026-12-30"
+     "https://www.aajtak.in/sports/cricket/story/mohammed-shami-reply-ram-gopal-yadav-statement-muslim-agenda-caste-in-cricket-tspok-dskc-2734655-2026-12-30"
     ],
     [
-     "राशिफल 2027: नए साल की 5 लकी राशियां, कर्क-तुला को आर्थिक मजबूती और नए अवसर के योग",
-     "India TV Hindi",
-     "https://www.indiatv.in/rashifal/rashifal-2027-five-lucky-zodiac-signs-new-year-kark-tula-arthik-majbuti-yog-2026-12-29-1262072"
-    ],
-    [
-     "Virgo Tarot Horscope 2027: टैरो कार्ड्स के अनुसार कन्या राशि के जातकों का कैसा बीतेगा नया साल 2027, जानें वार्षिक टैरो राशिफल",
-     "Jansatta",
-     "https://www.jansatta.com/horoscope/virgo-yearly-tarot-horoscope-2027-kanya-tarot-prediction-for-new-year-in-hindi/4834806/"
+     "यूपी: 'किसी के बाप से नहीं डरता, अपने पिता की बदौलत यहां हूं'; आजम खां के बयान पर मोहम्मद शमी का दूसरा पलटवार",
+     "Amar Ujala",
+     "https://www.amarujala.com/photo-gallery/uttar-pradesh/moradabad/mohammed-shami-hits-back-at-azam-khan-again-says-i-am-not-afraid-of-anyone-2026-12-30"
     ]
    ]
   },
   {
-   "q": "മമ്മൂട്ടി",
+   "q": "இவானா",
+   "n": 1000,
+   "news": [
+    [
+     "காதலரை மணந்தார் இவானா!",
+     "DinaMani",
+     "https://www.dinamani.com/cinema/cinema-news/2026/Dec/30/actor-ivana-get-married"
+    ],
+    [
+     "‘சாச்சிட்டாளே ஆள சாச்சிட்டாளே...’ - நடிகை இவானாவுக்கு திருமண நிச்சயதார்த்தம்!",
+     "Nakkheeran",
+     "https://www.nakkheeran.in/cinema/ivana-got-engagement-to-her-boyfriend-12964756"
+    ],
+    [
+     "'லவ் டுடே' நடிகை இவானாவுக்கு திருமண நிச்சயதார்த்தம்... வைரலாகும் புகைப்படங்கள்",
+     "Daily Thanthi",
+     "https://www.dailythanthi.com/cinema/cinemanews/love-today-actress-ivana-gets-engaged-photos-go-viral"
+    ]
+   ]
+  },
+  {
+   "q": "digital arrest scam",
+   "n": 1000,
+   "news": [
+    [
+     "Two more arrested in ₹1.31 crore digital arrest fraud targeting 81-year-old industrialist",
+     "The Hindu",
+     "https://www.thehindu.com/news/national/telangana/two-more-arrested-in-131-crore-digital-arrest-fraud-targeting-81-year-old-industrialist/article71869294.ece"
+    ],
+    [
+     "Hyderabad Police Arrest Three in ₹1.31 Crore Digital Arrest Scam",
+     "The 420.in",
+     "https://the420.in/hyderabad-digital-arrest-fraud-case/"
+    ],
+    [
+     "Two more arrested in Rs 1.31 crore digital arrest fraud in Malkajgiri",
+     "Telangana Today",
+     "https://telanganatoday.com/two-more-arrested-in-rs-1-31-crore-digital-arrest-fraud-in-malkajgiri"
+    ]
+   ]
+  },
+  {
+   "q": "harry potter hbo series",
    "n": 500,
    "news": [
     [
-     "ബോക്സ്ഓഫിസിൽ തിരിച്ചുവരവിനൊരുങ്ങി സൽമാൻ ഖാൻ: ‘മോൺസ്റ്റർ’ ആദ്യ ടീസർ",
-     "Manorama Online",
-     "https://www.manoramaonline.com/movies/movie-news/2026/12/27/salman-khan-nayanthara-monster-first-glimpse.html"
+     "Harry Potter series reaches 46.8m global viewers, Skydance says",
+     "BBC",
+     "https://www.bbc.com/news/articles/cqvggpd4z5dvo"
     ],
     [
-     "Salman Khan | ഇത് നമ്മൾ പണ്ട് കണ്ട സൽമാൻ തന്നെയോ? തീപ്പൊരി അവതാരത്തിൽ 'മോൺസ്റ്റർ'",
-     "News18 Malayalam",
-     "https://malayalam.news18.com/news/film/salman-khan-first-glimpse-from-the-movie-monster-mm-799763.html"
+     "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+     "The New York Times",
+     "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html"
     ],
     [
-     "മോൺസ്റ്റർ അവതാരത്തിൽ സൽമാൻ ഖാൻ ,ടൈറ്റിൽ ഗ്ലിംപ്സ് - CINEMA - NEWS",
-     "Kerala Kaumudi",
-     "https://www.keralakaumudi.com/cinema/news/cienma-1841899"
+     "'Harry Potter' TV series brings record audience to HBO",
+     "Reuters",
+     "https://www.reuters.com/business/media-telecom/harry-potter-tv-series-brings-record-audience-hbo-2026-12-28/"
     ]
    ]
   },
   {
-   "q": "microsoft voluntary buyout exit packages",
+   "q": "येस बैंक",
    "n": 500,
    "news": [
     [
-     "Microsoft buyout offer to 60,000 employees and IBM’s ‘relocate or resign’ ultimatum: Thousands of tech wo",
-     "The Times of India",
-     "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-buyout-offer-to-60000-employees-and-ibms-relocate-or-resign-ultimatum-thousands-of-tech-workers-exit-on-december-31-and-what-they-get-on-the-way-out/articleshow/137168039.cms"
-    ],
-    [
-     "IBM Issues 'Relocate Or Resign' Ultimatum, Microsoft Offers Paid Exits",
-     "NDTV",
-     "https://www.ndtv.com/business-news/jobs-at-stake-ibm-issues-relocate-or-resign-ultimatum-microsoft-offers-paid-exits-12525515"
-    ],
-    [
-     "IBM’s relocation-or-exit move, Microsoft’s voluntary buyouts: What December 31 means for employees",
-     "Livemint",
-     "https://www.livemint.com/companies/news/ibms-relocation-or-exit-move-microsoft-s-voluntary-buyouts-what-december-31-means-for-employees-11798538615540.html"
-    ]
-   ]
-  },
-  {
-   "q": "ગુણવંત શાહ",
-   "n": 200,
-   "news": [
-    [
-     "જાણીતા લેખક અને ભાસ્કરના કોલમિસ્ટ પદ્મશ્રી ગુણવંત શાહનું નિધન: વડોદરાના નિવાસસ્થાનેથી સાંજે 4:30 વાગ્યે અંત...",
-     "Divya Bhaskar",
-     "https://www.divyabhaskar.co.in/local/gujarat/vadodara/news/gunvant-shah-passes-away-noted-gujarati-author-bhaskar-columnist-140142886.html"
-    ],
-    [
-     "प्रधानमंत्री ने प्रख्यात गुजराती लेखक एवं चिंतक श्री गुणवंतभाई शाह के निधन पर शोक व्यक्त किया",
-     "NarendraModi.in",
-     "https://www.narendramodi.in/hi/prime-minister-narendra-modi-condoles-the-demise-of-eminent-gujarati-writer-and-thinker-shri-gunvantbhai-shah"
-    ],
-    [
-     "PM condoles the demise of eminent Gujarati writer and thinker Shri Gunvantbhai Shah",
-     "PM India",
-     "https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-demise-of-eminent-gujarati-writer-and-thinker-shri-gunvantbhai-shah/?comment=disable"
-    ]
-   ]
-  },
-  {
-   "q": "పాకిస్తాన్ జాతీయ క్రికెట్ జట్టు",
-   "n": 200,
-   "news": []
-  },
-  {
-   "q": "ओसवाल केबल्स लिमिटेड, जयपुर",
-   "n": 200,
-   "news": [
-    [
-     "श्रीराम फूड इंडस्ट्री IPO: चावल के कारोबार में बड़ा सपना, लेकिन निवेशकों के लिए जोखिम का पुलिंदा!",
-     "Navbharat Live",
-     "https://navbharatlive.com/business/shri-ram-food-industry-ipo-review-major-doubts-surrounding-the-rice-businessa-veritable-bundle-of-risks-kns18"
-    ],
-    [
-     "IPO Alert: साल का आखिरी हफ्ता... 1000Cr के 3 IPO दे रहे कमाई का मौका, देखें पूरी लिस्ट",
+     "जापानी ग्रुप का हो जाएगा Yes Bank? ₹74,660 करोड़ के डील की तैयारी",
      "AajTak",
-     "https://www.aajtak.in/business/news/story/ipo-alert-2026-last-week-3-ipo-open-oswal-cables-transline-tech-shriram-food-see-details-tutc-dskc-2733059-2026-12-28"
+     "https://www.aajtak.in/business/news/story/yes-bank-japan-smfg-majority-stake-open-offer-fairfax-idbi-deal-foreign-investment-indian-banking-sector-dpmx-smsr-2733845-2026-12-30"
     ],
     [
-     "ट्रांसलाइन टेक्नोलॉजीज के आईपीओ को दूसरे दिन 3.30 गुना अभिदान मिला",
-     "ThePrint Hindi",
-     "https://hindi.theprint.in/india/economy/transline-technologies-ipo-subscribed-3-30-times-on-day-2/1112501/"
+     "Yes Bank में अब जापानी बैंक SMBC बनेगा प्रमोटर, बोर्ड ने 69928 करोड़ रुपये के सौदे को दी मंजूरी",
+     "Jagran",
+     "https://www.jagran.com/business/biz-yes-bank-board-approves-rs69928-cr-smbc-deal-smbc-becomes-promoter-40486222.html"
+    ],
+    [
+     "Yes Bank पर जापानी बैंक का कंट्रोल! ₹53,180 करोड़ की डील को मिली मंजूरी | Tap to know more | Inshorts",
+     "Inshorts",
+     "https://inshorts.com/hi/news/smbc-%E0%A4%95--yes-bank-%E0%A4%AE---62--%E0%A4%B9-%E0%A4%B8-%E0%A4%B8-%E0%A4%A6-%E0%A4%B0---%E0%A4%AC-%E0%A4%B0-%E0%A4%A1-%E0%A4%A8--%E0%A4%A1-%E0%A4%B2-%E0%A4%AE-%E0%A4%9C-%E0%A4%B0-%E0%A4%95--1798626627438"
     ]
    ]
   },
   {
-   "q": "আনন্দবাজার পত্রিকা",
+   "q": "ആന",
    "n": 200,
    "news": [
     [
-     "‘আল্লাও তো একবার ক্ষমা করে দেন’! হুমকি দিয়ে ধৃত লরিচালক পুত্রের জন্য মুখ্যমন্ত্রীর কাছে আবেদন বৃদ্ধা মায়ের",
+     "തൃശൂരിൽ അയ്യപ്പൻ വിളക്കിന് എത്തിച്ച ആന ഇടഞ്ഞു; വിരണ്ടോടിയ ആന സ്‌കൂൾ ഗ്രൗണ്ടിൽ; സ്‌കൂൾ ഇതുവരെ വിട്ടില്ല | Elephant Runs Amok in Thrissur, Enters School Ground",
+     "Mathrubhumi",
+     "https://www.mathrubhumi.com/news/kerala/elephant-amok-school-ground-pazhayannur-thrissur-s1umxdan"
+    ],
+    [
+     "തൃശൂരിൽ ആന ഇടഞ്ഞു; പഴയന്നൂർ ഗവ. ഹയർ സെക്കണ്ടറി സ്കൂൾ ഗ്രൗണ്ടിൽ നിലയുറപ്പിച്ച് ആന",
+     "Kairali News Online",
+     "https://www.kairalinewsonline.com/ml/news/pazhayannur-elephant-runs-amok-thrissur-school-ground-sdr1/"
+    ],
+    [
+     "‘എടാ ഓടെടാ..’; ഉത്സവത്തിനെത്തിച്ച ആന ഇടഞ്ഞോടി, പശുവിനെ കുത്തി, ലോറി തകർത്തു; ഒടുവിൽ മയക്കുവെടിവെച്ച് തളച്ചു",
+     "Mathrubhumi",
+     "https://www.mathrubhumi.com/news/kerala/elephant-runs-amok-poochakkal-alappuzha-nmrhhquu"
+    ]
+   ]
+  },
+  {
+   "q": "লগ্নজিতা চক্রবর্তী",
+   "n": 200,
+   "news": [
+    [
+     "‘আর গাইতে ডাকব না, ঝামেলা করাই আপনার ইচ্ছে ছিল’! বিষ্ণুপুরকাণ্ডে লগ্নজিতাকেই তোপ সাংসদ সৌমিত্রের",
      "Anandabazar Patrika",
-     "https://www.anandabazar.com/west-bengal/north-bengal/mother-of-arrested-lorry-driver-appeals-to-the-chief-minister-to-forgive-her-son-dgtld/cid/1736458"
+     "https://www.anandabazar.com/west-bengal/bjp-mp-soumitra-khan-targets-lagnajita-chakraborty-on-the-bishnupur-fair-incident-dgtld/cid/1736509"
     ],
     [
-     "CM Suvendu Adhikari | মুখ্যমন্ত্রীকে হুমকি, জালে ১ #shorts \n\n#Zee24Ghanta #SuvenduAdhikari #KolkataPolice #WestBengal #Shorts",
-     "Facebook",
-     "https://www.facebook.com/Zee24Ghanta/videos/cm-suvendu-adhikari-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%87-%E0%A6%B9%E0%A7%81%E0%A6%AE%E0%A6%95%E0%A6%BF-%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A7%A7-shorts-zee24ghanta-suvenduadhika/2518667325633701/"
+     "‘গাইব না? চলে যাব?’ মাইক ছুড়ে মঞ্চ ছাড়লেন শর্বরী, বিষ্ণুপুর মেলায় অপমানিত শিল্পীরা",
+     "TheWall",
+     "https://www.thewall.in/entertainment/artists-face-harassment-at-bishnupur-fair-lagnajita-chakraborty-stops-mid-song-sharvari-mukherjee-walks-off-stage/tid/212972"
     ],
     [
-     "মুখ্যমন্ত্রী শুভেন্দুকে খুনের হুমকি, মুম্বই থেকে গ্রেপ্তার মালদার রাউল শেখ",
-     "Sangbad Pratidin",
-     "https://www.sangbadpratidin.in/bengal/death-threat-against-cm-suvendu-adhikari-mentioned-accused-arrested-from-mumbai/pid/1496415/"
+     "‘শিল্পীদের এত ইগো থাকলে হয় না’, বিষ্ণুপুর মেলায় শিল্পী লগ্নজিতার ক্ষোভ প্রসঙ্গে মুখ খুললেন সৌমিত্র খাঁ",
+     "News18 Bengali",
+     "https://bengali.news18.com/news/entertainment/bishnupur-mela-atrist-lagnajita-chakraborty-felt-offended-leader-soumitra-khan-said-that-artist-should-not-so-much-ego-pbd-3012072.html"
     ]
    ]
   },
   {
-   "q": "വി വി രാജേഷ്",
+   "q": "রান",
    "n": 200,
    "news": [
     [
-     "‘ഇളവിനുള്ള സിപിഎം അപേക്ഷ പരിഗണിക്കില്ല, പണം അടച്ചില്ലെങ്കില്‍ തുടർനടപടി’; നികുതി ഒഴിവാക്കില്ലെന്ന് മേയർ‌",
-     "Manorama Online",
-     "https://www.manoramaonline.com/news/latest-news/2026/12/30/mayor-vv-rajesh-rejects-tax-exemption--for-akg-study-centre.html"
+     "১ ওভারে ৬৬ রান! অসাধ্য সাধন ১৪ বছরের ব্যাটার নামহের, ভারতের ছোটদের ক্রিকেটে নজির",
+     "Anandabazar Patrika",
+     "https://www.anandabazar.com/sports/cricket/himachal-pradesh-u14-batter-namhey-mittal-smashed-110-off-just-59-balls-including-a-sensational-over-that-produced-66-runs-dgtl/cid/1736506"
     ],
     [
-     "വസ്തു നികുതി കുടിശിക 1.80 കോടി ഉടൻ അടയ്ക്കണം; എകെജി സെന്ററിന് നഗരസഭയുടെ നോട്ടിസ്",
-     "Manorama News",
-     "https://www.manoramanews.com/nattuvartha/south/thiruvananthapuram/2026/12/30/akg-centre-receives-tax-notice-from-thiruvananthapuram-corporation.html"
+     "এক ওভারেই ৬৬ রান, অনূর্ধ্ব-১৪ ক্রিকেটে বিশ্বরেকর্ডের নজির গড়ল হিমাচলের বিস্ময় বালক",
+     "Aajkaal",
+     "https://www.aajkaal.in/sports/himachal-pradeshs-u14-cricketer-namhey-mittal-stole-66-runs-in-an-over-which-was-marred-by-eight-no-balls-525853"
     ],
     [
-     "എകെജി സെന്‍റർ ഭൂമി അളക്കൽ തുട​ങ്ങി; സ്ഥലത്ത് കനത്ത പൊലിസ് സുരക്ഷ",
-     "Deepika News",
-     "https://www.deepika.com/kerala/all/akg-centre/land-survey-begins-at-akg-centre-heavy-police-security-at-the-site-236242"
+     "এক ওভারেই ৬৬ রান উঠল, তাণ্ডব চালিয়ে ৫৯ বলে ১১০ রান ভারতীয় ব্যাটারের, হিমাচলের অনূর্ধ্ব-১৪ ক্রিকেটে নমহে মিত্তলের ইতিহাস | Hindustan Times Bangla",
+     "Hindustan Times",
+     "https://www.hindustantimes.com/bangla/news/66-runs-smashed-in-1-over-solans-nameh-mittal-scores-110-runs-in-59-balls-in-himachal-pradesh-u14-league-271798633132148.html"
     ]
    ]
   },
   {
-   "q": "பங்கு",
+   "q": "दर-ए-निजात",
    "n": 200,
    "news": [
     [
-     "பங்கு சந்தைகளில் இருந்து 674 நிறுவனங்கள் நீக்கம்",
-     "Dinamalar",
-     "https://www.dinamalar.com/news/business-labam/4417005/674-companies-have-been-delisted-from-the-stock-markets"
+     "दर-ए-निजात से धुरंधर तक: भारत-पाकिस्तान तनाव के बीच मनोरंजन की दुनिया में प्यार",
+     "BBC",
+     "https://www.bbc.com/hindi/articles/c3grr2xl2rv9o"
     ],
     [
-     "ஆறு மாசத்துல காசு டபுள்! 52 வார உச்சத்தைத் தொட்ட டிவி'ஸ் லேபரட்டரீஸ் பங்குகள்: இந்த அசுர வளர்ச்சிக்கு என்னதான் காரணம்?",
-     "The Economic Times Tamil",
-     "https://tamil.economictimes.com/markets/stocks/money-doubles-in-6-months-divis-laboratories-stock-hits-52-week-high-are-glp-1-and-cdmo-growth-the-reasons/articleshow/137134957.cms"
+     "इश्क भरपूर, लिप Kiss गायब! पाकिस्तानी एक्टर क्यों इंटीमेसी से कतरा रहे? ये कैसी हदबंदी",
+     "AajTak",
+     "https://www.aajtak.in/entertainment/news/story/dar-e-nijat-pakistani-drama-kissing-scene-abu-bakar-shahryar-munawwar-durefishan-rttm-dskc-2734635-2026-12-30"
     ],
     [
-     "Stock News: புவி அரசியல் பதற்றத்தால் இந்திய பங்குச் சந்தையில் தடுமாற்றம்",
-     "YourStory.com",
-     "https://yourstory.com/tamil/stock-news-sensex-down-100-points-today-dec-29"
+     "‘दर-ए-निजात’ के दुनियाभर में 5 बिलियन व्यूज पार, भारत में पॉपुलर रहे ये 5 पाकिस्तानी ड्रामा",
+     "Jansatta",
+     "https://www.jansatta.com/entertainment/dar-e-nijat-pakistani-drama-5-billion-views-india-most-watched-pakistani-shows-mere-zindagi-hai-tu-kabhi-main-kabhi-tum-tere-bin-zindagi-gulzar-hai/4834871/"
+    ]
+   ]
+  },
+  {
+   "q": "टाटा सफारी",
+   "n": 200,
+   "news": [
+    [
+     "Tata Safari EV: लॉन्च से पहले नजर आई 7-सीटर टाटा, महिंद्रा का बिगड़ेगा खेल",
+     "AajTak",
+     "https://www.aajtak.in/auto/news/photo/tata-safari-ev-spotted-testing-2027-launch-expected-details-auam-2734618-2026-12-30"
+    ],
+    [
+     "महिंद्रा बीकन: हमारी उम्मीदें",
+     "CarWale",
+     "https://www.carwale.com/hi/news/mahindra-beacon-our-expectations/"
+    ],
+    [
+     "महिंद्रा बीकन इलेक्ट्रिक एसयूवी का नया टीजर हुआ जारी, लग्जरी कार की तरह सॉफ्ट-क्लोज डोर और फ्रेमलेस विंडो के साथ आई नजर",
+     "CarDekho",
+     "https://www.cardekho.com/hi/news/general/mahindra-beacon-teased-with-softclose-doors-and-frameless-windows-like-a-luxury-car-37213.htm"
     ]
    ]
   }
  ],
  "health": {
-  "at": "2026-12-30T12:28:41Z",
+  "at": "2026-12-30T13:44:17Z",
   "ok": 108,
   "all": 108,
   "gt": 10
  },
  "yt": {
   "ver": 2,
-  "at": "2026-12-30T11:45:33Z",
+  "at": "2026-12-30T13:44:17Z",
   "err": "",
   "p": [
    {
@@ -8758,194 +8819,194 @@
     "ch": "DD News",
     "u": "https://www.youtube.com/watch?v=CzYQ_pJ9B5Y",
     "ts": "2026-12-29T17:44:39Z",
-    "v": 2020360,
-    "vph": 112148
+    "v": 2202990,
+    "vph": 110182
    },
    {
-    "t": "Syed Suhail | टॉयलेट के नीचे शराब का 'खेल'! VIRAL | Bharat Ki Baat Batata Hoon | #shorts",
-    "ch": "NDTV India",
-    "u": "https://www.youtube.com/watch?v=4OZVcANB2E0",
-    "ts": "2026-12-30T06:41:02Z",
-    "v": 382347,
-    "vph": 75333
+    "t": "Congress-SP Seat Sharing Meeting Exclusive LIVE: कांग्रेस को 100 सीटें? | Akhilesh Yadav | Priyanka",
+    "ch": "ABP NEWS",
+    "u": "https://www.youtube.com/watch?v=h6z5ce1Zre8",
+    "ts": "2026-12-30T06:36:59Z",
+    "v": 495468,
+    "vph": 69570
    },
    {
     "t": "Today Breaking News ! आज 30 दिसंबर 2026 के मुख्य समाचार बड़ी खबरें, PM Modi, UP, Bihar, Delhi, SBI",
     "ch": "DLS News",
     "u": "https://www.youtube.com/watch?v=dqjxXmK8p90",
     "ts": "2026-12-29T22:55:24Z",
-    "v": 775275,
-    "vph": 60399
+    "v": 814986,
+    "vph": 55011
    },
    {
     "t": "Syed Suhail | UP Election 2027: Jaya Kishori की कथा में कौन-कौन से बाहुबली पहुंचे? #ndtvindia #short",
     "ch": "NDTV India",
     "u": "https://www.youtube.com/watch?v=8x2F9f-LN7U",
     "ts": "2026-12-29T15:51:15Z",
-    "v": 1105532,
-    "vph": 55540
-   },
-   {
-    "t": "GOP rep. says Rubio just pushed Vance out of 2028 race",
-    "ch": "CNN",
-    "u": "https://www.youtube.com/watch?v=hGjJaST9cAE",
-    "ts": "2026-12-29T20:00:10Z",
-    "v": 771296,
-    "vph": 48951
+    "v": 1189801,
+    "vph": 54368
    },
    {
     "t": "\"இதுவரைக்கும் எந்த முதலமைச்சரும் எங்களை வந்து பார்த்தது கிடையாது. \"",
     "ch": "Polimer News",
     "u": "https://www.youtube.com/watch?v=3fCDG9YGVww",
     "ts": "2026-12-30T01:23:35Z",
-    "v": 480320,
-    "vph": 46335
+    "v": 577424,
+    "vph": 46773
+   },
+   {
+    "t": "GOP rep. says Rubio just pushed Vance out of 2028 race",
+    "ch": "CNN",
+    "u": "https://www.youtube.com/watch?v=hGjJaST9cAE",
+    "ts": "2026-12-29T20:00:10Z",
+    "v": 792510,
+    "vph": 44685
    },
    {
     "t": "হঠাৎ বাংলাদেশে নিজ নাগরিকদের সতর্ক করল ভারত, নেপথ্যে কী? | Indian Citizens Alert | ATN News",
     "ch": "ATN News",
     "u": "https://www.youtube.com/watch?v=Pn5unZHWCNU",
     "ts": "2026-12-30T04:50:41Z",
-    "v": 279928,
-    "vph": 40484
+    "v": 324377,
+    "vph": 36473
    },
    {
-    "t": "din bhar ki khabar |news of the day, hindi news india | top | NEET | rahul gandhi | protest #dblive",
-    "ch": "DB Live",
-    "u": "https://www.youtube.com/watch?v=C6FOQd-COe0",
-    "ts": "2026-12-29T12:55:33Z",
-    "v": 910109,
-    "vph": 39859
+    "t": "President Trump meets with leaders of the Shield of the Americas coalition",
+    "ch": "Fox News",
+    "u": "https://www.youtube.com/watch?v=wmzQUvrJSMw",
+    "ts": "2026-12-30T01:45:23Z",
+    "v": 384648,
+    "vph": 32102
    },
    {
-    "t": "Stock Market Updates Live: आज कहां करें इन्वेस्ट | Anuj Singhal | Yes Bank-SMBC| 30th December 2026",
-    "ch": "CNBC Awaaz.",
-    "u": "https://www.youtube.com/watch?v=kPeqIThjiJw",
-    "ts": "2026-12-30T01:16:17Z",
-    "v": 395486,
-    "vph": 37709
+    "t": "Castro’s daughter BREAKS SILENCE after US strikes hit Cuba: ‘YOU HAVE LOST’",
+    "ch": "Fox News",
+    "u": "https://www.youtube.com/watch?v=1myp8PYk03A",
+    "ts": "2026-12-29T18:15:32Z",
+    "v": 575373,
+    "vph": 29538
    },
    {
-    "t": "বাংলাদেশকে এবার কী জানাল ভারত? | India on Bangladesh | Hasina",
-    "ch": "Asianet News Bangla",
-    "u": "https://www.youtube.com/watch?v=zq4Yq7fzoew",
-    "ts": "2026-12-30T04:46:16Z",
-    "v": 244232,
-    "vph": 34949
+    "t": "Oregon woman shot and killed by police was unarmed, investigators say",
+    "ch": "NBC News",
+    "u": "https://www.youtube.com/watch?v=W7I-Q8qpllY",
+    "ts": "2026-12-30T01:46:11Z",
+    "v": 335931,
+    "vph": 28068
    },
    {
-    "t": "UN warns of widening conflict after air strikes on Cuba | CTV National News at 5:30 for Dec. 29 2026",
-    "ch": "CTV News",
-    "u": "https://www.youtube.com/watch?v=cfEWWTxEcj8",
-    "ts": "2026-12-29T23:55:58Z",
-    "v": 359762,
-    "vph": 30420
+    "t": "🚨Cuba के नाम US बेस पर Italy में हमला! 2 F-16 टकराए!, Iran पर Israel करेगा अटैक? | Azad Bol India",
+    "ch": "AZAD BOL INDIA",
+    "u": "https://www.youtube.com/watch?v=XPjbxdlSM74",
+    "ts": "2026-12-30T06:48:15Z",
+    "v": 180006,
+    "vph": 25959
    },
    {
-    "t": "CM Kamal Yojana: कमल योजना का पैसा होगा वापस? CM Yogi ने किया ये ऐलान | UP Elections 2027",
-    "ch": "ABP NEWS",
-    "u": "https://www.youtube.com/watch?v=A-qhJn_mRlQ",
-    "ts": "2026-12-30T00:30:06Z",
-    "v": 324099,
-    "vph": 28789
+    "t": "Trump: Cuba strikes could bring ‘opportunities’ for investors",
+    "ch": "CNN",
+    "u": "https://www.youtube.com/watch?v=vMEvU5_uvmY",
+    "ts": "2026-12-30T01:30:10Z",
+    "v": 293916,
+    "vph": 24022
    }
   ],
   "m": [
    {
-    "t": "Sanjay Singh का रौद्र रूप: आदिवासी मुद्दों पर सरकार को घेरा",
-    "ch": "News 24",
-    "u": "https://www.youtube.com/watch?v=JNixkcCIzVE",
-    "ts": "2026-12-30T07:17:14Z",
-    "v": 87536,
-    "vph": 19574
+    "t": "दलित लड़की की शादी ब्राह्मण से हुई! Priyanka Kumari | Love Marriage | Brahman #lovemarriage#brahman",
+    "ch": "Aazad Bauddh Official ",
+    "u": "https://www.youtube.com/watch?v=YoBN9-6tx2A",
+    "ts": "2026-12-30T04:30:03Z",
+    "v": 100745,
+    "vph": 10906
    },
    {
     "t": "Aaj Ki Baat LIVE | Rajat Sharma :आरक्षण पर क्या बोले योगी ? | CM Yogi On Reservation | SP-Congress",
     "ch": "IndiaTV",
     "u": "https://www.youtube.com/watch?v=9oLEa8_WszQ",
     "ts": "2026-12-30T01:07:59Z",
-    "v": 135461,
-    "vph": 12748
-   },
-   {
-    "t": "Rahul Gandhi पर सीरियस तरीके से दहाड़े मोदी के आदिवासी मंत्री, एक झटके में मुस्लिम बोलकर Expose कर.",
-    "ch": "FWF India News",
-    "u": "https://www.youtube.com/watch?v=NMHbd7rQe0o",
-    "ts": "2026-12-29T12:59:09Z",
-    "v": 264196,
-    "vph": 11601
-   },
-   {
-    "t": "दलित लड़की की शादी ब्राह्मण से हुई! Priyanka Kumari | Love Marriage | Brahman #lovemarriage#brahman",
-    "ch": "Aazad Bauddh Official ",
-    "u": "https://www.youtube.com/watch?v=YoBN9-6tx2A",
-    "ts": "2026-12-30T04:30:03Z",
-    "v": 72209,
-    "vph": 9948
+    "v": 136197,
+    "vph": 10805
    },
    {
     "t": "आरक्षण छोड़िए, Akhilesh Yadav के साथ जाने पर सुन लीजिए Sanjay Nishad का बयान, गजब खेला! SP | BJP",
     "ch": "News24 UP & Uttarakhand",
     "u": "https://www.youtube.com/watch?v=ySYwMO6Qhqg",
     "ts": "2026-12-30T04:48:19Z",
-    "v": 62275,
-    "vph": 8955
+    "v": 79870,
+    "vph": 8941
    },
    {
-    "t": "भीमा कोरेगांव का इतिहास कभी मत भूलना! 💙 | 1 जनवरी 1818 | जय भीम",
-    "ch": "Ansh_jatav_ji-1b",
-    "u": "https://www.youtube.com/watch?v=xlzXaod5Sfs",
-    "ts": "2026-12-29T12:33:06Z",
-    "v": 190368,
-    "vph": 8203
+    "t": "आदिवासी-वनवासी पर राहुल की घेराबंदी! निशिकांत दुबे ने खोला अदानी-कांग्रेस कनेक्शन? संसद में संग्राम!",
+    "ch": "Jharkhand dialogues",
+    "u": "https://www.youtube.com/watch?v=YdqnZxpBGDs",
+    "ts": "2026-12-29T19:21:21Z",
+    "v": 131144,
+    "vph": 7134
    },
    {
     "t": "Jual Oram Lok Sabha Speech: आदिवासी Vs वनवासी पर जुएल ओराम ने लिए राहुल के मजे! | Parliament Session",
     "ch": "IndiaTV",
     "u": "https://www.youtube.com/watch?v=rE-y5urAHg0",
     "ts": "2026-12-29T18:00:18Z",
-    "v": 128756,
-    "vph": 7252
+    "v": 138325,
+    "vph": 7010
    },
    {
-    "t": "आदिवासी मुद्दे पर Sonia Gandhi की फ़ोटो से Rahul Gandhi हुए Exposed | The Pamphlet",
-    "ch": "The Pamphlet",
-    "u": "https://www.youtube.com/watch?v=HZNwcWqA0Gc",
-    "ts": "2026-12-29T12:30:23Z",
-    "v": 120399,
-    "vph": 5178
+    "t": "आदिवासी दीदी ने आज हमे खिलाई भूना हूआ मटन | #shorts #ytshorts",
+    "ch": "Taste Bihar kaa RM",
+    "u": "https://www.youtube.com/watch?v=hdoL260kBHU",
+    "ts": "2026-12-29T14:52:52Z",
+    "v": 110508,
+    "vph": 4835
    },
    {
     "t": "WINTERSESSION ADIVASI OR VANVASI केजरी का बाप भगवंत! Bhagwantman | Satishmishra | Manish Thakur",
     "ch": "THE MANISH THAKUR SHOW",
     "u": "https://www.youtube.com/watch?v=-BCPFQHmPNY",
     "ts": "2026-12-29T18:07:37Z",
-    "v": 88681,
-    "vph": 5029
-   },
-   {
-    "t": "Khabardar With Sweta Singh: क्या UP Election 2027 में Reservation वाला उबाल आ चुका है? | BJP",
-    "ch": "Aaj Tak",
-    "u": "https://www.youtube.com/watch?v=n6kT-XFOrPI",
-    "ts": "2026-12-29T15:15:01Z",
-    "v": 92162,
-    "vph": 4494
-   },
-   {
-    "t": "Dr. Ambedkar ko yeh kitab kisne di thi? 🤔 #vikasdivyakritisir #shorts #ambedkar #motivation #books",
-    "ch": "SAHITYA SANSAAAR",
-    "u": "https://www.youtube.com/watch?v=EbcUPG8QPzE",
-    "ts": "2026-12-29T12:36:01Z",
-    "v": 99974,
-    "vph": 4317
+    "v": 90400,
+    "vph": 4610
    },
    {
     "t": "आदिवासी सांसद ने खोला कांग्रेस का काला चिट्ठा, मुस्कुराये शाह, सन्न रह गया विपक्ष",
     "ch": "NMF News",
     "u": "https://www.youtube.com/watch?v=Y8iCnVe38Wo",
     "ts": "2026-12-29T16:36:04Z",
-    "v": 82580,
-    "vph": 4310
+    "v": 91872,
+    "vph": 4346
+   },
+   {
+    "t": "Rahul Gandhi Vs Om Birla: आदिवासी-वनवासी बयान पर राहुल को स्पीकर की फटकार| 'बिना सबूत आरोप न लगाएं'",
+    "ch": "Jansatta",
+    "u": "https://www.youtube.com/watch?v=0lln6myZsYU",
+    "ts": "2026-12-29T16:01:01Z",
+    "v": 87464,
+    "vph": 4027
+   },
+   {
+    "t": "TGT भर्ती में NCTE RULES और आरक्षण का विवाद, युवा मंच ने सरकार एवं आयोग से मांगा जवाब",
+    "ch": "Yuva Manch",
+    "u": "https://www.youtube.com/watch?v=p97HLfTUF3g",
+    "ts": "2026-12-29T20:37:49Z",
+    "v": 67408,
+    "vph": 3940
+   },
+   {
+    "t": "Live. मोदी का जबर्दस्त विरोध भाजपा अचानक बड़े संकट में पड़ी आरक्षण पर फसी मोदी सरकार.",
+    "ch": "Tv TFD NEWS 24",
+    "u": "https://www.youtube.com/watch?v=GD32p8TdrZw",
+    "ts": "2026-12-29T21:44:48Z",
+    "v": 53463,
+    "vph": 3343
+   },
+   {
+    "t": "देख सकते दोस्त हमारा आदिवासी समाज में जो दीवारों पर से सिंगरौलीसे नाच जाता #वीडियो #newमारवाड़ीcome",
+    "ch": "vikesh solanki",
+    "u": "https://www.youtube.com/watch?v=lOxnc4oKWZk",
+    "ts": "2026-12-30T02:39:00Z",
+    "v": 35717,
+    "vph": 3221
    }
   ]
  }
