@@ -1,6 +1,903 @@
 {
- "scan": "2027-01-01T11:39:47Z",
+ "scan": "2027-01-01T19:05:47Z",
  "p": [
+  {
+   "id": "ae0dc9e2bd9",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2027-01-01T17:49:45Z",
+   "l": [
+    "hi"
+   ],
+   "t": "'अब कोई उम्मीद नहीं. ', गुरेज़ हिमस्खलन की चपेट में आए लोगों के परिजन क्यों कर रहे प्रदर्शन",
+   "s": "BBC (हिंदी) की रिपोर्ट के मुताबिक: 'अब कोई उम्मीद नहीं. ', गुरेज़ हिमस्खलन की चपेट में आए लोगों के परिजन क्यों कर रहे प्रदर्शन। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "'अब कोई उम्मीद नहीं. ', गुरेज़…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: 'अब कोई उम्मीद नहीं. ', गुरेज़ हिमस्खलन की चपेट में आए…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 'अब कोई उम्मीद नहीं. ', गुरेज़ हिमस्खलन की चपेट में आए…",
+    "'अब कोई उम्मीद नहीं. ', गुरेज़ हिमस्खलन की चपेट में आए… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "BBC: 'अब कोई उम्मीद नहीं. ', गुरेज़ हिमस्खलन की चपेट में आए लोगों के परिजन क्यों कर रहे प्रदर्शन",
+    "AajTak: जम्मू-कश्मीर: गुरेज में बर्फीली तबाही से 72 की मौत, 10 लोग अब भी लापता, रेस्क्यू ऑपरेशन पर टिकी निगाहें",
+    "India TV Hindi: गुरेज में हिमस्खलन के बाद सेना ने 75 लोगों को किया रेस्क्यू, 12 जिलों के लिए अलर्ट जारी, CM उमर अब्दुल्ला न"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "'अब कोई उम्मीद नहीं.…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GRWkzWXVaaG8yVlBTT2JZNkFiZGd0YUhvbEhTMVRvaDVHcURHVEdDX0Q0el9peDN1Nk9ILUx4WVhnR0M0dFlDbDVLeXdWQjdpQUZreV9zY2RZVmdX0gFiQVVfeXFMUElDQ1NoNHltOExUbTRkcVR0YmVvRVR4S0hqeVZkUmVxQWRwTU9MYXFkSEppc2pabVdPUUxoSTdkRDBNbTR3NER3Um1jaTFLMU8tMWFzcDVSc29haUgweXhnN2c?oc=5",
+     "hi",
+     "'अब कोई उम्मीद नहीं. ', गुरेज़ हिमस्खलन की चपेट में आए लोगों के परिजन क्यों कर रहे प्रदर्शन"
+    ],
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOemp4cjRXQmNzN3RlVlpZVzlnQ1doTGYyV2JMM2xnVmZFNldsYkF4VWEzWmJJMHVBcENjVkNUaUxxUEpOTFJOMHEyMU9UTjBoWldfLWwtV0xCaDM2ZXJyMThTVHFOOVRqSlNTVE5FeXZqVVlWdjZfOTV4WTN1cUdkRUJVenFQbEdIRWd6TzIycmc0TWlpWUVHLXBiV3lZOW41ZEFrRExIVHVEQXp3UGFSS2JfbFhpdk92bkFZUGpNMHRYYXNBVkZrNkhYOFRzOWl1R2R5VTRWaTB3NTBmZVo1RzdSTnRPUjVfWTBIYdIB8gFBVV95cUxPbU9wclVXSUtlWDRWWi1WVHo1WUgyUFItTjhWRHdhNFNMcnd3emRPWVJjWXBFeUNxLUxXSFlXTXZxMEE2Vm0xNWRPR3psTzNWVWpuYWtOMHJNMndhWjA1azJQYld2VGVmekM3YW45NDJETlVhLVAtV2JRSktwbmVtMGd4TkJEM3lXR2tTUEdWX2NnTEVBQXplQVhsU252cDBuUHV4M1Ewa1Nzakstc2FqRkswTkQ4RVlKTk4za2YxdEtlTWt3MG05SG0zaWExS0RsVmF4UC1DZE55ZDNkWGc5akVSYy10ZDFFaUR5TGN5MDJrUQ?oc=5",
+     "hi",
+     "जम्मू-कश्मीर: गुरेज में बर्फीली तबाही से 72 की मौत, 10 लोग अब भी लापता, रेस्क्यू ऑपरेशन पर टिकी निगाहें"
+    ],
+    [
+     "news",
+     "India TV Hindi",
+     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSmgyLTk4NXJ1VjBieDliOGFMYkItY0ZSNTBPZkV0WEtpbDJaaW81Yzk4bjByNkFYb0hZeGZnTTVnZUw3XzluUzNrTHVKODRyU01rN283aV96bUlZSlRKSUFXdFMyaldMbzladkdxVWRTb01YQUFFUk5WOFYxQy1NZEEyTndDelVfMm1iYnh2b0VPXzVObGNDUlM1WTRWVm5HYlFBc2lfcXJwRUVmLVdrcUtBNFNMUDlfUlBGakg5NXdMUERTdjRMVHl1aG1SN2YteE9NRy1QZDZHcFFaNzMtOWVCcw?oc=5",
+     "hi",
+     "गुरेज में हिमस्खलन के बाद सेना ने 75 लोगों को किया रेस्क्यू, 12 जिलों के लिए अलर्ट जारी, CM उमर अब्दुल्ला न"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMEo5SmtVTHBXTDZQZDJrUzdHcXlTQ280aGRocWN3VzZUcWt2WVhveTBGa0tfV0VacnhtVGFaVWs3RmNBVmYwRXRZZVRWVkJaSzJ5aWt5NDNIRGNiWG85eVVaZFY0em16YzEtdVlJc1I3dU0yUjBrZGNRaWdPd25IOHdETGJjcGhkeDBGanctVl9Db1JPWTNINjFzZFFlU2QzcGo3YVpXazNteXgtR3JCMzMzVFQtcmtpNXM2Qi1OWV9YRTNqaXR1Q09EanhyY2g1cUoyNlF0c2NrdkJsWEVnZkljZldONENvZ3FQeTV3bmhiMVBQU204?oc=5",
+     "hi",
+     "गुरेज हिमस्खलन पर फारूक अब्दुल्ला का आया रिएक्शन, PM मोदी को दिया धन्यवाद"
+    ],
+    [
+     "news",
+     "Inshorts",
+     "https://news.google.com/rss/articles/CBMi7ARBVV95cUxPdWJvOUhwRkVyaUcyeUVQdF9JZ2M5SjI5OEwyal9SV1B2TnloR01WbU9leWxLYndDc1hHSDJzMVFTZ1JWUzVnQ09ZQUY1cllFMWxyTTZUS1llWTlHSU56RTgwWE4xUlpZSGM0S1pacDZDSXpDOXZjV1M0eVE0YjA2MFJROWszbTFqTk9sWXl0b1gyeDZNZ0p0YWZGclk0ZEJOY0p5SkE5Y3NnOEFFSTY4a2lhcm5pTy1fbFdSS1BwaTMxUzJ1QWVJU1c0TDRIODJnU0VpLXRWMlFuSko5WDV2MTF3cW8zS3lUWV8weDdsTllsSmg0M1pmWlRYMmNlZnBrdy1kZ29qUTg4SEtHQ25OYl9HV0tXdF9zYTZOSzlqUWdVVno3d0thVWN6b3ExZkQ1T1RlYmNkTGF1dWpmMHVGcnU0MjhFc1ZuVzBqVVFfaWdiZDBpc1U1N3pJYmdVMVlpWHR1c2Zoc1l2VndZRTcxZUNIUTdZZEdsZld4bFhPblVfUHp1UlNySEl4LWQtMng5eTB2NzlWQ056OEtzNTlFZUFUekZ5REpkczFLcEg1OU5LYWlHNVplcDFlVV92WTZ3Z09kd3RHNU9iMGMtQ0d2NU9NektCbG1LaklaZ00wdWd4SWdfZUlvOEJNX1VFejZJQlhsQ3hFcmxFRmZBaHAzRzdmWkRsMy16dVdoWGJfbTRlamNUZjN3Yjh3TFBuSWRyS3V1MGt6MUlHeFB1U0NHUmZYY1FYV2VrUkZYVWpRUC0tdlAzRi1mQlpJUTFBTzlXY1N6OC1qSDlyemRjblEtRW1VeDhkS2NKVW5lQtIB8gRBVV95cUxQRkQ2VjNqQm10TV90V004Z1ZDa01Mb1FDdEdmbnRCY0tuMDZuVXdfUmpQUlhlZ2pUOFZYb3QxMk1lQmY1Q21XcmdhUEdtOFFOVzE4RFFfcVhjLTFLZnVKVGQ3SFZmaVJseXloTmJTZHhsRnBWM05nbHRMWFZwTWEtVXdlMkdGTVpPRzFiUGZXX1c1S2N3czY0c2Q2TW1fLVB3OHhwTVRNWXc4cGlHYXVReXhBQUh4b011NnI3MDctWGxYbkJqN2xlRlZCWGJUTnJHYy1vUlFNWFQ1VzQ4T2o4REV4ckJ6Y0VXR0xXS3J4MUlfa1pKT2p0dHpaTFdTTjdXYzZ0RHVldjBWZ3NkTlYtdmlyTFRFanB1anBOLUNGLXY2RnlfNTZTRExQb0FnRXg3RjRtbDIzT0VnQmRMNlRhWElTbnE5REkzRTBHRDFmclFlMnVoWG5NQmg0dXVGN1FSdEtQbE91dFNINUktd3EtVVNoWHhEUGtfZWpTN0p4Z2JNZXJrMjlZUWxEQUdvLXpDNnlpUk1Wdjk1V29ES0l6VjVzU18zSVktYzkzZElTVEFIQnF5SE5paXVkNU5MR1VxX3NQVWFPMkgzMHZBaEhGQmdJTnFJUktqclY2ZnBQSkxQdE11a1RBOFBMVk9fYjA5NXY5LU1kMXJKTEJVYXVvbkdLSDZGLXNGT0g1WFR4ZHlHODVpRnhpOUprdm9SLWVCTVJjTkhnUHRkbGd3aUVCT2I2Nmp4Y0txdVRrdlFkenRKNWdFMHJtTWRBZ2ZuZU9fa3pjeGNLT2xVMTJJMThlQWF0UXQ2RXRMc2pjclhaaHlZQQ?oc=5",
+     "hi",
+     "जम्मू-कश्मीर में हिमस्खलन से एक महीने पहले ग्रामीणों ने की थी बर्फ रोकने वाले बैरियर लगाने की मांग | बाद में हिमस्खलन में कम से कम 31 लोगों "
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a6eaa6b3d7a",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2027-01-01T17:47:29Z",
+   "l": [
+    "en"
+   ],
+   "t": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
+   "s": "Al Jazeera (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza। मूल शीर्षक: “Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "Israeli attacks kill 20 Palestinians…",
+   "en": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
+   "keys": [
+    "विदेश",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Israeli attacks kill 20 Palestinians in deadly start to…",
+    "विदेश से जुड़ी बड़ी ख़बर — Israeli attacks kill 20 Palestinians in deadly start to…",
+    "Israeli attacks kill 20 Palestinians in deadly start to… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Israeli attacks kill…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "Al Jazeera",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+     "en",
+     "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza"
+    ],
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wakVUNVdzeDJrS0ZHQTNQNEUwOGJSeVdSaE92VXpDUWh1MkpLSjg5b2RhdzlsRHZheXlUODY3cGNzcS01aG14LUN6T1Rack9XNlpGcHNyZ0pUTDQ?oc=5",
+     "en",
+     "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
+    ],
+    [
+     "news",
+     "The Guardian",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWRIbnQ3Qmg5d2pJcnZWM3RDeERiWGo0QkJVRGFOQVBfSjFENGl6bTM3aFY3WUtqSk5VdE9wV1E0b25VeS1ib05uZUI1VlU0TDhoYUJ2YnkzMGtXaTZKd2VlVEcyTVVOU09lMzEtYWhDOXNyNFJTYkNfeHVBZnB5cg?oc=5",
+     "en",
+     "Israeli strikes in Gaza kill at least 18 Palestinians"
+    ],
+    [
+     "news",
+     "The Times of Israel",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxONUVFRndFeHczWXNJR3pxT1BEV3pfdmt5T2gzVzJSMjNoeXpNdzRMMTYzcnFueVE5MFZaVEdzeXBmdFo3SW1mbWR4ZHZ0bnZmV2U0dTZtN3BlZlhRMkFtR21GWTR0anJqV1JGUENrNjdmbVFrUDM4UXFvWVJVYjBYcGhCNzcwbTV2N1JQLU1NWWY4WUl3SnV0UnZnRXVsYllKcDBSRFlMVGJxMFJDN19waFJZONIBuAFBVV95cUxONUFPZjlKVmZENnMtUVdCUXhCUFZ4YmNfSmxSRG5ZMG9zZ21FcHAtWHZOU3hvRXlIS0pqUUlRQm5RaHhQX1JoMVY5OUFvamtwWmlyQTd0WjJiaE9qSjBwaUdGMjJfT0hpRHhVVGVUSm1WWTVSbHFRZ0JLQmxzWVZTQVRXbjZGR1hCdm1SVUNvVFlGN0tOcGdnQjYwSnFFdVU2VnlZX19nbndQa0NINmdodUxMNlk1R3g4?oc=5",
+     "en",
+     "19 Palestinians said killed by IDF strikes in Gaza, including at least two children"
+    ],
+    [
+     "news",
+     "Reuters",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+     "en",
+     "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a1c6cb9c003",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2027-01-01T16:37:27Z",
+   "l": [
+    "en"
+   ],
+   "t": "RBI seeks technology, AI and cybersecurity experts as cyber threats mount",
+   "s": "Livemint (अंग्रेज़ी) की रिपोर्ट के मुताबिक: RBI seeks technology, AI and cybersecurity experts as cyber threats mount। मूल शीर्षक: “RBI seeks technology, AI and cybersecurity experts as cyber threats mount”। 6 प्रकाशनों ने यह ख़बर दी।",
+   "n": 6,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "RBI seeks technology, AI and…",
+   "en": "RBI seeks technology, AI and cybersecurity experts as cyber threats mount",
+   "keys": [
+    "टेक्नोलॉजी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: RBI seeks technology, AI and cybersecurity experts as…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — RBI seeks technology, AI and cybersecurity experts as…",
+    "RBI seeks technology, AI and cybersecurity experts as… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "6 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "RBI seeks technology,…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "Livemint",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlNsWE55eEcwZmlTbm1tS1V5SVFPYWt4UHFTVjVFcEt3T3dDVjVXbWxxOG9aTDJZcFlUa2tHdDNIUlg3clRpXzJmMTBDM3ZIaXUweFZsZzVpWmxidHF2OGxHeXR6dHFRSEk0eE1iaFpNQTd2SGU1WTFzd0hubUE1cUk0QTVqNDFvTDBiVEFSWkpJQm56ZVJJeWJfUnBFbnNrdjNQRFoxazVVN01WZGIxNG5LaDB1N1NFTFZ2Ymp0QWo5UEtk0gHKAUFVX3lxTE5lUFJ5SzdPVTZUaUJ2emdxZnl0WlRscEM0LXQ1V05CWGFXd0VTQ1ZTamxrSGwxZVdMTTZWNVBiaFBQYzZQVGR2WUstdU02NG1seVNfVG9qMVVIQXZTVUUtTVFWOG5CLW1vaTRuLXdZMXFsbndHZ0lTTFNpSHg5UFF3UGljZUxPZWhOcVBfczVYWkc1ZE8tQkFvMS1zczlGVG1aWmVyMHAtWkk4TE1RemNuWnQ0bmpMeFA3c2RaZE9vbFlodjREWDVMaVE?oc=5",
+     "en",
+     "RBI seeks technology, AI and cybersecurity experts as cyber threats mount"
+    ],
+    [
+     "news",
+     "Fortune India",
+     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdk5oRGtVXzJCMEtNSlhRSlVILXhDcmlYbVRzd05xVk52MzJuN2VwOFRyd2hPMFdsWTBoZEozWHBoamhYZnRWZjVBb3pLZkxlZjhoUnBBakNiZzFEdENpUFFQdGZ2MkFnc2gzOFBTT0hpRVZPZzlSOVRxbGpidGl4aWktOFRuTHpzNDJwY0dZa0ZRU0V3UDFkOFp2cm15WVlnS3I0VEdUUjRlbmF6Q3k1Q21kZFp0M1I1VWxIQUZFTU16bXY4T2tN0gHUAUFVX3lxTFAyeUtURTNyXzRoZ3hFZWdKcl95eUlnQ0Jmd2FhSS1uR3drMGF6UzdSS3EzOW8tMUpDYVpLNlZOV2JTS0pRTlZmYXVIamVmeWFOWldMZWtIUVRtSl9pcmJTTUYyRzRKT3VSbWV6VnZSYkUydWg1NE5JZ3dhdUpQbXpEVWU0WnhTbFh2eERUYkt3WGhjR0hES1FBOTNKS2dMVnl2QmVzZThkRGtzUmJETnpVWGNLZVBsd1kxWTkzVFoyNUN5U3JENEYxdU5nc3F2RmR2MHRL?oc=5",
+     "en",
+     "RBI seeks four senior hires for AI, technology and cybersecurity as bank incidents rise"
+    ],
+    [
+     "news",
+     "Moneycontrol.com",
+     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTTlkX3VpbDlSWTJhZzlxSy1VSnpaeVIySlFtTFlVWUVwV3hpMFlZTHhzVFJ4emdmTHFZSW9iTUVyRUFIal85LTc0cDlWczh0aEpUTzlkdzYtd21HcTluTXVOR0toQUZxZjZmMEZKYkltUVJ4Tmp0VlQ3Y04zNXdybU0tb05qNVoxaTVxUVBXdGZrVFc2UThsM0lqTXVDbHMtNzRNQnNxRW1QQWl6Zlg3MEtVOHFBblJhMmFoSUZnbnNMRzRXeTFwQVBoalBFdG90OVQ2UDFaU2MwOVRS0gHiAUFVX3lxTE0xWDVGQUpwWlpGMnROMFVQaU5sSHB4N0RMSmJHcXZmSVQ5NDlRbEdabkQ5YlNMcW1GZDZDdFJjZXdVRXZ0aUlRNkxrbnpSbWtoUTJhaVJacXNiMUprNjNCSlBpWW9xa0h2OS1iT3VaMGd2NkYyYkpfdVhrRHE5THNLVHRFUmo3U2xBQnJ0YllNU2pDUE9IQ2kxaTE3TWJqSFUtNmc2SkphRWcyM3lDWkJiN2pqeVhDdXluZmJnZUlWNlNGSXk3X1h2aldEb0FsOTdQTXlHYlhOdjNVdWN3TGtrb2c?oc=5",
+     "en",
+     "RBI to hire AI, cybersecurity and technology chiefs amid rising cyber threats to banks"
+    ],
+    [
+     "news",
+     "Business Standard",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDM0enU5X0tLSjF5dWtscWVSdUVGU0FNQ2ZUSTVaUjlaNjVSbjllQzZhWTQxSkh6d3VfNUxzV3JFcWIxN3lCTFVJNU9OTzgzZ1p6bFBrWF80bEpsbTBobGRMQW9QdDRYMmF1R20ycEg2RkdwWTYtVFZ2WHNDakVteWlIdWZkTmdTbFJKemdCYmM3NTRUTGV5a3FuazFUa3VoV1VURGRNejBQZWwyOTNfSUhfZV9VcmQ3S2ktTkZPbnlNLTFvRFlJZEFZd3VwTnllNWFuV09B?oc=5",
+     "en",
+     "RBI looks to strengthen AI, cybersecurity capabilities via lateral hiring"
+    ],
+    [
+     "news",
+     "Livemint",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlNsWE55eEcwZmlTbm1tS1V5SVFPYWt4UHFTVjVFcEt3T3dDVjVXbWxxOG9aTDJZcFlUa2tHdDNIUlg3clRpXzJmMTBDM3ZIaXUweFZsZzVpWmxidHF2OGxHeXR6dHFRSEk0eE1iaFpNQTd2SGU1WTFzd0hubUE1cUk0QTVqNDFvTDBiVEFSWkpJQm56ZVJJeWJfUnBFbnNrdjNQRFoxazVVN01WZGIxNG5LaDB1N1NFTFZ2Ymp0QWo5UEtk?oc=5",
+     "en",
+     "RBI seeks technology, AI and cybersecurity experts as cyber threats mount"
+    ],
+    [
+     "news",
+     "The Pioneer",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEtscl9aTFFEakFRd2dkVUhxeUlQWWtIUWVCNWZRa25CUl9selNIdzh4czQ4TnRoeC02b21ISDcxcG5mZHdUTXJKVVljQXZ5S2V3MHdiQ2VHS2swNUxIM0NKOF9UVS1IUTVCTzl0Q0k1NkExWVFLZ0NxUTNxYUN3REpMcUswVnfSAZQBQVVfeXFMTUlsdjlMR1FBVTNVVVM1emdidWdqcjFxbWFlYzRCV0RrcTNVSkZmZWdlWERvZU5ocG5EVlJIM0JIaVJlLVkzT0hNVG1vMEpNWXpZVGpNcWJ4ZGRoWDROT0hIREhtdW9oTDk3TnVvQ0ZCQ1FLMmVPazZUeEo4dUh1RU5zQzZOdzVsTnRDd3UxWThVbWlhUQ?oc=5",
+     "en",
+     "RBI seeks technology experts for four top-level positions"
+    ],
+    [
+     "news",
+     "NDTV Profit",
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcTduM3JyYXlxMVd4YlM2VV9jemlIbjdtMXdoX3FaWmZEU29ncy1EanJPdTI5MERHT2xmSi1EWl8tbUpUQ0dQTVpOTWFIWmlhMFNtQXUwcEM5QVA2bGRKTlpJX0k1Y0pKRkNCbGNMeHhOVUxoS3FOcmtfVm9WanFTTjIydURqNFRBalZUMjBWaVZJRVRIeUpCYm9RNFp4U0t2dGh0bEFxLVBjZFlTcUFTXzFoODhlN2dvc3ZraTFEOHRmaVdlZzRoTkwxX2lhS3BoLWYwU3F5NFJzclF2cGpkd9IB6AFBVV95cUxQRG4tU2VlbzljZzBFQnlzQ0NHWU5uamtSU0MzLTZ1Z3VHNHByV0hrZ3NIMUF2TWZMMzNicHhjWkp3RGJUdU5ZbC16VmpqNkpYb2ZOVm9vRE9jQXB3anpUaDItb0VQV0w3Z2ZoWk1EZENsLTl4OFZvOTY3MF8tWXRBTzd5dm9hbTBOTWEyS2gxLXhOOGNFUXJ2X0gtNlNORHJlYWVZVkJ2UjVmWXhSd0Nna0ZiRW5XQTJ2bGU3UVhPSEd3SGN1SHpMLUJ3ZTROOUZvRG9iWm9vWXhMcUMwcm80MGZlTjNkc0Fz?oc=5",
+     "en",
+     "RBI Steps Up Cyber Defences After Wave Of Bank Cyberattacks; Seeks ED-Level CTO, Dedicated CISO, AI Chief"
+    ]
+   ],
+   "e": 95,
+   "sig": [
+    "6 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     6
+    ]
+   ]
+  },
+  {
+   "id": "aafbd7ecd59",
+   "auto": 1,
+   "c": "मनोरंजन",
+   "ts": "2027-01-01T16:20:32Z",
+   "l": [
+    "hi"
+   ],
+   "t": "बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक कैसे पहुंचा ये संगीत?",
+   "s": "BBC (हिंदी) की रिपोर्ट के मुताबिक: बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक कैसे पहुंचा ये संगीत?। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "बॉलीवुड में हरियाणवी गानों की धमक,…",
+   "en": "",
+   "keys": [
+    "मनोरंजन",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक…",
+    "मनोरंजन से जुड़ी बड़ी ख़बर — बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक…",
+    "बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "BBC: बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक कैसे पहुंचा ये संगीत?",
+    "www.jansamaj.com: गांव की चौपाल से बिलबोर्ड और बॉलीवुड तक: कैसे बदली हरियाणवी संगीत की तकदीर?",
+    "Navabharat: हरियाणवी गानों का बॉलीवुड में बढ़ता दबदबा, गांवों से निकलकर बिलबोर्ड तक पहुंचा देसी संगीत"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Entertainment",
+    "#Bollywood",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "बॉलीवुड में हरियाणवी…",
+    "मनोरंजन"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSQ0pvZHBLcDBQOVp6eHF0VHBqalp5RWRNVzJTenFZUkMzUlpsMGk2X1ktb0JDTktfVThyV2NmNkIzUmJLOFh4VzhZVG1iWXB6RG82YWJhNjQzNjNl0gFiQVVfeXFMTWhtdjd5M1BsQk9vS0U3bGlIZXktOUE2V3hUazZwWjhlV2tWTk55V29KNnB4QTJmS0Y4WjVxNU5pMUdLVG56elRGb08zQ2ZhSXk1NWxMUE14Vmxha1ZxTVdfZ0E?oc=5",
+     "hi",
+     "बॉलीवुड में हरियाणवी गानों की धमक, गांव से बिलबोर्ड तक कैसे पहुंचा ये संगीत?"
+    ],
+    [
+     "news",
+     "www.jansamaj.com",
+     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMzNZTzh0dGdKVVRZclJCWmRZR09ZQXQ3bWJDTHA0bUdzcHMtYlloc29tVXlGNU11QXJCdHo4LXRIZVFuYVhpalJ3UW5ZUFdEd19WWTJRdlZ1V0pqSVJqU0N2akVJcWtpcDEyaGQyLTVibTdkQUNla1pNWjR3MUFLX0RROVdaVUNQUVdXbi0xUF8zR1U2cmFUdF81Vm1udEVuWG40MnhldmNzR1lNa2ZCU2FLUGR2Y1BwTUlTRWNNemZoaktNSml3UFhIY1ZZbzJuV3kyM2l5c0NXNlZYYVloVWpkZ3JsQQ?oc=5",
+     "hi",
+     "गांव की चौपाल से बिलबोर्ड और बॉलीवुड तक: कैसे बदली हरियाणवी संगीत की तकदीर?"
+    ],
+    [
+     "news",
+     "Navabharat",
+     "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU1M4bUhvUnViUDZ3ME10Q20tVHY2XzB5UFU4eERqOVRhWnZyRUU5bk9PTkhoeFNBcTFOQ05XbE82UjNuMlp6MzZYZUtyQVUydlhOQzVjWGZnMV9mYkZWaFJDYVlnUTdhcjlEZ3RMUzRxTHplUnNtUnQyT0dpRmtPWWlFY3BFT05IeXc?oc=5",
+     "hi",
+     "हरियाणवी गानों का बॉलीवुड में बढ़ता दबदबा, गांवों से निकलकर बिलबोर्ड तक पहुंचा देसी संगीत"
+    ],
+    [
+     "news",
+     "ndtv.in",
+     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeWJSbXQzUUloaUlSdjBMQWV5eXFjSTN3Z1FUYVZpYVdkZk1uTEJlR2Z2em1ZT19tZkJPcVBod3RQS0l3aEYwUDRyVXI3eVhFU3o2RGNFVkV4NWprc0RKbjViaWZhMjViQVdTTk53bXBFTW9VTlNwX2VucTZiSlVNZm1lMHZ3UFZuUDBXMVlvQ0NTb2xrN0VveHVWU3FqUDUxbkwtY0RaRmJBeXNLckNOWXZZX0VhdnhTbmE5djljV0ZvNU12Qmg2U2pOZWNIcTNhbEltcUVyM2JOenF2dDZROF90T1piblU0WXBNbS1lMFk?oc=5",
+     "hi",
+     "Renuka Panwar Haryanvi Song: रेणुका पंवार के हरियाणवी सॉन्ग 'नाच बींदणी डीजे पे' की धूम, मासूम शर्मा-निया जाट संग रेणुका की जुगलबंदी यूट्यूब"
+    ],
+    [
+     "news",
+     "Zoom TV",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOHp5UWpTdGNkWGNoSWdJTGhSVlhJVWJnWmg1b2hqSFg5YTQzbmE5Q0M1d0o5YVF2eWFSc2ZtYTRCSmdJUkhuZ1MwNHRORnRSd1dYcHhQOFc5bFpib2VXUGtMeVdiX3YxVjM1MjZrTW5CQmF4ZDBGMUZWUjhTTUljS0pweUw1c3RyUkM1bnNqM1dGRTg5Qm1LQ1RhWFU3WEpjXzVvc0RsdnlITXhBbm5uWS15UGZjN1lSZEpvR0JzVHI4djBXbGhua0UxZUdMR1JVeWwydnNNak5TNjg?oc=5",
+     "hi",
+     "Renuka Pawar और Masoom Sharma के हरियाणवी गाने 'नाच बींदणी डीजे पे' ने यूट्यूब पर रचा इतिहास"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "aa4a5fd3cdd",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2027-01-01T16:20:32Z",
+   "l": [
+    "hi"
+   ],
+   "t": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
+   "s": "BBC (हिंदी) की रिपोर्ट के मुताबिक: 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 7,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "'पड़ोसी देश करना चाहता है कंट्रोल',…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति…",
+    "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "BBC: 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
+    "AajTak: भारत ने बताया एयरपोर्ट से ही वापस क्यों भेजे गए थे मालदीव के राष्ट्रपति मुइज्जू के असिस्टेंट!",
+    "Navbharat Live: मुइज्जू ने फिर भारत को दिखाई आंखें, बोले- मालदीव को अपने इशारे पर चलाना चाहता है पड़ोसी देश"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "'पड़ोसी देश करना चाहता…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OYzlCbUF2MVdQeGRtQ2NoMW5udU9sY2gxQy1pR2xYdU1CUy1FSlB4cFNEX1p0MXRYV2ViejdObkhWcG5EdV94TTdLeU5WR09Tak0xVzVIbDhBOFgx0gFiQVVfeXFMT1dURUtFLS1fOEJzSFpiRzJEQW5od1BUYlYxNndVc1VwRjFvODFZQzIzNTVhZTJFeDRpY1FuYzNQZmlabU90X0xVblFvMHFKUFlMMHBCcnYwWFpwY3UxdUdSdGc?oc=5",
+     "hi",
+     "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा"
+    ],
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdC0zQzh5d3RwVmwzSFNobG9TMnJnQ0tkY2JJN3p0aUFFOUxFMFh3T2VXYldyS1FERUdHOEtjbV9zZktTazZfU3lVakZVUURWQjhJdkZ0a2x1MWdiTWRoQmxYQ2I3MkZybjM2MHdYUHhucTZhdmU2UTdzeGJobHVUZmJBV21ab3F5YkNMcGNYV2NGNUFLY1I4cVh1SHU4Tks0eGh4RDhPSGhCUVJyRHdodHI3ZEJUMlhEdjM1TEgtMklydThqdGtjMkRoMmZfU1JKNDF0MzZkNmFBWlJSbXhVUm9YaHpRM1RjcVh4MUpCaDJqQl9KbEVTM3QybzR6T0FVR05LdmNaLXExakdKcno40gGUAkFVX3lxTE1XUjVLY2JXU19jSjUwQTF6X2lHN0dKZ1FvUUJzR25CQ0I5OUpZSHNHb09Nc1NEWWctOF96YXdITjBNeFk0ME0tWVBycWpxNnZFMS1laU1Ma09hV2pqbnBoTlVMNElBbXdub0R5eGJkR3M3UGdFOGc4eFJJOS1iWkRORWx6SHZEcDh1X0xOUUNyQ182eUgzQU9GUXlaN0VhUU9MSkRCZllWTFUwMG1oQmU5ZnNVaW1XZFNyc0t0UU5Qc25ySkFReE9HVEgzRjl5UXVoYmhIR0V0eG1yVTBBNEpEYjVCcG1VOHFRal9qc1NvQWlGVXMtbHFvSjJrcHN0S0FPVTI4SDhFcE9ZZU1WdXdzdXBIUQ?oc=5",
+     "hi",
+     "भारत ने बताया एयरपोर्ट से ही वापस क्यों भेजे गए थे मालदीव के राष्ट्रपति मुइज्जू के असिस्टेंट!"
+    ],
+    [
+     "news",
+     "Navbharat Live",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2hzQkk1Y3lsdS1HdElQRWFJdXVJUVluZi1DdEdwblZocHQzaEMyYzQ4aHFSOGVodmI5b0tKbVBqbW1PTEozeGZ4WVVDZ2VxcmNzaFNXVlZsYUV0bi1jYndfQ1NDSjZpXzRBS2ZDMTZ6SWFFc2JNQU0zcEt3QnlYNGE0NGtwRHhHMUFaVlFhZm1BQ1ZNaFEtUmJqbXNGak5ZQ0VDMVdLbHFPLVYzSXp0Uzc1LTVHa3VIZ0tvNlhJWS3SAc4BQVVfeXFMTTVPbGl6eWlpc0ZRLUs4RGlCVU5TdjJnXzRTeTZSYkcxR2xMUkx3WXBxRmxhckF0RVBSdWZrV3N3bFB3ZWxoQ3RFWjVmbFVBdkJJNVNYSnBLUGUtRTlVa1FtVVpoLXdZbjF4QzRRR3FHU1Bjejd4MDN0ZnltZGw0YjdobGtBcFZFMXRhRElkbUpucFhoR0d5d0l6bGF4a19vNnVFdThYb0pfelhSN09oSjNTZXpadnlyLVJ3TzdTSTF2ekwtQzVSSHdOakR6cGc?oc=5",
+     "hi",
+     "मुइज्जू ने फिर भारत को दिखाई आंखें, बोले- मालदीव को अपने इशारे पर चलाना चाहता है पड़ोसी देश"
+    ],
+    [
+     "news",
+     "Inshorts",
+     "https://news.google.com/rss/articles/CBMisAVBVV95cUxQdDZJQUozdXdjWko1cG5idVhQMlVUMy1YUUFVMEhpLXJMZTlvVmZUSnNjdW9TRGp5Ukg5QzlKVkVmblpWWFFTQTNVQ28yRDRnRHFmTW1PMjRFeVFWLUZTS0xzN3pqUlJPLTQ4OV9iWmozb3o3UXkzNlhOWFY5a3Y3dG5XRnktekhzTFM0X3BOUk5RTDA2cU1yR1BCRElTbXluLXNxb1FnU2c0Y0h5Q1czN1Nxc29zZm1ic2pFdVRITlpjaHA4bm8yNUtXQU0tenR0cml5X0RCNFRvUmtWUXEzVW1nWVQxbUpDUGp5b1pORDA3YmdzRFVmeXRwMndDOVVjXzEwMUtmMDhacEswSVhMTmRuTFZ2bGRyTl84T29ycElLRWN5Ynp3cS0tNHBkYVZQNmpheXJHbXM4TnNldG1MdF81SUtBM2pYZWpFaHVoYUlYSjJhb3IwaEhmM2JLakdkQmJ1ZEdENng1eWUzbFFWOFV0TURRX3JRUEdXRWtIN19iOVpiZ0ctWFRHMndKbEFpQUtUN0lBUlN1TlpKSUNDaWswdkdkdTVJcjgxNE9TeE9nUUdkZXV4QmQwR1lYTGx4dm85SHpTUjVXM25hb2RqMldvU21SNjYycFY5SHdZSUc4b1JwSWNjWTdzalR1U0xKclVETG13dGtHVjNsREpzUWhmbDJ1WXRjZ3FwRF9lWEpKRUZ4T3ZsOEJtbnNsa0VHV3pzeWVjMmVudWtzbUpCSFJmT1YxSGtPSnVvajQyN2VrSVBEOHlCU2xDWkdCcE9icGtsaV9ONTV4UXo5R1Q0WXdnR3ZiWmRPdXJDNlpMaVpoZ25NZ0paMmd6dnZPc3RoOVdoLWtQUGRSSmE4bTdyUFFnU2FHX0lFc0k5LVJvYW10Z21EZEpSdV9DZ2ltRXlZ0gG2BUFVX3lxTFBLZmtMSGR6aHpDVXBBR0oyYXZwd0Z2bHVsQzZFVDN4bnRQR3QtTDAxX0hXVGFiNUhHUk02Wk03cnNocDlBQU1ERkVhNzU2d1gxSl9sNVpfMlVEMnB3RjhNVlB4dG9vdldEakp4cHNkR0NDaV9ZenV5a2JNZllja3JTWV9rWG5BUk5PLTNTVlh3a2p6cEFOTHFvNUVsSXVGWUZKVjRzLVlSZGxMQS1tWURJRksydEwxdndJWGNCVGxzTktYZzFFWVJOYnZjemJtMVd4RGZWSEdWU2hJNEtWeXhUdkp3VDJiOG0zdVIxQklGNE1ydEVCVVBkTThQZTBtdmhrTFV5VV9GdHJ5ejZ5STgwaUpqMXg4SGZxODhVa3E2V0xUS1IxUVp4Wi02ZzNpbWkzT0gxN2xaTmFyUU5jWnV1UW9STlYwV3JQM3BpWEwtUUhTalFWSENmUU1RYTJNT3lMVWFoQUJyc0RsU0lGRjltZDJRcXk1TG9Yek43ZU1BaFY5WWlaczBPYml2dnlZdjh1dWMxbk9oOEZ0VXUxeXVJczNpaGRWeXZWVE9oY2MzbHZrSWZWbnJMV3NFeGZibDBPWlNVVTlxTE5xekZyS01kSE9EUS0xUDg5QmxWWjViUER1UzYwLTE0dFpZX3A2Q1R0MEhyVEExbEhEb0F2ckZXVUJyQUdnNmdROGJ0U044ajdGSTNVVXRXV1B4Y2s5ZGJJV25lVHU2YzhZanh6QkFGZWlnYlItTzhHYzZjVTlnTGVDZ1EwQ0ZVWllNSWtucVJMbVJiYVdwNk1HTDRBQmZDWWc0M1pwTEt5cVNaMmkzY2RaSHVKTXV5aDZCSjR4eUp3OXB3QzlNNGhHOTRTanB0YjF1cTdPNjZZaks2elk2d1NLNXRiRVIyMU4zQWZHOUo0eFlmcVE?oc=5",
+     "hi",
+     "राष्ट्रपति मुइज़्ज़ू के भारत पर दिए गए बयान पर पूर्व उप-राष्ट्रपति ने की जमकर आलोचना | हमारे विदेश संबंधों पर घरेलू राजनीतिक प्रतिद्वंद्विता"
+    ],
+    [
+     "news",
+     "ThePrint Hindi",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlVZNW81MGhPS3FFZDBRZjBjOEhRWUFVSEU0RmhPVWhJcHZmNkFheDRwa0xyR3FZTzlodUlOQ3g4RzgwZFd0S2t3MXo5Mzc4WGdvQ0xJczEyOXF4MXZELURScDBJVTZhTFJRelQwNVNuSG5aNHJabzJ5LVA5RFZwY21SbzBlVkhRQkQyc2YzcERfLXZUd0JCTjdlQXZoaDBaWUwzNUVwb2IwSlNtcDhrb2lJWE4tdHQ4R256dkpGbVpWUdIBxwFBVV95cUxNT0ZQVWNHTFlOUGg1cFRnS0lMc3VXWkhaTEZNNlpIVUdwWWlMVkRreWNpd1hXVnpiQjlkaUZWWndiZ3lKS3RZeTIzM29ITVJKcGNscXJYRkxOZFZHZ3djdFQtMnNsRjA1VVo3djBzMzFRU2JZN0dmVWVXTk5hRHliOUdRVFJmTGNZY1AzNFR5T2t3QmlITmpnVk9QWlExNVV0UXp4aVJ3SXZmRGVqVkY4c1ZseTdIN3gyamxJWHNaMGZlTGhxSE5n?oc=5",
+     "hi",
+     "मालदीव के साथ ‘मैत्रीपूर्ण और दीर्घकालिक’ संबंधों को मजबूत करने के लिए प्रतिबद्ध हैं : भारत"
+    ],
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVJVUdSMTJuSjQ5X1FDdzFTUEZyeERYWGd1SE1QRDZUdkVFUUN4dkRsREtFQWdsam1mNVZ1RXBvQkIzcWpkVkpTZVh1U1J2QUZPYW1CUy1OcHNOeERyTGdVbXZQN3lJcUhWajgyalJkMzNZLXFjVkZlazM2ZG42OVhKWlV6MnNiamlNcGNDZmljWVhTWkNzOXp0Y2xjRmUxMi11b3lkY0d3NVRESlNvUGN3b2twWU5BcmRyYklfOUZiNHdTeVFfQnRCSXZrZUl5MEHSAdcBQVVfeXFMT3p0bU8yY0ZIaFA1Zzg4aFJ1UVMzd0l0MFFaSjlnODlZX2pjSklFUElNUnBzTHNuMzU0ajBBUVFVRzdXVk9tS1pGb2xlbDJaejVCSDYwWkdEc21IcVpITENGQURKTUdlZWdER1YwXzloVUpwZHJ2dHFweWpzSmJLS3ItOHcxN0dsOHgyak9iaXQ2Vk1YRndwX3hOM2tWUHk0RXVMV29KX284dHE3TExLSEg5aG5ObTlzLU9uMEgtSV9JY2RqOEZzcE9JZ0RzUzV5cWdVd25lNk0?oc=5",
+     "hi",
+     "'वे हमें अपने बैकयार्ड का हिस्सा समझते हैं,' मुइज्जू के बयान पर मालदीव के नेता ने ही दिखाया आईना"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeGNIamp4TVpLcC1EcnJvZ3lQS1ZwMTl2M2RVbjQ1T0F6X3dOYUQ5WnJBOXVsZGhWc3BCSm5JRG1BZ3ZFTlZQZGVGcUstWTYzeU5USXRDN0NLNXRsaHhmam1FaDVJcjZQeFNJM3VLdVRhLXNoVGQ3Wk1jbk16YTlMUm5HNF92cWpuY19RMWZHRnVpWGhqUU5wQWM5WUw0VnFPQUxiTmxITG9KUjU1ZzYydFdCdkVON1BmRHRoSmNvMktINl9Xd0lrdjRuUWpmNXBycDZNRUcxQmh6UncweThpbE54TkdiOWJlT0J5Q3FaTjN1MWwwdmFvLU9oME9EN0k?oc=5",
+     "hi",
+     "'पड़ोसी देश कठपुतली सरकार चाहता है', मालदीव के राष्ट्रपति मुइज्जू का बड़ा बयान"
+    ],
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdWtiOVFNOFlvZHRYa0ZpM2kyU2J1em5ScktIdUVuVmVhMl90V2lvelZCaFkyUVpBNFBxbHJHLWZ0ZktNWFUzQTlHRk1uLWxWSlhmN1ZQWFVucjBnZVhiX0ZfVnU0WFNSZ1l0YXU5WVdkNm1DRnlVQlVTUV9fb1U4MFp0T1dya0poMFM5aUF2bDFIbXMyRm5hUWk5WXpQSEZweEZjRlA5aEJtTnphWlhpR2MzNjdlby1kOUJGODNPQnQ0cHpGaW9KTzZ4Mks4YlhYd3c3cUVYWHFQRTRab1IxdUoxWm1hc0dYamlB0gHwAUFVX3lxTE9zZUtxRjJqMUdPOGJKY3NRM2Z1OHlxU2NKV21pa3V5MVpDbkd6aTBIY09qRWxqZW80aDhRMEtSZmltWmpmT2FKUG8za000VU52RXAzTWlNR1FVRkxPZkhWT1RUYjZOWEs4M3lySUJVbGNjT2hlSFpzYVVpSjdBcUloVFFSbFdhaDhDaV9nQkVVZVJFbjRNa1I3eFIzTG5tODJiWnlCb3JLX3oxOTJZdzk5QTQ4bkNHNS1hY1lYcmV2YzBkQmxYRE5HdW52dnp5clFEM1BhT1FkUWlFM25IeXFkRmsxbVlrMXEtMGJVV19Pcw?oc=5",
+     "hi",
+     "विदेश मंत्रालय: मालदीव के राष्ट्रपति की टिप्पणी पर भारत ने क्या कहा? दोनों देशों के रिश्तों पर दिया बड़ा संदेश"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "7 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T11:39:47Z",
+     5
+    ],
+    [
+     "2027-01-01T19:05:47Z",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "a3469707107",
+   "auto": 1,
+   "c": "स्वास्थ्य",
+   "ts": "2027-01-01T15:44:00Z",
+   "l": [
+    "en"
+   ],
+   "t": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk",
+   "s": "Georgia Public Broadcasting (अंग्रेज़ी) की रिपोर्ट के मुताबिक: STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk। मूल शीर्षक: “STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "STUDY: Using artificial intelligence,…",
+   "en": "STUDY: Using artificial intelligence, liver scans help researchers gauge heart d",
+   "keys": [
+    "स्वास्थ्य",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: STUDY: Using artificial intelligence, liver scans help…",
+    "स्वास्थ्य से जुड़ी बड़ी ख़बर — STUDY: Using artificial intelligence, liver scans help…",
+    "STUDY: Using artificial intelligence, liver scans help… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Health",
+    "#HealthAlert",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "STUDY: Using…",
+    "स्वास्थ्य"
+   ],
+   "fmt": "डॉक्टर/सरकारी बुलेटिन के हवाले से 5 पॉइंट वाला एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "Georgia Public Broadcasting",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGRjVzYxX2FURTFFcmZZVHJlM3VpdUhhUlByMG1rY3FYeFB3Qnk4TVE4emd5N2x3NWMwVDlaRThxcEJ4N2NEamc1RW5FbnoyRlduUFVpb0gzWWVyYllLbHpqZTlDc3paRmZzNnJzZVExTEpYd0g3R3VXbnBkR1BYWFdLaDN1aTRDeFlfc09rcEVicDFqLUMxOGZUUy15b2JBUGM2UjBPRm1jUE0wTTZLa2pR?oc=5",
+     "en",
+     "STUDY: Using artificial intelligence, liver scans help researchers gauge heart disease risk"
+    ],
+    [
+     "news",
+     "The Guardian",
+     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWNoa2QzZTFXQ1pUT00tQWRHWUVVNlpXR2hMa2NOQmRVdDUwd0lyelh0MkpnNE9BSmI1YkZkUjR3UkNIQXBROE51MXBlVGhnbTBoX0ZiYnRQWjhnbDNJbV8zM2xEdVg0azdSVlZtbTNwcExpWWtjSUFWMGVFWVdEU2NnVW5oZnNWTVpoSWQ5ZlpFUnY0d2txLU4wWlJCRnZoVEs1eWVydi1FdjU3cW9IZUZDaEpVUQ?oc=5",
+     "en",
+     "CT scans on asymptomatic patients are not the best use of resources | Letter"
+    ],
+    [
+     "news",
+     "Euronews.com",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM1hVVk83WWZ4Z3B6elV2bFNiZkMtNlhhdG1VMlFneEJFQnFUZ3V3NDM0S0U3a21nb0J2QVFlXzd2dEtlZnZvTXp5V0V3UEdQVjJ1V0dLMmlxQUllU3d6ekplVmlmdGpja0VDTHFJX3UwRU5kVkJocElkVFdKUWlfMmR6N2tteTA?oc=5",
+     "en",
+     "Oxford AI tool predicts heart attack risk years ahead"
+    ],
+    [
+     "news",
+     "NewsBytes",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTJUd0RkYWNzMnVzV19jVHBfWk8tS2NFLVB5Xy1pdkh2ZXVkdkVNVXhOaWN6bE5ZYXhIV0tsakxlMmNhWWhvNjFZRXNxbjNKUUxwSXNxWUg5Z3NiX2ZfS0t5bjRQaENyZGs4NEdKN2FoMV82eUtEcDBvbG9Yd1VGVV9XVHlOTzF1V3JGdGpOX055cnB4UjZQeGNTbkZnZUthRTlJNmVIWFJPV21U?oc=5",
+     "en",
+     "Oxford scientists build AI to detect heart inflammation early"
+    ],
+    [
+     "news",
+     "Medical Xpress",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSG5GemQxRTZwelRjblljY0ppRHRuaVhzY2I1TkVTT2FGdTBwcVVLWHVLMTVEdER6SHBpT2NMWkJId1NGQy1fM3N6SHBHOWQ4QXBRMXlTSWdNNHBtVDBDcF8wOWhpQklmRHlGbkY2dnEtTHpxMlB3VEpaOURfbW5oNmpTR2E1QQ?oc=5",
+     "en",
+     "AI measures fat around the heart to uncover signs of cardiovascular risk"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a44fbc1789e",
+   "auto": 1,
+   "c": "स्वास्थ्य",
+   "ts": "2027-01-01T15:10:30Z",
+   "l": [
+    "en"
+   ],
+   "t": "How AI is changing oncology drug development",
+   "s": "STAT (अंग्रेज़ी) की रिपोर्ट के मुताबिक: How AI is changing oncology drug development। मूल शीर्षक: “How AI is changing oncology drug development”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "How AI is changing oncology drug…",
+   "en": "How AI is changing oncology drug development",
+   "keys": [
+    "स्वास्थ्य",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: How AI is changing oncology drug development",
+    "स्वास्थ्य से जुड़ी बड़ी ख़बर — How AI is changing oncology drug development",
+    "How AI is changing oncology drug development — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Health",
+    "#HealthAlert",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "How AI is changing…",
+    "स्वास्थ्य"
+   ],
+   "fmt": "डॉक्टर/सरकारी बुलेटिन के हवाले से 5 पॉइंट वाला एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "STAT",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdUdwVU9kM1BBMnd1RWRWQUNwdlRVYlZuOHNaRUNoampnbFUzRGV0TlBFaTdLeVpIb3hwblJwNnVweUg1LVFGX19fSmpNR0w0TXljbTVyWmtjVk5uNktpcVdmMmJwOUhWLUpDdGN1QUFhbEpRMTVHTHozbHJJNld0NGVFS3NmRWVpRjhLeWttSkpncWM?oc=5",
+     "en",
+     "How AI is changing oncology drug development"
+    ],
+    [
+     "news",
+     "Breast Cancer.org",
+     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YeFVzNU5RcWZXTUJGN3FqQ2VwX29nVmFCODhBb21RSzAyR254ZmJ5Q21Dak5XODdoLXZiMTd2RDF3Q3N4bWtyOEdiRlpaNVlDYnNzdkNBVDhlWDZlWFk5Z1dCMWttd1Q0eF9JUlF4NDJ0bWc?oc=5",
+     "en",
+     "AI Takes Center Stage at SABCS"
+    ],
+    [
+     "news",
+     "Technology Org",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbzRJcE5sMTlaU3lxYUVVRjFON29ndFZxVFNJbUlXQ2wwYkoxTzdTMW4zZ3JFaWcxVUFzMlR5X1Y4b251YWo3VnM3MFpSamNPVkJ2WWRHRkp4RFNUMEtjbEQ0ZDgtdHpuaUtPemJ0UU1KRXdZRjU0cERBblRUMFpITG05czdyc2c?oc=5",
+     "en",
+     "AI-Generated Patient “Neighborhoods” Could Guide Treatment for Cancer"
+    ],
+    [
+     "news",
+     "Oncodaily",
+     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9sTTdRN1RaVjFUd3p0Y3RSTjE0WHVEU0tiMDJVZ2xBdXlFcENqcVoybTBpbVhZUU9kQzMtSnVHVnBWQ0duTkxJWWpmNE1VNk1pV245QVQ4cG5aaUNTZUE?oc=5",
+     "en",
+     "Douglas Flora: Practical Videos Exploring How to Use AI in Oncology"
+    ],
+    [
+     "news",
+     "Psychology Today",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWmd4RFlrdG1ZUVFwdGl1S2ZSNXdxMWlkc1gtak9iUDB2VW1MVkhLVVNYS0RzS293TnI1ZjlYXzdmZ0lnUnR4cnJiLW9fWDR0QWxwTUFqcVpMWkRZNW9XRUxKMkluOGRHdzd1Q0E5WTNlTlhGRlQ3QWNJOGtRc2lvRkhiM3pMaGRJWG9hb1ViN2xVRkVHUkxFLXFYbzU4UC1uMEtrUVFiRDVwaE5oekxwd3FyR1VkcFU?oc=5",
+     "en",
+     "What Bruce Lee Can Teach Us About AI and Cancer"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ae3828f1cf1",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2027-01-01T15:06:00Z",
+   "l": [
+    "en"
+   ],
+   "t": "Return of the Red Scare: Trump takes aim at American socialists",
+   "s": "The Times of India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Return of the Red Scare: Trump takes aim at American socialists। मूल शीर्षक: “Return of the Red Scare: Trump takes aim at American socialists”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Return of the Red Scare: Trump takes…",
+   "en": "Return of the Red Scare: Trump takes aim at American socialists",
+   "keys": [
+    "विदेश",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: Return of the Red Scare: Trump takes aim at American…",
+    "विदेश से जुड़ी बड़ी ख़बर — Return of the Red Scare: Trump takes aim at American…",
+    "Return of the Red Scare: Trump takes aim at American… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Return of the Red…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxObTNPRTl5QjhDSHNNNTNoMktRdk91T1RlZndrQ1JGek9aNFBZS3AySWk0a19PTHNTNTZMd3NWaVc4a2NtUXNSdTZ5SmkwMkJkZ0xlSW1JRHV0WjV5OE8yYmZHRVdjcnNsNkVka09zMzhacURGMV9IRm1qQ2JOZTk5dWlnMWNxNFd6TUNvbEEwcEVSU2Rtekl6ay1aallxaVRCc1VtenNIYlIxMGpEMnlna2VyVERvQ3lENjF6NDJWYWFBd3Z6Nl9XUV9xeUxjdw?oc=5",
+     "en",
+     "Return of the Red Scare: Trump takes aim at American socialists"
+    ],
+    [
+     "news",
+     "Al Jazeera",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbEV2b1RYaFRLcWxBZHlfR2VScjBJZUF3Tml5VGp3WXNMU3B1RmxsY2l4TWR0ZXlsY1BDZVVEbTBhMFJvdU9LNmwxd19zTjVIb0hfd3d4aEFKSFNTeGRwako0el9TY2NaeG9oODJhRG1xamdRY3dpdno0TXFRTW1SM3lydjVzNy1rSlFVdWE5TktWU1MtUlFpVTJUY0JXWklqRmhHeVA1S2piY3BPcTN0YklZa9IBuAFBVV95cUxQNXhHMUVrQVZpNW54ak9WRVN5U2pXRm4yaE5qbVUxeTU1QVp1OGsxUFV0OTdXdkFISEdaY3NGUlpYTXl5d0ZKZmNDUm5xcml0RGZERGJNSmh2c0cyMnM3bnV1VFpNQW1Dd0txNHdJanljUVFqZXZmQzFMaEhoRnJTbmpHWUZOclF3U2FiZ3htVHhCa19VcWNKLUI3MWVldFYybFF6aG9Nb2w1eHRjRmdEM0ZnZzhKX2V0?oc=5",
+     "en",
+     "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?"
+    ],
+    [
+     "news",
+     "Axios",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQVBnWGJrYzN4VHVqdl8xd2VwVEJENEZfejVDeElEM2NvX1V5ZFJRQ1J2Z01iVy1SVmptUzZqSzN2YURHUVQyeDJJZGNmWVctSS1fdVlWdFh0bURPVDg1WjJfTlh6NXdOcHlsRFc5S0pfYjJ1SWM4RWl2eFBLSWhHMA?oc=5",
+     "en",
+     "Trump revives a Red Scare law that sought to outlaw an American political party"
+    ],
+    [
+     "news",
+     "The Guardian",
+     "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIQ0pUb3BfVXpsUW1KTktUdHdSdFRUNno4WjdQVVZFRXlEbHVadGdINjhPQ2hrSjBNTWZ0Qk1IYXVOWlVubEE5TFpJQS1wTlVVUldZclhFRmJ5eVR3enRmZ3F1X1Z3RXpESm1mb1BKQWZjdy12Y05mMDNDeWE?oc=5",
+     "en",
+     "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government"
+    ],
+    [
+     "news",
+     "The Hindu",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZ1ZucU5tcHZ0YWlfa2UyelhfdFBxd01kMlZ6Y1B6THY4cUl2N0RmMC0zTmVoRjhvanFqQ3BrUDR0ZXJqRkJWX2NBV3BiWEV5U0dGUC1GUUtMb1phZzJ2UmlvLXg2ZkVGNXRZS0dKdFN4NTBhZWRCaGloQ3ZJNDlEUWpiT0lETkRGYW9TRm9ta3lmd202WlFndWo0b3VXYi1Zd2haeUFMN3FCOUIzN2s2cVRBeXNkcU9sMi15SC1sbEZ0dGhITF9mTjlvZXlFeU5nckNIdk8ydjNUdnPSAeIBQVVfeXFMUG1UaUVYVkxMQjUzS3o1dnRobVJqR1VROTdIN0pnVWNGZEwzMkJvdjQ3ejZJaUNMbmFTOUhXRlBWeko4S3kydWMzLVVHUmxYU0RhYXZOeFRKZ3lKdnQ4NlRMRk1UaWZqT2d0UVFzOHZnN2J6UFBTbjVRWjNJTTktNTdLSmJWRzBmTk5ELVhyTFNjTE05TWgtUzdHM05WczVNOGs4NlVjdzlCNXM4d2ktcU8xb204dF9vRHVvR3hpb2ZVXzc1T19ZUGtLS0N1QjRHNVFqb0lWZzJ3SkVwbi02MjNZdw?oc=5",
+     "en",
+     "Trump urges federal probes using Cold War-era law that outlawed Communist Party"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "ac4c92e6393",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2027-01-01T15:05:15Z",
+   "l": [
+    "en"
+   ],
+   "t": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "s": "Reuters (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Britain becomes first in Europe to enforce generational tobacco sales ban। मूल शीर्षक: “Britain becomes first in Europe to enforce generational tobacco sales ban”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "Britain becomes first in Europe to…",
+   "en": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "keys": [
+    "विदेश",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: Britain becomes first in Europe to enforce generational…",
+    "विदेश से जुड़ी बड़ी ख़बर — Britain becomes first in Europe to enforce generational…",
+    "Britain becomes first in Europe to enforce generational… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Britain becomes first…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "Reuters",
+     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+     "en",
+     "Britain becomes first in Europe to enforce generational tobacco sales ban"
+    ],
+    [
+     "news",
+     "CNN",
+     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oblhJdXExWFRxdmZ3dWg3YS1LalhERFZKX3pnX203aEJLZTc0dVNCcUFaNjJEdEFwLW1sRUJCMDFaRE93Q0Fna2xQRHVqaVY0M21IdmdMVjc1RjBuRUJFOEZXaEdWZm4ybW44VzlOd0xlYk9N?oc=5",
+     "en",
+     "Turning 18 in the UK this year? You’ll never be able to buy cigarettes"
+    ],
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rM3Y4elNCN3ZkZGV1WHl1MmFGTGpSU2xtZ2JDQlBmb2dRUERXYmlQZ2RqS1dRU3NYNW5IUEV1NGVlSUxuWkFWNFhZenJTRVJIWXJTSVlSWVBtRWM?oc=5",
+     "en",
+     "UK law bans sale of cigarettes and tobacco to under-18s from today"
+    ],
+    [
+     "news",
+     "The New York Times",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN081WDVjd2MwbUs5V01zdGFrOFFjUnpEQWZIRTVxZGtYc3ZhLWJxM19Hb1l1U3ExR3AtX2g0WENfcy1rNnRCWlN1REFhNFVoUnduYzNPTndVTzdxTF9SSFUzRTQ4Mk81RnFVbTlmanNIN1IyRlU5YWJGQWNFQlNoQw?oc=5",
+     "en",
+     "What to Know About the UK’s New Smoking Ban, And Who It Affects"
+    ],
+    [
+     "news",
+     "The Guardian",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxONDNZMHllS1ZUY1BOTEE5WThFdnhIMUlyejlKOVBTTTlPcE9EeVRFYVRnY1BJTXdKOWpKVmR0RF9WVFp5cHVmbHlTSWdQUXhOUGt1alNsNGVXbWhPQTNocUk4U3RZalMtNzU4MVNJVi1yd21ta1h3WEVyQzU4clNnekU5cUhIT0g1M0JacC1yWXJOeHl5aVhsa09MVGk0MENZNm84U2RR?oc=5",
+     "en",
+     "UK bans sale of cigarettes and other tobacco products to anyone born after 2008"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     5
+    ]
+   ]
+  },
   {
    "id": "a7c4c2e3d39",
    "auto": 1,
@@ -449,102 +1346,6 @@
      "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPd1ZOaVN6TUY2b1RBcTI5aG9YZWdzQjNZRnFqeGlNd0U5TVUwcHQtVlM1YmxQdmdpandNbGdjTkdsZWtDODBqXzByR2FSXzF4NVlSMWFtQmlHWlNxcXZWR2NNQkhhT1pVYkxhY1ZzZTZCSmdueXBSWnNkcFl5am04OEt4LTRsVk4wcEFYNGwzTGFQaEwxTUhDNGtfUjB6V3lMcXVsTWFmV3liLTlPRjZKQWhiUHlfQmZ2QW5OWTdZOUcxVUVaeENORlZ5MDlXRm04ZGhfdXRvZTlnRHFUck96aVJn0gHoAUFVX3lxTE1HZVBpeEI0Z3lvaTNpOC1adThZTUlMODZPdDI2bE5JTjRpYVFkQ19ieEloblctSkNfbnJQY0NpY1daRlRFRUlYZW0xaXJ2OEMzaV8xdmF6OFRqYldiSUV0YmNBbV9EWURteW4yaTYxeFFVWUo0c203QmloTXcwRUpNYkh6YkRoVk5fb2pCWmtwa1RORXVaZkhQdkJLT0FMSnhmdjZjYTU2Nk9VMndtUkdGQ0hQT1RWTHZPTWdBQW5Fd05JZUktelR2WkJCM3JOeXZYdmpHcUlsNmtDU0x6WS1zQWVqV0tGQzI?oc=5",
      "en",
      "23 soldiers killed, 45 terrorists neutralised in security operations in Pakistan: Army"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "aa4a5fd3cdd",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2027-01-01T11:00:32Z",
-   "l": [
-    "hi"
-   ],
-   "t": "'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप पर मालदीव के विपक्षी दलों ने क्यों चेताया",
-   "s": "BBC (हिंदी) की रिपोर्ट के मुताबिक: 'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप पर मालदीव के विपक्षी दलों ने क्यों चेताया। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "'पड़ोसी देश करना चाहता है कंट्रोल',…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप…",
-    "'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "BBC: 'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप पर मालदीव के विपक्षी दलों ने क्यों चेताया",
-    "AajTak: 'वे हमें अपने बैकयार्ड का हिस्सा समझते हैं,' मुइज्जू के बयान पर मालदीव के नेता ने ही दिखाया आईना",
-    "Navbharat Live: मुइज्जू ने फिर भारत को दिखाई आंखें, बोले- मालदीव को अपने इशारे पर चलाना चाहता है पड़ोसी देश"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "'पड़ोसी देश करना चाहता…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "BBC",
-     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OYzlCbUF2MVdQeGRtQ2NoMW5udU9sY2gxQy1pR2xYdU1CUy1FSlB4cFNEX1p0MXRYV2ViejdObkhWcG5EdV94TTdLeU5WR09Tak0xVzVIbDhBOFgx0gFiQVVfeXFMT1dURUtFLS1fOEJzSFpiRzJEQW5od1BUYlYxNndVc1VwRjFvODFZQzIzNTVhZTJFeDRpY1FuYzNQZmlabU90X0xVblFvMHFKUFlMMHBCcnYwWFpwY3UxdUdSdGc?oc=5",
-     "hi",
-     "'पड़ोसी देश करना चाहता है कंट्रोल', मुइज़्ज़ू के इस आरोप पर मालदीव के विपक्षी दलों ने क्यों चेताया"
-    ],
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVJVUdSMTJuSjQ5X1FDdzFTUEZyeERYWGd1SE1QRDZUdkVFUUN4dkRsREtFQWdsam1mNVZ1RXBvQkIzcWpkVkpTZVh1U1J2QUZPYW1CUy1OcHNOeERyTGdVbXZQN3lJcUhWajgyalJkMzNZLXFjVkZlazM2ZG42OVhKWlV6MnNiamlNcGNDZmljWVhTWkNzOXp0Y2xjRmUxMi11b3lkY0d3NVRESlNvUGN3b2twWU5BcmRyYklfOUZiNHdTeVFfQnRCSXZrZUl5MEHSAdcBQVVfeXFMT3p0bU8yY0ZIaFA1Zzg4aFJ1UVMzd0l0MFFaSjlnODlZX2pjSklFUElNUnBzTHNuMzU0ajBBUVFVRzdXVk9tS1pGb2xlbDJaejVCSDYwWkdEc21IcVpITENGQURKTUdlZWdER1YwXzloVUpwZHJ2dHFweWpzSmJLS3ItOHcxN0dsOHgyak9iaXQ2Vk1YRndwX3hOM2tWUHk0RXVMV29KX284dHE3TExLSEg5aG5ObTlzLU9uMEgtSV9JY2RqOEZzcE9JZ0RzUzV5cWdVd25lNk0?oc=5",
-     "hi",
-     "'वे हमें अपने बैकयार्ड का हिस्सा समझते हैं,' मुइज्जू के बयान पर मालदीव के नेता ने ही दिखाया आईना"
-    ],
-    [
-     "news",
-     "Navbharat Live",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2hzQkk1Y3lsdS1HdElQRWFJdXVJUVluZi1DdEdwblZocHQzaEMyYzQ4aHFSOGVodmI5b0tKbVBqbW1PTEozeGZ4WVVDZ2VxcmNzaFNXVlZsYUV0bi1jYndfQ1NDSjZpXzRBS2ZDMTZ6SWFFc2JNQU0zcEt3QnlYNGE0NGtwRHhHMUFaVlFhZm1BQ1ZNaFEtUmJqbXNGak5ZQ0VDMVdLbHFPLVYzSXp0Uzc1LTVHa3VIZ0tvNlhJWS3SAc4BQVVfeXFMTTVPbGl6eWlpc0ZRLUs4RGlCVU5TdjJnXzRTeTZSYkcxR2xMUkx3WXBxRmxhckF0RVBSdWZrV3N3bFB3ZWxoQ3RFWjVmbFVBdkJJNVNYSnBLUGUtRTlVa1FtVVpoLXdZbjF4QzRRR3FHU1Bjejd4MDN0ZnltZGw0YjdobGtBcFZFMXRhRElkbUpucFhoR0d5d0l6bGF4a19vNnVFdThYb0pfelhSN09oSjNTZXpadnlyLVJ3TzdTSTF2ekwtQzVSSHdOakR6cGc?oc=5",
-     "hi",
-     "मुइज्जू ने फिर भारत को दिखाई आंखें, बोले- मालदीव को अपने इशारे पर चलाना चाहता है पड़ोसी देश"
-    ],
-    [
-     "news",
-     "Jagran",
-     "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeGNIamp4TVpLcC1EcnJvZ3lQS1ZwMTl2M2RVbjQ1T0F6X3dOYUQ5WnJBOXVsZGhWc3BCSm5JRG1BZ3ZFTlZQZGVGcUstWTYzeU5USXRDN0NLNXRsaHhmam1FaDVJcjZQeFNJM3VLdVRhLXNoVGQ3Wk1jbk16YTlMUm5HNF92cWpuY19RMWZHRnVpWGhqUU5wQWM5WUw0VnFPQUxiTmxITG9KUjU1ZzYydFdCdkVON1BmRHRoSmNvMktINl9Xd0lrdjRuUWpmNXBycDZNRUcxQmh6UncweThpbE54TkdiOWJlT0J5Q3FaTjN1MWwwdmFvLU9oME9EN0k?oc=5",
-     "hi",
-     "'पड़ोसी देश कठपुतली सरकार चाहता है', मालदीव के राष्ट्रपति मुइज्जू का बड़ा बयान"
-    ],
-    [
-     "news",
-     "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdWtiOVFNOFlvZHRYa0ZpM2kyU2J1em5ScktIdUVuVmVhMl90V2lvelZCaFkyUVpBNFBxbHJHLWZ0ZktNWFUzQTlHRk1uLWxWSlhmN1ZQWFVucjBnZVhiX0ZfVnU0WFNSZ1l0YXU5WVdkNm1DRnlVQlVTUV9fb1U4MFp0T1dya0poMFM5aUF2bDFIbXMyRm5hUWk5WXpQSEZweEZjRlA5aEJtTnphWlhpR2MzNjdlby1kOUJGODNPQnQ0cHpGaW9KTzZ4Mks4YlhYd3c3cUVYWHFQRTRab1IxdUoxWm1hc0dYamlB0gHwAUFVX3lxTE9zZUtxRjJqMUdPOGJKY3NRM2Z1OHlxU2NKV21pa3V5MVpDbkd6aTBIY09qRWxqZW80aDhRMEtSZmltWmpmT2FKUG8za000VU52RXAzTWlNR1FVRkxPZkhWT1RUYjZOWEs4M3lySUJVbGNjT2hlSFpzYVVpSjdBcUloVFFSbFdhaDhDaV9nQkVVZVJFbjRNa1I3eFIzTG5tODJiWnlCb3JLX3oxOTJZdzk5QTQ4bkNHNS1hY1lYcmV2YzBkQmxYRE5HdW52dnp5clFEM1BhT1FkUWlFM25IeXFkRmsxbVlrMXEtMGJVV19Pcw?oc=5",
-     "hi",
-     "विदेश मंत्रालय: मालदीव के राष्ट्रपति की टिप्पणी पर भारत ने क्या कहा? दोनों देशों के रिश्तों पर दिया बड़ा संदेश"
     ]
    ],
    "e": 87,
@@ -3120,774 +3921,6 @@
      5
     ]
    ]
-  },
-  {
-   "id": "ac466378bdb",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-31T18:05:56Z",
-   "l": [
-    "en"
-   ],
-   "t": "दुनिया ने आतिशबाज़ियों, संगीत और पारंपरिक समारोहों के साथ साल 2027 का स्वागत किया",
-   "s": "Al Jazeera (अंग्रेज़ी) की रिपोर्ट के मुताबिक: दुनिया ने आतिशबाज़ियों, संगीत और पारंपरिक समारोहों के साथ साल 2027 का स्वागत किया। मूल शीर्षक: “World welcomes 2027 with fireworks, music and traditional ceremonies”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "दुनिया ने आतिशबाज़ियों, संगीत और…",
-   "en": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-   "keys": [
-    "राष्ट्रीय",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: दुनिया ने आतिशबाज़ियों, संगीत और पारंपरिक समारोहों के साथ…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — दुनिया ने आतिशबाज़ियों, संगीत और पारंपरिक समारोहों के साथ…",
-    "दुनिया ने आतिशबाज़ियों, संगीत और पारंपरिक समारोहों के साथ… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Al Jazeera: दुनिया ने आतिशबाज़ियों, संगीत और पारंपरिक समारोहों के साथ साल 2027 का स्वागत किया",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "दुनिया ने…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Al Jazeera",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5",
-     "en",
-     "World welcomes 2027 with fireworks, music and traditional ceremonies"
-    ],
-    [
-     "news",
-     "CNN",
-     "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4WG9GeHp6d215dUFuRmN6T1N3czJoZVhZc252ZEE3NURuS3pQclZYaXoxOVZSVmVYUGhaQndPMjkzM3ZrMmZ5RVNLTHpCMzMtYzlraWJzZzhsMVdtdDZjX0YxbFRDTUlMMVZEdlhZN3VBVV96N08wZ3VhTQ?oc=5",
-     "en",
-     "New Year’s celebrations around the world, in pictures"
-    ],
-    [
-     "news",
-     "The Guardian",
-     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc1RsTTRQOFJJWlExX0NCUGxIaDJXWlZ2LW5iZ01OV2dwbkZCZzZjZHhxZEJzSmxDbmVyYWxyOFBTMG50ZURCWEQ4cDdxSldTT19UOGJSc3Z4aTI2eU54TWhmcUExOXdmZThEcEhEZVluNEtQYkE2MDBlcl9jS2NRT0J6MmJYOVRyYjFJNEhPQ3ZnbUpTaVFRZ2h5ZXpjbDdLdWttbDEyYWdMUlNVYTZ1SDZhUkJib1RaNUwxQ1ln?oc=5",
-     "en",
-     "Middle East, India, Thailand, China and others welcome in 2027 as world celebrates New Year’s Eve – live"
-    ],
-    [
-     "news",
-     "BBC",
-     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zUEhqRFZQdXUxTGJrWjNOY1BTVkJpMzhvWlRzOFBOQ09iMlhjV1M0VTEzSEhRbVA0azQ0NzhxX2tReF9PdnREYzBnaUtsOXFaSFJEbDcwQzFtdjdDaW44?oc=5",
-     "en",
-     "Watch New Year's Eve celebrations live as world rings in 2027"
-    ],
-    [
-     "news",
-     "The New York Times",
-     "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2c2VDBxa0hSblUxYUpJZl9uek1uTThlSHAxREF3a2xtVktGbFVNT3lsNlpackJWQkNHMUM2eEJxb1JYMko3SWRhRkc3c1lVRzFzVndfOC1jaWpGOVpLN0NlTlhjZHl2RXNTeWZJME56TDUzVi1FSUFTWnB1TTFHeTI2ZlBVNzA?oc=5",
-     "en",
-     "New Year’s 2027: Celebrations Around the World"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T22:46:30Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "ab53d0e0ff2",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-31T16:49:52Z",
-   "l": [
-    "en"
-   ],
-   "t": "राष्ट्रपति मुर्मू खल्लीकोटे विश्वविद्यालय के दीक्षांत समारोह से पहले ओडिशा की अपनी यात्रा के दूसरे दिन झारसुगुड़ा पहुँचे",
-   "s": "Pragativadi (अंग्रेज़ी) की रिपोर्ट के मुताबिक: राष्ट्रपति मुर्मू खल्लीकोटे विश्वविद्यालय के दीक्षांत समारोह से पहले ओडिशा की अपनी यात्रा के दूसरे दिन झारसुगुड़ा पहुँचे। मूल शीर्षक: “President Murmu Arrives in Jharsuguda on Day 2 of Odisha Visit Ahead of Khallikote University Convocation”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "राष्ट्रपति मुर्मू खल्लीकोटे…",
-   "en": "President Murmu Arrives in Jharsuguda on Day 2 of Odisha Visit Ahead of Khalliko",
-   "keys": [
-    "राष्ट्रीय",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: राष्ट्रपति मुर्मू खल्लीकोटे विश्वविद्यालय के दीक्षांत…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — राष्ट्रपति मुर्मू खल्लीकोटे विश्वविद्यालय के दीक्षांत…",
-    "राष्ट्रपति मुर्मू खल्लीकोटे विश्वविद्यालय के दीक्षांत… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Pragativadi: राष्ट्रपति मुर्मू खल्लीकोटे विश्वविद्यालय के दीक्षांत समारोह से पहले ओडिशा की अपनी यात्रा के दूसरे दिन झारसुगुड़ा पहुँचे",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "राष्ट्रपति मुर्मू…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Pragativadi",
-     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVzdNT1RUNXhmOEFBbXVidDh1ZHNNRXc5ZVo3bnMyTUp2a093a3FmQ3pEWHJjaDFCZnJrWFZNN201cVRWMllCRXpfTTJ4Sm5sMVhfSGNtUGx0UjU0SFFHRTdEeU1aVGY4ekotS0ZGSjMxVjRxNVpjal9hMjhCOUFZc0ZCVkJia3J1OUV3VC1DY1ZqS2FiUDUwemdxTEpGd0h1Tk5rdG5GZTlFTDd6MmxfR1kzNTk0ZFVxR0EwZ2hhMHNOeVQ2MG42bzNn?oc=5",
-     "en",
-     "President Murmu Arrives in Jharsuguda on Day 2 of Odisha Visit Ahead of Khallikote University Convocation"
-    ],
-    [
-     "news",
-     "News On AIR",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU9kd2RCQTlMTnprQktDaGtmSUR3THNLWWY4anRQMHZoS29LTWc4bzZYelI1Z3docV8yeER4LVBSMmRCdHFDYk1XNm5HeVhBUE9oRWZ5MVpsc1VVRllXb1UyTTdLdUhMQ3VtNGZVaVdrNXN1YnMydXdQYVBkX1hFUkUySUVONEtJMlZkd21LMmtnbEFZYmp4T285MnN5TkJZYVJ1c2hVbllTcjR6RDc3MFdKNEpaQXJmWEYzQzZvSVJUSkpU?oc=5",
-     "en",
-     "President Droupadi Murmu calls upon tribal youth to strive for excellence in sports & education"
-    ],
-    [
-     "news",
-     "ET Education",
-     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU1lGakNadDZYbl96Vm5XeEI2UGo4YlZwUTdCMjQ3QkxWaFdiS3VZSlZ6YmZkUTNWU3hwMngyUkFBaUZ4TDIybTdPd3p3NG9ZeTZSVGdISHZRbTFyLXBkdkJRZEZXOFBnRzEtYldESFlZSl9nS0JOXzVvSG5CZGJwMEwwV29LalB2X3RMMEk3UVNZbkJnYXY1RG1malBnN3dqZjJsRFVoM051QnZFbWplUktfVUFHNUxBa2lrOXRmamhTbnhtanNVXzYtUHlGbnY1ZzNlaEpIbWoybWdveEpZVWJMNWFVSThlVmNpYzdHMC3SAfYBQVVfeXFMT0EteU94UUhvcW5xUFptc2MyMzEzUTZkUERSZDJ5UXJqYmtPdHpnY1Rac2pkY0VER095UHhNcVI5RmVONFMwQlROQVM0VEFNZWFlTzhJX0ZhdWdGWjZ4cUdid2dNZVF1V1dJZl9QMmMxenFPRmhXU2JBYkI5bDdzbldrMmJLVW80cU5OVmN3cS1wYlVWVlFqbWR2X29mZGFiZVhpM0VNQVdSc3ZzNTNxNEpMWFhrZV9JNXBUbjJ5UDNEcjdxSFZLekMtVVF5QWdhendRYVVxMEdtVU9Nd1FlQWludXJ0S1QteE1JTmVnN0tNVTdGbE1n?oc=5",
-     "en",
-     "Odisha: President Droupadi Murmu has urges graduates to be lifelong learners, job creators"
-    ],
-    [
-     "news",
-     "Inshorts",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYTdhNXNBRWxHVldVODk0akZXemJURW9WQ3NYWS1NQnYxZlByYVhES0txV0k5SEhKbE8xOG00MHplZldlOTVHc2RQWTFLQXV5T0gxRFlmV3JFMXh1Znp3cy1SamppZVZtMXZTV1IxdlZSaWlhRm1vVVFTd0I0cDh1Vmh0ZC1RUy1FRnNEQkhwQVY4a1lnd1N1M2FMUmY5XzjSAaQBQVVfeXFMT3ZnNXZ0WkVRd1pmcnEtTUZCWTBpaUxfRXhvOHZSY1ZkSmpqUERDR0p2OF9oTWlGTllHMzZ6ZTBsejBjNFUxMXlMRjR1UkZqOFNucTZtYzdEV3RsR041aTRLcXktUlpaMmhaMm9ndTB0bWlicDVURWlrTjVDUGk2UjV0N1lHOUxMZXEzRUl2QlVyY2gwNmlEa0lmSDR4NlFhRjVseDA?oc=5",
-     "en",
-     "Prez Murmu attends Khallikote Unitary University's 1st convocation | Tap to know more | Inshorts"
-    ],
-    [
-     "news",
-     "The New Indian Express",
-     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMG9JTzNnR1Ftb1duMnZmZ0x5ZEVNcGw1dnpNODd0dnJEYmVtVHJwNEZPYUFvVmJFNDgxN3MyRUZQOGh2T0tHZEt0TlZJQ3I0RDdIMnNBRW9ZVVhSOVduYzlla09EaVZVdC1veUdQdXNnWERyYVVNRkhGVEppNnZpanR0d0FXeHFCaEJHeUhhQXVYNFZGNFhnRDMzSnZDTFp4OHV6Q1pRaUF2ZFFKd0NOWkRRMFhKNE9CV2JscXhTcFJOUmRqVy1sUNIB1gFBVV95cUxNREl3akxieW44ZHVaVGVsYy1KRC1IaUVMb3QybDc1S2FZZnRQWFlKbFAtVEt1NnRqbWc0MVZXYUJqYXpFYXVtYVhFdXlZb19vUk5CM3pEOWdEcHQ5NVYtMXlfaW41SzIxSlZ4Uzhyc1RudHo2TzRkdmdVR3haS24zYVVleFcyQnhVOHpJTThmbTFjdGdsRndvanp0SEl6aVZFdXFWdmN4RHdwdi1kNFdTY3BlVGFpamU2MlZ4ZVpSUC1vcjRzcDNDLTlYSWcxLVhGSnMxV0J3?oc=5",
-     "en",
-     "Become entrepreneurs, President Murmu tells budding technocrats of BPUT"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T17:08:04Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a128641aa9c",
-   "auto": 1,
-   "c": "टेक्नोलॉजी",
-   "ts": "2026-12-31T16:47:57Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Samsung Galaxy A18 5G भारत में जल्द, 50MP कैमरा",
-   "s": "Prabhat Khabar (हिंदी) की रिपोर्ट के मुताबिक: Samsung Galaxy A18 5G भारत में जल्द, 50MP कैमरा। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "Samsung Galaxy A18 5G भारत में जल्द,…",
-   "en": "",
-   "keys": [
-    "टेक्नोलॉजी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Samsung Galaxy A18 5G भारत में जल्द, 50MP कैमरा",
-    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Samsung Galaxy A18 5G भारत में जल्द, 50MP कैमरा",
-    "Samsung Galaxy A18 5G भारत में जल्द, 50MP कैमरा — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Prabhat Khabar: Samsung Galaxy A18 5G भारत में जल्द, 50MP कैमरा",
-    "91Mobiles: Samsung Galaxy A38 5G फोन 6000mAh बैटरी, 50MP कैमरा और Dimensity 7500 प्रोसेसर के साथ हो सकता है लॉन्च, स्पेसिफिकेशन्स हुई लीक",
-    "Navbharat Times: Gadgets News 26 Dec 2026: मार्च में लॉन्च होंगे Samsung Galaxy A58 और Galaxy A38! मिलेंगे 6000mAh बैटरी जैसे फीचर्स,…"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Tech",
-    "#AI",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "Samsung Galaxy A18 5G…",
-    "टेक्नोलॉजी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Prabhat Khabar",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcjBLRVV3bHBNWlp3UXZ3SE4zSHlfZ203bVNYa1FZWjctTDlydG5ZVWZ2QTVvQjVEeGtkbEVlajJrOEdNM0JLWU1SR1kwM1pNZHVROTJtWlVocjE5bVV2OEh6NjU2MWlUZlhFQWxWN2VMbjZXXzlVTnM5bFktay0zc1hSVDFwQTNhTDZmLU9kTVpRa01TalRSTno2dTY3aEVPUzhDeV93SmlKN2kyTHRvNzhaNzRfTzRmQlFfZkh1OUJFQm1qTEpz?oc=5",
-     "hi",
-     "Samsung Galaxy A18 5G भारत में जल्द, 50MP कैमरा"
-    ],
-    [
-     "news",
-     "91Mobiles",
-     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXhMa3BjTnJTVXQwdjNGUlhzMTNxWUpDX2QwamRfMlR1ZnNFYWpXNkxNS0M4b29YbWJUZTFjSHlfSkJ4bWxRclhsekRycFlyUGlyblBpVDFGaDlEeHhocEhpbzZqQ3F1X0I3UzhoM09ESWN2R010STRmWkU4SFUtUTg5Z3ZDSUtWTi1MSjVqeWrSAZYBQVVfeXFMTlFCdXpZOExhRkxsdVgtRGdnRHVxLWxPVkxlazc0SndzcC1VM3RQYThXV3lwYjJJY0VzTHVLR1o4NWRTU1FmS2JFUXFHalE1eDFpR2l0eTlUQmZ5LUNqZUU5by1oSW9hYW9QVXVVQUhzQ1oyclBkSF8yb2dsWEJwYXZRNzNsNGJTalpLS2xaRWZxNkMzcWJB?oc=5",
-     "hi",
-     "Samsung Galaxy A38 5G फोन 6000mAh बैटरी, 50MP कैमरा और Dimensity 7500 प्रोसेसर के साथ हो सकता है लॉन्च, स्पेसिफिकेशन्स हुई लीक"
-    ],
-    [
-     "news",
-     "India TV Hindi",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQkRRVzNzaW1YMlUwYklZTmdESXVaYUxmUmdKTFB5dlRIQ3RneU5YeUYwZTFjQmN0TEk4cVNpTUxHaXFIYjNRWnZPd0oxS2RLLThmTjVtWXdtTURBS2NGREN6Z1hGU1dQLTBlQ2MwQVdzd0taZDBuVklEX0I0SGc2VnpmXzZ5dkxXNU9ncUQyc2NFa1BfM1pEcUp1Um5pSm5DLVhXVndCRVRmVDJSSGFn0gG0AUFVX3lxTFAzMHRmc0NFaDY3RlRtd2V6anRxLWxkVnp0ak45bVM1aWhUcms3d2pyNi1SS1gxbm1EUzFMTXBqSU5waThESmRURDM4NkY0SWJPc0kxdmxYazFYZHNGZDBnX0xkZm1rcWpOOXFxT3JUT1FYZmxjUnhhNEpNQUZFU1J4NXdoYXJWNGhWaTd2ME92WVNYQklNQlFmemZheU9ZcjBrWkJSd2V4UWxUR2w2b25DcW1tSQ?oc=5",
-     "hi",
-     "Samsung Galaxy A38, Galaxy A58 के फीचर्स हुए लीक, 6000mAh बैटरी के साथ हो सकते हैं लॉन्च"
-    ],
-    [
-     "news",
-     "Navbharat Times",
-     "https://news.google.com/rss/articles/CBMimAJBVV95cUxQcXdpbE9ZMV9hSklobGlNWmdBVHhPaHBMejh5SVMzSHctZDFzcDV1N0RHQUNBeUI1MGhNOXJJck4ya3djZ2NpR1dCMUY0b01RS0h5Q0tOQnBBV2h1bVZBeDRUOFN3TGJnWklncTMzT0lZWlZPWVVtWlFMbVl6eThtMXM0d2E4MVpZVlNPNnhONVZzbjJuV1hDWjVfdlZJaTBtS0Y1d1VuSVZ0MS1BYzVNWUJOMzZEOWkzMHY5U2Faanl4YXVuMUlWNllHZW9nSlhfUFFlZ3VtdUdqWkNlc2F0QVJGSF9HUkJxRHRYRU5tWGI4dnQ3LW5CNzNGQm10RHdfMHNwazhzUEVWM1FwMHNVS0xRVENFQWZN?oc=5",
-     "hi",
-     "Gadgets News 26 Dec 2026: मार्च में लॉन्च होंगे Samsung Galaxy A58 और Galaxy A38! मिलेंगे 6000mAh बैटरी जैसे फीचर्स, पढ़ें प्रमुख खबरें"
-    ],
-    [
-     "news",
-     "Gadgets 360 Hindi",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeF9SM2p6WTEtMmJjd011Uy0tUVl4ZWNLZGN4SXlUdFk5N2Q1dzBoUFc5S09iVlFzQjAyNzRDbDc0blZKRldRLTBRSlJuOVB2bDVhdEZuSHVpdTNaSzZueHVpLVFYZUwxb2tjcy1QSUtPVDlsTWU3OHA3d0hKZFZwcDIxYlFCUlVYXzYwWnJZYjVzMWlpbk5YeVJPaTFxNHVTWjg4UmpsSzVBa3VHZFFz0gG3AUFVX3lxTFB1U2lrVnpJbS1acF8xUndzX1ZkNXBLQUZsN3JUOXc1am9zSHI0ZldieWpDdnNnc2tGbi1zeEVZQ3dmaGtzbXJOby1fbGRJLUp2bVpVVWlQbHdZdVdWQ29NcWpmS2lRbEw2dEJ3ajhpYmxER1l6d25peXlURmlRZ0V0ZDB2UUMzWEpyVVJrNFgzeDVYWDZuckk5RmtDZ0ZUZVpBcElhaVdOaW84ek9lX2FXVjV6QlpzWQ?oc=5",
-     "hi",
-     "Samsung Galaxy A18 5G जल्द होगा लॉन्च, GCF पर हुई लिस्टिंग"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T17:08:04Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a18648b608a",
-   "auto": 1,
-   "c": "स्वास्थ्य",
-   "ts": "2026-12-31T16:43:05Z",
-   "l": [
-    "hi"
-   ],
-   "t": "बिना मोटापे और डायबिटीज के भी बढ़ सकता है कोलेस्ट्रॉल, डॉक्टर ने बताया कैसे",
-   "s": "The Lallantop (हिंदी) की रिपोर्ट के मुताबिक: बिना मोटापे और डायबिटीज के भी बढ़ सकता है कोलेस्ट्रॉल, डॉक्टर ने बताया कैसे। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "बिना मोटापे और डायबिटीज के भी बढ़ सकता…",
-   "en": "",
-   "keys": [
-    "स्वास्थ्य",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: बिना मोटापे और डायबिटीज के भी बढ़ सकता है कोलेस्ट्रॉल,…",
-    "स्वास्थ्य से जुड़ी बड़ी ख़बर — बिना मोटापे और डायबिटीज के भी बढ़ सकता है कोलेस्ट्रॉल,…",
-    "बिना मोटापे और डायबिटीज के भी बढ़ सकता है कोलेस्ट्रॉल,… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Lallantop: बिना मोटापे और डायबिटीज के भी बढ़ सकता है कोलेस्ट्रॉल, डॉक्टर ने बताया कैसे",
-    "Patrika News: High Cholesterol: डायबिटीज से लेकर स्ट्रोक तक, किन बीमारियों से जुड़ा है बढ़ा हुआ कोलेस्ट्रॉल?",
-    "Vietnam.vn: बाच माई अस्पताल के कार्डियोलॉजी विभाग के उप निदेशक ने उच्च रक्त कोलेस्ट्रॉल के खतरों के बारे में चेतावनी दी है।"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Health",
-    "#HealthAlert",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "बिना मोटापे और…",
-    "स्वास्थ्य"
-   ],
-   "fmt": "डॉक्टर/सरकारी बुलेटिन के हवाले से 5 पॉइंट वाला एक्सप्लेनर",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "The Lallantop",
-     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFZ1U283WUJIcjFhN3ctb2NlaUYtdjh3S250OEhKRWJGMGFwWllYOEUtU2RMa0R3QVQxTTd5ZHFPNERablJ3aE95aVR5elZ6Q1pHNFIydUNzdFkzVGRfRmxnMDh4a2VGbVhkOWRURWNXX2h2dmZaNU9pQjk1N1Z1NDRULWtta3RPcVVmQW1JQkxvUmV0WDk5MTQ1QWlvUEpPRGRrMHZ5eXR5Y2w2dlJtX2hsVGdzSmhs0gG-AUFVX3lxTE5JNVFNWlY1U2Q3enFwM2xoX3lRTzF6VXdYNW1nd0ViTzEwb1ZEZlBFZlFlcUcxM2xIdmsyQm43MkI2TlNSRkdVVVRQeHBOV3BIMkRldWVWMW5CSVA5TGdhVVN1alIzYUMzb3NtWkwtcGZ3emxxd29NaW1EOE4wamMxdWpPNm9QVVlPanE1YlRHVWZFeEZSV1Z2dUZHa01FSUx1d29PWEE5R19DRkRlQVFTVWg0Y2EwTlQ3a0VlMlE?oc=5",
-     "hi",
-     "बिना मोटापे और डायबिटीज के भी बढ़ सकता है कोलेस्ट्रॉल, डॉक्टर ने बताया कैसे"
-    ],
-    [
-     "news",
-     "Patrika News",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDEyRE5iQTFvZDJTdkdHaWEtVmR0YXJfV1pIZ0hWWmc3Um9WRFFsUU5YUjlMa1RfRDR3R29NNUZ3N2J4WnRyalcyXzl2b2ZxM0FlYU0yaTBkcjgtejhzeGU1cGVzdFJyS242eGlYcEQzb09uYTJlWXNVX3FLV3RFbXhGcWVQVm9yeEROOWltQV9TWUtBRDYxStIBngFBVV95cUxNbnIwTW9DdGRSNFM1M3ZIRm9GODBpTTJUZHRSdm12bFVYRnpaaUhNUjRJcUFPUnExMnJXSGc2VURaZHU2UGNQZDJ4dDB3bjlOb3ByYTVfS093NGo0ZlVJbU5EbEo0WUJXa0tGTWxRQW5wTktQajRlOGFJWkhWTGxOblNQTm85U1d6ZzZaN1VrZ1plNXpyZEN6R3FCeTRrZw?oc=5",
-     "hi",
-     "High Cholesterol: डायबिटीज से लेकर स्ट्रोक तक, किन बीमारियों से जुड़ा है बढ़ा हुआ कोलेस्ट्रॉल?"
-    ],
-    [
-     "news",
-     "Vietnam.vn",
-     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2RqZ2pDdkdiWURxNzRjcnhlQ0dUemp6SU1TQk5JRzhkMnJmOVhGNkE4SDc2SFRlcWNPNmRjdFY4ZXdKTjc3OEJHV3pfNjhYTWxuN3lGbnNnSWNIekVGbGlsU0V3bjBrOTZmR0ttaU1McVdka3ZxWTRlUjVDRzAtcEJqVFZ6RVdjS3NXWFNoSklPeWM5N2c?oc=5",
-     "hi",
-     "बाच माई अस्पताल के कार्डियोलॉजी विभाग के उप निदेशक ने उच्च रक्त कोलेस्ट्रॉल के खतरों के बारे में चेतावनी दी है।"
-    ],
-    [
-     "news",
-     "ETV Bharat",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQREM2SVduT19EM0NheWViTFltZVdFdmVROVE2b3JmeDJnX3gzSk1hTWdXSFB3c2wwTjFqUHhkbXU5VFA1a1RFY2xWaFB4VGN1NHVrcVZtNnlYU2l6ZW5nYlBobzRsamo3NzBNM1BxYWoyWjBnY2xWZFVHR2FkNzRZYnRmdHJWb1RicDF3dHFKY1dnMVZES2ZsWl9WTWxqQS1IMG1xNmF6U27SAa4BQVVfeXFMTnRsVEZMV1lUUW02c3lqWHA4YmJPYzg3NjVYN1c2MXM4N3FsbHY2VHFRektKa1BvZjZyWEd5b0xpVmU4QkpPZVFvRWUxXzk2MktRemdWamdLckJhbmxiT1l0ekdvbGlFR2NTbWE4LWFjekFTaUFYamtmUm8xenYzTjRXeFAwQjI3Nk1TSzdpWll4eEMzRmppNGs1eG5oWTRYQU4zSXR3RHhOTHluaUZn?oc=5",
-     "hi",
-     "सर्दियों में भूलकर भी न करें ये 5 गलतियां, बढ़ा सकती हैं हार्ट अटैक का खतरा, डॉक्टर ने किया आगाह"
-    ],
-    [
-     "news",
-     "Navbharat Times",
-     "https://news.google.com/rss/articles/CBMimgJBVV95cUxPbFE4VzlTbURYbDM4MlEzZXFUbkd1S2R1bjBrSmFGQUozdGVicTZobnppN05qZzdRWXp1RHZqSzN4S2NYazFaNXVXV2M3V0VGa2U2X1p5ZEo2X2RnRzh5YTBkTmtJWTBVS01jckVmRDU4ZXhOc3NteTVnalMtN01ycHBLN1dtUGljMlJPRGU5ZVBDaGFrQ085bDdTQURGUnRlNEtJaWtnTHNDRGZPVzh4dElJbk54Y25qaXUwVmNkTHVqN1dHaUUtNm5WWm02Z0FjdWhWcFQwS1pnanFPX0l4Sm9EQmRQNElrMXZkSHZia0txeXQyZFJCUnl1aUpBZUpnaHcyRHFtRTZES3BOU05UV3JyNjU3c2NnRHc?oc=5",
-     "hi",
-     "हाई कोलेस्ट्रॉल बढ़ने पर दिखाई देते हैं ये लक्षण, जानें क्या काजू बढ़ा सकता है आपका कोलेस्ट्रॉल"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T22:46:30Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "adcdff31b1a",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-31T16:38:00Z",
-   "l": [
-    "bn"
-   ],
-   "t": "दीपक तिजोरी ने दूसरी शादी की, योग प्रशिक्षक मनदीप के साथ शुरू की नई ज़िंदगी",
-   "s": "Aaro Ananda (बांग्ला) की रिपोर्ट के मुताबिक: दीपक तिजोरी ने दूसरी शादी की, योग प्रशिक्षक मनदीप के साथ शुरू की नई ज़िंदगी। मूल शीर्षक: “দ্বিতীয় বার বিয়ে করলেন দীপক তিজোরি, যোগ প্রশিক্ষক মনদীপের সঙ্গে নতুন জীবন শুরু”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "दीपक तिजोरी ने दूसरी शादी की, योग…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: दीपक तिजोरी ने दूसरी शादी की, योग प्रशिक्षक मनदीप के साथ…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — दीपक तिजोरी ने दूसरी शादी की, योग प्रशिक्षक मनदीप के साथ…",
-    "दीपक तिजोरी ने दूसरी शादी की, योग प्रशिक्षक मनदीप के साथ… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Aaro Ananda: दीपक तिजोरी ने दूसरी शादी की, योग प्रशिक्षक मनदीप के साथ शुरू की नई ज़िंदगी",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "दीपक तिजोरी ने दूसरी…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Aaro Ananda",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclJhNWpYLTBIcUZHTWVnZzdJd3ZNWDM3RTNySE80bmVMZFFCMWNzNGMtdjQ2NlVITWlXQUgtYUNJcU1tTFp3T3U5Y3BqMzhfQV9KVjJSU213WG40THFlaG9CV1RzOWtnMXMtcDFmc3BqZ0FveVR2N0JVQlBScS1DOVdDRGhuM0RidEtFMG1jc2ZWTWg4UkNJa01vandhcHU3aXBQRVRhUExmS1ZITnR6YVdoT2lHNTNIOGU4?oc=5",
-     "bn",
-     "দ্বিতীয় বার বিয়ে করলেন দীপক তিজোরি, যোগ প্রশিক্ষক মনদীপের সঙ্গে নতুন জীবন শুরু"
-    ],
-    [
-     "news",
-     "Anandabazar Patrika",
-     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMlh5aU4zSVJSZVB1Njl5MnphNmhkRUMyMU5zaFJkc09ES3BLaEY2S2VDZjVna3ZkUGpsNFQ2SG9xczgwZEx6U2NmQ0pzT1o4VlVnM2ZiNTh1a2czMldFaUdlWlRYcWYxZTZjSGZlY2plUWI5azJCYk95eWx5dllNb2dWX2hfM2E0Vjc2U1BMeW05dFVKTW1LMnhRNVdVZGg2T2ZFUHNuNEowM0JZX29BNExnQl9Ic2RWZC1oRm9uUWpVaDlNTlprUlI5bGptOW5HQmZuWFpZSHdwTUJRRlN1eV9lTzFIcGZfUlM2b3ZucjnSAfYBQVVfeXFMUGVIa3ZnZGJKcEZpLTRaNUJsb3dPSVRCSnhpc0lDV1hzYk9TbzBKYzI2T0dkeVB2R3g1T0Vla2xPeTduaGNfTDBOcjJzRGFjX1hTM1IxcEEwdjlieUR5bTFtNEdUSUZkUEZ2ZVNlVG9GZlBPRm4xZ3dudGxfR0IwMkpqWWtSU2h1WVRYT0g5VV9aWVFpZ3VzWkk2ZlhBYV9WRS05LVoyLTY5Zmc3M0o1dFV6dlJLWElvSGNiZDVGV1BSaWw3dGxLVjVtYXB1ck1KaXdJeTA1b0xPakNiM0F1UzQ4SkVna0QtRnFVYzBHNjhWV05fbkdR?oc=5",
-     "bn",
-     "‘নিজেকে দ্বিতীয় সুযোগ দিলাম’, যোগাসন প্রশিক্ষক মনদীপকে বিয়ে করলেন অভিনেতা দীপক তিজোরী"
-    ],
-    [
-     "news",
-     "News18 Bengali",
-     "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUDBMMnZBcjZTSTFqalVwNEFReHc0NFI5MHJSWE1pWkhHLU1kc2xWd1pTaGMyWW90U3dGd1lHN1hyTEhXb2pGd250S3NZOEhfQUt2dFgyQlF6QlVpTEpsYzR4SWw2SlBwZ25LMVlhYmR2bUgxV2dVM0Z5Y0kyaHRjRnBwMWZfS2tzeVdLQjVodER6MHhVamt3SGNBb214QzZ0ZkRNektfb3dlNmwzSnZiN1JpUWtqZU1UWmRUSmt0REdyNzl5OGhsaDFxWnpVbVp6QjVUNWNueC1QbWVTdHkzbERHeTBPLWV2d2ZrNTRGTWMtZExZZGJoX3VDVQ?oc=5",
-     "bn",
-     "Dipak Tijori Second Marriage at 65: ৬৫ বছর বয়সে আবার বিয়ে শাহরুখের সহ অভিনেতা দীপক তিজোরির, পাত্রী কতটা ছোট জানেন?"
-    ],
-    [
-     "news",
-     "Hindustan Times",
-     "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOS1dRcUtBeExoMFRfd3FGbmhUY3lGeG4zMzdiTU9BNmRGVkxYRTl1LXowTXVTZTZISUdmZ0lOMzZzQmRLckhPRDhJVk1oc1FMTmI2VHNGZHlUS010NU0xVWd4SnFiOC00V3VER3V3dmgzU1VBWHVieG1FMHBHMExkeUdKaWthMjlBY2x0aGxqQ0g2RkgzUWQtYUx4Z3pHbnJ2X0xuREQ5eldqcXdFbHZmYmVYMDBhbWc1VWxtVUlEMWNqby1DMzJseGZmS3o4RDNURTB2OUZFTXRwaURDdzVrSEp1Q3hOOXRBSjNWZzQtNjVNeFV5b2pDNXhGV1Q?oc=5",
-     "bn",
-     "৬৫-তে দ্বিতীয় বিয়ে সারলেন শাহরুখের সহ-অভিনেতা, দীপক তিজোরির নতুন বউ বয়সে কত ছোট?"
-    ],
-    [
-     "news",
-     "Aajkaal",
-     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdVNPbGZFWWtsekhmbnJQWnR3U2RKQkRXLUk1TVB6RUpzWW94VzUxNW82X2h3UHRJWGQzWldMY1JYY2hDbG0zc2pTNXd5akx5SGZCdXQ1bk1yTGpDb0NVNklqeFFIVGxZLWtjR3hjRVJDNDBfamcyR0dEaEVmSXpyU0VtM1pnZTZ5X0pqZE11d3BUSTBxT1RFUWM1bVJZLTdCZVVRcGt2R1NpRVRYWVo4ZlRVQkJIcUF5Y3hXdVNDbVB5MXZuUmNHRkZ2dEJPVWlnSXQyaDNXdW9XdGhycGVEdUZzQklvdjRNd2xPQXBFNi1SUHhFSUE?oc=5",
-     "bn",
-     "দ্বিতীয়বার বিয়ের পিঁড়িতে দীপক তিজোরি, সলমন খান কাকে চিকিৎসার খরচ দিচ্ছেন না, কী অভিযোগ?"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T22:46:30Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a501f6d65bb",
-   "auto": 1,
-   "c": "विज्ञान",
-   "ts": "2026-12-31T16:12:58Z",
-   "l": [
-    "en"
-   ],
-   "t": "NASA के OSIRIS-APEX ने उस पल की तस्वीर ली, जब सूरज की रोशनी महासागरों से टकराकर चमक रही थी",
-   "s": "NewsBytes (अंग्रेज़ी) की रिपोर्ट के मुताबिक: NASA के OSIRIS-APEX ने उस पल की तस्वीर ली, जब सूरज की रोशनी महासागरों से टकराकर चमक रही थी। मूल शीर्षक: “NASA's OSIRIS-APEX captures Earth as sunlight glints off oceans”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "NASA के OSIRIS-APEX ने उस पल की तस्वीर…",
-   "en": "NASA's OSIRIS-APEX captures Earth as sunlight glints off oceans",
-   "keys": [
-    "विज्ञान",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: NASA के OSIRIS-APEX ने उस पल की तस्वीर ली, जब सूरज की…",
-    "विज्ञान से जुड़ी बड़ी ख़बर — NASA के OSIRIS-APEX ने उस पल की तस्वीर ली, जब सूरज की…",
-    "NASA के OSIRIS-APEX ने उस पल की तस्वीर ली, जब सूरज की… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "NewsBytes: NASA के OSIRIS-APEX ने उस पल की तस्वीर ली, जब सूरज की रोशनी महासागरों से टकराकर चमक रही थी",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Science",
-    "#ISRO",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "NASA के OSIRIS-APEX ने…",
-    "विज्ञान"
-   ],
-   "fmt": "विज़ुअल एक्सप्लेनर (आधिकारिक तस्वीरें/वीडियो, स्रोत सहित)",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "NewsBytes",
-     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeEh1VmFaTTlsMkZWZHJKLUV0VFdYc0c5ZGk1Um9lUjBzem10V29yMEhsYlhISU5jenpIR21SSldvS0xfU2tsb09FbmJSdzkweEs2dTRCOGZDbl9VX19iSW1WcUZnSy1ZNV9JWTFYSzFyaXZnQktNTW12dXowVERmcVNMUFFNX2VXN19wQ09QeUlNN3d4bS12UDRUcjJOb3JCRUdJdTVyWVhndWx3aGc?oc=5",
-     "en",
-     "NASA's OSIRIS-APEX captures Earth as sunlight glints off oceans"
-    ],
-    [
-     "news",
-     "Space",
-     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM3hCZjRlSHRiM3pKcXhsM1JDYkJoeVNwclVPRDZWMVN4SUtEQXhSbmhVWW4tRDZ1bHk1Y0JtR0o5WXBxaERuUUx3MXVVSndzaVpsV1Z1VXl5a29ROEhjWjdOZWltcjMyMGV2MTd6a05ZaFpNcVFFM3htNnhBUjhTbUhudWxiejVZVUtva2ZjbUxJR1N0eTBUT3V2OFNmUXZPOG5hZWYyZVA4dWgwQTFGM1pRTThXQlhzLVAzM1ZpTHdjV2JxNDBz?oc=5",
-     "en",
-     "NASA's OSIRIS-APEX probe used Earth as a stand-in to practice hunting for habitable planets"
-    ],
-    [
-     "news",
-     "Earth.com",
-     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLTRVbjY5cGhlbW9rM1Z0cmhMeU04a29PREVlVUZsQXllZ2NBVXFNS2N5WmwzMElJX014NnpkblRVWW01ZmhQUXQ1NWtQeXozU3pONWZWblRXUEs5MUtndENBMnp4Q0xubDh3OWRPejdDT1Z0R1p6TFNnQmJnb3F0QVpmRTRQWnpSX1RTSUE0TUkzNjdjczZtUHYzcjlobjl3cUpWVGxKUllZdzBDQjBZ?oc=5",
-     "en",
-     "NASA pointed a spacecraft at Earth to practice spotting oceans on distant planets"
-    ],
-    [
-     "news",
-     "KJZZ",
-     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeG9pVHUwdXI2Wkt0T2pIYTR5X0VneUVHTTBZWDdRemo3VHhDd29SSll6aDBrUlNid1VvQncxbjB2cThXanVXV2xsWHdrSFY1U0tuZEpEU0c0bHZqRm0tMjd6bkQwbWZKUjFhMnNVWUtaUk1lcVZmZDh4OF90SmQxXzVLaThndnNtOHpBVFUzYUg5aDFzMmJnSnlKdEFjaDdpUnFLdzBUOGp5MzF5ZHdRVjdwSzhZd3pqbUNrQktpa1pzZ3M?oc=5",
-     "en",
-     "When searching for signs of life on exoplanets, Earth provides a great reference image"
-    ],
-    [
-     "news",
-     "SciTechDaily",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVWNNUTktMlY5MzdLT0lmVFNwVEwtSGdtT0FPSmdndEdLS1FzNmJycUIzS1RjdUVQSDRoR2NuMW5tN1U5WnJBcndBdldpQ2swQjlKZ3htUWZ1QjBEZkNkdGdrZ3RwcmFMcHRQSFptYUMzYUl6UE9hQ0NvdmhYRHQxRFFCQ3d3ckFvWG9QX1V0QW5xcjBsVjh1RDBOVGdPZ2xUU2c?oc=5",
-     "en",
-     "A Glimmer of Light From Earth Could Help NASA Find Another Habitable World"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T22:46:30Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a40f3740178",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2026-12-31T16:10:40Z",
-   "l": [
-    "ta"
-   ],
-   "t": "पोंगल गिफ्ट हैम्पर्स: 4 जनवरी से टोकन वितरण",
-   "s": "Daily Thanthi (तमिल) की रिपोर्ट के मुताबिक: पोंगल गिफ्ट हैम्पर्स: 4 जनवरी से टोकन वितरण। मूल शीर्षक: “பொங்கல் பரிசு தொகுப்பு: ஜனவரி 4ம் தேதி முதல் டோக்கன் வினியோகம்”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "पोंगल गिफ्ट हैम्पर्स: 4 जनवरी से टोकन…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तमिल"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: पोंगल गिफ्ट हैम्पर्स: 4 जनवरी से टोकन वितरण",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — पोंगल गिफ्ट हैम्पर्स: 4 जनवरी से टोकन वितरण",
-    "पोंगल गिफ्ट हैम्पर्स: 4 जनवरी से टोकन वितरण — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Daily Thanthi: पोंगल गिफ्ट हैम्पर्स: 4 जनवरी से टोकन वितरण",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: तमिल मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "पोंगल गिफ्ट हैम्पर्स:…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Daily Thanthi",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMG5BMHY5ZHQ3bWUwWDdVR0t0RkRmblYxalhYcFdidGdhbEFySmNnR29EX19IQ1pUVGlwUEQxbjI3Z3pLTkVSRTBSM0JkUkhITGNWUTQwT1RDZUQ3SEN0ODRTSm1UTlhEcENnZHZpMkFzUklOb2R2cTdOQW12SEx0MGhCTWx0NkQ1eWwzM3NyVXhoNldjMjdZYlFyRW5VQ20xVjVLc0hsNVTSAbYBQVVfeXFMUFI3X2d1TW1XWEFRQ3hfZHVRdktGRnlWT3RJZklvMFdwTDY3Q1ZseTFQYS1Id2VRQk1BQUtHZUVlU3l0Y2RPVmJEMnZXZTFRNkU5X1dSODBGUTI3ZnZMREprUGc2WlVzeFRlblNteU9ucklMcTZFRzZfaUNvcUx5T29mdEJhU0ctbXRDU2llM2laR1RjckphbldYdXhXQnFFMHhnYTR0R2k4NWRKZnNCVVpiLTFrenc?oc=5",
-     "ta",
-     "பொங்கல் பரிசு தொகுப்பு: ஜனவரி 4ம் தேதி முதல் டோக்கன் வினியோகம்"
-    ],
-    [
-     "news",
-     "DinaMani",
-     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeVU4YWtObWJIS1FuNnc3eDIwZkJhSGN2OUhXSmkzSjR0SVVPeUNNTWhUOGdDNlFsMlNFb0JaSENDdjFjVVRkQVVYLXhhRlNfTFFQdkh2WmFNZlRWenlMOFB0bTVNSHIwd0NNRno1S2hZckt6M2ZtSHRiX3lFMlZObEd2d0pPWXh2TUl30gGYAUFVX3lxTE5uLUdvTlNxYktmVE5vMmNESGhsNTZXaDhMQWJfQjNGMnVHc3dhbndhWjd5Ni1kSmd0eld4dURpU3ZTdll2R3laSHNSSVRRdDhJV2NfWUZqc3BPNmY1R3R0ZHhXR3YtUU5IeDF0OFdkcXQzY0haMENTb3FTS1BqanRqbFRZeVZTWnBjSWwtV3hhcFRCRTBudVZT?oc=5",
-     "ta",
-     "பொங்கல் பரிசுத் தொகுப்புடன் ரூ.1,000: 2.26 கோடி அரிசி குடும்ப அட்டைதாரா்களுக்கு வழங்க உத்தரவு"
-    ],
-    [
-     "news",
-     "Dinamalar",
-     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEtxdXdCZjd0bjl6NGo3NU5qMVItc3d1N05IbUxSWnN6SEJuU3lrTHJhUGpCOTN5WWRsd0hPM0xvQUlRdU9kaXg3a29FMURRb1hhUUhTOWZ2VWRZSUtweWJUX2RIX0pHWjZMOVlZVmN6eGMyTTREZ3Y0M3F5SUo2U2dIMm9FQ2JBTnhFWmswZ0xtZHFZZl9tMkxYdw?oc=5",
-     "ta",
-     "பொங்கல் பரிசாக ரூ.1,000 ரொக்கம்: முதல்வர் விஜய் அறிவிப்பு"
-    ],
-    [
-     "news",
-     "Thanthi TV",
-     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjNyMGV2ajVTeW14cWppZEF4MHAtelY3RUdNVTZGSWZDbVJ5NTdyOHpna0F2cWVqcnMtUU4wYXI4a1VoeFBrM2lZdmZpMGZJM1pWVUZ1cUZGbklWUjBOd0hfZW5jT09CbV9uQ1BaYm5rVnJHWVhQbGdqaEdpbnZsV0hvUUpiV2lmRUFrUDNiQ2Q3OTNSd211b3ozdEFmNG9KQ3fSAa8BQVVfeXFMTzQ3dTFBdlBVOHREdlBQQkl1MUVpc0NrcnlYOTdNbkJiWVpSMDRyVndzSWhMRURPOF9rajN0Q0dJck0tMmFPcFJmVHRsZUhtc082NS1kUXJqNnYtWTUyelo5clhLbVJ2eTNqcWJDX1BVVExEZGFGMUpiWDBWRXpYRVpMOW1HYzdmNjA0LUpDazE5YmpzZ3IyQjdSRFlYa2ZPdmdZY09PQUZWUDY3R25NQQ?oc=5",
-     "ta",
-     "Pongal Parisu| CM Vijay| CM விஜய் அறிவிக்கும் `முதல்’ பொங்கல் பரிசு - எவ்வளவு தெரியுமா?"
-    ],
-    [
-     "news",
-     "Nakkheeran",
-     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaG5yYVd1b2FUdDhIUm9YQ3NiNWw5cVlxSWtUb2lXS3ptY2ZRdGpkRUk0LUczWFVveEZLNkZ1Z1hKVWJ0bC1CazdkdVNYem9LbHdvSGNfWFp4M2tYMWY1UFdPbW04bHRTQ1lERFJwbzI1MFE5Z1ROejluQWtBNVotRXh1TDZfaml1V09WOHhJZ2hXcG00MWZUUGUwdlFFbklVY251b3FVcHdRVTdOT2kwTjVHZ09ZelhCZ2ZHX3k0RWF5SkhFVEE?oc=5",
-     "ta",
-     "'ரொக்கத்துடன் பொங்கல் தொகுப்பு'-அறிவிப்பை வெளியிட்டது தமிழக அரசு"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T22:46:30Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "aacd3682cf6",
-   "auto": 1,
-   "c": "टेक्नोलॉजी",
-   "ts": "2026-12-31T16:09:19Z",
-   "l": [
-    "en"
-   ],
-   "t": "हैकरों द्वारा हाल ही में पाए गए iOS की खामियों को निशाना बनाए जाने से Apple iPhone की सुरक्षा खतरे में है",
-   "s": "Modern Diplomacy (अंग्रेज़ी) की रिपोर्ट के मुताबिक: हैकरों द्वारा हाल ही में पाए गए iOS की खामियों को निशाना बनाए जाने से Apple iPhone की सुरक्षा खतरे में है। मूल शीर्षक: “Apple iPhone Security at Risk as Hackers Target Newly Discovered iOS Flaws”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "हैकरों द्वारा हाल ही में पाए गए iOS की…",
-   "en": "Apple iPhone Security at Risk as Hackers Target Newly Discovered iOS Flaws",
-   "keys": [
-    "टेक्नोलॉजी",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: हैकरों द्वारा हाल ही में पाए गए iOS की खामियों को निशाना…",
-    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — हैकरों द्वारा हाल ही में पाए गए iOS की खामियों को निशाना…",
-    "हैकरों द्वारा हाल ही में पाए गए iOS की खामियों को निशाना… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Modern Diplomacy: हैकरों द्वारा हाल ही में पाए गए iOS की खामियों को निशाना बनाए जाने से Apple iPhone की सुरक्षा खतरे में है",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Tech",
-    "#AI",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "हैकरों द्वारा हाल ही…",
-    "टेक्नोलॉजी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Modern Diplomacy",
-     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNckdYQi1oMTZHbVZjcXVoVmpxbGxZOHMxajNiaEk1TVdTMlZLZmtnWjdDbFFtaUEzdFg2R0ZSdHNid3ZpTWNDd0ZWX0pxci14RzJMenk0WlJtWDFzaHBHUDdsY25FMUNuX1BXdGRWcGZKMExaQXlqSktiV3RVeG01U3dFQ0hqSENJbWFWZmZLZU5DWnYzTWFROE9rTThWQkE0dE9pSFlQX1NwczZyTXhQa1VRNA?oc=5",
-     "en",
-     "Apple iPhone Security at Risk as Hackers Target Newly Discovered iOS Flaws"
-    ],
-    [
-     "news",
-     "The Times of India",
-     "https://news.google.com/rss/articles/CBMigwJBVV95cUxPV01YREd5a0NOSFVRZUlQWFdtTWtIeFF6ZXprVFhwUTRiR2NKczY3aFpBM1NacklkU0w3TDZuTnpDcmc0M3dTQ1VKY2tuX05mY1lUU25SeUZlZjJEenhhTldlNm5idHg0ZEY2N0lIeDBvVHUwZ0NwMlZwZ3hfU29iOExNQ2oxaW5lT1hUSTNEZS02NnZJWlMwc2pTZmNZVzBxcnZXM3ktaHoyd3d0UVc4UFI2aEVQSFhyREg1OGJxeHlSTHg3RWlIN0s1NEhuZ3BSdVZVYkpmTk0zcUZxOXk3R0F3Uk4zdVV1WDVNT2tRaDBwMU0xM2M2MmJiZnFhY1A3Vktv?oc=5",
-     "en",
-     "Government issues security alert for Apple users in India; check if your device is affected"
-    ],
-    [
-     "news",
-     "iVerify",
-     "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iOUVVcGV6VHl4WlhJYV82cmI1d0doTTR4aXhaMjNwRUtWMnRwRGNKdF8zV213bUVwMENMRWl3cC0xcWdIbG9IRy1IdmxKTmczR3hZdjMwOUpFVFFxemN1MlNRcGxBak05ZkczOWJhOFpOM3U2dUNUb0ZfbW8?oc=5",
-     "en",
-     "d0wnp0ur: Attackers Build an iOS 27 Exploit Kit Live"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM0RuYWtpOGFpc3pIUDQtZlRXbHBEbjFhZ1hENlJyaGF2cWpSX1BGMHFkN3NsM3RZQ0wtbFIyNUVsT2hTYWpmUkQtcXJFdFBZLUJ5M2Exd1MzWXJFOFZVSnJKTElWMUhqckVTb1RlMmxzNlpjS2dSUEF0MFQ0VUMwZ1lDNjlvMUlQUS1NeUVPcGNfcXBtYUFVWGFyY0RKaWpMeDNqYldleElGdmppREp6SS1acFlRQ2V3OTZV?oc=5",
-     "en",
-     "350 Million iPhones Could Be Hacked Without Single Click, Unless You Update iOS"
-    ],
-    [
-     "news",
-     "Deccan Herald",
-     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUzVXXy01dGJKUzFQT2JEM0dfbUpHa1dpU2w5Y0dqcGhEQUJZaDZqQk92WHd6UUh1OGpEVmdRcDZwRjk0cmhPYWM4ZmNQV1RmbkFYaUdrYUh1cVBER2ZZcFJxSTNjZk1YNVBrcEMxN2thN2owZ2p3SFdBTXoxaFN3TGU5MUdReDJBa3VBbG1PUHJGUmoxMVlXRVpLZ0NHU3RrYkhpR2U0UmNGVVQxdGIxWWV3cXdyVzF0RlBB?oc=5",
-     "en",
-     "Update your iPhones to iOS 27.3.1 now or risk a data breach, warns CERT-In"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T22:46:30Z",
-     5
-    ]
-   ]
   }
  ],
  "m": [
@@ -4180,6 +4213,375 @@
    ]
   },
   {
+   "id": "af0615f4869",
+   "auto": 1,
+   "c": "दलित",
+   "ts": "2027-01-01T18:35:07Z",
+   "l": [
+    "hi"
+   ],
+   "t": "दलितों के रोंगटे खड़े कर देगा ये भाषण इसलिए बनते हैं दलित छात्र मनुवाद का शिकार Bahujan Dastak Tv",
+   "s": "BAHUJAN DASTAK TV (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: दलितों के रोंगटे खड़े कर देगा ये भाषण इसलिए बनते हैं दलित छात्र मनुवाद का शिकार Bahujan Dastak Tv।",
+   "n": 1,
+   "v": 4631,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "दलितों के रोंगटे खड़े कर देगा ये भाषण…",
+   "en": "",
+   "keys": [
+    "दलित",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: दलितों के रोंगटे खड़े कर देगा ये भाषण इसलिए बनते हैं दलित…",
+    "दलित से जुड़ी बड़ी ख़बर — दलितों के रोंगटे खड़े कर देगा ये भाषण इसलिए बनते हैं दलित…",
+    "दलितों के रोंगटे खड़े कर देगा ये भाषण इसलिए बनते हैं दलित… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "BAHUJAN DASTAK TV (YouTube): दलितों के रोंगटे खड़े कर देगा ये भाषण इसलिए बनते हैं दलित छात्र मनुवाद का शिकार Bahujan Dastak Tv",
+    "अभी सिर्फ़ BAHUJAN DASTAK TV (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Dalit",
+    "#दलित",
+    "#DalitLivesMatter",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "दलितों के रोंगटे खड़े…",
+    "दलित"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
+   "src": [
+    [
+     "yt",
+     "BAHUJAN DASTAK TV (YouTube)",
+     "https://www.youtube.com/watch?v=XAKEvFyPzOQ",
+     "hi",
+     "दलितों के रोंगटे खड़े कर देगा ये भाषण इसलिए बनते हैं दलित छात्र मनुवाद का शिकार Bahujan Dastak Tv"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~4,631 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~4,631 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a68ebebd3be",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2027-01-01T18:15:13Z",
+   "l": [
+    "hi"
+   ],
+   "t": "Agniveer Big Update! अब राज्यों में मिल रहा है अग्निवीरों को आरक्षण |क्या आपके राज्य में मिलेगा?",
+   "s": "Sarkari Crown (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Agniveer Big Update! अब राज्यों में मिल रहा है अग्निवीरों को आरक्षण |क्या आपके राज्य में मिलेगा?।",
+   "n": 1,
+   "v": 17132,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "Agniveer Big Update! अब राज्यों में…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: Agniveer Big Update! अब राज्यों में मिल रहा है अग्निवीरों…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — Agniveer Big Update! अब राज्यों में मिल रहा है अग्निवीरों…",
+    "Agniveer Big Update! अब राज्यों में मिल रहा है अग्निवीरों… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Sarkari Crown (YouTube): Agniveer Big Update! अब राज्यों में मिल रहा है अग्निवीरों को आरक्षण |क्या आपके राज्य में मिलेगा?",
+    "अभी सिर्फ़ Sarkari Crown (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "Agniveer Big Update!…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Sarkari Crown (YouTube)",
+     "https://www.youtube.com/watch?v=zm5GU5V82Uc",
+     "hi",
+     "Agniveer Big Update! अब राज्यों में मिल रहा है अग्निवीरों को आरक्षण |क्या आपके राज्य में मिलेगा?"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~17,132 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~17,132 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a3d7892d057",
+   "auto": 1,
+   "c": "संविधान",
+   "ts": "2027-01-01T16:36:49Z",
+   "l": [
+    "hi"
+   ],
+   "t": "विधानसभा तोड़फोड़ मामला: 'क्या संविधान गांधी परिवार की बपौती है?' राहुल गांधी पर महेश कश्यप का तीखा हमला",
+   "s": "Amar Ujala (हिंदी) की रिपोर्ट के मुताबिक: विधानसभा तोड़फोड़ मामला: 'क्या संविधान गांधी परिवार की बपौती है?' राहुल गांधी पर महेश कश्यप का तीखा हमला। 4 प्रकाशनों ने यह ख़बर दी।",
+   "n": 4,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "विधानसभा तोड़फोड़ मामला: 'क्या संविधान…",
+   "en": "",
+   "keys": [
+    "संविधान",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: विधानसभा तोड़फोड़ मामला: 'क्या संविधान गांधी परिवार की…",
+    "संविधान से जुड़ी बड़ी ख़बर — विधानसभा तोड़फोड़ मामला: 'क्या संविधान गांधी परिवार की…",
+    "विधानसभा तोड़फोड़ मामला: 'क्या संविधान गांधी परिवार की… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Amar Ujala: विधानसभा तोड़फोड़ मामला: 'क्या संविधान गांधी परिवार की बपौती है?' राहुल गांधी पर महेश कश्यप का तीखा हमला",
+    "Dainik Bhaskar: BJP सांसद बोले- क्या संविधान राहुल गांधी की बपौती है: महेश कश्यप ने कहा- कांग्रेस ने जनजातीय कल्याण की योजन.",
+    "People's Update: राहुल गांधी पर बरसे बस्तर सांसद महेश कश्यप, बोले- क्या संविधान गांधी परिवार की जागीर है?"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Constitution",
+    "#संविधान",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "विधानसभा तोड़फोड़…",
+    "संविधान"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV205TnI0a0Nram1XbFVNVmYzazUyVjdscFcyb3J5UHlMSjhIek0zVlFRNjBlV2dxMUEyS1NFV29xVFE3ZzhfYjJ0cEF5VnlKazZfNmNFRzRlcWtBMWtLZTNPS0pmMlA2TXA4LXNUOXZra29zbGRieWVNNC1pRDE5d2dEQjFQUmJFcTRtNUY2aGd6VG1xcW5lN3B0NS1ycUxkSDFKel9wMGU5TzJM0gGyAUFVX3lxTE80WXBFY0ZjZTlod2JLdmtBdDhtMTRPeWUzQUxhNjdEVmI0YUFYVGFvbnRhN2Y2cVpvc0RmRWY4dU5yQ18zZkJqOXY2cjJOVlA1ay1ZUnlNc0RRTTJvZzdmaHdJRFlNNGY5Xy1QRnlYX1Rta2pPZUt0V1NSNGNTdk0zX3liZFJZZmVYN3dyelEzdHY2RlJXTXdUaXk4RU5ZTWZ0UEJEU3BJdnlhSHNxemZYeFE?oc=5",
+     "hi",
+     "विधानसभा तोड़फोड़ मामला: 'क्या संविधान गांधी परिवार की बपौती है?' राहुल गांधी पर महेश कश्यप का तीखा हमला"
+    ],
+    [
+     "news",
+     "Navbharat Live",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb0cyQlpheXVYYmd4VU9vVFhua28yeXpEdFlhNFEyZ0xFODFadVduYm9URGM0QUFyYi1OWWdOeHEtaW54WTNyVHplLUQzcFRMTkZEUzVXYlBGdjZxRjJ2OXM5dFY4UDI0WXJCT3RYV1d1UnI4V1FkcXhQd1g5SDMzZHRHNG5rb2R5V0lsV29nYVdVc1V3eXB2MDFSU1_SAaoBQVVfeXFMTjFJRk1RSm1obV9wODlFcTJfR2dxTVQzN0d4T3VIRnk3T09WVzF4STlPQUcyV25zTE5seGJhWkptcktZSjNleFpQcWVwaVoxcWs5dVk4QzkxdFhBOE4xVE45Yjg0c05fNEdTQ0FCbktnUTQ0RmVvSHdpcl8yWjhLeEpOd3FBdDJCZUZ0U2g3Z0hkRkVmM0NTV2pRRmtRSWEtVkVSNjJvSGtYV1E?oc=5",
+     "hi",
+     "विधानसभा में तोड़फोड़ पर सांसद महेश कश्यप का राहुल गांधी पर पलटवार, पूछा- क्या संविधान परिवार की बपौती है?"
+    ],
+    [
+     "news",
+     "Dainik Bhaskar",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPajJGdE03MEdjYXlsOGwyNDVGUzg0R3I3U1E4MEZOVHh4OFFDekQzellIQ3pfU0tVcHFxZXg4c1lyZEJoNWJCQTJKenJtenlsMUdObXl4aDZiT0tEeHBwaVZqTllnMFJKRzdDNnhyaGxZbGF4Tk9mSU0tNkFtb2NucExWclhSQ2trSm44QjlYcnhib0ZzMmZWTUItb05IUU96NUI1ZGlrSDA0V3NiRlduVHpwWGRsMm1mWE93TE9CU2t1clZqN3ZKUjFxZW5ITUlRZkd5Q9IB2gFBVV95cUxOajRwU1J5TG0tMzNWbnNielZKallCTmdTTGlLOGR2TWxISGlINzRDQU9vWDRIU25NYUhlQnNtNEZBdkFIZGtkX3hRZVNQUEY3cHhrTGpBOVpZdUlUcWxJOUlzdTNFdEk2RUJBTEU2d0JCQ1JYdjRRRk9kbjFuTGpnTV9EUzhHajJwaW1WRXpfSEtNelJpMENJU0tqc0x1SVhaS3JYTjMyZGxBLTg5aE5YQm5ITzF1aHJNaThwRW9odHNMeXlVM2Z2ZHVwNjNJQ1RCZkVPMHNoU3Q4UQ?oc=5",
+     "hi",
+     "BJP सांसद बोले- क्या संविधान राहुल गांधी की बपौती है: महेश कश्यप ने कहा- कांग्रेस ने जनजातीय कल्याण की योजन."
+    ],
+    [
+     "news",
+     "People's Update",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmR6Z2JnbldYYk1CSS1Da3dBTktYM3pBaXdjRDRja1JqX0tMaUkyQnVieWZrWGxZX0lhTGJwd25Xb2ZOMmZpZWJPNE1semRuWXB0cWw2TWNtTDZxRjBleUNCbEJERjBjWHB0S2xiaEJLR3RFa1ZTZzYweXEwRFNPVXYyU1NVbG9CV2h4VkxDdFlWUTV2bExfenpNYzNZX0NQRG5V?oc=5",
+     "hi",
+     "राहुल गांधी पर बरसे बस्तर सांसद महेश कश्यप, बोले- क्या संविधान गांधी परिवार की जागीर है?"
+    ]
+   ],
+   "e": 73,
+   "sig": [
+    "4 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "4 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     4
+    ]
+   ]
+  },
+  {
+   "id": "a1efe00d9ca",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2027-01-01T16:18:14Z",
+   "l": [
+    "hi"
+   ],
+   "t": "Sweta Singh: 2027 में बड़ी चुनौतियां! | Women Reservation | AI Revolution | Election 2027 | CM Yogi",
+   "s": "Aaj Tak (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Sweta Singh: 2027 में बड़ी चुनौतियां! | Women Reservation | AI Revolution | Election 2027 | CM Yogi।",
+   "n": 1,
+   "v": 4225,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "Sweta Singh: 2027 में बड़ी चुनौतियां!…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: Sweta Singh: 2027 में बड़ी चुनौतियां! | Women Reservation…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — Sweta Singh: 2027 में बड़ी चुनौतियां! | Women Reservation…",
+    "Sweta Singh: 2027 में बड़ी चुनौतियां! | Women Reservation… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Aaj Tak (YouTube): Sweta Singh: 2027 में बड़ी चुनौतियां! | Women Reservation | AI Revolution | Election 2027 | CM Yogi",
+    "अभी सिर्फ़ Aaj Tak (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "Sweta Singh: 2027 में…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Aaj Tak (YouTube)",
+     "https://www.youtube.com/watch?v=uGHpNq4w7Oc",
+     "hi",
+     "Sweta Singh: 2027 में बड़ी चुनौतियां! | Women Reservation | AI Revolution | Election 2027 | CM Yogi"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~4,225 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~4,225 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "af31b77db2e",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2027-01-01T15:29:39Z",
+   "l": [
+    "en"
+   ],
+   "t": "Jual Oram slams Rahul Gandhi, says maximum tribal displacement took place during Congress rule",
+   "s": "Dailyhunt (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Jual Oram slams Rahul Gandhi, says maximum tribal displacement took place during Congress rule। मूल शीर्षक: “Jual Oram slams Rahul Gandhi, says maximum tribal displacement took place during Congress rule”। 2 प्रकाशनों ने यह ख़बर दी।",
+   "n": 2,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "Jual Oram slams Rahul Gandhi, says…",
+   "en": "Jual Oram slams Rahul Gandhi, says maximum tribal displacement took place during",
+   "keys": [
+    "आदिवासी",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: Jual Oram slams Rahul Gandhi, says maximum tribal…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — Jual Oram slams Rahul Gandhi, says maximum tribal…",
+    "Jual Oram slams Rahul Gandhi, says maximum tribal… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "2 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "Jual Oram slams Rahul…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "Dailyhunt",
+     "https://news.google.com/rss/articles/CBMikAJBVV95cUxPM01QN3daRHRNdS1CVy1yYXQyRlI4dTNIV3ZlY2R3V3BZVmxmSWM1eWhEVGQ2ampuTWl6ZFU2ZWdJeV9UWTZYNjM4MVF0TXJYYzhwN2ppb1ZucDVnbHNLX0VKUVV4N0lfWjl1TUY2QWtZT3NIdXlfaVItV01oQVhneW9CWUk0WHB0TUtmUXNZREpVMW1najA5Y0pmSDNvMXZ6azlUVzFhaFhRLW43WXAtX2w0NDVGMjlReC1IREhZbVMtejlSdDBuWmpLaUxVbzFZel9VSGR1YzAzY0M4cVN2Y3NzTG1ZMkVGNHl3bkdlY3V4YzNoN09PbHdsQlVCTE9POHF2aDc0UTJxTHI0clg3YQ?oc=5",
+     "en",
+     "Jual Oram slams Rahul Gandhi, says maximum tribal displacement took place during Congress rule"
+    ],
+    [
+     "news",
+     "Lokmat Times",
+     "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVpDYU9JdURueUJ0U3V0elZiNm1HR0E0XzNHNlo0aG8zalpuSElWVDFFQTJ1TmdTc25lU2l5bk9vQTN4TTE4SkU0QTdsUUxaWXRMY2IwWklnY0podUdpd1ZOSGlSanlPaWNuMUV6YnNjTUszcGx3OXdITFZHWHdxQnBqUW03RjZsY29uNXZSZmNSV0xFMXhnNExndmt2bkd3NGF2RXVjYmE5X3JUTFdqdHpNMGlVdTNtWUItLXJ6cWRTWjdvSWdGVExmY0dIQdIB0wFBVV95cUxOWmVPdGNjc1JQQzRXWXdoWE1qckQ4WUVXOUxraVU2WGdmY0pqNE9rZF84dHNGVXNTNFZBNmhyUDhSQy1nUmtUU1puOFliTTllaVVzOUt1YV9XOS1VNzRfZ01QeDR4cm9DNDMzeE9QUXoyQTBFbUN5SjVnMkllTmx6cS1qazVwM0l6QkVQZTZSYjlXc3ZwbmRuU1YtVHNsSy1hWUVmVFZvWFA1bUVOV2ZHdVBsWHhPNGZfdHB5Z1RkR2tnOHEwcDZUMEY3R0tIVUJEUGtZ?oc=5",
+     "en",
+     "Adivasi word not in constitution: Jual Oram slams Rahul Gandhi over tribal displacement"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "2 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     2
+    ]
+   ]
+  },
+  {
    "id": "a716c6e5ddf",
    "auto": 1,
    "c": "दलित",
@@ -4271,7 +4673,7 @@
     "mr"
    ],
    "t": "अकाल राहत का बड़ा निर्णयः लंबित वन अधिकार दावों वाले आदिवासी किसानों को भी लाभ",
-   "s": "Times Now Marathi (मराठी) की रिपोर्ट के मुताबिक: अकाल राहत का बड़ा निर्णयः लंबित वन अधिकार दावों वाले आदिवासी किसानों को भी लाभ। मूल शीर्षक: “दुष्काळी मदतीचा मोठा निर्णय: प्रलंबित वनहक्क दावे असलेल्या आदिवासी शेतकऱ्यांनाही लाभ”। 4 प्रकाशनों ने यह ख़बर दी।",
+   "s": "Times Now Marathi (मराठी) की रिपोर्ट के मुताबिक: अकाल राहत का बड़ा निर्णयः लंबित वन अधिकार दावों वाले आदिवासी किसानों को भी लाभ। मूल शीर्षक: “दुष्काळी मदतीचा मोठा निर्णय: प्रलंबित वनहक्क दावे असलेल्या आदिवासी शेतकऱ्यांनाही लाभ”। 3 प्रकाशनों ने यह ख़बर दी।",
    "n": 8,
    "v": 0,
    "top": 0,
@@ -4286,13 +4688,13 @@
     "मराठी"
    ],
    "hooks": [
-    "ब्रेकिंग: अकाल राहत का बड़ा निर्णयः लंबित वन अधिकार दावों वाले…",
+    "बड़ी ख़बर: अकाल राहत का बड़ा निर्णयः लंबित वन अधिकार दावों वाले…",
     "आदिवासी से जुड़ी बड़ी ख़बर — अकाल राहत का बड़ा निर्णयः लंबित वन अधिकार दावों वाले…",
     "अकाल राहत का बड़ा निर्णयः लंबित वन अधिकार दावों वाले… — पूरा मामला क्या है?"
    ],
    "facts": [
     "Times Now Marathi: अकाल राहत का बड़ा निर्णयः लंबित वन अधिकार दावों वाले आदिवासी किसानों को भी लाभ",
-    "4 प्रकाशनों में यह ख़बर",
+    "3 प्रकाशनों में यह ख़बर",
     "ताज़ा अपडेट: मराठी मीडिया"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
@@ -4330,6 +4732,13 @@
      "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSWxZSjdWZG1jaHl1RWJJMWdsYXc5akVKXzBWWTZNaFpRQkEtdW4zU2t3MTI4Qi1MNlhNTTgxY3NLR1NZYmlUd0YtSkRGazdGY3E3Q1doTEhCUFNlazlWenRzUDNkT1BaYllwQ3RTU3U1VUVqLVY1Wl9ncDBjbDJPajd0SEV4QkZSQktRbmRTV2M3WE5JWEZObm0tN2VNUUhEN3BsUzhybUF4eHk4LWtZczdtd0lOR0JXbTVZdGFuZEMtcGVCdlg3Mzgxb3o4V0UxSnZSSnRWcno3M2V5SzNfUDBRaEV0Nk0zaDc1QmVNLTRWQdIB9wFBVV95cUxOZm1VYUN3N3FNaFVLdXU2STI2VWhBcXdackdKUzJrak5nRmxtanN4UTFidnBTbV9McGlFdFB3OEhiUm1Zc3haWXhIUXFxLTFOSGpmWTBtZV9uanZGNXIwTldFVmJZY2taMkRMVEhoU1hsOC1TWnpaREh1NGY4UGVnYzlQaTJZUldOQWVHa0pYaXNCdFY5SlNwQ2ZDaDJMaVdLWEF4RlU3Q2VabVlkYTUyM0RMY19rQ0Q2ekc1bWd4R1lHVjVHcHY3UUIwNk1ZVzZkTFVGOVAyNUVRY1NJM0xyYS1SU3ctNXl1TmR6dFczS0lTUHdyVHR3?oc=5",
      "mr",
      "वनहक्क दावे प्रलंबित असलेल्या आदिवासी शेतकऱ्यांनाही दुष्काळ अनुदान मिळणार; शासन निर्णय जारी"
+    ],
+    [
+     "news",
+     "Lokmat.com",
+     "https://news.google.com/rss/articles/CBMihwJBVV95cUxNT01LOWJuRmdOVGJ1VFpfRWx3S3lBRHp0QTZ6TnkteFh3TlFqR2Y4NUhBaVhWdUh1d0ZhWGo3Mmh6QjMxMlY1djVQbVktcW1jVkpCRkdzSmhySkp0SVJSRGRtNHgtdC1IZmNuTWtEaDNSeTVoV1lTRU1GRjd6RjZJM3E0ZzVROUF4ZnBsM1FPZTUtY2h3cWpCQnl3UExjdXVaU19zb2tpc3E1aFM4VlUxT2FsY0k3WU1aLWpqUnFIXzhIcDdZWkF1eDIwbzZsdjNZSmFENXFOd2sxSWRNZ0FwaUlRMTlhdDF3c21LTjNyMmdyb3N0ZHNMSHJfRHlnSWY5QmNiQkZad9IBjAJBVV95cUxOelc1SjNnMFU0RkVUamlfWENqNmRFa3NQeG9Rb1FDUGlzV2VUODhBMkZKVkdfYkhNZ0RYdDEwNDZnc0dkNDRDRzdaNjExa29kTW5RV3IyMEZBQTJfUWh4TXR2RjI2OVU3aVIyYnNsQzRSOWZsdEZJSTVpTHRZd0o3OU9JelRueXNyVFhUX2ZNNzVkT0JCeElNSEpERlNEYWxCcUlhSEFyOGVuYmx5d2NCbW1EOWkzYm9lb18tM0ZneUF5TG9ic3hoS21qZkRpNXhzMlVpNXNhYzJJRFBhV29TQ3YwMVlMZklGM2ZYQTRsMjdGODZnbzZFVHJJa0o0QlFuYzl2c2ZKc0ZBV2w3?oc=5",
+     "mr",
+     "वनहक्क दावे प्रलंबित असलेल्या आदिवासी शेतकऱ्यांनाही दुष्काळ मदत मिळणार; राज्य सरकारचा मोठा निर्णय"
     ],
     [
      "news",
@@ -4605,7 +5014,7 @@
    "t": "100 साल बाद खुद भीमराव अंबेडकर ने इस मिट्टी को क्यों चूमा? 🙏🔥 |1 January 1927#oshoquotes#भीमकोरेगांव",
    "s": "KD HINDI GK  (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: 100 साल बाद खुद भीमराव अंबेडकर ने इस मिट्टी को क्यों चूमा? 🙏🔥 |1 January 1927#oshoquotes#भीमकोरेगांव।",
    "n": 1,
-   "v": 3572,
+   "v": 21994,
    "top": 0,
    "gt": 0,
    "m": 60,
@@ -4650,15 +5059,84 @@
      "100 साल बाद खुद भीमराव अंबेडकर ने इस मिट्टी को क्यों चूमा? 🙏🔥 |1 January 1927#oshoquotes#भीमकोरेगांव"
     ]
    ],
-   "e": 57,
+   "e": 64,
    "sig": [
     "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~3,572 व्यूज़/घंटा"
+    "YouTube: ~21,994 व्यूज़/घंटा"
    ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~3,572 व्यूज़/घंटा।",
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~21,994 व्यूज़/घंटा।",
    "hist": [
     [
      "2027-01-01T11:39:47Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a95843f8a1a",
+   "auto": 1,
+   "c": "अंबेडकर",
+   "ts": "2027-01-01T08:21:41Z",
+   "l": [
+    "hi"
+   ],
+   "t": "#Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to koregaon",
+   "s": "Prince Events & Band Barat pune  (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: #Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to koregaon।",
+   "n": 1,
+   "v": 8532,
+   "top": 0,
+   "gt": 0,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "#Bhima koregaon events band barat 100…",
+   "en": "",
+   "keys": [
+    "अंबेडकर",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: #Bhima koregaon events band barat 100 years complete to dr…",
+    "अंबेडकर से जुड़ी बड़ी ख़बर — #Bhima koregaon events band barat 100 years complete to dr…",
+    "#Bhima koregaon events band barat 100 years complete to dr… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Prince Events & Band Barat pune  (YouTube): #Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to…",
+    "अभी सिर्फ़ Prince Events & Band Barat pune  (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Ambedkar",
+    "#JaiBhim",
+    "#अंबेडकर",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "#Bhima koregaon events…",
+    "अंबेडकर"
+   ],
+   "fmt": "स्टोरीटेलिंग वॉइसओवर + पुरानी तस्वीरें",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Prince Events & Band Barat pune  (YouTube)",
+     "https://www.youtube.com/watch?v=qp1IEBk-pak",
+     "hi",
+     "#Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to koregaon"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~8,532 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~8,532 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
      1
     ]
    ]
@@ -4833,6 +5311,213 @@
    ]
   },
   {
+   "id": "ac60941eae8",
+   "auto": 1,
+   "c": "अंबेडकर",
+   "ts": "2027-01-01T05:30:55Z",
+   "l": [
+    "hi"
+   ],
+   "t": "भीमा कोरेगाव विजय स्तंभ 💙 bhimakoregaon balasaheb ambedkar 2027",
+   "s": "Amardeep Telgote (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: भीमा कोरेगाव विजय स्तंभ 💙 bhimakoregaon balasaheb ambedkar 2027।",
+   "n": 1,
+   "v": 10335,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "भीमा कोरेगाव विजय स्तंभ 💙…",
+   "en": "",
+   "keys": [
+    "अंबेडकर",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: भीमा कोरेगाव विजय स्तंभ 💙 bhimakoregaon balasaheb ambedkar…",
+    "अंबेडकर से जुड़ी बड़ी ख़बर — भीमा कोरेगाव विजय स्तंभ 💙 bhimakoregaon balasaheb ambedkar…",
+    "भीमा कोरेगाव विजय स्तंभ 💙 bhimakoregaon balasaheb ambedkar… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Amardeep Telgote (YouTube): भीमा कोरेगाव विजय स्तंभ 💙 bhimakoregaon balasaheb ambedkar 2027",
+    "अभी सिर्फ़ Amardeep Telgote (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Ambedkar",
+    "#JaiBhim",
+    "#अंबेडकर",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "भीमा कोरेगाव विजय…",
+    "अंबेडकर"
+   ],
+   "fmt": "स्टोरीटेलिंग वॉइसओवर + पुरानी तस्वीरें",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Amardeep Telgote (YouTube)",
+     "https://www.youtube.com/watch?v=Ti99BQJ0G3I",
+     "hi",
+     "भीमा कोरेगाव विजय स्तंभ 💙 bhimakoregaon balasaheb ambedkar 2027"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~10,335 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~10,335 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a2259b597d4",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2027-01-01T05:19:54Z",
+   "l": [
+    "hi"
+   ],
+   "t": "न्यू आदिवासी सॉन्ग | चने की पत्ती चने में रह गई #shorts #adivasisong #gondisongs #newyear #cgsong",
+   "s": "Dark Night 11 (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: न्यू आदिवासी सॉन्ग | चने की पत्ती चने में रह गई #shorts #adivasisong #gondisongs #newyear #cgsong।",
+   "n": 1,
+   "v": 6132,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "न्यू आदिवासी सॉन्ग | चने की पत्ती चने…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: न्यू आदिवासी सॉन्ग | चने की पत्ती चने में रह गई #shorts…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — न्यू आदिवासी सॉन्ग | चने की पत्ती चने में रह गई #shorts…",
+    "न्यू आदिवासी सॉन्ग | चने की पत्ती चने में रह गई #shorts… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Dark Night 11 (YouTube): न्यू आदिवासी सॉन्ग | चने की पत्ती चने में रह गई #shorts #adivasisong #gondisongs #newyear #cgsong",
+    "अभी सिर्फ़ Dark Night 11 (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "न्यू आदिवासी सॉन्ग |…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Dark Night 11 (YouTube)",
+     "https://www.youtube.com/watch?v=wFuE0YRvjBM",
+     "hi",
+     "न्यू आदिवासी सॉन्ग | चने की पत्ती चने में रह गई #shorts #adivasisong #gondisongs #newyear #cgsong"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~6,132 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~6,132 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a8a58b00d12",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2027-01-01T04:34:07Z",
+   "l": [
+    "hi"
+   ],
+   "t": "#आदिवासी",
+   "s": "Mukesh Solanki..Ms... (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: #आदिवासी।",
+   "n": 1,
+   "v": 5657,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "#आदिवासी",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: #आदिवासी",
+    "आदिवासी से जुड़ी बड़ी ख़बर — #आदिवासी",
+    "#आदिवासी — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Mukesh Solanki..Ms... (YouTube): #आदिवासी",
+    "अभी सिर्फ़ Mukesh Solanki..Ms... (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "#आदिवासी",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Mukesh Solanki..Ms... (YouTube)",
+     "https://www.youtube.com/watch?v=WnKvxu3FZAk",
+     "hi",
+     "#आदिवासी"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~5,657 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,657 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-01T19:05:47Z",
+     1
+    ]
+   ]
+  },
+  {
    "id": "a1ea20baa52",
    "auto": 1,
    "c": "आरक्षण",
@@ -4900,75 +5585,6 @@
    ]
   },
   {
-   "id": "aa047b65760",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2027-01-01T02:30:29Z",
-   "l": [
-    "hi"
-   ],
-   "t": "IYC Chootiya remark on Himanta Biswa Sharma - Rahul Gandhi | Reservation | Caste | Deva's Update 581",
-   "s": "AranSei (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: IYC Chootiya remark on Himanta Biswa Sharma - Rahul Gandhi | Reservation | Caste | Deva's Update 581।",
-   "n": 1,
-   "v": 3000,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "IYC Chootiya remark on Himanta Biswa…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: IYC Chootiya remark on Himanta Biswa Sharma - Rahul Gandhi…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — IYC Chootiya remark on Himanta Biswa Sharma - Rahul Gandhi…",
-    "IYC Chootiya remark on Himanta Biswa Sharma - Rahul Gandhi… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "AranSei (YouTube): IYC Chootiya remark on Himanta Biswa Sharma - Rahul Gandhi | Reservation | Caste | Deva's Update 581",
-    "अभी सिर्फ़ AranSei (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "IYC Chootiya remark on…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "AranSei (YouTube)",
-     "https://www.youtube.com/watch?v=zIN0v8KIVyc",
-     "hi",
-     "IYC Chootiya remark on Himanta Biswa Sharma - Rahul Gandhi | Reservation | Caste | Deva's Update 581"
-    ]
-   ],
-   "e": 57,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~3,000 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~3,000 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     1
-    ]
-   ]
-  },
-  {
    "id": "a38caf1b5b7",
    "auto": 1,
    "c": "आदिवासी",
@@ -4979,7 +5595,7 @@
    "t": "💃 Adivasi Christmas Dance Celebration #Christmas #dance #adivasi #ytshorts #yt #christmasdance #b",
    "s": "Only Jesus Lives (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: 💃 Adivasi Christmas Dance Celebration #Christmas #dance #adivasi #ytshorts #yt #christmasdance #b।",
    "n": 1,
-   "v": 5258,
+   "v": 5978,
    "top": 0,
    "gt": 0,
    "m": 60,
@@ -5027,12 +5643,12 @@
    "e": 64,
    "sig": [
     "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~5,258 व्यूज़/घंटा"
+    "YouTube: ~5,978 व्यूज़/घंटा"
    ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,258 व्यूज़/घंटा।",
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,978 व्यूज़/घंटा।",
    "hist": [
     [
-     "2027-01-01T11:39:47Z",
+     "2027-01-01T19:05:47Z",
      1
     ]
    ]
@@ -5107,75 +5723,6 @@
     [
      "2027-01-01T03:21:08Z",
      2
-    ]
-   ]
-  },
-  {
-   "id": "a6679fef30e",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2027-01-01T02:00:31Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong",
-   "s": "Rakesh Dudwe Official (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong।",
-   "n": 1,
-   "v": 7954,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Navlo Saal | नवलो साल | Singer Rakesh…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi…",
-    "Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Rakesh Dudwe Official (YouTube): Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong",
-    "अभी सिर्फ़ Rakesh Dudwe Official (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Navlo Saal | नवलो साल…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "Rakesh Dudwe Official (YouTube)",
-     "https://www.youtube.com/watch?v=UAaByVTskQQ",
-     "hi",
-     "Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~7,954 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~7,954 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     1
     ]
    ]
   },
@@ -5495,75 +6042,6 @@
    "hist": [
     [
      "2026-12-31T22:46:30Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "aa721fb61ba",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-31T17:23:39Z",
-   "l": [
-    "hi"
-   ],
-   "t": "‘100% पागल है': Himanta Sarma’s Sharp Rebuke of Rahul Gandhi over 'Vanvasi-Adivasi' Remark",
-   "s": "ANI News (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: ‘100% पागल है': Himanta Sarma’s Sharp Rebuke of Rahul Gandhi over 'Vanvasi-Adivasi' Remark।",
-   "n": 1,
-   "v": 6912,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "‘100% पागल है': Himanta Sarma’s Sharp…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: ‘100% पागल है': Himanta Sarma’s Sharp Rebuke of Rahul…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — ‘100% पागल है': Himanta Sarma’s Sharp Rebuke of Rahul…",
-    "‘100% पागल है': Himanta Sarma’s Sharp Rebuke of Rahul… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "ANI News (YouTube): ‘100% पागल है': Himanta Sarma’s Sharp Rebuke of Rahul Gandhi over 'Vanvasi-Adivasi' Remark",
-    "अभी सिर्फ़ ANI News (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "‘100% पागल है':…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "ANI News (YouTube)",
-     "https://www.youtube.com/watch?v=yUZT3WGKvGA",
-     "hi",
-     "‘100% पागल है': Himanta Sarma’s Sharp Rebuke of Rahul Gandhi over 'Vanvasi-Adivasi' Remark"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~6,912 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~6,912 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
      1
     ]
    ]
@@ -6530,462 +7008,6 @@
    "hist": [
     [
      "2026-12-31T07:56:11Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "aa68419b5bf",
-   "auto": 1,
-   "c": "दलित",
-   "ts": "2026-12-31T07:31:44Z",
-   "l": [
-    "mr"
-   ],
-   "t": "Sidram Ohol Passes Away: दलित पैंथर के वरिष्ठ नेता सिद्राम ओहोल का 70 वर्ष की आयु में निधन",
-   "s": "Sarkarnama (मराठी) की रिपोर्ट के मुताबिक: Sidram Ohol Passes Away: दलित पैंथर के वरिष्ठ नेता सिद्राम ओहोल का 70 वर्ष की आयु में निधन। मूल शीर्षक: “Sidram Ohol Passes Away : दलित पँथरचे ज्येष्ठ नेते सिद्राम ओहोळ यांचे निधन; वयाच्या 70 व्या वर्षी घेतला अखेरचा श्वास”।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Sidram Ohol Passes Away: दलित पैंथर के…",
-   "en": "",
-   "keys": [
-    "दलित",
-    "मराठी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Sidram Ohol Passes Away: दलित पैंथर के वरिष्ठ नेता सिद्राम…",
-    "दलित से जुड़ी बड़ी ख़बर — Sidram Ohol Passes Away: दलित पैंथर के वरिष्ठ नेता सिद्राम…",
-    "Sidram Ohol Passes Away: दलित पैंथर के वरिष्ठ नेता सिद्राम… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Sarkarnama: Sidram Ohol Passes Away: दलित पैंथर के वरिष्ठ नेता सिद्राम ओहोल का 70 वर्ष की आयु में निधन",
-    "अभी सिर्फ़ Sarkarnama की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: मराठी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Dalit",
-    "#दलित",
-    "#DalitLivesMatter",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Sidram Ohol Passes…",
-    "दलित"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "Sarkarnama",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxNNDFwZ2pkamJOZmNISkZGV213b1ZuR3pBSnQyRllZcWxsRFh1RmtvekRiMXJmSGt4LXdaLWpCVXVudm1IYnpKd3NnYkx2aGd2eHlYVVhmaUN4NExib1lVeUFJclY3OXBhdkZudHROOG1ZRHVQUHlqck85dVBzZVFSOUwwejZhTFd3S3Y3SzhxV1d0WDFtRHpiSFRBa1VPQdIBqwFBVV95cUxPbmV4ck1QajFKMHF0bENpYk41S2tIUXd4Yl9RYWdoVXM3QlNZaU4yWm9yS0xZakpveXBsYV81azFTZThldS1wZEx3dWNFSXhWNnB0d2l0ajMzckp0SGRUTVkzVzJxcmxjaFZVUlQ3U2k0RXcxTGpIOWhkYlA0UHppVnd2dWZvNXhsNXpBYUxYd3BwbGpFUXkzcDJxVzJnUDgyX2o1cktrU2lnSm8?oc=5",
-     "mr",
-     "Sidram Ohol Passes Away : दलित पँथरचे ज्येष्ठ नेते सिद्राम ओहोळ यांचे निधन; वयाच्या 70 व्या वर्षी घेतला अखेरचा श्वास"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-31T07:56:11Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "a0670592b78",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-31T07:25:08Z",
-   "l": [
-    "hi"
-   ],
-   "t": "बिहार में 35% महिला आरक्षण पर गरमाई सियासत, तेजस्वी ने सरकार पर साधा निशाना",
-   "s": "AajTak (हिंदी) की रिपोर्ट के मुताबिक: बिहार में 35% महिला आरक्षण पर गरमाई सियासत, तेजस्वी ने सरकार पर साधा निशाना। 2 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "बिहार में 35% महिला आरक्षण पर गरमाई…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: बिहार में 35% महिला आरक्षण पर गरमाई सियासत, तेजस्वी ने…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — बिहार में 35% महिला आरक्षण पर गरमाई सियासत, तेजस्वी ने…",
-    "बिहार में 35% महिला आरक्षण पर गरमाई सियासत, तेजस्वी ने… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "AajTak: बिहार में 35% महिला आरक्षण पर गरमाई सियासत, तेजस्वी ने सरकार पर साधा निशाना",
-    "ABP News: बिहार: महिला आरक्षण पर घिरी सरकार, तेजस्वी ने पूछा- नौकरियां पुरुषों को क्यों",
-    "2 प्रकाशनों में यह ख़बर"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "बिहार में 35% महिला…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGZpZTNzT2lvZU9UdFJ3QnJMdVZ6eDh5Snl3dzRWaGU5NmNiRnE0bUE2Yi1CYV9NamRpQjV0UkowMk1RMEhxLTU0RFFNWHZuUmQwdWRVNExTR0w5Rmg4b3hPV2V0bDdraTIwc0p0cmFtamJ4QWZobkRwUVgwZHJyU3dQZTBIZ3paQThRWW5vM00tZDI0S283eWxCWkhfVHRvMmxMSVVJWEx1cHFqcXVBM0N0NDliUWtsTmoyVXVNMW1tVjF3eEdJbDBkcVJsV250V1FJUdIB2gFBVV95cUxOcGZBQk9XV1BLRUtFWDVzUmNoeWgwa0phX1V5SEduZkN3eTQ1UWRGMlRLTUxTOV9SbGRrSWk0X0p1MDhhRDNuT2ZGZmhoSFpHT0lMOE5iaTROeVE0dVdNNzdveUJmeDdYb18yWk1zN29lRy1paUp6Q2pjc2VlVmNYM1JlR1RyYktERzYxRXQ1Y0hJaVZLU0RDMjdSSnVNU1hIM3RkZzRtd1dCS2dMRWJOSTFvd2pYSFhqdE1yY0ZfTS0wd2ZlLVFkc2ZRcHN2MGtsYjNqc2ZIYVhuUQ?oc=5",
-     "hi",
-     "बिहार में 35% महिला आरक्षण पर गरमाई सियासत, तेजस्वी ने सरकार पर साधा निशाना"
-    ],
-    [
-     "news",
-     "ABP News",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM3lEalNONVgxY2R2Zm1ZVHFXWkd1bWI4MVluc1lpeG91dXpKTEoyd3ZyOV9uckoxeFRNYjRMTkJpTlFwbVR6amJvQXBxOGp1aUZzWFpQUTlpbHZwZGhlUHplOFlwZWFadnAxWmxxZzRVcVdJWEZUa0xBSEQ4a2VrY1VzS3JCYndsQ2pIdXA4OHFVUnJIYVdpZWwyZ2pKWkZvTVVlZUZNQ2RDaTRoSEhyYmM1QUFWbknSAbwBQVVfeXFMT2ZsVDhQaDl6eVRLQmtpVnJ6LXY3SWdES2RVeHZrejBrQzBoc09hODJleFVMc010cURYZzJ5MHVJdWJQN2FpVktiX0FPcndkb1RIMkx3aHl2NXhBWFIzQ2RUNUFfN29wYmhaWGhrVmVYdmlZYTRmWFFfY1Q5amxwZnFFaW5tSXJTZUN0dWdqUzVFSXkyR01LQjRCVWR0am9vYXo2NDlYNnZ1Rk1Ia0g3d1N2amNVV0ZfcjFzNTg?oc=5",
-     "hi",
-     "बिहार: महिला आरक्षण पर घिरी सरकार, तेजस्वी ने पूछा- नौकरियां पुरुषों को क्यों"
-    ],
-    [
-     "news",
-     "ETV Bharat",
-     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSWJEdVNHMDVNdjFyckNweEJ4UlR0Vjc4ZmhyZV9rcWhzTlJZZC00eVVodURoR0xlY19hZnZiVnVDUFRiNVNXd3pKcWwzSk1EVEdNaEtoNGdIUzB1SlZkd2d4UG9fbzJqa1VrZnVfR2FfVmI5cTEwdFpDYUtINUN5UmlveHR3V1Zua0ZRUkI3LUU3X19wMFdZTDNuc1RpOVByMURxa0YwZ1I0VEpac1hhNlNpNjIxYnlpcWEwVUFDMklqSFh5U2lFN0o1angwUlRfak94c0Z0QTlrME0xdENR0gHkAUFVX3lxTE9fU0w1SldvTnIxTDQ4MmRTcnk0Nlc4OWh4V0lORG1MUEd1VW9UZzk2NF95T05zbGxwS1hWbTB3dmk4WFp1Ynd1ci1nekI3ZE5GM2IwamxQR3VnTmJyQjRnX1ZoYXA0dWp1X3BpMUh6bVI2cFdpSml0d3dKZC1GSTM3ZVZkSXB3TERpOUlqUkhhNjJhcGFJZGthSDN3dHBta3hpaWRiNU1MNzc5NmROelBZYkFucG9LaGJ3WjJteE41UWFYeXlSakI4Z0xHUS1HckNUS3BMcTZYOVpPX0lPN0JkRnBFeA?oc=5",
-     "hi",
-     "'महिलाओं की नौकरियां पुरुषों को क्यों दी जा रही?' महिला आरक्षण पर तेजस्वी का सम्राट सरकार से सवाल"
-    ],
-    [
-     "news",
-     "Prabhat Khabar",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXZwR0hGUDNub1FwQ2RISnJLRVZ3elN3RnJBd1RQbDVtZTJFNWpWX0pINmhfVTMxeXVJYjdUalF4YVg3UXZjREVMUGtYMjkzUF9WOXhwZ2VUR1QtWG9oTFVQMm5mcklIVWdZcGw0eDlkOElCa3doRXF3LWtEMjZaVkhIOVBZN1paVGRLRFpHQ1FmZEVjbWVkc0pHMmQtV0pPbkJUbGl2MWJ2QnlUUVJnQW5TWm5QcFB5eEhYS2tqQdIBvwFBVV95cUxPSXZwR0hGUDNub1FwQ2RISnJLRVZ3elN3RnJBd1RQbDVtZTJFNWpWX0pINmhfVTMxeXVJYjdUalF4YVg3UXZjREVMUGtYMjkzUF9WOXhwZ2VUR1QtWG9oTFVQMm5mcklIVWdZcGw0eDlkOElCa3doRXF3LWtEMjZaVkhIOVBZN1paVGRLRFpHQ1FmZEVjbWVkc0pHMmQtV0pPbkJUbGl2MWJ2QnlUUVJnQW5TWm5QcFB5eEhYS2tqQQ?oc=5",
-     "hi",
-     "बिहार में महिला आरक्षण पर तेजस्वी का सरकार से सवाल, बोले- महिलाओं के हिस्से की नौकरी पुरुषों को क्यों बांट रहे?"
-    ],
-    [
-     "news",
-     "Hindustan",
-     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQWFLNU9QMWZ6VllsVUJUeVN5Z1FiWlp0em83dTRMNFJxVGVVRXIydXQ1OFBqWThKbTBDTGtyY0R2WVRCQlZsS0taNkIzWDl0ZjhpaGhNcEl3T3ZHUDEzckdfUU1zMjI3U3NybERTWUlIVm80NEVTWHA2TnJpZFlVNEx4dGZuUVR1Y0pyWUVhNjByb0lNV3Fsem5QcVhISmFqVEg5LVl5TnBXTjk3NnBvVWwxUWw0WlJkd2duazMyQURJeVpuZUREZWFVNEhCc3BYT2VQd29ickRYM09ieFHSAeMBQVVfeXFMTm5CdFJTcjVCWHFsd1ctenNNT2NYZVpGaWk0c25XTjBKY3JhWHJYbTYyWkM3c1ljcjU4bWc4ZDF4NzkwX0VYQmh3cmF5Rm5zckRueDFWdlB2NmZENGRmaW5OUlFNOEtXZ3VYVDg3eFVrNU1wbDRZcjQ3ZUc2b1Z6TURnOUVPbTdsU3l5MUp1alEtLXBsbFIxYlpIaV9NYWNLWGwwYmx3OTdjLVM0cU92VnFhWElrQ05FTVRSd1YweGk4ajQ3ZDZvUGZwaktlV0xTa1FsckFrUlBEX1h3OWN6QnlEYnM?oc=5",
-     "hi",
-     "महिलाओं के हिस्से की नौकरियां पुरुषों में क्यों बांट रहे, आरक्षण नियम बदलने पर तेजस्वी का सरकार से सवाल"
-    ]
-   ],
-   "e": 81,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T06:40:47Z",
-     4
-    ],
-    [
-     "2026-12-31T07:56:11Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "af55b2403a1",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-31T06:00:23Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Desh Ki Pathshala: आदिवासी मुद्दे पर PM मोदी का पलटवार! Rahul Gandhi के नैरेटिव का दिया तगड़ा जवाब",
-   "s": "News18 India (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Desh Ki Pathshala: आदिवासी मुद्दे पर PM मोदी का पलटवार! Rahul Gandhi के नैरेटिव का दिया तगड़ा जवाब।",
-   "n": 1,
-   "v": 5536,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Desh Ki Pathshala: आदिवासी मुद्दे पर…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Desh Ki Pathshala: आदिवासी मुद्दे पर PM मोदी का पलटवार!…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — Desh Ki Pathshala: आदिवासी मुद्दे पर PM मोदी का पलटवार!…",
-    "Desh Ki Pathshala: आदिवासी मुद्दे पर PM मोदी का पलटवार!… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 India (YouTube): Desh Ki Pathshala: आदिवासी मुद्दे पर PM मोदी का पलटवार! Rahul Gandhi के नैरेटिव का दिया तगड़ा जवाब",
-    "News18 India (YouTube): Sushant Sinha: Desh Ki Pathshala: आदिवासी मुद्दे पर राहुल को मोदी का जवाब, संसद में खुला पूरा मामला!",
-    "अभी सिर्फ़ News18 India (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Desh Ki Pathshala:…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "News18 India (YouTube)",
-     "https://www.youtube.com/watch?v=VbN-ZGXmEYg",
-     "hi",
-     "Desh Ki Pathshala: आदिवासी मुद्दे पर PM मोदी का पलटवार! Rahul Gandhi के नैरेटिव का दिया तगड़ा जवाब"
-    ],
-    [
-     "yt",
-     "News18 India (YouTube)",
-     "https://www.youtube.com/watch?v=qrcIOueBXew",
-     "hi",
-     "Sushant Sinha: Desh Ki Pathshala: आदिवासी मुद्दे पर राहुल को मोदी का जवाब, संसद में खुला पूरा मामला!"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~5,536 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,536 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2026-12-31T17:08:04Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "a811680f5a4",
-   "auto": 1,
-   "c": "दलित",
-   "ts": "2026-12-31T05:38:27Z",
-   "l": [
-    "en"
-   ],
-   "t": "‘हम कहीं के नहीं थे’: मल्लिकार्जुन खड़गे ने हिंदू धर्म में दलितों के साथ किए जाने वाले व्यवहार पर सवाल उठाए, कहा कि संविधान के बावजूद जातिगत अत्याचार जारी हैं",
-   "s": "The Observer Post (अंग्रेज़ी) की रिपोर्ट के मुताबिक: ‘हम कहीं के नहीं थे’: मल्लिकार्जुन खड़गे ने हिंदू धर्म में दलितों के साथ किए जाने वाले व्यवहार पर सवाल उठाए, कहा कि संविधान के बावजूद जातिगत अत्याचार जारी हैं। मूल शीर्षक: “‘We Belonged Nowhere’: Kharge Questions Treatment of Dalits in Hinduism, Says Caste Atrocities Continue Despite Constitution”। 2 प्रकाशनों ने यह ख़बर दी।",
-   "n": 2,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "‘हम कहीं के नहीं थे’: मल्लिकार्जुन…",
-   "en": "‘We Belonged Nowhere’: Kharge Questions Treatment of Dalits in Hinduism, Says Ca",
-   "keys": [
-    "दलित",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: ‘हम कहीं के नहीं थे’: मल्लिकार्जुन खड़गे ने हिंदू धर्म में…",
-    "दलित से जुड़ी बड़ी ख़बर — ‘हम कहीं के नहीं थे’: मल्लिकार्जुन खड़गे ने हिंदू धर्म में…",
-    "‘हम कहीं के नहीं थे’: मल्लिकार्जुन खड़गे ने हिंदू धर्म में… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Observer Post: ‘हम कहीं के नहीं थे’: मल्लिकार्जुन खड़गे ने हिंदू धर्म में दलितों के साथ किए जाने वाले व्यवहार पर सवाल उठाए, कहा कि…",
-    "2 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Dalit",
-    "#दलित",
-    "#DalitLivesMatter",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "‘हम कहीं के नहीं थे’:…",
-    "दलित"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "The Observer Post",
-     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY3UzOUhyR21OMEJBX3VxLXVoWUM3d09ZSmUwNHg4VDdQUEh4ZGFjdnBscGVDYU1TT1ZWdUZXNDZrenNLSm9nUkE3Ri1aZ2FfSi00SmxTSHZsT2RXVmMwX2dNdGdQTnhER2gzSDdRbzhnNEF5N29HcnVWbWJnX1lLQUM4SmJkb05GTjJJV0UtX3V4TGhmTVhpY1BjUDFqNjEyQVpCTXJWVjZtM1ZkYXlwN1p2LTFvd09tVFFZVlo2Q1dwRVU3dU1ROG9SMWUtejAzd0R4NEFBcGdQRjNvRzE0VjNnMA?oc=5",
-     "en",
-     "‘We Belonged Nowhere’: Kharge Questions Treatment of Dalits in Hinduism, Says Caste Atrocities Continue Despite Constitution"
-    ],
-    [
-     "news",
-     "Outlook India",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxORUwwNjhTZ180TnRHZi03WkNwNkFSR29rNUZqSThHbFVTc3VVZGFSblZ0elNhVHlyeGRtTVgzRVoxa2FLYzZYd2tqaGdaQm9zOHpiaHlqUWs0UFptMWh5d1ZLaDdZVXRqSEZINUxaN1lsNUZqSHptd19qOWtubzB2VUc2S3RlaVp3UlhQVUxIY3FpQThBYVBLdk8xTGNtRUxQTTh30gGwAUFVX3lxTE5LZEdlMGRWUjlKcHVNVjNtMWZ4ZnJvVGlRVFM2bWlEM2dHZm1aRjljY0dXeE4yV0ZWRDdrNkZSM0s1YjZJQ3BHYWtBQi12SDNCWFB1V2tzRHhDeF9mYzNZUWJrTU5wUDJaZVRmVTlNek1oVW9pNkljVE00U3U0MEJhQ1BKSUtETE5Qa25YRVpYU0xPLVhWZzZBQm81LUlkMmlSeTBqZmVSOE0tdl9BbkQ4?oc=5",
-     "en",
-     "'We Belonged Nowhere': Kharge Questions Treatment Of Dalits In Hinduism, BJP Hits Back"
-    ]
-   ],
-   "e": 57,
-   "sig": [
-    "2 प्रकाशनों में, 1 भाषा में"
-   ],
-   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2026-12-31T06:40:47Z",
-     2
-    ]
-   ]
-  },
-  {
-   "id": "ac0e57bc788",
-   "auto": 1,
-   "c": "आरक्षण",
-   "ts": "2026-12-31T04:53:39Z",
-   "l": [
-    "hi"
-   ],
-   "t": "यूपी चुनाव से पहले NDA में बढ़ेगी टेंशन? निषाद आरक्षण पर फिर गरमा सकता है मामला, सीट बंटवारे में भी फंस सकता है पेंच",
-   "s": "Buziness Bytes (हिंदी) की रिपोर्ट के मुताबिक: यूपी चुनाव से पहले NDA में बढ़ेगी टेंशन? निषाद आरक्षण पर फिर गरमा सकता है मामला, सीट बंटवारे में भी फंस सकता है पेंच।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "यूपी चुनाव से पहले NDA में बढ़ेगी…",
-   "en": "",
-   "keys": [
-    "आरक्षण",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: यूपी चुनाव से पहले NDA में बढ़ेगी टेंशन? निषाद आरक्षण पर…",
-    "आरक्षण से जुड़ी बड़ी ख़बर — यूपी चुनाव से पहले NDA में बढ़ेगी टेंशन? निषाद आरक्षण पर…",
-    "यूपी चुनाव से पहले NDA में बढ़ेगी टेंशन? निषाद आरक्षण पर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Buziness Bytes: यूपी चुनाव से पहले NDA में बढ़ेगी टेंशन? निषाद आरक्षण पर फिर गरमा सकता है मामला, सीट बंटवारे में भी फंस सकता है पेंच",
-    "अभी सिर्फ़ Buziness Bytes की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Reservation",
-    "#आरक्षण",
-    "#SocialJustice",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "यूपी चुनाव से पहले NDA…",
-    "आरक्षण"
-   ],
-   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Buziness Bytes",
-     "https://news.google.com/rss/articles/CBMixgJBVV95cUxPRi1xNWhReXBXUllFNXR1d2NLMkpYM0Q0X3hDeWdsQVN6VExKVkRUdDN4QVJjb2RPMmZXRHFLbXRsTVo0NVdvdlk4SlJWWDkzQXZUV3VQSmRGZjd0MWMtOWpGSUM3Q0ZjT21jZWlUc0Rfa2tUVWxiQzREQ2RtaGtIUFdNVXVqMXNhaHA5MGdGbDFZN3ZzUEdfclo1azJfQXR2bmVMLXFlQzUyZDd3MUlBUGpWOV9wbjl3TEdBcXE5blVYTHVkTEJjczEySEJ2R1VvTVVVWTRrVk01bXAtLWVRbVhYQ2t2VHZsWEJoTGM4Tlp2UC04UktZcEtHYnBqTndaSnlreHc4aFpQSXByS3Jnb1RSdmtWOERCQzF4dW00ZklueEdzalUxTkxHRks4WWVTMFVJalV5cTQ5aVl3WllPZXltTEFvUdIBxgJBVV95cUxPRi1xNWhReXBXUllFNXR1d2NLMkpYM0Q0X3hDeWdsQVN6VExKVkRUdDN4QVJjb2RPMmZXRHFLbXRsTVo0NVdvdlk4SlJWWDkzQXZUV3VQSmRGZjd0MWMtOWpGSUM3Q0ZjT21jZWlUc0Rfa2tUVWxiQzREQ2RtaGtIUFdNVXVqMXNhaHA5MGdGbDFZN3ZzUEdfclo1azJfQXR2bmVMLXFlQzUyZDd3MUlBUGpWOV9wbjl3TEdBcXE5blVYTHVkTEJjczEySEJ2R1VvTVVVWTRrVk01bXAtLWVRbVhYQ2t2VHZsWEJoTGM4Tlp2UC04UktZcEtHYnBqTndaSnlreHc4aFpQSXByS3Jnb1RSdmtWOERCQzF4dW00ZklueEdzalUxTkxHRks4WWVTMFVJalV5cTQ5aVl3WllPZXltTEFvUQ?oc=5",
-     "hi",
-     "यूपी चुनाव से पहले NDA में बढ़ेगी टेंशन? निषाद आरक्षण पर फिर गरमा सकता है मामला, सीट बंटवारे में भी फंस सकता है पेंच"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-31T05:39:02Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "aebed7e84b4",
-   "auto": 1,
-   "c": "अंबेडकर",
-   "ts": "2026-12-31T04:38:41Z",
-   "l": [
-    "hi"
-   ],
-   "t": "काजल तिवारी की आरक्षण पर चुनौती, बोलीं- हटाकर दिखाओ! #KajalTiwari #Reservation #Ambedkarite #shorts",
-   "s": "BR BHIM MEDIA MP (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: काजल तिवारी की आरक्षण पर चुनौती, बोलीं- हटाकर दिखाओ! #KajalTiwari #Reservation #Ambedkarite #shorts।",
-   "n": 1,
-   "v": 5475,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "काजल तिवारी की आरक्षण पर चुनौती,…",
-   "en": "",
-   "keys": [
-    "अंबेडकर",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: काजल तिवारी की आरक्षण पर चुनौती, बोलीं- हटाकर दिखाओ!…",
-    "अंबेडकर से जुड़ी बड़ी ख़बर — काजल तिवारी की आरक्षण पर चुनौती, बोलीं- हटाकर दिखाओ!…",
-    "काजल तिवारी की आरक्षण पर चुनौती, बोलीं- हटाकर दिखाओ!… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "BR BHIM MEDIA MP (YouTube): काजल तिवारी की आरक्षण पर चुनौती, बोलीं- हटाकर दिखाओ! #KajalTiwari #Reservation #Ambedkarite #shorts",
-    "अभी सिर्फ़ BR BHIM MEDIA MP (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Ambedkar",
-    "#JaiBhim",
-    "#अंबेडकर",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "काजल तिवारी की आरक्षण…",
-    "अंबेडकर"
-   ],
-   "fmt": "स्टोरीटेलिंग वॉइसओवर + पुरानी तस्वीरें",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "BR BHIM MEDIA MP (YouTube)",
-     "https://www.youtube.com/watch?v=uyDGBootuWU",
-     "hi",
-     "काजल तिवारी की आरक्षण पर चुनौती, बोलीं- हटाकर दिखाओ! #KajalTiwari #Reservation #Ambedkarite #shorts"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~5,475 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,475 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2026-12-31T17:08:04Z",
      1
     ]
    ]
@@ -8495,420 +8517,415 @@
  },
  "gt": [
   {
-   "q": "rcb",
-   "n": 2000,
+   "q": "love gill",
+   "n": 500,
    "news": [
     [
-     "7 छक्के और तूफानी दोहरा शतक... RCB की बैटर ने बल्ले से मचाई सनसनी, स्मृति मंधाना-हरमनप्रीत कौर भी नहीं कर सकीं ऐसा",
-     "AajTak",
-     "https://www.aajtak.in/sports/cricket/story/vrinda-dinesh-double-century-201-runs-senior-women-one-day-trophy-karnataka-vs-assam-rcb-wpl-2027-tspoa-dskc-2736064-2027-01-01"
+     "ScoutOP announces breakup with longtime girlfriend Kaashvi on livestream",
+     "NewsBytes",
+     "https://www.newsbytesapp.com/news/entertainment/scoutop-announces-breakup-with-longtime-girlfriend-kaashvi-on-livestream/tldr"
     ],
     [
-     "वृंदा दिनेश ने दोहरे शतक से मचाया तहलका, WPL में RCB के लिए खेलने से पहले रचा इतिहास",
+     "Scout OP's Rumoured Ex Kaashvi Hiranandani Revisits BB20 House Visit For Him In New Year Clip: 'Some Years Change You'",
+     "Outlook India",
+     "https://www.outlookindia.com/art-entertainment/television/scout-ops-rumoured-ex-kaashvi-hiranandani-revisits-bb20-house-visit-for-him-in-new-year-clip-some-years-change-you"
+    ],
+    [
+     "ScoutOP announces breakup with Kaashvi, takes responsibility for his actions",
+     "Mid-Day",
+     "https://www.mid-day.com/text-shots/scoutop-announces-breakup-with-kaashvi-takes-responsibility-for-his-actions-23666470"
+    ]
+   ]
+  },
+  {
+   "q": "বাংলাদেশ জাতীয়তাবাদী দল",
+   "n": 500,
+   "news": [
+    [
+     "প্রতিষ্ঠাবার্ষিকীর সমাবেশে বসার জায়গা নিয়ে বিরোধ, টিএসসিতে ছাত্রদলের দুপক্ষের সংঘর্ষ",
+     "The Business Standard",
+     "https://www.tbsnews.net/bangla/bangladesh/news-details-585851"
+    ],
+    [
+     "ছাত্রদল গঠনের কারণ জানালেন প্রধানমন্ত্রী তারেক রহমান l PM l Chhatra Dal l Deepto News",
+     "দীপ্ত নিউজ",
+     "https://deeptonews.com/video/%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A6%B2-%E0%A6%97%E0%A6%A0%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B2/"
+    ],
+    [
+     "ফ্যাসিবাদ মোকাবিলায় ছাত্রদলের নেতাকর্মীদের সর্বদা প্রস্তুত থাকতে হবে: প্রধানমন্ত্রী",
+     "দ্য ডেইলি স্টার বাংলা",
+     "https://bangla.thedailystar.net/news/bangladesh/news-3995356"
+    ]
+   ]
+  },
+  {
+   "q": "दिल्ली",
+   "n": 500,
+   "news": [
+    [
+     "नए साल में भी जारी रहेगा बर्फबारी का सिलसिला... हिमाचल-कश्मीर और उत्तराखंड में अलर्ट, वेस्टर्न डिस्टर्बेंस का दिखेगा असर",
+     "AajTak",
+     "https://www.aajtak.in/india/news/story/snowfall-alert-himachal-kashmir-uttarakhand-ladakh-imd-new-year-2027-ntc-amkr-rptc-2735987-2027-01-01"
+    ],
+    [
+     "\"कोहरा, बारिश और बर्फबारी...\", नए साल में कैसा रहेगा मौसम? IMD ने जारी किया ताजा अपडेट, जानिए दिल्ली समेत क",
      "India TV Hindi",
-     "https://www.indiatv.in/sports/cricket/vrinda-dinesh-creates-a-stir-with-a-double-century-makes-history-ahead-of-playing-for-rcb-in-the-wpl-2027-01-01-1262599"
+     "https://www.indiatv.in/india/national/fog-rain-snowfall-weather-happy-new-year-first-day-imd-issued-fresh-update-delhi-up-many-states-aaj-ka-mausam-2026-12-31-1262442"
     ],
     [
-     "प्रदेश में किसी महिला क्रिकेटर का पहला दोहरा शतक: बेटी वृंदा के बल्ले से निकले 201* रन, वीडियो कॉल पर मां क...",
+     "लखनऊ में नए साल पर मौसम साफ, निकली धूप: सुबह-शाम ठंड बरकरार, जनवरी में सामान्य से ज्यादा बारिश के आसार",
      "Dainik Bhaskar",
-     "https://www.bhaskar.com/g/local/rajasthan/jaipur/news/first-double-century-by-a-woman-cricketer-in-the-state-dbp-140159204.html"
+     "https://www.bhaskar.com/local/uttar-pradesh/lucknow/news/lucknow-weather-forecast-january-rain-update-cold-wave-140161979.html"
     ]
    ]
   },
   {
-   "q": "पाकिस्तान",
-   "n": 1000,
-   "news": [
-    [
-     "तनाव के बीच भारत-पाकिस्तान ने उठाया बड़ा कदम, एक-दूसरे को सौंपी परमाणु प्रतिष्ठानों की लिस्ट",
-     "India TV Hindi",
-     "https://www.indiatv.in/india/national/india-and-pakistan-exchanged-list-of-nuclear-installations-and-facilities-under-agreement-signed-in-1988-2027-01-01-1262681"
-    ],
-    [
-     "पाकिस्तान के पास कितने परमाणु अड्डे? भारत को मिली पूरी लिस्ट",
-     "AajTak",
-     "https://www.aajtak.in/world/story/india-and-pakistan-exchange-list-of-nuclear-installations-and-facilities-1st-january-2027-ntcppl-dskc-2736188-2027-01-01"
-    ],
-    [
-     "भारत-पाकिस्तान ने साझा की परमाणु ठिकानों की सूची, क्या है ये 36 साल पुरानी परंपरा?",
-     "Jagran",
-     "https://www.jagran.com/news/national-india-pakistan-share-nuclear-information-today-36-year-old-tradition-between-ind-pak-40487887.html"
-    ]
-   ]
-  },
-  {
-   "q": "सैम अयूब",
-   "n": 500,
-   "news": [
-    [
-     "पाकिस्तानी बैटर सईम अयूब ने नाबाद 264 रन बनाए: रोहित शर्मा के रिकॉर्ड की बराबरी की; लिस्ट-ए में पाकिस्तान क...",
-     "Dainik Bhaskar",
-     "https://www.bhaskar.com/g/sports/cricket/news/saim-ayub-pakistan-cricket-record-list-a-century-history-news-140164876.html"
-    ],
-    [
-     "20 छक्के, 18 चौके और 264 रन... पाकिस्तानी क्रिकेटर सैम अयूब ने की रोहित शर्मा की बराबरी, टूटते-टूटते बचा बिहार का रिकॉर्ड",
-     "AajTak",
-     "https://www.aajtak.in/sports/cricket/story/pakistani-cricketer-saim-ayub-264-not-out-equals-rohit-sharma-record-presidents-cup-2027-kingsmen-academy-537-bihar-574-dskc-2736261-2027-01-01"
-    ],
-    [
-     "20 छक्के-18 चौके, सैम अयूब ने नाबाद 264 रन की पारी खेलकर मचाई तबाही; रोहित शर्मा की बराबरी की",
-     "Jagran",
-     "https://www.jagran.com/cricket/bouncer-saim-ayub-smashes-264-runs-in-president-one-day-cup-list-a-cricket-highest-score-for-pakistan-40488221.html"
-    ]
-   ]
-  },
-  {
-   "q": "samsung galaxy s27 ultra price",
-   "n": 500,
-   "news": [
-    [
-     "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design - GSMArena.com news",
-     "GSMArena.com",
-     "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php"
-    ],
-    [
-     "Samsung Galaxy S27 Ultra camera leaks: 3x zoom may go, 5x stays and selfie camera moves to 16MP",
-     "The Times of India",
-     "https://timesofindia.indiatimes.com/technology/mobiles-tabs/samsung-galaxy-s27-ultra-camera-leaks-3x-zoom-may-go-5x-stays-and-selfie-camera-moves-to-16mp/articleshow/137198196.cms"
-    ],
-    [
-     "Galaxy S27 Ultra called \"prehistoric\" in comparison shot against the iPhone 20 Pro",
-     "PhoneArena",
-     "https://www.phonearena.com/news/iphone-20-pro-vs-galaxy-s27-ultra_id185839"
-    ]
-   ]
-  },
-  {
-   "q": "ప్రభాస్",
-   "n": 500,
-   "news": [
-    [
-     "Ram Gopal Varma: ‘ప్రభాస్‌లోని మనిషిని మర్చిపోయాను’.. స్పిరిట్’ ప్రీ టీజర్‌పై ఆర్జీవీ రియాక్షన్..",
-     "NTV Telugu",
-     "https://ntvtelugu.com/news/ram-gopal-varma-praises-prabhas-spirit-pre-teaser-sandeep-reddy-vanga-1051028.html"
-    ],
-    [
-     "ప్రభాస్ స్పిరిట్ టీజర్.. అలాంటివారికి గుణపాఠం: ఆర్జీవీ షాకింగ్ ట్వీట్",
-     "Sakshi",
-     "https://www.sakshi.com/telugu-news/movies/director-ram-gopal-varma-reacts-prabhas-spirit-teaser-making-3003105"
-    ],
-    [
-     "ముస్సోరీలో కొత్త ఏడాది",
-     "Namasthe Telangana",
-     "https://www.ntnews.com/cinema/prabhas-reaches-mussoorie-for-the-latest-schedule-of-spirit-2598889"
-    ]
-   ]
-  },
-  {
-   "q": "बंधन बैंक",
+   "q": "the invite",
    "n": 200,
    "news": [
     [
-     "न कोई OTP, न कोई अलर्ट, बंधन बैंक के खाते में साइबर ठगों ने लगाई बड़ी सेंध, 24 बार में निकाले ₹8.13 करोड़",
-     "Navbharat Live",
-     "https://navbharatlive.com/uttarakhand/dehradun-cyber-fraud-8-13-crore-bandhan-bank-graphic-era-society-88-percent-money-recovered-aks03"
+     "Joyce Carol Oates Body Shames Seth Rogen, and Then Claps Back at His Mom",
+     "The Hollywood Reporter",
+     "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/"
     ],
     [
-     "बिना OTP, बिना मंजूरी... ग्राफिक एरा के बैंक खाते से 24 बार में निकल गए 8.13 करोड़, 10 बैंकों तक पहुंची रकम",
-     "AajTak",
-     "https://www.aajtak.in/india/uttarakhand/story/dehradun-8-crore-vanishes-graphic-era-society-bank-account-24-transactions-without-otp-lcla-strc-2735308-2026-12-31"
+     "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+     "The Guardian",
+     "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite"
     ],
     [
-     "साइबर ठगों ने बिना ओटीपी ग्राफिक एरा के खाते से 8.13 करोड रुपये उड़ाये",
-     "ThePrint Hindi",
-     "https://hindi.theprint.in/india/cyber-fraudsters-siphoned-off-rs-8-13-crore-from-graphic-era-account-without-otp/1115822/"
+     "Joyce Carol Oates apologizes for posts aimed at Seth Rogen",
+     "The Seattle Times",
+     "https://www.seattletimes.com/life/joyce-carol-oates-apologizes-for-posts-aimed-at-seth-rogen/"
     ]
    ]
   },
   {
-   "q": "csk",
+   "q": "সাইম আইয়ুব",
    "n": 200,
    "news": [
     [
-     "‘I don’t think they have the team to reach or win the final’: Badrinath on India’s chances at 2027 World Cup",
-     "The Indian Express",
-     "https://indianexpress.com/article/sports/cricket/subramaniam-badrinath-india-2027-odi-world-cup-semi-final-prediction-virat-kohli-11027420/"
+     "বেঁচে গেল রোহিতের নজির! ৫০ ওভারের ক্রিকেটে ২৬৪ রান করে ভারতের প্রাক্তন অধিনায়কের রেকর্ড ছুঁয়ে ফেললেন পাক ক্রিকেটার",
+     "Anandabazar Patrika",
+     "https://www.anandabazar.com/sports/cricket/pakistans-saim-ayub-touches-rohit-sharmas-list-a-record-dgtl/cid/1736977"
     ],
     [
-     "India's World Cup Dreams Given Big Reality Check: \"Don't Think They Have The Team To Win The Final\"",
-     "NDTV Sports",
-     "https://sports.ndtv.com/cricket/indias-world-cup-dreams-given-big-reality-check-dont-think-they-have-the-team-to-win-the-final-12532060"
+     "537 Runs in 50 Over: বছরের প্রথম দিনে বাইশ গজে বিশ্বরেকর্ড! করাচিতে 50 ওভারে উঠল 537 রান, সাইম আয়ুবের 264",
+     "Asianet News Bangla",
+     "https://bangla.asianetnews.com/sports/537-runs-in-50-overs-kingsmen-academy-create-world-record-in-karachi-saim-ayub-smashes-264/articleshow-moqgaf0"
     ],
     [
-     "Ex-cricketer S Badrinath makes bold prediction on India's chances of winning 2027 ODI World Cup: ‘I don't think…'",
-     "Livemint",
-     "https://www.livemint.com/sports/cricket-news/excricketer-s-badrinath-makes-bold-prediction-on-indias-chances-of-winning-2027-odi-world-cup-i-dont-think-11798686681079.html"
+     "২০ ছক্কায় ২৬৪ রান, রোহিত শর্মার রেকর্ডে থাবা বসালেন পাকিস্তানের ২৪ বছরের স্যাম আয়ুব",
+     "India Hood",
+     "https://indiahood.in/news/sports/saim-ayub-set-same-record-of-rohit-sharma-in-list-a-cricket-bkm-01-01/458543/"
     ]
    ]
   },
   {
-   "q": "बिजनौर",
+   "q": "project hail mary",
    "n": 200,
    "news": [
     [
-     "बिजनौर में सवा करोड़ की लागत से बनेंगे दो नए पुल, क्षेत्र के लोगों को आवागमन में मिलेगी सुविधा",
-     "Jagran",
-     "https://www.jagran.com/uttar-pradesh/bijnor-bijnor-two-new-bridges-on-baan-river-125-cr-project-begins-40485509.html"
+     "‘Project Hail Mary’ Sequel Plans Get a Reality Check",
+     "Collider",
+     "https://collider.com/project-hail-mary-2-sequel-update-drew-goddard-andy-weir/"
     ],
     [
-     "बिजनौर में उजड़ गया हंसता-खेलता परिवार: 5 दिन के नवजात और 4 साल की बेटी संग मां की ट्रेन से कटकर मौत",
-     "AajTak",
-     "https://www.aajtak.in/uttar-pradesh/story/happy-family-devastated-in-bijnor-mother-along-with-newborn-and-daughter-dies-by-train-accident-lclam-strc-2736036-2027-01-01"
+     "Project Hail Mary 2 Gets New Status Update Amid Andy Weir’s Cautious Book Plans",
+     "ScreenRant",
+     "https://screenrant.com/project-hail-mary-2-status-update-andy-weir-book-plans/"
     ],
     [
-     "मां 2 बच्चों को लेकर ट्रेन के सामने कूदी: बेटा 5 दिन, बेटी 4 साल की थी; दावा- प्रेग्नेंसी में नींद नहीं आती...",
-     "Dainik Bhaskar",
-     "https://www.bhaskar.com/local/uttar-pradesh/bijnor/news/bijnor-akbarabad-railway-accident-mother-children-death-140161820.html"
+     "Project Hail Mary Sequel Theory: Grace and Rocky in New Worlds Next",
+     "www.mcgoo.com.au",
+     "https://www.mcgoo.com.au/project-hail-mary-sequel-theory-grace-and-rocky-in-new-worlds-next/"
     ]
    ]
   },
   {
-   "q": "bodoland lottery result",
+   "q": "കെ. മുരളീധരന്",
    "n": 200,
    "news": [
     [
-     "Assam Bodoland Lottery Result Today: January 1, 2027 Live Updates, Winning Numbers",
-     "theopenpress.in",
-     "https://theopenpress.in/article/assam-bodoland-lottery-result-today-january-1-2027"
+     "ദീപ്തിയുടേത് അച്ചടക്കലംഘനം; ചാനൽ ചർച്ചയ്ക്ക് പോകുന്നവർ പാർട്ടി നയം ഉയർത്തിപ്പിടിക്കണം- കെ. മുരളീധരൻ | K Muraleedharan Calls Deepti Mary Varghese Remarks Indisci",
+     "Mathrubhumi",
+     "https://www.mathrubhumi.com/news/kerala/k-muraleedharan-deepti-mary-varghese-congress-tv-debate-njed8mj0"
     ],
     [
-     "Assam Bodoland Lottery Result Today, 26 December 2026 LIVE: Saturday Weekly Lucky Draw Winners Full List",
-     "Goodreturns",
-     "https://www.goodreturns.in/personal-finance/assam-bodoland-lottery-result-today-26-december-2026-live-saturday-weekly-lucky-draw-winners-full-1556591.html"
+     "'കോൺഗ്രസിൽ പക്ഷംപിടിത്തമില്ല, ഫാൻസ് അസോസിയേഷൻ ഉണ്ടാക്കുന്ന കുത്തിത്തിരിപ്പിന് മറുപടിയില്ല'; ദീപ്തി മേരി വർഗീസ്",
+     "Reporter Tv",
+     "https://www.reporterlive.com/topnews/kerala/2027/01/01/deepthi-mary-varghese-congress-media-panel-controversy"
     ],
     [
-     "Assam Bodoland Lottery Result Today: The Bodoland draw is",
-     "theopenpress.in",
-     "https://theopenpress.in/article/assam-bodoland-lottery-result-today-december-30-2026"
+     "കോൺഗ്രസിലെ ആഭ്യന്തര കാര്യങ്ങൾ പരസ്യമാക്കരുത് ; ചാനൽ ചർച്ചാ വിവാദത്തിൽ ദീപ്തിയെ തള്ളി കെ. മുരളീധരൻ",
+     "Pathanamthitta Media",
+     "https://pathanamthittamedia.com/deepti-mary-vargheses-remarks-are-breach-of-discipline-tv-debate-participants-must-uphold-party-policy-says-k-muraleedharan/"
     ]
    ]
   },
   {
-   "q": "sana khan",
+   "q": "who died today",
+   "n": 200,
+   "news": [
+    [
+     "NWSL Star Tara Rudd Grieves Unexpected Death of Her ‘Baby Sister’ in Heartbreaking Post",
+     "People.com",
+     "https://people.com/nwsl-star-tara-rudd-grieves-death-of-sister-in-heartbreaking-post-12437201"
+    ],
+    [
+     "USWNT's Tara Rudd shares heartbreaking post after death of sister",
+     "USA Today",
+     "https://www.usatoday.com/story/sports/soccer/uswnt/2027/01/01/tara-rudd-sister-kaitlyn-death-instagram-tribute/93445168007/"
+    ]
+   ]
+  },
+  {
+   "q": "love and war",
    "n": 100,
    "news": [
     [
-     "शोबिज छोड़ मौलाना से रचाई शादी, 6 साल बाद टूटा एक्ट्रेस का रिश्ता? पति ने तलाक पर तोड़ी चुप्पी",
-     "AajTak",
-     "https://www.aajtak.in/entertainment/television/story/sana-khan-mufti-anas-saiyed-divorce-after-6-years-marriage-rumors-truth-2-kids-quit-showbiz-tmovb-dskc-2735008-2026-12-30"
+     "Love & War: Ranbir Kapoor, Alia Bhatt & Vicky Kaushal Star in Sanjay Leela Bhansali’s Epic New Romantic Drama Coming January 2027!",
+     "IMDb",
+     "https://www.imdb.com/news/ni66173287/?ref_=int_nwr_1"
     ],
     [
-     "टूट रही सना खान और मुफ्ती अनस की शादी? तलाक की खबरों पर पति ने तोड़ी चुप्पी | Tap to know more | Inshorts",
-     "Inshorts",
-     "https://inshorts.com/hi/news/%E0%A4%AE-%E0%A4%AB-%E0%A4%A4--%E0%A4%85%E0%A4%A8%E0%A4%B8-%E0%A4%A8--%E0%A4%A4%E0%A4%B2-%E0%A4%95-%E0%A4%95--%E0%A4%85%E0%A4%AB%E0%A4%B5-%E0%A4%B9---%E0%A4%A8%E0%A4%95-%E0%A4%B0---1798721708437"
+     "Sanjay Leela Bhansali Rings in New Year with Three Striking Posters of ‘Love & War’",
+     "Hindusthan Samachar English",
+     "https://english.hindusthansamachar.in/Encyc/2027/1/1/SANJAY-LEELA-BHANSALI-NEW-YEAR.php"
     ],
     [
-     "करियर के ऊपर चुना धर्म, मौलाना से किया निकाह; शादी के 6 साल बाद पति से अलग हो रही हैं Sana Khan?",
-     "Jagran",
-     "https://www.jagran.com/entertainment/bollywood-bigg-boss-fame-sana-khan-headed-for-divorce-after-6-years-of-marriage-husband-mufti-anas-saiyad-breaks-silence-says-its-false-40487350.html"
+     "‘Samar will see you on 21st January 2027’: Ranbir Kapoor’s new look in ‘Love & War’ ahead of theatrical release",
+     "The Statesman",
+     "https://www.thestatesman.com/entertainment/bollywood/samar-will-see-you-on-21st-january-2027-ranbir-kapoors-new-look-in-love-war-ahead-of-theatrical-release-1503681053.html"
+    ]
+   ]
+  },
+  {
+   "q": "mahivij",
+   "n": 100,
+   "news": [
+    [
+     "Mahi Vij પર તૂટી પડ્યો દુઃખોનો પહાડ, નવા વર્ષના પહેલા જ દિવસે પિતાનું નિધન થયું!",
+     "Gujarat First",
+     "https://www.gujaratfirst.com/entertainment/mahi-vij-father-passes-away/364862/"
+    ],
+    [
+     "Mahhi Vij Father Passes Away : पापा तुम्हीच माझ्यासाठी सर्व काही… माहीची ती पोस्ट व्हायरल,...",
+     "TV9 Marathi",
+     "https://www.tv9marathi.com/entertainment/television/mahhi-vijs-father-vinod-vij-passes-away-heart-attack-claims-life-on-new-year-1841588.html"
+    ],
+    [
+     "Mahhi Vij: 'बिग बॉस २०' फेम माही विजला पितृशोक, हृदयविकाराच्या झटक्याने वडिलांचं निधन; कुटुंबावर शोककळा",
+     "Lokmat.com",
+     "https://www.lokmat.com/filmy/television/bigg-boss-20-frame-mahhi-vij-father-vinod-vij-passed-away-due-to-heart-attack-a991/"
     ]
    ]
   }
  ],
  "health": {
-  "at": "2027-01-01T11:39:47Z",
+  "at": "2027-01-01T19:05:47Z",
   "ok": 108,
   "all": 108,
   "gt": 10
  },
  "yt": {
   "ver": 2,
-  "at": "2027-01-01T11:39:47Z",
+  "at": "2027-01-01T19:05:47Z",
   "err": "",
   "p": [
    {
-    "t": "The start of the new year, with chants of 'Jai Shri Ram'! | नए साल की शुरुआत, जय श्रीराम के साथ!",
-    "ch": "News18 India",
-    "u": "https://www.youtube.com/watch?v=ym6TnRvhN_I",
-    "ts": "2026-12-31T19:00:42Z",
-    "v": 2641080,
-    "vph": 158608
+    "t": "Breaking News LIVE: नए साल पर साइबर अटैक? | Bank of Maharashtra | Cyber Attack Attempt | New Rules",
+    "ch": "ABP NEWS",
+    "u": "https://www.youtube.com/watch?v=jgN6fy7BeAA",
+    "ts": "2027-01-01T17:45:27Z",
+    "v": 386109,
+    "vph": 288326
+   },
+   {
+    "t": "India | Bangladesh | Pakistan | ঢাকায় টার্গেট ভারত! প্রত্যাঘাত দিল্লির",
+    "ch": "Calcutta News",
+    "u": "https://www.youtube.com/watch?v=MeHj5rim5UE",
+    "ts": "2027-01-01T18:32:09Z",
+    "v": 225805,
+    "vph": 225805
+   },
+   {
+    "t": "din bhar ki khabar |news of the day, hindi news india | top | NEET | rahul gandhi | protest #dblive",
+    "ch": "DB Live",
+    "u": "https://www.youtube.com/watch?v=10pSicG2JJk",
+    "ts": "2027-01-01T12:45:33Z",
+    "v": 601001,
+    "vph": 94833
+   },
+   {
+    "t": "Celebrate New Year's Eve with CBC | Cross-Canada Countdown Live!",
+    "ch": "CBC News",
+    "u": "https://www.youtube.com/watch?v=NeRINCw5wb8",
+    "ts": "2027-01-01T07:45:58Z",
+    "v": 936935,
+    "vph": 82691
+   },
+   {
+    "t": "Syed Suhail | Bharat Ki Baat Batata Hoon | 1 January 2027 में नए साल पर बदले Aadhar Card के ये नियम!",
+    "ch": "NDTV India",
+    "u": "https://www.youtube.com/watch?v=jEBhRN7pFJY",
+    "ts": "2027-01-01T06:41:35Z",
+    "v": 988941,
+    "vph": 79730
+   },
+   {
+    "t": "DECODE Live: Sudhir Chaudhary | Ashwini Vaishnaw Interview | Digital India | Indigenous WhatsApp",
+    "ch": "DD News",
+    "u": "https://www.youtube.com/watch?v=x3tptvyL_kg",
+    "ts": "2027-01-01T16:27:54Z",
+    "v": 200325,
+    "vph": 76122
+   },
+   {
+    "t": "2027 New Year Rasipalan | புத்தாண்டு ராசிபலன் | Astrology | எப்படி இருக்கும் புது வருடம்? | Sun News",
+    "ch": "Sun News",
+    "u": "https://www.youtube.com/watch?v=Rh5w9P-fhBI",
+    "ts": "2027-01-01T02:38:14Z",
+    "v": 1195426,
+    "vph": 72629
    },
    {
     "t": "Today Breaking News ! आज 01 जनवरी 2027 के मुख्य समाचार बड़ी खबरें, PM Modi, UP, Bihar, Delhi, SBI",
     "ch": "DLS News",
     "u": "https://www.youtube.com/watch?v=Aa9JTwOQ_IA",
     "ts": "2027-01-01T00:00:31Z",
-    "v": 911030,
-    "vph": 78168
+    "v": 1192318,
+    "vph": 62464
+   },
+   {
+    "t": "ஸ்டாலின் இல்லத்திற்கு வருகை தந்த துரைமுருகன், OPS.",
+    "ch": "NewsTamil 24X7",
+    "u": "https://www.youtube.com/watch?v=OjO2VBOLZ3c",
+    "ts": "2027-01-01T09:06:02Z",
+    "v": 513081,
+    "vph": 51328
+   },
+   {
+    "t": "1 January 2027 से आधार में इस बदलाव के लिए देने होंगे पैसे! | Aadhar Card New Rules | New Bank Rules",
+    "ch": "NDTV India",
+    "u": "https://www.youtube.com/watch?v=Nav4Vc0DMYo",
+    "ts": "2027-01-01T06:26:17Z",
+    "v": 556727,
+    "vph": 43980
    },
    {
     "t": "New Year 2027: नए साल पर योगी की पुलिस का सख्त पहरा! #shorts #ndtvindia #viral",
     "ch": "NDTV India",
     "u": "https://www.youtube.com/watch?v=k50fpbOYfo8",
     "ts": "2027-01-01T08:14:21Z",
-    "v": 184408,
-    "vph": 53855
+    "v": 459185,
+    "vph": 42292
    },
    {
-    "t": "Kashmir Avalanche: कश्मीर में भारी तबाही! नक्शे से गांव गायब? Gurez Valley। Chinook से Rescue |Snow",
-    "ch": "NDTV India",
-    "u": "https://www.youtube.com/watch?v=Exaz5oLKuSk",
-    "ts": "2026-12-31T11:47:39Z",
-    "v": 1190125,
-    "vph": 49860
-   },
-   {
-    "t": "Bharat Ki Baat Batata Hoon|Syed Suhail: Scorpio Car हादसे का खौफनाक वीडियो| #ndtvindia",
-    "ch": "NDTV India",
-    "u": "https://www.youtube.com/watch?v=9amWvwlD104",
-    "ts": "2026-12-31T12:40:16Z",
-    "v": 1131297,
-    "vph": 49203
-   },
-   {
-    "t": "Congress-SP Breaking News LIVE: कांग्रेस-सपा गठबंधन पर बड़ी खबर | Akhilesh Yadav | Rahul Gandhi",
-    "ch": "IndiaTV",
-    "u": "https://www.youtube.com/watch?v=rN2JChgHMrk",
-    "ts": "2027-01-01T06:28:16Z",
-    "v": 225232,
-    "vph": 43379
-   },
-   {
-    "t": "News of the day & New Year's Eve around the world 2027",
-    "ch": "ABC News",
-    "u": "https://www.youtube.com/watch?v=rUknNKg8M5M",
-    "ts": "2027-01-01T05:49:24Z",
-    "v": 238883,
-    "vph": 40905
-   },
-   {
-    "t": "NEW YEAR In ASIA LIVE: Japan, China, South Korea, Thailand, India, Hong Kong NYE Celebrations | N18G",
-    "ch": "CNBC-TV18",
-    "u": "https://www.youtube.com/watch?v=h065gkr5AHc",
-    "ts": "2027-01-01T02:47:33Z",
-    "v": 338742,
-    "vph": 38186
-   },
-   {
-    "t": "Breaking News LIVE: नए साल पर साइबर अटैक? | Bank of Maharashtra | Cyber Attack Attempt | New Rules",
-    "ch": "ABP NEWS",
-    "u": "https://www.youtube.com/watch?v=jgN6fy7BeAA",
-    "ts": "2027-01-01T07:07:11Z",
-    "v": 166387,
-    "vph": 36620
-   },
-   {
-    "t": "din bhar ki khabar |news of the day, hindi news india | top | NEET | rahul gandhi | protest #dblive",
-    "ch": "DB Live",
-    "u": "https://www.youtube.com/watch?v=gG0WGlEIx7Y",
-    "ts": "2026-12-31T12:50:05Z",
-    "v": 797664,
-    "vph": 34941
-   },
-   {
-    "t": "Trey Yingst: Tensions are SKYROCKETING",
-    "ch": "Fox News",
-    "u": "https://www.youtube.com/watch?v=TjJ_h3CBPHI",
-    "ts": "2026-12-31T19:00:28Z",
-    "v": 556878,
-    "vph": 33435
-   },
-   {
-    "t": "MUIZZU TARGETS BHARAT | Maldives President Blames India for Targeting Country | By Prashant Dhawan",
-    "ch": "Adda247 Skills",
-    "u": "https://www.youtube.com/watch?v=MRPCohHOmdo",
-    "ts": "2026-12-31T12:44:24Z",
-    "v": 710033,
-    "vph": 30974
+    "t": "Liquor Price News | नववर्षात स्कॉच, व्हिस्की, जिन आणि बिअर स्वस्त होणार? आयात शुल्कात कपात | N18S",
+    "ch": "News18 Marathi",
+    "u": "https://www.youtube.com/watch?v=IdobNrqY3wY",
+    "ts": "2027-01-01T09:39:19Z",
+    "v": 373740,
+    "vph": 39585
    }
   ],
   "m": [
    {
-    "t": "Remembering Dr. B. R. Ambedkar, #journey 😭🥺(1897_1954) journey✈️✈️✈️✈️✈️",
-    "ch": "Kapil journey",
-    "u": "https://www.youtube.com/watch?v=Lo0SGkEvNoU",
-    "ts": "2026-12-31T12:33:07Z",
-    "v": 449515,
-    "vph": 19450
+    "t": "100 साल बाद खुद भीमराव अंबेडकर ने इस मिट्टी को क्यों चूमा? 🙏🔥 |1 January 1927#oshoquotes#भीमकोरेगांव",
+    "ch": "KD HINDI GK ",
+    "u": "https://www.youtube.com/watch?v=lt997SWY7wE",
+    "ts": "2027-01-01T08:30:07Z",
+    "v": 233015,
+    "vph": 21994
    },
    {
-    "t": "🔴Live आदिवासी मुलीचा जबरदस्त गरबा डान्स 💃 Kawada Navratri Garba Night Dance 💃🏻 2027",
-    "ch": "Adiwasi_Live_Dance",
-    "u": "https://www.youtube.com/watch?v=cHwqyChMs4I",
-    "ts": "2026-12-31T16:09:26Z",
-    "v": 173236,
-    "vph": 8881
+    "t": "Agniveer Big Update! अब राज्यों में मिल रहा है अग्निवीरों को आरक्षण |क्या आपके राज्य में मिलेगा?",
+    "ch": "Sarkari Crown",
+    "u": "https://www.youtube.com/watch?v=zm5GU5V82Uc",
+    "ts": "2027-01-01T18:15:13Z",
+    "v": 17132,
+    "vph": 17132
    },
    {
-    "t": "नया साल 2027 मुबारक! 💙 | जय भीम #Shorts",
-    "ch": "Kishor Rao ",
-    "u": "https://www.youtube.com/watch?v=GqtBW3mmcBU",
-    "ts": "2026-12-31T11:47:38Z",
-    "v": 191527,
-    "vph": 8024
+    "t": "भीमा कोरेगाव विजय स्तंभ 💙 bhimakoregaon balasaheb ambedkar 2027",
+    "ch": "Amardeep Telgote",
+    "u": "https://www.youtube.com/watch?v=Ti99BQJ0G3I",
+    "ts": "2027-01-01T05:30:55Z",
+    "v": 140365,
+    "vph": 10335
+   },
+   {
+    "t": "#Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to koregaon",
+    "ch": "Prince Events & Band Barat pune ",
+    "u": "https://www.youtube.com/watch?v=qp1IEBk-pak",
+    "ts": "2027-01-01T08:21:41Z",
+    "v": 91590,
+    "vph": 8532
    },
    {
     "t": "Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong",
     "ch": "Rakesh Dudwe Official",
     "u": "https://www.youtube.com/watch?v=UAaByVTskQQ",
     "ts": "2027-01-01T02:00:31Z",
-    "v": 76797,
-    "vph": 7954
+    "v": 128889,
+    "vph": 7543
    },
    {
-    "t": "‘100% पागल है': Himanta Sarma’s Sharp Rebuke of Rahul Gandhi over 'Vanvasi-Adivasi' Remark",
-    "ch": "ANI News",
-    "u": "https://www.youtube.com/watch?v=yUZT3WGKvGA",
-    "ts": "2026-12-31T17:23:39Z",
-    "v": 126271,
-    "vph": 6912
-   },
-   {
-    "t": "🌿 जय आदिवासी! जय जोहार! 🚩",
-    "ch": "Aadiwasi Bhil jhabua ",
-    "u": "https://www.youtube.com/watch?v=dqOAGbzp-VM",
-    "ts": "2026-12-31T15:14:36Z",
-    "v": 117566,
-    "vph": 5757
-   },
-   {
-    "t": "आदिवासी के बाद सड़क पर किसानों का उतरा जनसैलाब! पुलिस से भिड़े, मोदी के मंत्री को घेरा, सड़क जाम!",
-    "ch": "The Live Tv",
-    "u": "https://www.youtube.com/watch?v=30mDlNp1I6U",
-    "ts": "2026-12-31T13:01:19Z",
-    "v": 127225,
-    "vph": 5619
+    "t": "न्यू आदिवासी सॉन्ग | चने की पत्ती चने में रह गई #shorts #adivasisong #gondisongs #newyear #cgsong",
+    "ch": "Dark Night 11",
+    "u": "https://www.youtube.com/watch?v=wFuE0YRvjBM",
+    "ts": "2027-01-01T05:19:54Z",
+    "v": 84408,
+    "vph": 6132
    },
    {
     "t": "💃 Adivasi Christmas Dance Celebration #Christmas #dance #adivasi #ytshorts #yt #christmasdance #b",
     "ch": "Only Jesus Lives",
     "u": "https://www.youtube.com/watch?v=RBzffFCu1Cw",
     "ts": "2027-01-01T02:29:10Z",
-    "v": 48251,
-    "vph": 5258
+    "v": 99300,
+    "vph": 5978
    },
    {
-    "t": "ब्राह्मण NOTA दबाएगा, BJP को वोट नहीं देगा? आरक्षण ले डूबेगा योगी सरकार! | बड़ा सवाल Garima singh l",
-    "ch": "GARIMA SINGH",
-    "u": "https://www.youtube.com/watch?v=8DvRroxAAPk",
-    "ts": "2026-12-31T15:57:45Z",
-    "v": 73156,
-    "vph": 3713
+    "t": "#आदिवासी",
+    "ch": "Mukesh Solanki..Ms...",
+    "u": "https://www.youtube.com/watch?v=WnKvxu3FZAk",
+    "ts": "2027-01-01T04:34:07Z",
+    "v": 82179,
+    "vph": 5657
    },
    {
-    "t": "100 साल बाद खुद भीमराव अंबेडकर ने इस मिट्टी को क्यों चूमा? 🙏🔥 |1 January 1927#oshoquotes#भीमकोरेगांव",
-    "ch": "KD HINDI GK ",
-    "u": "https://www.youtube.com/watch?v=lt997SWY7wE",
-    "ts": "2027-01-01T08:30:07Z",
-    "v": 11294,
-    "vph": 3572
+    "t": "दलितों के रोंगटे खड़े कर देगा ये भाषण इसलिए बनते हैं दलित छात्र मनुवाद का शिकार Bahujan Dastak Tv",
+    "ch": "BAHUJAN DASTAK TV",
+    "u": "https://www.youtube.com/watch?v=XAKEvFyPzOQ",
+    "ts": "2027-01-01T18:35:07Z",
+    "v": 4631,
+    "vph": 4631
    },
    {
-    "t": "आदिवासी नाटक लाइव है!",
-    "ch": "आदिवासी नाटक",
-    "u": "https://www.youtube.com/watch?v=RcMPyp110Ec",
-    "ts": "2026-12-31T21:24:26Z",
-    "v": 48610,
-    "vph": 3410
+    "t": "🙏 हम आदिवासी रे ❤️ jay johar #shorts",
+    "ch": "Azai studios, Jay Chhattisgarh, jay Johar ",
+    "u": "https://www.youtube.com/watch?v=BBEPOl3loJI",
+    "ts": "2027-01-01T05:30:02Z",
+    "v": 60459,
+    "vph": 4447
    },
    {
-    "t": "IYC Chootiya remark on Himanta Biswa Sharma - Rahul Gandhi | Reservation | Caste | Deva's Update 581",
-    "ch": "AranSei",
-    "u": "https://www.youtube.com/watch?v=zIN0v8KIVyc",
-    "ts": "2027-01-01T02:30:29Z",
-    "v": 27467,
-    "vph": 3000
+    "t": "Sweta Singh: 2027 में बड़ी चुनौतियां! | Women Reservation | AI Revolution | Election 2027 | CM Yogi",
+    "ch": "Aaj Tak",
+    "u": "https://www.youtube.com/watch?v=uGHpNq4w7Oc",
+    "ts": "2027-01-01T16:18:14Z",
+    "v": 11798,
+    "vph": 4225
+   },
+   {
+    "t": "भीमा कोरेगांव विजय स्तंभ पर डॉ. अंबेडकर का प्रेरणादायक संदेश #DrAmbedkar #BhimaKoregaon #Ambedkarite",
+    "ch": "BR BHIM MEDIA MP",
+    "u": "https://www.youtube.com/watch?v=ztAo-th012E",
+    "ts": "2027-01-01T04:46:19Z",
+    "v": 58561,
+    "vph": 4088
    }
   ]
  }
