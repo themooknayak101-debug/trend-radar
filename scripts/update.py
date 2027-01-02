@@ -42,6 +42,7 @@ import requests
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data.json"
 NOW = dt.datetime.now(dt.timezone.utc)
+IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 
 LOOKBACK_H = int(os.getenv("TR_LOOKBACK_HOURS", "24"))
 KEEP_AUTO_H = int(os.getenv("TR_KEEP_AUTO_HOURS", "48"))     # स्वचालित विषय कितने घंटे रहें
@@ -181,7 +182,7 @@ FAMILY = [("news18", "news18|news 18|cnn-news18"), ("etv", r"etv"), ("abp", r"\b
           ("bhaskar", "bhaskar|भास्कर|divya marathi"), ("ujala", "amar ujala|अमर उजाला"), ("ndtv", "ndtv"), ("bbc", "bbc"),
           ("toi", "times of india|navbharat ?times|नवभारत टाइम्स|maharashtra times|ei samay|samayam|economic times|times now"),
           ("ht", "hindustan times|live ?hindustan|हिन्दुस्तान|livemint|^mint$"), ("ie", "indian express|jansatta|जनसत्ता|loksatta|financial express"),
-          ("hindu", "the hindu|businessline"), ("manorama", "manorama|the week"), ("mathrubhumi", "mathrubhumi"), ("oneindia", "oneindia"),
+          ("hindu", r"the ?hindu\b|businessline"), ("manorama", "manorama|the week"), ("mathrubhumi", "mathrubhumi"), ("oneindia", "oneindia"),
           ("asianet", "asianet"), ("lokmat", "lokmat"), ("patrika", "patrika|पत्रिका"), ("dd", "dd news|doordarshan|akashvani|newsonair")]
 FAMILY = [(k, re.compile(v, re.I)) for k, v in FAMILY]
 SOCIAL = re.compile(r"facebook|youtube|instagram|twitter|x\.com|reddit|sharechat|threads", re.I)
@@ -198,7 +199,8 @@ def iso(t):
 
 def parse_iso(s):
     try:
-        return dt.datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        t = dt.datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+        return t if t.tzinfo else t.replace(tzinfo=IST)   # टाइमज़ोन न लिखा हो तो भारतीय समय
     except Exception:
         return NOW
 
@@ -281,7 +283,13 @@ def m_cat(hi, orig, lang):
 
 
 def family(src):
-    return next((k for k, rx in FAMILY if rx.search(src)), re.sub(r"\W|\.(com|in|co|org|news)$", "", src.lower()))
+    hit = next((k for k, rx in FAMILY if rx.search(src)), None)
+    if hit:
+        return hit
+    # “Scroll” और “Scroll.in”, “The Print” और “ThePrint” एक ही प्रकाशन
+    name = re.sub(r"^www\.|(\.(com|in|co|org|net|news))+$", "", src.lower().strip())
+    name = re.sub(r"\W", "", name)
+    return re.sub(r"^the(?=\w{3})", "", name)
 
 
 def outlets(rows):
@@ -533,8 +541,13 @@ class Translator:
         if src == "hi":
             return text
         key = hashlib.md5((src + "|" + text).encode()).hexdigest()[:16]
-        if key in self.cache:
-            return self.cache[key] if readable(self.cache[key]) else None
+        old, tries = self.cache.get(key), 0
+        if old:
+            if readable(old):
+                return old
+            tries = int(old[1]) if re.match(r"✗\d ", old) else 1
+            if tries >= 3:   # तीन बार ख़राब अनुवाद: मुफ़्त सीमा और ख़र्च न करो
+                return None
         if peek or not TRANSLATE or self.down or self.budget <= 0:
             return None
         params = {"q": text[:450], "langpair": f"{src}|hi"}
@@ -551,8 +564,9 @@ class Translator:
             return None
         self.budget -= 1
         self.used += 1
-        self.cache[key] = t
-        return t if readable(t) else None
+        ok = readable(t)
+        self.cache[key] = t if ok else f"✗{tries + 1} {t}"
+        return t if ok else None
 
 
 # ---------- विषय बनाना ----------
@@ -570,8 +584,8 @@ def clusters_of(cands):
         have = {c["url"] for c in cl["items"]}
         for c in list(cl["items"]):
             for x in c.pop("rel", []):
-                # Google का समूह कभी अलग पहलू भी जोड़ देता है: कम-से-कम एक ख़ास शब्द साझा हो
-                if x["url"] not in have and x["title"] and x["source"] and toks(x["title"]) & cl["tk"]:
+                # Google का समूह कभी अलग ख़बर भी जोड़ देता है: कम-से-कम दो ख़ास शब्द साझा हों
+                if x["url"] not in have and x["title"] and x["source"] and len(toks(x["title"]) & cl["tk"]) >= 2:
                     have.add(x["url"])
                     cl["items"].append(x)
     return cls
@@ -816,8 +830,35 @@ def save(d):
     tmp.replace(DATA)
 
 
+def tidy(d):
+    """हाथ से डाले गए data.json की गड़बड़ियाँ सुधारो, ताकि एक ग़लत विषय सारे अपडेट न रोके।"""
+    for m in ("p", "m"):
+        out, seen = [], set()
+        for it in d.get(m) or []:
+            why = ""
+            if not isinstance(it, dict) or not it.get("id") or not it.get("t"):
+                why = "id या शीर्षक नहीं"
+            elif it["id"] in seen:
+                why = "दोहराया गया id"
+            else:
+                src = [list(s) for s in it.get("src") or [] if isinstance(s, (list, tuple)) and len(s) >= 3]
+                for s in src:
+                    s[2] = re.sub(r"^http://", "https://", str(s[2]).strip())
+                it["src"] = [s + ["hi"] if len(s) == 3 else s for s in src if s[2].startswith("https://")]
+                if not it["src"]:
+                    why = "कोई सही स्रोत-लिंक नहीं"
+            if why:
+                print(f"  विषय छोड़ा गया ({why}): {str(it)[:100]}", file=sys.stderr)
+                continue
+            it["ts"] = iso(min(parse_iso(it.get("ts")), NOW))
+            seen.add(it["id"])
+            out.append(it)
+        d[m] = out
+    return d
+
+
 def main():
-    prev = json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {"p": [], "m": []}
+    prev = tidy(json.loads(DATA.read_text(encoding="utf-8")) if DATA.exists() else {"p": [], "m": []})
     tr = Translator(prev.get("tx", {}))
     trends, checks = google_trends(), fact_checks()
     print(f"Google Trends: {len(trends)} सर्च, फ़ैक्ट-चेक: {len(checks)}")

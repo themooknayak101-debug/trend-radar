@@ -1022,13 +1022,13 @@ function head(){
  document.body.dataset.mode=mode;document.querySelector('meta[name=theme-color]').content=mode==='m'?'#304862':'#c20d2a';
  $('#ttl').textContent=H[mode].ttl;$('#sub').textContent=H[mode].sub;
  $('#mP').setAttribute('aria-pressed',mode==='p');$('#mM').setAttribute('aria-pressed',mode==='m');
- const cats=[...new Set(all().map(i=>i.c))];
+ const cats=[...new Set(all().map(i=>i.c))],ls2=[...new Set(all().flatMap(i=>i.l))];
+ /* इस अकाउंट में जो श्रेणी या भाषा है ही नहीं, उसका फ़िल्टर न अटके */
+ if(cat&&!cats.includes(cat))cat='';if(lng&&lng!=='rg'&&!ls2.includes(lng))lng='';
  $('#cat').innerHTML='<option value="">सभी श्रेणियाँ</option>'+cats.map(c=>`<option ${c===cat?'selected':''}>${esc(c)}</option>`).join('');
- if(cat&&!cats.includes(cat))cat='';
- const ls2=[...new Set(all().flatMap(i=>i.l))];
  $('#lng').innerHTML='<option value="">सभी भाषाओं के स्रोत</option><option value="rg"'+(lng==='rg'?' selected':'')+'>सिर्फ़ क्षेत्रीय भाषाएँ</option>'+Object.keys(LN).filter(k=>ls2.includes(k)).map(k=>`<option value="${k}" ${k===lng?'selected':''}>${LN[k]} (${all().filter(i=>i.l.includes(k)).length})</option>`).join('');
  const nl=new Set(D.p.concat(D.m).flatMap(i=>i.l)).size;
- $('#lcount').textContent=nl+' भाषाओं के स्रोत';
+ $('#lcount').textContent=nl?nl+' भाषाओं के स्रोत':'';
 }
 function tick(){
  const now=new Date();
@@ -1036,9 +1036,10 @@ function tick(){
  const m=Math.max(0,Math.round((now-Date.parse(SCAN))/6e4));
  const st=$('#stale');$('#off').style.display=offline?'block':'none';
  if(live&&m>360){st.style.display='block';st.textContent='पिछले '+Math.round(m/60)+' घंटे से कोई नया ट्रेंड नहीं जुड़ा — अगर यह लंबे समय तक रहे तो GitHub के Actions टैब में अपडेट-जॉब देखें।'}
+ else if(booted&&!live&&!D.p.length&&!D.m.length){st.style.display='block';st.textContent='ताज़ा ट्रेंड नहीं आ सके। इंटरनेट जाँचें और “अभी जाँचें” दबाएँ।'}
  else if(booted&&!live&&m>180){st.style.display='block';st.textContent='डेटा '+Math.round(m/60)+' घंटे पुराना है — नए ट्रेंड के लिए Claude से कहें: “ट्रेंड रडार रिफ्रेश करो”।'}else if(HL&&HL.ok<HL.all*.7){st.style.display='block';st.textContent='पिछले स्कैन में कई फ़ीड नहीं मिलीं, इसलिए कुछ नई ख़बरें छूटी हो सकती हैं।'}else st.style.display='none';
  const ck=HL?Math.max(0,Math.round((now-Date.parse(HL.at))/6e4)):m,ag=x=>x<1?'अभी-अभी':x<60?x+' मिनट पहले':Math.round(x/60)+' घंटे पहले';
- $('#arS').textContent=!booted&&!live?'ताज़ा ख़बरें लोड हो रही हैं…':live?`आख़िरी स्कैन ${ag(ck)}`+(HL?`: ${HL.all} में से ${HL.ok} फ़ीड मिलीं${HL.gt?', Google Trends भी':', Google Trends नहीं मिला'}`:'')+'। यह पेज हर 2 मिनट ख़ुद जाँचता है।':'लाइव डेटा नहीं मिला। दिखाया गया डेटा '+fmtT(new Date(SCAN))+' का है।';
+ $('#arS').textContent=!booted&&!live?'ताज़ा ख़बरें लोड हो रही हैं…':live?`आख़िरी स्कैन ${ag(ck)}`+(HL?`: ${HL.all} में से ${HL.ok} फ़ीड मिलीं${HL.gt?', Google Trends भी':', Google Trends नहीं मिला'}`:'')+'। यह पेज हर 2 मिनट ख़ुद जाँचता है।':!D.p.length&&!D.m.length?'लाइव डेटा नहीं मिला। यह पेज हर 2 मिनट फिर कोशिश करेगा।':'लाइव डेटा नहीं मिला। दिखाया गया डेटा '+fmtT(new Date(SCAN))+' का है।';
 }
 function wins(){
  const p=pool(),act=!!(cat||lng||qq),on=fltOn||act;
@@ -1063,14 +1064,14 @@ function radar(top){
  const cn={};L.forEach(i=>cn[i.c]=(cn[i.c]||0)+1);
  const names=Object.keys(cn).sort((a,b)=>cn[b]-cn[a]),K=names.slice(0,names.length>(sm?5:7)?(sm?4:6):7);if(names.length>K.length)K.push('अन्य');
  /* बड़ी श्रेणियाँ बीच में, छोटी किनारों पर; चौड़ाई विषयों की संख्या से */
- const ord=[];K.forEach((k,i)=>i%2?ord.push(k):ord.unshift(k));
+ const LB=[],ord=[];K.forEach((k,i)=>i%2?ord.push(k):ord.unshift(k));
  const num=k=>k==='अन्य'?L.filter(i=>!K.includes(i.c)).length+(cn[k]||0):cn[k],wt=ord.map(k=>1.6+Math.sqrt(num(k))),tot=wt.reduce((a,b)=>a+b,0)||1;
  let at=0;const S={};ord.forEach((k,i)=>{const w=wt[i]/tot*Math.PI;S[k]=[at,at+w];at+=w});
  const arc=q=>`M${cx-q} ${cy}A${q} ${q} 0 0 1 ${cx+q} ${cy}`;
  let g=[1,6].map(h=>`<path class="rg" d="${arc(rad(h))}"/>`).join('')+`<path class="rg" d="${arc(R)}"/><path class="rg" d="M${cx-R} ${cy}H${cx+R}"/>`;
  g+=(me&&sm?[[24,'1 दिन+']]:[[1,'1 घंटा'],[6,'6 घंटे'],[24,'1 दिन+']]).map(([h,t])=>`<text x="${cx+(h===24?R:rad(h))}" y="${cy+19}" text-anchor="middle">${t}</text>`).join('')+(me&&!sm?"":`<text x="${me?cx-rad(1):cx}" y="${cy+19}" text-anchor="middle">${me?"1 घंटा":"अभी"}</text>`);
- for(const k of ord){const [a,b]=S[k],m=(a+b)/2,[x0,y]=pt(m,R+12),c=Math.cos(m),lw=k.length*(sm?6.2:7),x=c>.35?Math.max(lw,x0):c<-.35?Math.min(W-lw,x0):x0;if(a>0){const p=pt(a,me?r0:R*.17),q=pt(a,R);g+=`<path class="rs" d="M${p}L${q}"/>`}g+=`<text x="${x}" y="${y+(Math.abs(c)<.35?-2:4)}" text-anchor="${c>.35?'end':c<-.35?'start':'middle'}">${esc(k)}</text>`}
- const pw=r0*1.74,ph=pw*PH,P=me?[[cx+pw*.02,cy-ph*.62,pw*.27],[cx,cy-r0*.2,r0*.98]]:[];let bl='';
+ for(const k of ord){const [a,b]=S[k],m=(a+b)/2,[x0,y]=pt(m,R+12),c=Math.cos(m),lw=k.length*(sm?6.2:7),x=c>.35?Math.max(lw,x0):c<-.35?Math.min(W-lw,x0):x0;if(a>0){const p=pt(a,me?r0:R*.17),q=pt(a,R);g+=`<path class="rs" d="M${p}L${q}"/>`}for(let d=5;d<lw;d+=9)LB.push([c>.35?x-d:c<-.35?x+d:x-lw/2+d,y,7]);g+=`<text x="${x}" y="${y+(Math.abs(c)<.35?-2:4)}" text-anchor="${c>.35?'end':c<-.35?'start':'middle'}">${esc(k)}</text>`}
+ const pw=r0*1.74,ph=pw*PH,P=me?[[cx+pw*.02,cy-ph*.62,pw*.27],[cx,cy-r0*.2,r0*.98]]:[];P.push(...LB); /* बिंदु श्रेणी के नाम पर न चढ़ें */let bl='';
  for(const it of L){
   const n=rank.get(it.id),rr=n?14:4+Math.max(0,score(it)-50)/9,[a,b]=S[K.includes(it.c)?it.c:'अन्य']||[0,Math.PI],q0=Math.max(me?r0+rr:R*.1,rad(hrs(it)));
   let best=null;
@@ -1098,7 +1099,7 @@ function render(){
  const wl=W.find(w=>w[0]===win)[1];
  $('#bestH').textContent=(win==='all'?'अभी के टॉप 5':'पिछले '+wl+' के टॉप 5');
  $('#bestL').textContent=inw.length<5&&win!=='all'?`इस समय-सीमा में ${inw.length} सत्यापित अपडेट मिले; बाक़ी जगहें सबसे क़रीबी ट्रेंड से भरी हैं।`:'किसी भी विषय पर क्लिक करें — कैप्शन, हुक, स्क्रिप्ट और स्रोत खुल जाएँगे।';
- $('#top5').innerHTML=top.length?card(top[0][0],0,top[0][1])+'<div class="rest">'+top.slice(1).map(([it,o],i)=>card(it,i+1,o)).join('')+'</div>':'<div class="empty">इस खोज या श्रेणी में कोई विषय नहीं मिला। फ़िल्टर हटाकर देखें।</div>';
+ $('#top5').innerHTML=top.length?card(top[0][0],0,top[0][1])+'<div class="rest">'+top.slice(1).map(([it,o],i)=>card(it,i+1,o)).join('')+'</div>':`<div class="empty">${all().length?'इस खोज या श्रेणी में कोई विषय नहीं मिला। फ़िल्टर हटाकर देखें।':'अभी कोई ट्रेंड लोड नहीं हुआ।'}</div>`;
  radar(top);
  const sv=saved.filter(i=>!qq||hay(i).includes(qq)),V={all:inw,rise:inw.filter(rising),sure:inw.filter(i=>i.n>=3),watch:inw.filter(i=>hits(i).length),saved:sv,nu:D.p.concat(D.m).filter(i=>i.nu)};
  $('#views').innerHTML=[['all','सभी'],['nu','नए'],['sure','3+ प्रकाशन'],['rise','बढ़ रहे'],['watch','मेरे शब्द'],['saved','सेव किए']].map(v=>`<button class="chip" data-v="${v[0]}" aria-pressed="${v[0]===view}">${v[1]}<em>${V[v[0]].length}</em></button>`).join('');
@@ -1503,7 +1504,7 @@ $('#chk').addEventListener('click',()=>pull(true));
 try{if(window.Notification&&Notification.permission==='default')$('#ntf').hidden=false}catch(e){}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){unbadge();if(Date.now()>nextAt-POLL+30000)pull(false)}});
 /* लाइव साइट पर ताज़ा डेटा आने तक ढाँचा दिखाओ, पुराना अंदरूनी डेटा नहीं */
-if(/^http/.test(location.protocol)&&!window.claude){head();$('#top5').innerHTML='<div class="sk big"></div><div>'+'<div class="sk"></div>'.repeat(4)+'</div>';renderQ()}else render();
+if(/^http/.test(location.protocol)&&!window.claude){for(const q of queue)if(!q.it)q.it=find(q.id);D={p:[],m:[]};head();$('#top5').innerHTML='<div class="sk big"></div><div>'+'<div class="sk"></div>'.repeat(4)+'</div>';renderQ()}else render();
 tick();
 if('serviceWorker' in navigator&&!window.claude&&window.top===window){navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{reg0=r;swCfg();unpush()}).catch(()=>{});navigator.serviceWorker.addEventListener('message',e=>{const d=e.data||{};if(d.open&&find(d.open)){open(d.open);return}pull(false).then(()=>{if(d.fresh&&d.fresh.length)showFresh(d.fresh);else if(d.open)open(d.open)})})}
 unbadge();
