@@ -1,6 +1,759 @@
 {
- "scan": "2027-01-02T00:42:11Z",
+ "scan": "2027-01-02T07:15:47Z",
  "p": [
+  {
+   "id": "a6a9879f0fd",
+   "auto": 1,
+   "c": "अर्थव्यवस्था",
+   "ts": "2027-01-02T06:17:09Z",
+   "l": [
+    "hi"
+   ],
+   "t": "Maruti WagonR facelift: 33KM माइलेज, बड़ी तैयारी में मारुति, बदल जाएगी लोगों की पसंदीदा कार",
+   "s": "AajTak (हिंदी) की रिपोर्ट के मुताबिक: Maruti WagonR facelift: 33KM माइलेज, बड़ी तैयारी में मारुति, बदल जाएगी लोगों की पसंदीदा कार। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Maruti WagonR facelift: 33KM माइलेज,…",
+   "en": "",
+   "keys": [
+    "अर्थव्यवस्था",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Maruti WagonR facelift: 33KM माइलेज, बड़ी तैयारी में…",
+    "अर्थव्यवस्था से जुड़ी बड़ी ख़बर — Maruti WagonR facelift: 33KM माइलेज, बड़ी तैयारी में…",
+    "Maruti WagonR facelift: 33KM माइलेज, बड़ी तैयारी में… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "AajTak: Maruti WagonR facelift: 33KM माइलेज, बड़ी तैयारी में मारुति, बदल जाएगी लोगों की पसंदीदा कार",
+    "Jagran: Maruti Suzuki Wagon R Facelift अगले महीने हो सकती है पेश, अंडरबॉडी CNG टैंक और बड़ी टचस्क्रीन भी",
+    "MotorOctane: मारुति फ्रॉन्क्स फेसलिफ्ट (Maruti Fronx Facelift) लॉन्च डेट, कीमत, फीचर्स"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Economy",
+    "#Business",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Maruti WagonR…",
+    "अर्थव्यवस्था"
+   ],
+   "fmt": "आँकड़ों/चार्ट के साथ 30 सेकंड का एक्सप्लेनर",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdEFzUjhLNVdDTDVRZTd3U01IMWw4bUhxcmNUeWM1QWN2Vk5ReGxZQTZhZjM2YzNrSG9IOXZ0SEc2THpvUEFlV0tiV3ozVWpOdU1sOHZJX1BObXd3NDliWTc5Q1Q3N2JfaDA5cXRpNEdLc1hSRkJmb3ZpYmRvZDVzNDB4TXRFUG1QVmFpb01HODA3LTE0YnZhZTQ2UDZCVGxLN09EazVMcTFHTFpka2R0UlM1dGNhcHZ4b0xFXzVyWHc2UHh5NHpqbWRUZFhlMVVw0gHWAUFVX3lxTFBfeE1KZmY5UUNadDYwTENVN083SmlnVnVLRlNrME1uaDFQSDhCazNIUTFQUTNjSllyUzZHU2NydmhPOFNPVVF5bVZTU1lheWlER3pQNVFyNUVxdmlScDNHV2I1WjQ4WlFNcjBTbFRpWDRnVE1ZdEZKY1pReHFjYUoxUFhOS1JkQ20wM0wwSG8zdWIxci1wNk9KcXctckZkczR1cEM0YmhSaWkzUFM2SnJROTRTeS1QOV9qWElTMHFLN1pKWHJjMVVISjhjVERPMzB6bFM1b1E?oc=5",
+     "hi",
+     "Maruti WagonR facelift: 33KM माइलेज, बड़ी तैयारी में मारुति, बदल जाएगी लोगों की पसंदीदा कार"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUE96S29vdG9CQmF4bnQxVXJkS2xuVUNzSllXeTJJdXh5WFJhZ243eUw4c09iTDEwcjBEaTdvTWIwVjRUWkVzVUEwaDF0U1J2SWstNm0zNXJwY2lncGc4WUY1U2JneWZzVnl2TUlKTFFDQlplTFl3Z29OTTh3WXY2eG9HbG1sNC1DYUwyVnhWNmRyV3JnMG1mbWFwb29Uak85TFFIVWd1bllrY1BKVHZSMGIyX1J1Ml82R1BzdFZvMkU1RUkzNU5hd3l2ZXFydDNTZ3JXeEpSLUxKUXpKLUlNd3d3TmZ2bkE?oc=5",
+     "hi",
+     "Maruti Suzuki Wagon R Facelift अगले महीने हो सकती है पेश, अंडरबॉडी CNG टैंक और बड़ी टचस्क्रीन भी"
+    ],
+    [
+     "news",
+     "MotorOctane",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KblRIbHAzU3l0Tkk5Sy0tX3FBMXJwRmJYMTJNNGZEeTViNndDSjg2SU1HRngzd2szUUZVdi1yN2E0LXFCYVIyeUctNmpWNkJPRVVjeFU0czc0WlF4?oc=5",
+     "hi",
+     "मारुति फ्रॉन्क्स फेसलिफ्ट (Maruti Fronx Facelift) लॉन्च डेट, कीमत, फीचर्स"
+    ],
+    [
+     "news",
+     "Hindustan",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWlBTTJ1Z0h3MWJLYTRZUGlZM2dValpMUlJKc2JfSGtUR2xFcGQwazllOG52czkwYjdZMlNESldnOXYxNzJIbUNTX3RsLW8yWkMwazJwUElYTWxkSWJ1cExjdnIxYkVGS29qM0FUMFZoQV9qTlRfdUFiaUpRMWtlZ04tb3F3dS1EWFlhdEZteWtVejFLX2NLRUxJRG8zUnZfR25WUlJxNzhsek5Q?oc=5",
+     "hi",
+     "बड़े बदलावों के साथ आ रही नई मारुति वैगनआर, टेस्टिंग के दौरान हुई स्पॉट; जानिए कब होगी लॉन्च, Auto Hindi News - हिन्दुस्तान"
+    ],
+    [
+     "news",
+     "Navbharat Live",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZll0VUktTXlWdlRQQU50T0t2ekc1V1dTZzM5SU1oZlN2MFl6TU5IaURQTk0wa2NnbU5OMjlkRkU3cGhjbXZicHZXRWZmV3g5TVZUSm9UV2ZCdDVsRWh4dHREVXpYbmNjOWRIcVFZOG03dTB0SE9MclkwTjNuVl9ndmlBQi1qNzNGYzlXZE9MbWRFcEtnVWdxOU55ajhWOGZ0dmsxRm5iV0NHb2NadUZ2b2x30gG_AUFVX3lxTE4yQzB4VEpYZmlXdmY2WWxnTnpMZkRGM3htOGhvSXNCMkVIc1JrV1UxWkI5UkItejhsM3hhM25vb2thM3p6MVpYendrWTMxbHR6cUFiZFY0Q1J5LVdkRWlIV2xYWWFjNWNmcV9ZTzJVVkRGamhxMU01eThta25vR21MU1BjOURMRXRnOW5xc1FEVEdsdnphOVR6aEcwb1ZOZDV0eGk4YjF4NGdiNEt3LXo1cmItVG5SemRCbnVrVlEw?oc=5",
+     "hi",
+     "Maruti Fronx Hybrid: 2027 में आ सकती है नई SUV, सीरीज-हाइब्रिड इंजन से मिलेगा ज्यादा माइलेज?"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "aee2591f7d4",
+   "auto": 1,
+   "c": "टेक्नोलॉजी",
+   "ts": "2027-01-02T05:54:50Z",
+   "l": [
+    "hi"
+   ],
+   "t": "Android 18 में आएगा 'Fast Switch' फीचर, एक नंबर दो फोन पर - Tap to know more",
+   "s": "Inshorts (हिंदी) की रिपोर्ट के मुताबिक: Android 18 में आएगा 'Fast Switch' फीचर, एक नंबर दो फोन पर - Tap to know more। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Android 18 में आएगा 'Fast Switch'…",
+   "en": "",
+   "keys": [
+    "टेक्नोलॉजी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Android 18 में आएगा 'Fast Switch' फीचर, एक नंबर दो फोन पर…",
+    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — Android 18 में आएगा 'Fast Switch' फीचर, एक नंबर दो फोन पर…",
+    "Android 18 में आएगा 'Fast Switch' फीचर, एक नंबर दो फोन पर… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Inshorts: Android 18 में आएगा 'Fast Switch' फीचर, एक नंबर दो फोन पर - Tap to know more",
+    "Amar Ujala: दो मोबाइल पर चलेगा एक सिम: एंड्रॉयड पर फास्ट स्विच लाने की तैयारी में गूगल, क्या है ये फीचर और कैसे करेगा काम?",
+    "Times Now Navbharat: Google ला रहा है कमाल का फीचर! अब एक ही नंबर से चला सकेंगे दो स्मार्टफोन, जानें कैसे करेगा काम"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#Tech",
+    "#AI",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Android 18 में आएगा…",
+    "टेक्नोलॉजी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Inshorts",
+     "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNbjNzYWJNYk9qMnZjTnVYRVpJQUFUVXpTODF3SFYyb21JZGk1Z01tVGxrSGVVZmJPdWVtdXNBUnRBcHJjMk02MG9rR0FrclBzeXMxNFpqeU1lUklfZ0N5VjJZd3BwRnBNQS0tbGQwU1RfU054Y0R1T2Z6UVVQNWJFSy0yZzhfMmtJYUZmckM2dEh4ZXptNm40czVnMkZwbE9iMXRwVGt5ZFMxYWdmdlk1Tnc3Ukl5a0E5R3IwME00V3NhZ3J4YkU2N0haUXR0dzBQNUdPeVdYVHFhaTBDQ0RZSzRuSjVZc3dRNTU2dS1nVUthR29JMGU2dGhuVi1nQUMzSW1lWEk4SzZ5b0N1YklqT25sa2RDclpFdEo4S3hrbHdSSEhPR080VHRwV0d6bVFFNFE4dk9RZnp2LXVBNzlodmkxNTkxY0xvNXE2ZngtdTNLVER1bUxF0gHcAkFVX3lxTE5NR1hveW81YXZGNk11TTlhWFRwcXRERU1NekFHakl4NHlaRzFFSkduVTBPNDczSmdpOXpWOUdscGpUWk53M19ZX2NwZGJsTGxsVi1NaTRzQkczQ2R2TkliOWF4MkRiNzh0NFY1SGpreTR5WFpsUHVuYmxWcVUxYkRXX2NOSWhlWUFtNkFrSmZjQ0ZxZV95TnVhZGJMY1VQbmxpeVltT3pVcy00YXdiOWJUdlJDNVAwUVVTTFRsa3dYQ2FWODllNjlVYkVJZUJCYkl5MHBsNDFrLWxnN0RZNFVFTjBWR3NDQUtLYTlPY2twVVVjelNvSXdrclp6R1l4c2hpank2UnF3aWZUWEd3YjlzYXpORmVVMjB1dlVIa1RIU24yMW16LW15Y084SU9NYm95Zk9MdTA2OGN6RlRNOTVDYkRsZkREeTczOXdTSDdhT2Y2SXZaM0dBWXdjRA?oc=5",
+     "hi",
+     "Android 18 में आएगा 'Fast Switch' फीचर, एक नंबर दो फोन पर - Tap to know more"
+    ],
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXNhZ0FYaFVOT0dVQk5VdHdnVmVseEdaRW5FUkFwQXFOMEs4NnFab3psSVdGdVdEcDlJZGRlNE1BTnItMEdDZUItVE5xOVlsV3NqNGdmQU5YU1hwVTh2a05hLTFIZ0pfLWNrQkZJUUNQTF9qUkNqaVpaWXJFT21mbTV1cklGdWhsbVlYUndRS09UQXdvaUJ4ZU5RX202OHJrT2xMU29hTzRKLUJ5bG4yU3c0S3Y1cUVPUDNrWmNDWWcyUVFS?oc=5",
+     "hi",
+     "दो मोबाइल पर चलेगा एक सिम: एंड्रॉयड पर फास्ट स्विच लाने की तैयारी में गूगल, क्या है ये फीचर और कैसे करेगा काम?"
+    ],
+    [
+     "news",
+     "Times Now Navbharat",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVncwaHFXZkF0elRUdy1ENklRaFJHZkxkazVOX0FLeTh6U1c3enJhN3ItR3k3Ym9yVE12NkI2OEE3TmVJTUYyUnJFMmpRNXFtS0xFQUQtc3NCdTlrOWthNDAzaGszaE5jd28zeTlyMFBqbTh0bjZDYU5VclQ0MjN2cXZnXzlZUkhPUldPUkl1RGpXb2ZES3htV2JGWnZHREduMkZOZmtuODhyWDBIOWVvRUF4T19qNURwQVdfWDdiRjR1Rk01WURMTE5fONIB0AFBVV95cUxQTFNxZTk1eldKd0lVbDJEdnFZWXNGMHhlZFpMNHRDX3dXWmM0RzJtdzFPQ3FISWFMbEl6ajZaTzJzUmQ5Y2NwYVNwbXpsNnpfNzN6djZnemF4aXJvQl91enFuZW8yYjdtVzNMeWJLNHIwYXRncUh1VmtKeGJzcHM3a2N2NGNUSHl3azdKbWxZOUtfdFpEMEg5WHdQRlNkWlozTkx5T2p5RmQ3bXhVZEF3ei1qUUozNjQwcnJKdnYyRHBhcWhFNUZ1U2lsdExDUmxS?oc=5",
+     "hi",
+     "Google ला रहा है कमाल का फीचर! अब एक ही नंबर से चला सकेंगे दो स्मार्टफोन, जानें कैसे करेगा काम"
+    ],
+    [
+     "news",
+     "Gadgets 360 Hindi",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUjJfMXBMejFNMTdHRlJKcnJrMk1pUzZDeHNvb3liVjNIY2QtWnZhOVBCWTNTZFd5QXp1aEM4d2RrNHlmbXlDdm90VFJhSnpZV1RZa3lPaUhWMWU1V1V3OGxCb2JXdTZycTBxVmJ3RlU5UmI1M0xDWEhwQ2kyc0xIQi1zam9QekJWQjlzQmNpaXR3Qm9wa25FLU0yUWFjQlc2NU5rNXctUS1EcXExemxCNHc4TE0xS2ZZTVdXdnVIUDFqMTJSY082c0ppd9IB0wFBVV95cUxPR3ZvWXdBYklpTjNvTlpENTlESGZWRXdLaHA4eW1WdzduY3QxdExUc1pTMWtjczZGZEx1a2FqenNuVG5HNG5WM2lfMGxqR1NjZkhrMzR6OUE2NGtfQ2ZxXzdPUWlpRXo3SVhDOGN4enFtMmx1Njk2dkFueFBHb1UzS3d5TWVfQTA1OXpMTWFkS0JwMmdubkJJLUZnMHRJUGJnMVFQNjNFMkRSWW5LbHZHQndBaC1TTTRHNE9YWjA2dEhrakY2RE84MDlQV3p4Y1JMd2t3?oc=5",
+     "hi",
+     "Google ला रहा नया फीचर, एक ही नम्बर से चलेंगे दो फोन! जानें कैसे"
+    ],
+    [
+     "news",
+     "News18 Hindi",
+     "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQS0RQRHE3ZGtPdThuYndSSlBsZTFJbDR3X0c2N0ZJdDFpZDBEbk4tTmhMOGU4dTA3SHRFMU5iYnBIRFp3LTNqUkUzSzk5dXYzc2NfbEJNOWowMVRneFBwUGpCZXF5SzNCQmlYQ0Fsc1FBTmlFdWJ0UWlaMnY5bzF2akppVldIXzZ1cVotWHd3UEZHWlB0Q1dpTlBNTnpVZ1A2SVhmZkpRZEtVbmpUWDE5dzA3MlZYYTJTUnpfd0gxN3VuYWJTOWswVXVieG5ZY2FpTFF4cWpaUzA5WTM0WHNyYTB6N2NpTVE0TjBWcjZIQQ?oc=5",
+     "hi",
+     "दो स्मार्टफोन में एक ही नंबर इस्तेमाल करना होगा आसान, Android 18 के इस फीचर की चर्चा तेज"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a0221031628",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2027-01-02T05:31:26Z",
+   "l": [
+    "en"
+   ],
+   "t": "JKBOSE 12th Result 2026 Live Updates: J&K results out for Winter Zone exams",
+   "s": "The Indian Express (अंग्रेज़ी) की रिपोर्ट के मुताबिक: JKBOSE 12th Result 2026 Live Updates: J&K results out for Winter Zone exams। मूल शीर्षक: “JKBOSE 12th Result 2026 Live Updates: J&K results out for Winter Zone exams”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "JKBOSE 12th Result 2026 Live Updates:…",
+   "en": "JKBOSE 12th Result 2026 Live Updates: J&K results out for Winter Zone exams",
+   "keys": [
+    "राष्ट्रीय",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: JKBOSE 12th Result 2026 Live Updates: J&K results out for…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — JKBOSE 12th Result 2026 Live Updates: J&K results out for…",
+    "JKBOSE 12th Result 2026 Live Updates: J&K results out for… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "JKBOSE 12th Result…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "The Indian Express",
+     "https://news.google.com/rss/articles/CBMirAJBVV95cUxQRnRuQzM5Q3lVRDlubjU0NFdrQjlfaFFOVXRqTDFzRXFTdUg2YVRRTGtXV1QzNVZFYVhoX0pIQktTWVlwdkl4Z3Z3dkhxYUs4Tzg2eS1HYjVJNEd1Q2YtVmlQcmw1cmdFS180V09tUFVVT1ptRS1IV1VzaHVZZndaRUdUR0pTRHB2TE1ubVFlUFQ1QlFTSXlDakR1Y2hzNmt3T2xSams3X3NXamEzSC1WeURXMUxlZDU3VUNvU29DNXhEcVdhTUxYb3hJSndLejQ3NGhuYW0xTDVYVEFfTXliOFBiTmRZR190a1V0NXBpODN6ZWZwb1Y3V1VaaVN1VEV4YnEtWXBpRzY1eGZUQndTMDVodlB4NUpiRTlhaFg0WjVIanZMeG9qT2I1SkQ?oc=5",
+     "en",
+     "JKBOSE 12th Result 2026 Live Updates: J&K results out for Winter Zone exams"
+    ],
+    [
+     "news",
+     "Shiksha.com",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcmQ1QTZ1VnVEVFUxaXAwSGlhamswUFJUSWtDUFNOcTRuWGdHZ1dGVEJYU2sxSllLSHFPdkc3X2hMUEdmMC0tZ1JuNHM4ZUx4a3NMNmNvUkNDUG1pV2NlZEN0WGxaUThSQWNxT3VzUkc5Ri1ubFE0OWh6ajRDaU01NWFVNTdjVEpXcnNuVm84NXZsZ21Na2xJ?oc=5",
+     "en",
+     "JKBOSE Class 12th Result 2026 (OUT) LIVE; Check JKBOSE 12th Result by Name through Gazette PDF & Roll Number"
+    ],
+    [
+     "news",
+     "Daily Excelsior",
+     "https://news.google.com/rss/articles/CBMifEFVX3lxTE52ZzlPcDZCd2VhZkN5MVhJbzZnM2h2cXFmakVnTFN4ZzhYQjJDNVoxVFRmWkpQMmI2RkxISFExdkZHY1lIc0xlNi15TVlyeVFLdFIzWnMwTGdIN1JQQU0wem9OUU00UGJxR2luMG8xbTFnMC1hUjFmV1pVTUHSAYABQVVfeXFMTXRuVV9wZUVzTHdoUFV2YWs3Q0hydm5MQXFHei1lTm5ObVhnRHJaUUV6UFFzVndleDNnSktpZ0V5UjF3SldFalFEYk5NdndhYjcySUxadUVTNW9kVGNCdHo2V0ljVkpPVlFNbUNmV0hRZGdqVVpWc1BEWU5zaVJfY1c?oc=5",
+     "en",
+     "JKBOSE Class 12th Class Results Declared"
+    ],
+    [
+     "news",
+     "Kashmir Life",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYzVVbzRMVldacUlGUVZYNmhlV2Z3QzFmQ2FSSi1qUGtMR0ZkMnRPRHhnNHlIVG5VTUZUVG5XWGs4UmVoUHlzcUtWWEtSTW12cjh6NmZaY1BnVHBwQ1RJVTFGbm5HeWYyOHhLWmRkeUlwVjhqUDg4U1lKVkR1cW1yQ1g5SVkxWk95dk9FUlUyWkU3MFY3Y1AtTVNmTDUtenBaeEdaVy1OWkFXZ3Mt?oc=5",
+     "en",
+     "JKBOSE Class 12 Results: Over 84 Per Cent Students Pass, Girls Outperform Boys"
+    ],
+    [
+     "news",
+     "Jagran Josh",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQb01Ha2RXWGxTRkNwRUc0TWdjR0VmR1VjYU1LSHVuTjhmVEVyUEJUUEhmdVQ1NUhiMWJQZ0pSTlFVYWlLV092S3JxdWVFQUNBNUh0MjJUSlpRc2tLSTg0R28tQXBWRURLVlZJVTJ2UVBEWkJFRHNpSG9IcjdCcUFEQTdpWGYwbTBoQm9hdzcxVXBPM2ZaV0I2Rk11WU5iWGpXVlc0RE1JNHdSdURldDEwN0ZPNGtNNWhRb1ZPRmVPdURON2ZyRENhX2pUR0w5ZzNIYVNsVWltRXNjYl9CV0lYMzl30gHoAUFVX3lxTE9nNkZfczFIMFJlckZZWFZfbGpHWmRqbnZubFEtZktIaFNnLXQ2QWdsNDExNUlYT0hqbEp0TUlBVkZEMC1Ld2ZwWm1jTktkbWFwYUpqbFZKZnZHbzJfNlN3OVloZVdrVVBuQmlUTXY5YlBkV3hsZGxGNXFSQmlhMFNaUEhLel9USHJ2czNwZ0VUT0MtZlpYb2ItdjhnbjN4QklhWnZfbktkaVdkVkMzZ3picFBLZFc3T2x0Tmh4d0V5cmowVElIVU5tRHZ3cEhQbGx0aW50WmRfVTdVeXJBbkloNlpUNzQ1UUc?oc=5",
+     "en",
+     "Jammu Kashmir Board Class 12th Winter Zone Result Out at jkbose.jk.gov.in; Download Scorecard, Direct Link Here"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "af3ceea166f",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2027-01-02T05:15:00Z",
+   "l": [
+    "en"
+   ],
+   "t": "Trump escalates US-Iran war again with fresh strikes: What it means for India",
+   "s": "The Times of India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: Trump escalates US-Iran war again with fresh strikes: What it means for India। मूल शीर्षक: “Trump escalates US-Iran war again with fresh strikes: What it means for India”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "Trump escalates US-Iran war again with…",
+   "en": "Trump escalates US-Iran war again with fresh strikes: What it means for India",
+   "keys": [
+    "राष्ट्रीय",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: Trump escalates US-Iran war again with fresh strikes: What…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — Trump escalates US-Iran war again with fresh strikes: What…",
+    "Trump escalates US-Iran war again with fresh strikes: What… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "Trump escalates…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMiswJBVV95cUxONm5JOWMwT3FzdzBaSDJaZDhfVVlPcGZKTldUYXNWakhzdEhJRzJGTnc3Zlo2dHVDNElyeTI3SXlHMGdqZ3JZWmk5RzRzTTczcWRIeFdKT1VYTlJxeWNYQm9kZ19fa0hUU0VXcTVCcVRQTWJLekcydkRSNF9NQjBWZGhGUG4tanY2ZmlHQ1N0SXNxQ2owSE8xQ0VkcTg3c1BRbjJQUGQ0Y2ZuS21OdGlMUEYtdl9Zdjg5cTRrQWdIaTNnenJYTGlhMkswMWhLV0NHbU5IWlR4Wmg4djdHUVUxX2FYZl8wekxWU2VqMGZHUWxrXzA1TUpCZVIzZVJ3WUlQRHdfMG4xajdfU0RQd2RvM0V3WEQxVndMaURBY0dsQk5GZ0JhR3ZXemFpd3dETjZDUEFN?oc=5",
+     "en",
+     "Trump escalates US-Iran war again with fresh strikes: What it means for India"
+    ],
+    [
+     "news",
+     "NDTV",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaWFYWFh6SFIwLTY0bTZ0LVZKSnRHdFZ1M3VEVU5HeUZaaWZhTEtKdlpKZnNhQXNuTnpEZ1FGTU9OMWl6N2w2WlgtVUNyTHZuOHkzUUttNndPU09XS0YwU1JjNVZZbmNCOXdPZE5lOVU2aVBOZ1NJVnBKNG5GZUpBZDlGQ1REazh5eF92LXVmTEpwXzB3RjFsQWVXVVZHdzZieXVnRVNWaDJiNnNIN3A0UzVKMNIBuwFBVV95cUxQb1pCYUc2QlEyQVduQzYtdlQ0WS1vcHlZbUhWV3RrZERuUlEyaDBWZU1WRzRPY0dUWXQ1R2FOS3hrRXVFQWRGQ3BTWGJZYmxHNlZVVmlla2xMWUNLa2pyUkx0MVRwNDEwS2ZNbDVya2xSZmVuV0ZvSmszMDRDZWxkbExMS2JDLUNzbnNBYTBJV3FLV3ZPWkZ6d0hPMUJGTmpGSDllX0NCcnF3cDlJMFljOElWS3hTdEhnWWx3?oc=5",
+     "en",
+     "Oil On The Boil: What A Surge In Crude Beyond $100 Could Mean For India"
+    ],
+    [
+     "news",
+     "Bloomberg.com",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUE5VWwxMXNldllHYXZfaHQwOVhDakpaRHpBZlIxVDJCSHVNSi1qQkdnNkxVTVBfRlpyQjdWT0JvOEMxQjhsYVZpdGVybE02R2VDOENIMnNwbi16QXlpbUl3MzFfbmNaNWYwZDBpSEt3VmdaU2o0SjhxMlJCUzdkZWZlUFZRYUI4UzhSRE9NWXljNEZtdjZJdWxnM1hQSmw0QVFrNVZfRm5fYTExYU0wWS1vbw?oc=5",
+     "en",
+     "Asian Stocks to Face Pressure, Dollar May Gain on Iran: Analysts"
+    ],
+    [
+     "news",
+     "DW.com",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFprMExZaThDVjJuMXpyTzFjd2dCQzRzM1V6cTdseUV0UFQyVW9tZ2FGUTJfQ2FaRWstOGZBVTBsQkl3M0JHRVByUFRnd1ZwRl9ybm13ZXpNeEtscWt2LVJNM0NrQWhrSUFZd1QwcUZGdzJsMjcwTlJWb3hYMncxSXFEYjU3akRBd094V3RiOEZaVFY5OThiaklGWGJPZw?oc=5",
+     "en",
+     "India news: US-Israel strikes on Iran raise concerns for India"
+    ],
+    [
+     "news",
+     "Business Standard",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPamxuWGNhb1ItaHRyU3g4M3hUSUhqeWJJcF9Wa3VoN3o4WjYyc2Z4ZVY5ZFhlbGMwRkZKUXdvOUtPQnYxOFM2YVhlM19PdklZYU1tcHR5TGhTWHJJTVVyUmRZaXpIc1cybDF6Z19xcGVUUjZjNEZjZUt0ZXVkVFU0c0lzaTJfX3NaNkZqNVhYRFcwLU1hNE4zMjR3djZKeFh1ZzlzbmZiWFlmTnVRSWdaT2I2eWl3TDFSVXpxeEo0ODZVYWJqT05ZUkpQVFFkb3Utd2c?oc=5",
+     "en",
+     "Return of the Iran war matters beyond West Asia"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "aa4a5fd3cdd",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2027-01-02T05:10:44Z",
+   "l": [
+    "hi"
+   ],
+   "t": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
+   "s": "BBC (हिंदी) की रिपोर्ट के मुताबिक: 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 7,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "'पड़ोसी देश करना चाहता है कंट्रोल',…",
+   "en": "",
+   "keys": [
+    "राष्ट्रीय",
+    "हिंदी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति…",
+    "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "BBC: 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
+    "AajTak: भारत ने बताया एयरपोर्ट से ही वापस क्यों भेजे गए थे मालदीव के राष्ट्रपति मुइज्जू के असिस्टेंट!",
+    "Navbharat Live: मुइज्जू ने फिर भारत को दिखाई आंखें, बोले- मालदीव को अपने इशारे पर चलाना चाहता है पड़ोसी देश"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "'पड़ोसी देश करना चाहता…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OYzlCbUF2MVdQeGRtQ2NoMW5udU9sY2gxQy1pR2xYdU1CUy1FSlB4cFNEX1p0MXRYV2ViejdObkhWcG5EdV94TTdLeU5WR09Tak0xVzVIbDhBOFgx0gFiQVVfeXFMT1dURUtFLS1fOEJzSFpiRzJEQW5od1BUYlYxNndVc1VwRjFvODFZQzIzNTVhZTJFeDRpY1FuYzNQZmlabU90X0xVblFvMHFKUFlMMHBCcnYwWFpwY3UxdUdSdGc?oc=5",
+     "hi",
+     "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा"
+    ],
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdC0zQzh5d3RwVmwzSFNobG9TMnJnQ0tkY2JJN3p0aUFFOUxFMFh3T2VXYldyS1FERUdHOEtjbV9zZktTazZfU3lVakZVUURWQjhJdkZ0a2x1MWdiTWRoQmxYQ2I3MkZybjM2MHdYUHhucTZhdmU2UTdzeGJobHVUZmJBV21ab3F5YkNMcGNYV2NGNUFLY1I4cVh1SHU4Tks0eGh4RDhPSGhCUVJyRHdodHI3ZEJUMlhEdjM1TEgtMklydThqdGtjMkRoMmZfU1JKNDF0MzZkNmFBWlJSbXhVUm9YaHpRM1RjcVh4MUpCaDJqQl9KbEVTM3QybzR6T0FVR05LdmNaLXExakdKcno40gGUAkFVX3lxTE1XUjVLY2JXU19jSjUwQTF6X2lHN0dKZ1FvUUJzR25CQ0I5OUpZSHNHb09Nc1NEWWctOF96YXdITjBNeFk0ME0tWVBycWpxNnZFMS1laU1Ma09hV2pqbnBoTlVMNElBbXdub0R5eGJkR3M3UGdFOGc4eFJJOS1iWkRORWx6SHZEcDh1X0xOUUNyQ182eUgzQU9GUXlaN0VhUU9MSkRCZllWTFUwMG1oQmU5ZnNVaW1XZFNyc0t0UU5Qc25ySkFReE9HVEgzRjl5UXVoYmhIR0V0eG1yVTBBNEpEYjVCcG1VOHFRal9qc1NvQWlGVXMtbHFvSjJrcHN0S0FPVTI4SDhFcE9ZZU1WdXdzdXBIUQ?oc=5",
+     "hi",
+     "भारत ने बताया एयरपोर्ट से ही वापस क्यों भेजे गए थे मालदीव के राष्ट्रपति मुइज्जू के असिस्टेंट!"
+    ],
+    [
+     "news",
+     "Navbharat Live",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2hzQkk1Y3lsdS1HdElQRWFJdXVJUVluZi1DdEdwblZocHQzaEMyYzQ4aHFSOGVodmI5b0tKbVBqbW1PTEozeGZ4WVVDZ2VxcmNzaFNXVlZsYUV0bi1jYndfQ1NDSjZpXzRBS2ZDMTZ6SWFFc2JNQU0zcEt3QnlYNGE0NGtwRHhHMUFaVlFhZm1BQ1ZNaFEtUmJqbXNGak5ZQ0VDMVdLbHFPLVYzSXp0Uzc1LTVHa3VIZ0tvNlhJWS3SAc4BQVVfeXFMTTVPbGl6eWlpc0ZRLUs4RGlCVU5TdjJnXzRTeTZSYkcxR2xMUkx3WXBxRmxhckF0RVBSdWZrV3N3bFB3ZWxoQ3RFWjVmbFVBdkJJNVNYSnBLUGUtRTlVa1FtVVpoLXdZbjF4QzRRR3FHU1Bjejd4MDN0ZnltZGw0YjdobGtBcFZFMXRhRElkbUpucFhoR0d5d0l6bGF4a19vNnVFdThYb0pfelhSN09oSjNTZXpadnlyLVJ3TzdTSTF2ekwtQzVSSHdOakR6cGc?oc=5",
+     "hi",
+     "मुइज्जू ने फिर भारत को दिखाई आंखें, बोले- मालदीव को अपने इशारे पर चलाना चाहता है पड़ोसी देश"
+    ],
+    [
+     "news",
+     "Inshorts",
+     "https://news.google.com/rss/articles/CBMisAVBVV95cUxQdDZJQUozdXdjWko1cG5idVhQMlVUMy1YUUFVMEhpLXJMZTlvVmZUSnNjdW9TRGp5Ukg5QzlKVkVmblpWWFFTQTNVQ28yRDRnRHFmTW1PMjRFeVFWLUZTS0xzN3pqUlJPLTQ4OV9iWmozb3o3UXkzNlhOWFY5a3Y3dG5XRnktekhzTFM0X3BOUk5RTDA2cU1yR1BCRElTbXluLXNxb1FnU2c0Y0h5Q1czN1Nxc29zZm1ic2pFdVRITlpjaHA4bm8yNUtXQU0tenR0cml5X0RCNFRvUmtWUXEzVW1nWVQxbUpDUGp5b1pORDA3YmdzRFVmeXRwMndDOVVjXzEwMUtmMDhacEswSVhMTmRuTFZ2bGRyTl84T29ycElLRWN5Ynp3cS0tNHBkYVZQNmpheXJHbXM4TnNldG1MdF81SUtBM2pYZWpFaHVoYUlYSjJhb3IwaEhmM2JLakdkQmJ1ZEdENng1eWUzbFFWOFV0TURRX3JRUEdXRWtIN19iOVpiZ0ctWFRHMndKbEFpQUtUN0lBUlN1TlpKSUNDaWswdkdkdTVJcjgxNE9TeE9nUUdkZXV4QmQwR1lYTGx4dm85SHpTUjVXM25hb2RqMldvU21SNjYycFY5SHdZSUc4b1JwSWNjWTdzalR1U0xKclVETG13dGtHVjNsREpzUWhmbDJ1WXRjZ3FwRF9lWEpKRUZ4T3ZsOEJtbnNsa0VHV3pzeWVjMmVudWtzbUpCSFJmT1YxSGtPSnVvajQyN2VrSVBEOHlCU2xDWkdCcE9icGtsaV9ONTV4UXo5R1Q0WXdnR3ZiWmRPdXJDNlpMaVpoZ25NZ0paMmd6dnZPc3RoOVdoLWtQUGRSSmE4bTdyUFFnU2FHX0lFc0k5LVJvYW10Z21EZEpSdV9DZ2ltRXlZ0gG2BUFVX3lxTFBLZmtMSGR6aHpDVXBBR0oyYXZwd0Z2bHVsQzZFVDN4bnRQR3QtTDAxX0hXVGFiNUhHUk02Wk03cnNocDlBQU1ERkVhNzU2d1gxSl9sNVpfMlVEMnB3RjhNVlB4dG9vdldEakp4cHNkR0NDaV9ZenV5a2JNZllja3JTWV9rWG5BUk5PLTNTVlh3a2p6cEFOTHFvNUVsSXVGWUZKVjRzLVlSZGxMQS1tWURJRksydEwxdndJWGNCVGxzTktYZzFFWVJOYnZjemJtMVd4RGZWSEdWU2hJNEtWeXhUdkp3VDJiOG0zdVIxQklGNE1ydEVCVVBkTThQZTBtdmhrTFV5VV9GdHJ5ejZ5STgwaUpqMXg4SGZxODhVa3E2V0xUS1IxUVp4Wi02ZzNpbWkzT0gxN2xaTmFyUU5jWnV1UW9STlYwV3JQM3BpWEwtUUhTalFWSENmUU1RYTJNT3lMVWFoQUJyc0RsU0lGRjltZDJRcXk1TG9Yek43ZU1BaFY5WWlaczBPYml2dnlZdjh1dWMxbk9oOEZ0VXUxeXVJczNpaGRWeXZWVE9oY2MzbHZrSWZWbnJMV3NFeGZibDBPWlNVVTlxTE5xekZyS01kSE9EUS0xUDg5QmxWWjViUER1UzYwLTE0dFpZX3A2Q1R0MEhyVEExbEhEb0F2ckZXVUJyQUdnNmdROGJ0U044ajdGSTNVVXRXV1B4Y2s5ZGJJV25lVHU2YzhZanh6QkFGZWlnYlItTzhHYzZjVTlnTGVDZ1EwQ0ZVWllNSWtucVJMbVJiYVdwNk1HTDRBQmZDWWc0M1pwTEt5cVNaMmkzY2RaSHVKTXV5aDZCSjR4eUp3OXB3QzlNNGhHOTRTanB0YjF1cTdPNjZZaks2elk2d1NLNXRiRVIyMU4zQWZHOUo0eFlmcVE?oc=5",
+     "hi",
+     "राष्ट्रपति मुइज़्ज़ू के भारत पर दिए गए बयान पर पूर्व उप-राष्ट्रपति ने की जमकर आलोचना | हमारे विदेश संबंधों पर घरेलू राजनीतिक प्रतिद्वंद्विता"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWUZJWG1oeFJ5ajFTM182WWVzRWpydFFpUEN6NmNnMWhUS3BJLW93WE9pdmltZlJxeWpaQk9LNjNnU3B0ekJoWUFlMV9WRTdGaHJrOHlJelBET0J4dVVUSkpxQkYwVHJYYWhjcTV2WTZ5d3dCYjlKdlFDS1pVNjdBY1ZnZGZkT2xEam5nM19uSWkzQTYtLUZDWXg2Z3l0dW1iTHI4NG94UlVFMzQ?oc=5",
+     "hi",
+     "अचानक बदलने लगे मालदीव के राष्ट्रपति मुइज्जू के सुर, भारत पर कर रहे परोक्ष हमले; जानें वजह"
+    ],
+    [
+     "news",
+     "ThePrint Hindi",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlVZNW81MGhPS3FFZDBRZjBjOEhRWUFVSEU0RmhPVWhJcHZmNkFheDRwa0xyR3FZTzlodUlOQ3g4RzgwZFd0S2t3MXo5Mzc4WGdvQ0xJczEyOXF4MXZELURScDBJVTZhTFJRelQwNVNuSG5aNHJabzJ5LVA5RFZwY21SbzBlVkhRQkQyc2YzcERfLXZUd0JCTjdlQXZoaDBaWUwzNUVwb2IwSlNtcDhrb2lJWE4tdHQ4R256dkpGbVpWUdIBxwFBVV95cUxNT0ZQVWNHTFlOUGg1cFRnS0lMc3VXWkhaTEZNNlpIVUdwWWlMVkRreWNpd1hXVnpiQjlkaUZWWndiZ3lKS3RZeTIzM29ITVJKcGNscXJYRkxOZFZHZ3djdFQtMnNsRjA1VVo3djBzMzFRU2JZN0dmVWVXTk5hRHliOUdRVFJmTGNZY1AzNFR5T2t3QmlITmpnVk9QWlExNVV0UXp4aVJ3SXZmRGVqVkY4c1ZseTdIN3gyamxJWHNaMGZlTGhxSE5n?oc=5",
+     "hi",
+     "मालदीव के साथ ‘मैत्रीपूर्ण और दीर्घकालिक’ संबंधों को मजबूत करने के लिए प्रतिबद्ध हैं : भारत"
+    ],
+    [
+     "news",
+     "AajTak",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVJVUdSMTJuSjQ5X1FDdzFTUEZyeERYWGd1SE1QRDZUdkVFUUN4dkRsREtFQWdsam1mNVZ1RXBvQkIzcWpkVkpTZVh1U1J2QUZPYW1CUy1OcHNOeERyTGdVbXZQN3lJcUhWajgyalJkMzNZLXFjVkZlazM2ZG42OVhKWlV6MnNiamlNcGNDZmljWVhTWkNzOXp0Y2xjRmUxMi11b3lkY0d3NVRESlNvUGN3b2twWU5BcmRyYklfOUZiNHdTeVFfQnRCSXZrZUl5MEHSAdcBQVVfeXFMT3p0bU8yY0ZIaFA1Zzg4aFJ1UVMzd0l0MFFaSjlnODlZX2pjSklFUElNUnBzTHNuMzU0ajBBUVFVRzdXVk9tS1pGb2xlbDJaejVCSDYwWkdEc21IcVpITENGQURKTUdlZWdER1YwXzloVUpwZHJ2dHFweWpzSmJLS3ItOHcxN0dsOHgyak9iaXQ2Vk1YRndwX3hOM2tWUHk0RXVMV29KX284dHE3TExLSEg5aG5ObTlzLU9uMEgtSV9JY2RqOEZzcE9JZ0RzUzV5cWdVd25lNk0?oc=5",
+     "hi",
+     "'वे हमें अपने बैकयार्ड का हिस्सा समझते हैं,' मुइज्जू के बयान पर मालदीव के नेता ने ही दिखाया आईना"
+    ],
+    [
+     "news",
+     "Jagran",
+     "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeGNIamp4TVpLcC1EcnJvZ3lQS1ZwMTl2M2RVbjQ1T0F6X3dOYUQ5WnJBOXVsZGhWc3BCSm5JRG1BZ3ZFTlZQZGVGcUstWTYzeU5USXRDN0NLNXRsaHhmam1FaDVJcjZQeFNJM3VLdVRhLXNoVGQ3Wk1jbk16YTlMUm5HNF92cWpuY19RMWZHRnVpWGhqUU5wQWM5WUw0VnFPQUxiTmxITG9KUjU1ZzYydFdCdkVON1BmRHRoSmNvMktINl9Xd0lrdjRuUWpmNXBycDZNRUcxQmh6UncweThpbE54TkdiOWJlT0J5Q3FaTjN1MWwwdmFvLU9oME9EN0k?oc=5",
+     "hi",
+     "'पड़ोसी देश कठपुतली सरकार चाहता है', मालदीव के राष्ट्रपति मुइज्जू का बड़ा बयान"
+    ],
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdWtiOVFNOFlvZHRYa0ZpM2kyU2J1em5ScktIdUVuVmVhMl90V2lvelZCaFkyUVpBNFBxbHJHLWZ0ZktNWFUzQTlHRk1uLWxWSlhmN1ZQWFVucjBnZVhiX0ZfVnU0WFNSZ1l0YXU5WVdkNm1DRnlVQlVTUV9fb1U4MFp0T1dya0poMFM5aUF2bDFIbXMyRm5hUWk5WXpQSEZweEZjRlA5aEJtTnphWlhpR2MzNjdlby1kOUJGODNPQnQ0cHpGaW9KTzZ4Mks4YlhYd3c3cUVYWHFQRTRab1IxdUoxWm1hc0dYamlB0gHwAUFVX3lxTE9zZUtxRjJqMUdPOGJKY3NRM2Z1OHlxU2NKV21pa3V5MVpDbkd6aTBIY09qRWxqZW80aDhRMEtSZmltWmpmT2FKUG8za000VU52RXAzTWlNR1FVRkxPZkhWT1RUYjZOWEs4M3lySUJVbGNjT2hlSFpzYVVpSjdBcUloVFFSbFdhaDhDaV9nQkVVZVJFbjRNa1I3eFIzTG5tODJiWnlCb3JLX3oxOTJZdzk5QTQ4bkNHNS1hY1lYcmV2YzBkQmxYRE5HdW52dnp5clFEM1BhT1FkUWlFM25IeXFkRmsxbVlrMXEtMGJVV19Pcw?oc=5",
+     "hi",
+     "विदेश मंत्रालय: मालदीव के राष्ट्रपति की टिप्पणी पर भारत ने क्या कहा? दोनों देशों के रिश्तों पर दिया बड़ा संदेश"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "7 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-01T11:39:47Z",
+     5
+    ],
+    [
+     "2027-01-01T19:05:47Z",
+     7
+    ]
+   ]
+  },
+  {
+   "id": "af95578f59c",
+   "auto": 1,
+   "c": "राष्ट्रीय",
+   "ts": "2027-01-02T04:57:00Z",
+   "l": [
+    "en"
+   ],
+   "t": "India issues advisories for citizens in Israel, Iran as tensions escalate; shares helpline numbers",
+   "s": "The Times of India (अंग्रेज़ी) की रिपोर्ट के मुताबिक: India issues advisories for citizens in Israel, Iran as tensions escalate; shares helpline numbers। मूल शीर्षक: “India issues advisories for citizens in Israel, Iran as tensions escalate; shares helpline numbers”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 5,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 60,
+   "f": 80,
+   "q": 65,
+   "kw": "India issues advisories for citizens…",
+   "en": "India issues advisories for citizens in Israel, Iran as tensions escalate; share",
+   "keys": [
+    "राष्ट्रीय",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: India issues advisories for citizens in Israel, Iran as…",
+    "राष्ट्रीय से जुड़ी बड़ी ख़बर — India issues advisories for citizens in Israel, Iran as…",
+    "India issues advisories for citizens in Israel, Iran as… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "5 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#India",
+    "#BreakingNews",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "India issues…",
+    "राष्ट्रीय"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "The Times of India",
+     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNktNRnVJTEJzVS1lT1lQSDFzeTFrazlwRHNQVS15N0RoRDdJeVdJLVYyNmZUNWtNVDBJNHVWdF9BV3hnYjdTOVBkeFI4TmpPOHRsTEpSQy1CUEF2bmZkcHZoMjBCTW03T3ZnVTNqZ3BFNGcyQlUydjFESzltREdzZ2RBVzFrWU9McGV6Yko1OHRiRzVlazNXeTdpay00QnI1T084Z3FQWjlLSFZEcG9PQ1VQMl9xUjhDZWZWSEk0NlJwOEJ0QmNXSUh0TDNEQzB3MEgtbUVaZXJEZG10TGpwT2VtSnhHX3FnNW4yaUs5Zzc0d1FGc1I0?oc=5",
+     "en",
+     "India issues advisories for citizens in Israel, Iran as tensions escalate; shares helpline numbers"
+    ],
+    [
+     "news",
+     "NDTV",
+     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUjFwbVdwbWNJM21Udkx4Rzlkd2lYNE15MjE3UjVKR0JVcFNoTlY3ZDBSTmc3NUN3d2tmdUdYTjVvZEV4cVBCcFNKY1p6bXdubFUwWkh4OXNxY3lkTDFpQ0Vtb2hNN3ZSeS1wdnA1cU5qQ3dUR1F6eTkzY0VucnF1aFYxZzBsY0Vmdm80QkZ5ZmppeWU0LUMwYVBXakIxWHJxdXVrajA1RzhmRG9CYXZwaUwtUEZHZWp1bXpwTy1MajNwT19ER2k2cnhEU1d4dmtqa1RKdkw4UTJaN0FUeE10Yw?oc=5",
+     "en",
+     "PM Modi To Hold Key Meet To Review Iran War Today, India's Security On Agenda"
+    ],
+    [
+     "news",
+     "Deccan Herald",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3ZSc00ySmpMLWc2TEpWdUpZY0lucVRudWFTWFFicFFVMUs2ZEVOMmV3RTVBaThfdGh4WDRaWVF4TXpCNTlwb3NmNlN3NG1TbVcyVFliVEdERlVRc3YtWTBmTnRhcXVHeU01RF9VRDczT0IzbXI0Ty05c2NaVnA2Um4wbEZNazNMMmFFODNpMzY2VHB5dVJKb0IySm1iRFNKclZhZGhGeDl2dVpLSnBMMktldzZrZEU?oc=5",
+     "en",
+     "US-Israel strikes on Iran: Indian embassies, airlines issue advisories"
+    ],
+    [
+     "news",
+     "The New Indian Express",
+     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb3BxaFdqSTJodUdWU2F0ZG80ZzhaYnpNZTNvQTdic042bl96OEY5NXA1Z01vamNMOC1BeEc5cWswZ0dCZDMwdlVSSFNOUkRuT0tMWUxWQkNQNFJzVl9NNXAtRXB5V1R4YW1STks5VkctMVVNbERxYXd3d1VDQ3QxSUlyaVRPOS00azFtSzloZGc5YlpTYjBKbUZjQUtrUW12TUdEVlhmMmpSV2loYkJyLUNJNUJLbFZITTUtdS1ScmhBc1BjaDBwTUgyc3VCcE5hUDRiZHVsdF9hbjF1TXMtRElrUEdYUdIB8wFBVV95cUxQRUJqdGV6LUIwY08wZlZHYTNpVFpBMjZaVHpLZXVobW12Vm5vT3BqNjFTVGlvSktXa1JPT25vMVl3VUk3bFZSMXhMZFNKTlZyUUZGTGlCUjNoMUpLem5aeEt4ZWxRUjJyR3gtdmN2RXd1SDg2UVVXb0xMWDNLVlo0Z0lPYzlBQXBfU2p0RUdqUGgzYkZhNTJmWlFVaWRIR2daTFA3bGZPWHctdnE5aWkzQzE5SDUtNXoxTXhUZXRNZW56OXdpQldDRmQ5Q0tFRHg2S1NQMDJuVnpPWExXdTZhNklTYXpDR3FvdFBMNnF4WENTQlU?oc=5",
+     "en",
+     "Indian Embassy advises nationals to avoid all non-essential travel in Israel, exercise utmost caution"
+    ],
+    [
+     "news",
+     "Deccan Chronicle",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWnU4TlJmRjVCRTdQbkZQaDVLdk5uRGkyYTVQNWttY3RDN1lqVE1xTVB2R1lnYXlEMndrbDFxcG50djdOaEN1b2xpVDBRQ2VvVFF0cWpLNnRpSGo0ZWRnMXZaLW16ZTY2bG9LSjZnNUhQZjBHOXFuTHZzN1JKNWN5cUlGTkpBTzJBdnFnSlJMVkV3elBZZzQ1ZnVuMXM5S250MlFGSkpjcVJ0eXRtbVR0X29xLWliaTNaR2c?oc=5",
+     "en",
+     "India Issues Advisory for Nationals in UAE Amid Regional Tensions"
+    ]
+   ],
+   "e": 87,
+   "sig": [
+    "5 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "a6a575fe78f",
+   "auto": 1,
+   "c": "विदेश",
+   "ts": "2027-01-02T04:47:57Z",
+   "l": [
+    "en"
+   ],
+   "t": "US and Israel attack Iran again: What we know so far",
+   "s": "Al Jazeera (अंग्रेज़ी) की रिपोर्ट के मुताबिक: US and Israel attack Iran again: What we know so far। मूल शीर्षक: “US and Israel attack Iran again: What we know so far”। 10 प्रकाशनों ने यह ख़बर दी।",
+   "n": 12,
+   "v": 0,
+   "top": 1,
+   "gt": 0,
+   "m": 85,
+   "f": 80,
+   "q": 75,
+   "kw": "US and Israel attack Iran again: What…",
+   "en": "US and Israel attack Iran again: What we know so far",
+   "keys": [
+    "विदेश",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "ब्रेकिंग: US and Israel attack Iran again: What we know so far",
+    "विदेश से जुड़ी बड़ी ख़बर — US and Israel attack Iran again: What we know so far",
+    "US and Israel attack Iran again: What we know so far — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "10 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
+   "tags": [
+    "#WorldNews",
+    "#विदेश",
+    "#HindiNews",
+    "#Explained"
+   ],
+   "thumb": [
+    "US and Israel attack…",
+    "विदेश"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। अनुवाद उपलब्ध नहीं हो सका — मूल भाषा का शीर्षक दिखाया गया है; ब्राउज़र के अनुवाद से स्रोत पढ़ें।",
+   "src": [
+    [
+     "news",
+     "Al Jazeera",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5",
+     "en",
+     "US and Israel attack Iran again: What we know so far"
+    ],
+    [
+     "news",
+     "The National",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjBHTHhLYXp0Zk1pTFhpNGdzeEdCSFFyTHpEWHIycDEtMmtUR2czM0l5RVVQaFFuMjlCVkZYU19takpwckU0ZnY5WDR3X3VjM2cwRmZUU3ZsZU9VNGl6UTd4cC1CS2RCRW95LTVXT1dzR1VhZ09MYTRzbUZhS05vUUdIZDN1WGxFSnhJRkEtU1N5c2NhdlU2a1hJV3FuNjBHbnc?oc=5",
+     "en",
+     "What we know so far about the renewed Iran war"
+    ],
+    [
+     "news",
+     "BBC",
+     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kMURnMi1HZUwyZDltTmNtQWVMY1FkWFVSTTlnSGo2MnpyZktZelB2OVJuVUVDcFhVMzZfRGdrTW0wUk93RUQ0cGRPdGZBa04yR0ItMFFwMmFKV21yVW1V?oc=5",
+     "en",
+     "US and Israel launch wave of strikes on Iran as Tehran retaliates with attacks around region"
+    ],
+    [
+     "news",
+     "The Times of Israel",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeDhiRWhHanROY2VPMEJqalZPWWUzU1l2bmNSRVVrTkM5bzFGdTNLOExnSnd2NlFMbkM1TUNKM2piZmpUQzd6YlpSNER4dzQ4dWFpY3BsT0lTTmh3TVUzdTdBM2VheXBkbXpWYVhFTGp2MFdKYWtjMmlFd3MtQXdQNlNpbHJlQXNwSFZCMnZicERVNGcxdUtjSDMwNVhnWUx2SHM5eVkzUDlaNGs0a2g1TjFaUU1tZi1jVk13?oc=5",
+     "en",
+     "US-Israeli strikes kill 13, injure 20 in southern Iran, state media reports"
+    ],
+    [
+     "news",
+     "CNN",
+     "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHUk9aQ0IzQVZHNHZOVlRQT1Y5bU1EQjR0S0RPS2lnMy1YbHFzbWdhVm5xQ3F5Z0t0bjh6alhJektVaEMtR2hMdFE4NWlhVzQwM21mWkctN2dMSHlISlc3b0Q5bVFEVWhhX2pzdVRieFVQX0xL?oc=5",
+     "en",
+     "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates"
+    ],
+    [
+     "news",
+     "Axios",
+     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbmpYZXROWHRYOENsbjc3TXhaQjk2ZmZFd1Z4NUtYd2FvS1U2bzFlT3Y1RTlqT1VHY1FYTGV0OVpMc1AzNjNlU013UW1FcGhjMmd5a052TUpkeGJSWXQxdEI3UWlWak5ZVzh1UkdpRnR4UWFoUGUzTQ?oc=5",
+     "en",
+     "Israel tells U.S. Khamenei was in building it \"flattened\""
+    ],
+    [
+     "news",
+     "CNBC",
+     "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTjNJdUktRHVYc2Frel9EZjMyby1fdTNubDRVb0taQndlQjdFdmVYM09ZQTdtNVFGcnBnRkVyVXA5VVFsa2VadXljVzUwVF9KMlItSE1seWxsMFJ2WmRLakppYXpQWTE3RDBpM1BNdTF2bU1K0gF6QVVfeXFMUENpa21PdDNrVzBzdF9PdmxCNWJkVXhOXzVEOWZoY29uVW53SDJ5Z0ZYNXM3UC1fRHJPN2lxVzlSWlFkVnZNOEtMLWUzWXc0dDZTWkpBMU1ldWphWEVJY3pXTWRjOTJaVzdidEVUSDFBQzR6dlQ5U25sM3c?oc=5",
+     "en",
+     "Will the Iran war end in 2027? Why experts see a prolonged standoff"
+    ],
+    [
+     "news",
+     "Global Times",
+     "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzczhUVkQxV3JyZWxNVkFMUV85NjJMcjVWWFEyb3RwOEVDNnoyX1ZLb0NFZlV2RDF0OWZ4eG5EU213M0h5WGo4ZndONDhoZnB5RkJmdkd5Mk84ZkxsOVIxUThn?oc=5",
+     "en",
+     "Chinese expert warns of wider regional fallout as US-Israeli strikes escalate Iran conflict"
+    ],
+    [
+     "news",
+     "Iran International",
+     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hMV9JRU5JOGZNRWQzOG1hUkZtTzI2WVNLNUJ0SlJqc0EtcUY4V0xIRlQxREN5bDM1QkFXTUJTMmM4QmpSUG5jcWIxWnF3REduZ2c?oc=5",
+     "en",
+     "Iran war in 2027: Will the US blockade force a deal or spark new fighting?"
+    ],
+    [
+     "news",
+     "The Jerusalem Post",
+     "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwOXJpUlliOUlQSkVqZ0VsTlhiaDhaZEFRUFlRVTJtYXVtX1VpY21nQUU0c0N1T3BFYUdsdDlsbml6NENIRWJQNXM0a1U3eXRvZUJWSDhJMUJRdXN1Q0g5RFlLU3FGWlNzMEE?oc=5",
+     "en",
+     "Iran war resumes, but what does Donald Trump hope to achieve?"
+    ],
+    [
+     "news",
+     "NDTV",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTW1LVHdkejczWDBsMGFwOU1RcVE0TXJCN211V0lmaElXMTQzcVd3TWFMZE5uZy00dGJWaHFMaV9CM1NUNkUydHBvLU5WVTlFcXh0cnpJU3FqNEYwdFU3YzFobzU3emYwb0hHRURfaG0tQkdFcndLVzNzOGVOQmEtNV9nUElKT2o2UjJGb2d0bXlNUlhmMzlSWGJQLWxEZmlkNUVicTVycW4?oc=5",
+     "en",
+     "Multiple Explosions Heard Across Iran As US, Israel Launch New Strikes"
+    ],
+    [
+     "news",
+     "Al Jazeera",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGstSlY1R1FSSHEwbE1handONmdWb2xFM1JKLTZ4Y29mT2h4OHQ2UkxxeDlIeXBCNHVwQjFOVm81THdZWG1EMnpvMEthaXNqUmxvRGpqWUN1QXFvTDVXYlAxWjQwQkxFRTFSTHZnYnFtN0gzZlRGa1hZd3llLTFJR0hRNUdhVUxSNUVYMEFqNnVNa2p5NC1LUnZXTldwdGtsTl9USm5pbUhBbkVmbWVlek5JQ0tOUk4x0gG-AUFVX3lxTFAzV2k4VE9tTmRHOTRCaG9RSG9ZbjQzME5PNUlIY0lQQUhmVVBnWWxHS0s2ZFRnU3BRVW5neWtfTkdnZWxJd0F3a1QtVjhWUU1kbzd5NHFJRGZSeElnS0o5eEhDN002SlFCV2d6NnE1eXlEZjFrelZ2Z09vQnRvNlBBYTFxSjBENEhQTktTcTZLcHg1WlFEaWR5eVYzTFo3YWJudlJKTGp2UUZGV293ZTdoMEJROW1RbWM4RzZHd2c?oc=5",
+     "en",
+     "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran"
+    ]
+   ],
+   "e": 98,
+   "sig": [
+    "12 प्रकाशनों में, 1 भाषा में",
+    "Google News की मुख्य सुर्खी"
+   ],
+   "w": "12 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-02T00:42:11Z",
+     5
+    ],
+    [
+     "2027-01-02T07:15:47Z",
+     12
+    ]
+   ]
+  },
   {
    "id": "a34e4aec7b2",
    "auto": 1,
@@ -183,102 +936,6 @@
     [
      "2027-01-02T00:42:11Z",
      4
-    ]
-   ]
-  },
-  {
-   "id": "a6a575fe78f",
-   "auto": 1,
-   "c": "विदेश",
-   "ts": "2027-01-01T23:00:04Z",
-   "l": [
-    "en"
-   ],
-   "t": "अमेरिका और इज़राइल के नए हमले शुरू करने के साथ ही ईरान में कई जगहों पर धमाकों की आवाज़ें सुनाई दीं",
-   "s": "NDTV (अंग्रेज़ी) की रिपोर्ट के मुताबिक: अमेरिका और इज़राइल के नए हमले शुरू करने के साथ ही ईरान में कई जगहों पर धमाकों की आवाज़ें सुनाई दीं। मूल शीर्षक: “Multiple Explosions Heard Across Iran As US, Israel Launch New Strikes”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "अमेरिका और इज़राइल के नए हमले शुरू…",
-   "en": "Multiple Explosions Heard Across Iran As US, Israel Launch New Strikes",
-   "keys": [
-    "विदेश",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: अमेरिका और इज़राइल के नए हमले शुरू करने के साथ ही ईरान में…",
-    "विदेश से जुड़ी बड़ी ख़बर — अमेरिका और इज़राइल के नए हमले शुरू करने के साथ ही ईरान में…",
-    "अमेरिका और इज़राइल के नए हमले शुरू करने के साथ ही ईरान में… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "NDTV: अमेरिका और इज़राइल के नए हमले शुरू करने के साथ ही ईरान में कई जगहों पर धमाकों की आवाज़ें सुनाई दीं",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#WorldNews",
-    "#विदेश",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "अमेरिका और इज़राइल के…",
-    "विदेश"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTW1LVHdkejczWDBsMGFwOU1RcVE0TXJCN211V0lmaElXMTQzcVd3TWFMZE5uZy00dGJWaHFMaV9CM1NUNkUydHBvLU5WVTlFcXh0cnpJU3FqNEYwdFU3YzFobzU3emYwb0hHRURfaG0tQkdFcndLVzNzOGVOQmEtNV9nUElKT2o2UjJGb2d0bXlNUlhmMzlSWGJQLWxEZmlkNUVicTVycW4?oc=5",
-     "en",
-     "Multiple Explosions Heard Across Iran As US, Israel Launch New Strikes"
-    ],
-    [
-     "news",
-     "Al Jazeera",
-     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGstSlY1R1FSSHEwbE1handONmdWb2xFM1JKLTZ4Y29mT2h4OHQ2UkxxeDlIeXBCNHVwQjFOVm81THdZWG1EMnpvMEthaXNqUmxvRGpqWUN1QXFvTDVXYlAxWjQwQkxFRTFSTHZnYnFtN0gzZlRGa1hZd3llLTFJR0hRNUdhVUxSNUVYMEFqNnVNa2p5NC1LUnZXTldwdGtsTl9USm5pbUhBbkVmbWVlek5JQ0tOUk4x0gG-AUFVX3lxTFAzV2k4VE9tTmRHOTRCaG9RSG9ZbjQzME5PNUlIY0lQQUhmVVBnWWxHS0s2ZFRnU3BRVW5neWtfTkdnZWxJd0F3a1QtVjhWUU1kbzd5NHFJRGZSeElnS0o5eEhDN002SlFCV2d6NnE1eXlEZjFrelZ2Z09vQnRvNlBBYTFxSjBENEhQTktTcTZLcHg1WlFEaWR5eVYzTFo3YWJudlJKTGp2UUZGV293ZTdoMEJROW1RbWM4RzZHd2c?oc=5",
-     "en",
-     "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran"
-    ],
-    [
-     "news",
-     "The Times of Israel",
-     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRmtBUTFqWFU3Zmd0UDZVX3NRcGhsZV9XbUxBaFBTNkRkNzVLM2RqTlluVUZxY2hRbXI2TVMyNXpsbmpOcVZaaUx1LTZQNFhTQUhIOFBGTVB6Q2J6V3pRR3JOalfSAWpBVV95cUxPWlJic2d1ZlRJZjJLcXN6dFpscHFJQzFVdDJkbmxXSlZMMzdpVGdMNzNnZV9SVnNZbUQ5Wl80VDZlRkVJS1ZDNzNtZk44a0pKVjF1OFZjWXJaSE5HWi03YUJ5VE5ZcV82b1BB?oc=5",
-     "en",
-     "Sirens wail in Israel to prepare public for possible missile fire, as US and Israel launch new round of major airstrikes on Iran"
-    ],
-    [
-     "news",
-     "The Hindu",
-     "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNW1RcDdZcWdFR0RwTEtHWU9ydGdXbXJ5Q2ZmN01QZ2ZxVlE2QllpeEp0M1k2U0pGZGM3LUFOWUtjY0t6ZktZLUJuWWM1M3BlUTYyWTllLUU5MmlvOXpPZUhXalJvcDZlME5ZWjN0cnpVMFRxSTVJT19yQWFhNkpCUkRMY0J1NEZkWE16Y1BxX0VvTmJtdDJzejVyNklLNjBPcGxpc1Y3UTlUc1F5SWNDaVlvZFh4cFg1VTVMNjhlX2ZLMG5LbW5hX1lZcE5ZeUE?oc=5",
-     "en",
-     "U.S. strikes on Iran LIVE updates: Iranian state media reports explosions in Tehran and other cities"
-    ],
-    [
-     "news",
-     "Axios",
-     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJbmpYZXROWHRYOENsbjc3TXhaQjk2ZmZFd1Z4NUtYd2FvS1U2bzFlT3Y1RTlqT1VHY1FYTGV0OVpMc1AzNjNlU013UW1FcGhjMmd5a052TUpkeGJSWXQxdEI3UWlWak5ZVzh1UkdpRnR4UWFoUGUzTQ?oc=5",
-     "en",
-     "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2027-01-02T00:42:11Z",
-     5
     ]
    ]
   },
@@ -1446,127 +2103,6 @@
     [
      "2027-01-02T00:42:11Z",
      4
-    ]
-   ]
-  },
-  {
-   "id": "aa4a5fd3cdd",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2027-01-01T16:20:32Z",
-   "l": [
-    "hi"
-   ],
-   "t": "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
-   "s": "BBC (हिंदी) की रिपोर्ट के मुताबिक: 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 7,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "'पड़ोसी देश करना चाहता है कंट्रोल',…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "हिंदी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति…",
-    "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "BBC: 'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा",
-    "AajTak: भारत ने बताया एयरपोर्ट से ही वापस क्यों भेजे गए थे मालदीव के राष्ट्रपति मुइज्जू के असिस्टेंट!",
-    "Navbharat Live: मुइज्जू ने फिर भारत को दिखाई आंखें, बोले- मालदीव को अपने इशारे पर चलाना चाहता है पड़ोसी देश"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "'पड़ोसी देश करना चाहता…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "BBC",
-     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OYzlCbUF2MVdQeGRtQ2NoMW5udU9sY2gxQy1pR2xYdU1CUy1FSlB4cFNEX1p0MXRYV2ViejdObkhWcG5EdV94TTdLeU5WR09Tak0xVzVIbDhBOFgx0gFiQVVfeXFMT1dURUtFLS1fOEJzSFpiRzJEQW5od1BUYlYxNndVc1VwRjFvODFZQzIzNTVhZTJFeDRpY1FuYzNQZmlabU90X0xVblFvMHFKUFlMMHBCcnYwWFpwY3UxdUdSdGc?oc=5",
-     "hi",
-     "'पड़ोसी देश करना चाहता है कंट्रोल', मालदीव के राष्ट्रपति मुइज़्ज़ू के इस बयान पर भारत ने क्या कहा"
-    ],
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMijwJBVV95cUxQdC0zQzh5d3RwVmwzSFNobG9TMnJnQ0tkY2JJN3p0aUFFOUxFMFh3T2VXYldyS1FERUdHOEtjbV9zZktTazZfU3lVakZVUURWQjhJdkZ0a2x1MWdiTWRoQmxYQ2I3MkZybjM2MHdYUHhucTZhdmU2UTdzeGJobHVUZmJBV21ab3F5YkNMcGNYV2NGNUFLY1I4cVh1SHU4Tks0eGh4RDhPSGhCUVJyRHdodHI3ZEJUMlhEdjM1TEgtMklydThqdGtjMkRoMmZfU1JKNDF0MzZkNmFBWlJSbXhVUm9YaHpRM1RjcVh4MUpCaDJqQl9KbEVTM3QybzR6T0FVR05LdmNaLXExakdKcno40gGUAkFVX3lxTE1XUjVLY2JXU19jSjUwQTF6X2lHN0dKZ1FvUUJzR25CQ0I5OUpZSHNHb09Nc1NEWWctOF96YXdITjBNeFk0ME0tWVBycWpxNnZFMS1laU1Ma09hV2pqbnBoTlVMNElBbXdub0R5eGJkR3M3UGdFOGc4eFJJOS1iWkRORWx6SHZEcDh1X0xOUUNyQ182eUgzQU9GUXlaN0VhUU9MSkRCZllWTFUwMG1oQmU5ZnNVaW1XZFNyc0t0UU5Qc25ySkFReE9HVEgzRjl5UXVoYmhIR0V0eG1yVTBBNEpEYjVCcG1VOHFRal9qc1NvQWlGVXMtbHFvSjJrcHN0S0FPVTI4SDhFcE9ZZU1WdXdzdXBIUQ?oc=5",
-     "hi",
-     "भारत ने बताया एयरपोर्ट से ही वापस क्यों भेजे गए थे मालदीव के राष्ट्रपति मुइज्जू के असिस्टेंट!"
-    ],
-    [
-     "news",
-     "Navbharat Live",
-     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR2hzQkk1Y3lsdS1HdElQRWFJdXVJUVluZi1DdEdwblZocHQzaEMyYzQ4aHFSOGVodmI5b0tKbVBqbW1PTEozeGZ4WVVDZ2VxcmNzaFNXVlZsYUV0bi1jYndfQ1NDSjZpXzRBS2ZDMTZ6SWFFc2JNQU0zcEt3QnlYNGE0NGtwRHhHMUFaVlFhZm1BQ1ZNaFEtUmJqbXNGak5ZQ0VDMVdLbHFPLVYzSXp0Uzc1LTVHa3VIZ0tvNlhJWS3SAc4BQVVfeXFMTTVPbGl6eWlpc0ZRLUs4RGlCVU5TdjJnXzRTeTZSYkcxR2xMUkx3WXBxRmxhckF0RVBSdWZrV3N3bFB3ZWxoQ3RFWjVmbFVBdkJJNVNYSnBLUGUtRTlVa1FtVVpoLXdZbjF4QzRRR3FHU1Bjejd4MDN0ZnltZGw0YjdobGtBcFZFMXRhRElkbUpucFhoR0d5d0l6bGF4a19vNnVFdThYb0pfelhSN09oSjNTZXpadnlyLVJ3TzdTSTF2ekwtQzVSSHdOakR6cGc?oc=5",
-     "hi",
-     "मुइज्जू ने फिर भारत को दिखाई आंखें, बोले- मालदीव को अपने इशारे पर चलाना चाहता है पड़ोसी देश"
-    ],
-    [
-     "news",
-     "Inshorts",
-     "https://news.google.com/rss/articles/CBMisAVBVV95cUxQdDZJQUozdXdjWko1cG5idVhQMlVUMy1YUUFVMEhpLXJMZTlvVmZUSnNjdW9TRGp5Ukg5QzlKVkVmblpWWFFTQTNVQ28yRDRnRHFmTW1PMjRFeVFWLUZTS0xzN3pqUlJPLTQ4OV9iWmozb3o3UXkzNlhOWFY5a3Y3dG5XRnktekhzTFM0X3BOUk5RTDA2cU1yR1BCRElTbXluLXNxb1FnU2c0Y0h5Q1czN1Nxc29zZm1ic2pFdVRITlpjaHA4bm8yNUtXQU0tenR0cml5X0RCNFRvUmtWUXEzVW1nWVQxbUpDUGp5b1pORDA3YmdzRFVmeXRwMndDOVVjXzEwMUtmMDhacEswSVhMTmRuTFZ2bGRyTl84T29ycElLRWN5Ynp3cS0tNHBkYVZQNmpheXJHbXM4TnNldG1MdF81SUtBM2pYZWpFaHVoYUlYSjJhb3IwaEhmM2JLakdkQmJ1ZEdENng1eWUzbFFWOFV0TURRX3JRUEdXRWtIN19iOVpiZ0ctWFRHMndKbEFpQUtUN0lBUlN1TlpKSUNDaWswdkdkdTVJcjgxNE9TeE9nUUdkZXV4QmQwR1lYTGx4dm85SHpTUjVXM25hb2RqMldvU21SNjYycFY5SHdZSUc4b1JwSWNjWTdzalR1U0xKclVETG13dGtHVjNsREpzUWhmbDJ1WXRjZ3FwRF9lWEpKRUZ4T3ZsOEJtbnNsa0VHV3pzeWVjMmVudWtzbUpCSFJmT1YxSGtPSnVvajQyN2VrSVBEOHlCU2xDWkdCcE9icGtsaV9ONTV4UXo5R1Q0WXdnR3ZiWmRPdXJDNlpMaVpoZ25NZ0paMmd6dnZPc3RoOVdoLWtQUGRSSmE4bTdyUFFnU2FHX0lFc0k5LVJvYW10Z21EZEpSdV9DZ2ltRXlZ0gG2BUFVX3lxTFBLZmtMSGR6aHpDVXBBR0oyYXZwd0Z2bHVsQzZFVDN4bnRQR3QtTDAxX0hXVGFiNUhHUk02Wk03cnNocDlBQU1ERkVhNzU2d1gxSl9sNVpfMlVEMnB3RjhNVlB4dG9vdldEakp4cHNkR0NDaV9ZenV5a2JNZllja3JTWV9rWG5BUk5PLTNTVlh3a2p6cEFOTHFvNUVsSXVGWUZKVjRzLVlSZGxMQS1tWURJRksydEwxdndJWGNCVGxzTktYZzFFWVJOYnZjemJtMVd4RGZWSEdWU2hJNEtWeXhUdkp3VDJiOG0zdVIxQklGNE1ydEVCVVBkTThQZTBtdmhrTFV5VV9GdHJ5ejZ5STgwaUpqMXg4SGZxODhVa3E2V0xUS1IxUVp4Wi02ZzNpbWkzT0gxN2xaTmFyUU5jWnV1UW9STlYwV3JQM3BpWEwtUUhTalFWSENmUU1RYTJNT3lMVWFoQUJyc0RsU0lGRjltZDJRcXk1TG9Yek43ZU1BaFY5WWlaczBPYml2dnlZdjh1dWMxbk9oOEZ0VXUxeXVJczNpaGRWeXZWVE9oY2MzbHZrSWZWbnJMV3NFeGZibDBPWlNVVTlxTE5xekZyS01kSE9EUS0xUDg5QmxWWjViUER1UzYwLTE0dFpZX3A2Q1R0MEhyVEExbEhEb0F2ckZXVUJyQUdnNmdROGJ0U044ajdGSTNVVXRXV1B4Y2s5ZGJJV25lVHU2YzhZanh6QkFGZWlnYlItTzhHYzZjVTlnTGVDZ1EwQ0ZVWllNSWtucVJMbVJiYVdwNk1HTDRBQmZDWWc0M1pwTEt5cVNaMmkzY2RaSHVKTXV5aDZCSjR4eUp3OXB3QzlNNGhHOTRTanB0YjF1cTdPNjZZaks2elk2d1NLNXRiRVIyMU4zQWZHOUo0eFlmcVE?oc=5",
-     "hi",
-     "राष्ट्रपति मुइज़्ज़ू के भारत पर दिए गए बयान पर पूर्व उप-राष्ट्रपति ने की जमकर आलोचना | हमारे विदेश संबंधों पर घरेलू राजनीतिक प्रतिद्वंद्विता"
-    ],
-    [
-     "news",
-     "ThePrint Hindi",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlVZNW81MGhPS3FFZDBRZjBjOEhRWUFVSEU0RmhPVWhJcHZmNkFheDRwa0xyR3FZTzlodUlOQ3g4RzgwZFd0S2t3MXo5Mzc4WGdvQ0xJczEyOXF4MXZELURScDBJVTZhTFJRelQwNVNuSG5aNHJabzJ5LVA5RFZwY21SbzBlVkhRQkQyc2YzcERfLXZUd0JCTjdlQXZoaDBaWUwzNUVwb2IwSlNtcDhrb2lJWE4tdHQ4R256dkpGbVpWUdIBxwFBVV95cUxNT0ZQVWNHTFlOUGg1cFRnS0lMc3VXWkhaTEZNNlpIVUdwWWlMVkRreWNpd1hXVnpiQjlkaUZWWndiZ3lKS3RZeTIzM29ITVJKcGNscXJYRkxOZFZHZ3djdFQtMnNsRjA1VVo3djBzMzFRU2JZN0dmVWVXTk5hRHliOUdRVFJmTGNZY1AzNFR5T2t3QmlITmpnVk9QWlExNVV0UXp4aVJ3SXZmRGVqVkY4c1ZseTdIN3gyamxJWHNaMGZlTGhxSE5n?oc=5",
-     "hi",
-     "मालदीव के साथ ‘मैत्रीपूर्ण और दीर्घकालिक’ संबंधों को मजबूत करने के लिए प्रतिबद्ध हैं : भारत"
-    ],
-    [
-     "news",
-     "AajTak",
-     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWEVJVUdSMTJuSjQ5X1FDdzFTUEZyeERYWGd1SE1QRDZUdkVFUUN4dkRsREtFQWdsam1mNVZ1RXBvQkIzcWpkVkpTZVh1U1J2QUZPYW1CUy1OcHNOeERyTGdVbXZQN3lJcUhWajgyalJkMzNZLXFjVkZlazM2ZG42OVhKWlV6MnNiamlNcGNDZmljWVhTWkNzOXp0Y2xjRmUxMi11b3lkY0d3NVRESlNvUGN3b2twWU5BcmRyYklfOUZiNHdTeVFfQnRCSXZrZUl5MEHSAdcBQVVfeXFMT3p0bU8yY0ZIaFA1Zzg4aFJ1UVMzd0l0MFFaSjlnODlZX2pjSklFUElNUnBzTHNuMzU0ajBBUVFVRzdXVk9tS1pGb2xlbDJaejVCSDYwWkdEc21IcVpITENGQURKTUdlZWdER1YwXzloVUpwZHJ2dHFweWpzSmJLS3ItOHcxN0dsOHgyak9iaXQ2Vk1YRndwX3hOM2tWUHk0RXVMV29KX284dHE3TExLSEg5aG5ObTlzLU9uMEgtSV9JY2RqOEZzcE9JZ0RzUzV5cWdVd25lNk0?oc=5",
-     "hi",
-     "'वे हमें अपने बैकयार्ड का हिस्सा समझते हैं,' मुइज्जू के बयान पर मालदीव के नेता ने ही दिखाया आईना"
-    ],
-    [
-     "news",
-     "Jagran",
-     "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeGNIamp4TVpLcC1EcnJvZ3lQS1ZwMTl2M2RVbjQ1T0F6X3dOYUQ5WnJBOXVsZGhWc3BCSm5JRG1BZ3ZFTlZQZGVGcUstWTYzeU5USXRDN0NLNXRsaHhmam1FaDVJcjZQeFNJM3VLdVRhLXNoVGQ3Wk1jbk16YTlMUm5HNF92cWpuY19RMWZHRnVpWGhqUU5wQWM5WUw0VnFPQUxiTmxITG9KUjU1ZzYydFdCdkVON1BmRHRoSmNvMktINl9Xd0lrdjRuUWpmNXBycDZNRUcxQmh6UncweThpbE54TkdiOWJlT0J5Q3FaTjN1MWwwdmFvLU9oME9EN0k?oc=5",
-     "hi",
-     "'पड़ोसी देश कठपुतली सरकार चाहता है', मालदीव के राष्ट्रपति मुइज्जू का बड़ा बयान"
-    ],
-    [
-     "news",
-     "Amar Ujala",
-     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdWtiOVFNOFlvZHRYa0ZpM2kyU2J1em5ScktIdUVuVmVhMl90V2lvelZCaFkyUVpBNFBxbHJHLWZ0ZktNWFUzQTlHRk1uLWxWSlhmN1ZQWFVucjBnZVhiX0ZfVnU0WFNSZ1l0YXU5WVdkNm1DRnlVQlVTUV9fb1U4MFp0T1dya0poMFM5aUF2bDFIbXMyRm5hUWk5WXpQSEZweEZjRlA5aEJtTnphWlhpR2MzNjdlby1kOUJGODNPQnQ0cHpGaW9KTzZ4Mks4YlhYd3c3cUVYWHFQRTRab1IxdUoxWm1hc0dYamlB0gHwAUFVX3lxTE9zZUtxRjJqMUdPOGJKY3NRM2Z1OHlxU2NKV21pa3V5MVpDbkd6aTBIY09qRWxqZW80aDhRMEtSZmltWmpmT2FKUG8za000VU52RXAzTWlNR1FVRkxPZkhWT1RUYjZOWEs4M3lySUJVbGNjT2hlSFpzYVVpSjdBcUloVFFSbFdhaDhDaV9nQkVVZVJFbjRNa1I3eFIzTG5tODJiWnlCb3JLX3oxOTJZdzk5QTQ4bkNHNS1hY1lYcmV2YzBkQmxYRE5HdW52dnp5clFEM1BhT1FkUWlFM25IeXFkRmsxbVlrMXEtMGJVV19Pcw?oc=5",
-     "hi",
-     "विदेश मंत्रालय: मालदीव के राष्ट्रपति की टिप्पणी पर भारत ने क्या कहा? दोनों देशों के रिश्तों पर दिया बड़ा संदेश"
-    ]
-   ],
-   "e": 98,
-   "sig": [
-    "7 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "7 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     5
-    ],
-    [
-     "2027-01-01T19:05:47Z",
-     7
     ]
    ]
   },
@@ -3403,494 +3939,6 @@
      5
     ]
    ]
-  },
-  {
-   "id": "ae307c2449a",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2027-01-01T09:59:33Z",
-   "l": [
-    "ta"
-   ],
-   "t": "कोयंबटूर स्वाति हत्या मामला: आंध्र प्रदेश के दोस्त ने क्या कहा? पुलिस की पूछताछ में सामने आई जानकारी",
-   "s": "ETV Bharat (तमिल) की रिपोर्ट के मुताबिक: कोयंबटूर स्वाति हत्या मामला: आंध्र प्रदेश के दोस्त ने क्या कहा? पुलिस की पूछताछ में सामने आई जानकारी। मूल शीर्षक: “கோவை சுவாதி கொலை வழக்கு: ஆந்திர நண்பர் கூறியது என்ன? போலீஸ் விசாரணையில் வெளியான தகவல்”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "कोयंबटूर स्वाति हत्या मामला: आंध्र…",
-   "en": "",
-   "keys": [
-    "राष्ट्रीय",
-    "तमिल"
-   ],
-   "hooks": [
-    "ब्रेकिंग: कोयंबटूर स्वाति हत्या मामला: आंध्र प्रदेश के दोस्त ने क्या…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — कोयंबटूर स्वाति हत्या मामला: आंध्र प्रदेश के दोस्त ने क्या…",
-    "कोयंबटूर स्वाति हत्या मामला: आंध्र प्रदेश के दोस्त ने क्या… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "ETV Bharat: कोयंबटूर स्वाति हत्या मामला: आंध्र प्रदेश के दोस्त ने क्या कहा? पुलिस की पूछताछ में सामने आई जानकारी",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: तमिल मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "कोयंबटूर स्वाति हत्या…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "ETV Bharat",
-     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZ0loWWIxX3g4TXROQVdZSXI4NmpKeVltdExYcUFoSEd1NFREUzFoajI1aWltUjhnRFdBaFhqdUZGOGlTZ3VjZElMZ2ozMHM0ajVTVVNKUk4xRUZwQkRSQnV3WUxOek9nQWpjYnRDREY1VUVHNEV2dDYyeHd5dXVPZGprOWFQQ0V5TDNaS2o5NllxQ3BvV1JmT2JfT28wQThmNkJVYXFHNVRXbUgzWVVmRmctd2FIRkNteEFDSTBuc0dtYUxLVXNZMG5wN1RuTXEzT2V5RnN3OFJDRnNJVDNMQUVsQW5EQnBUWWtsQVhn0gHzAUFVX3lxTE1hNktPWE56MHk4eXZTUFpyekxWQVZEV3M0clBEM1E1d2U0ZVdMRTUySDl4cGVyaG16WTlGNndiNml6cjZBb2lqMGcxSXpuRjh6QUg0SHFERk1KQk1XeGhWaktLV0xMUmRBRElwZTV1dC1fV2lvaDVqcUFia0NNcERTbkQwZWdpeW9Vc1hhNE1pcHNhOU1QSXpJNm82am5RbktPQ2lDcDA1Znk2SHEtaDRSZjdBUWZhN0ktTnpqdTE1ZTB5dGZKYmdpZzBteEU3Z0xpMDVIbnJLN2s2SVoybDRkQXRDRTRaZWVsQkI4dUZ2QURwMA?oc=5",
-     "ta",
-     "கோவை சுவாதி கொலை வழக்கு: ஆந்திர நண்பர் கூறியது என்ன? போலீஸ் விசாரணையில் வெளியான தகவல்"
-    ],
-    [
-     "news",
-     "BBC",
-     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vOTgzTHR5ajRTbFVOYVlvWDMzRWdEbHowbnZwM3FfallxNzJmTzZoV3pzTUJreDF4bkYxcEVOZUtvZG9oU19MYnBvc0dpRW1CT0N3TTJabTdaR2la?oc=5",
-     "ta",
-     "கோவை பெண் கொலை: கைதானவருக்கு ஆதரவாக கருத்துக் கூறும் மனநிலைக்கு என்ன காரணம்?"
-    ],
-    [
-     "news",
-     "Thanthi TV",
-     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdUVIWXpoLWxBM19zcER0TFdpT1RVYkI1Y2p5UHVHNF9va2RvZWNYYThMSlUzX2hURE5ndjAxSjZheHNyaEliTWF2LU9FNnRpb29JSHBXTk1IbDdGZGJ6bmMwem5TY2dYcXNydHgzVWZsT2JXMHZ5X2NNTXZ3VWxHVDRXWjJNa2ZRY1hwM2VQaXpRMWVBQ0hnQmpaWHRkb2tWOEdyRmQ1R3NSYVkzZk5TOGtwMWdNU09EQVhWTi1MWUFMMmwyMWkyNjU1V1VRQ09EajVmQ0cyWTZWSHVOOXJ2UzVUREh6RmhXZjRF0gH4AUFVX3lxTE5WOEl1UDZDdVhQREJDUVVwWEZzc0RPUWl0ZURjQjlEQmZkZEZLcU1velh3bTU4VDdmX1BmS19TRWN3cm51QnJ6bTI3U1VVNlFibzVvcy1ac1VCb3R5MHpIc3JWM3FjSGxLUi1oMnVaVDFsdERfZzBJalRhVGRSSDRocU84Z2hhSWVZcXNfVXZicV9MQUp5VjZfWjk5VlY3ODRWakhTR3haT085UHlWdmgwcGZKOXYwTWlXMDI2ZWJacm12TGNMVzMzQnlUaWdfbFIwekprekJwQjVfVXA5SGVtYWxHME41elVMMHpIczBPYVRLdTRfTDVy?oc=5",
-     "ta",
-     "தமிழகத்தை ரணமாக்கிய சுவாதி கொலை-ஒவ்வொரு நாளும் ஒரு பகீர் வாக்குமூலம் கொடுக்கும் சஞ்சய்"
-    ],
-    [
-     "news",
-     "Puthiyathalaimurai",
-     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjdvYThkS2VyTGdDaWZLS01aZ3JTOWV3S3dFc19NR1FDczlTNXNyRGJ0SnZvbVpWbTZPTVlrRGc5Zlp4OHlZUmFjbEgyZ1k3dHhFa0x6NUR0aXktNHlVdXk1bWlibEFjUjFrZFY2OVkxenNZR0JlSU5yc1g4SGM4VEIwXzJwNVBJbmpnaVU3Y3FQZUE2YnhkYy1fWEJGaWZwMTJLdFhaNDhGUE52d28yS2tKeUczcHl4YmfSAccBQVVfeXFMTWpXMkVTMTlSVlJmeW1SRk5HLUozSlVqZzVqZGNLVGc2clFlU1pHTTUzT0VWVFhzQWpCN1puRVduZW4tZFRlSkpINS1Jdy1ZcHh3TEFEY195MzlvWXpqbUtUclFJbVp3bnR2SXlNR0VNaE5BZ2F3WDVWRzRnLUtvZnFLNGFSR0Zta3dPTHY1NFhqVVFIVk1CcWwxSmZGU2JHTHlVWXBFTjVkTnZFNlFLc1FnbldsOGNUUktZSWNsNzdfalBzdXZkNA?oc=5",
-     "ta",
-     "சுவாதி கொலை| முகத்தில் மட்டும் 10 வெட்டு. சிதறிய பற்கள். வளைந்த கத்தி! பிரேத பரிசோதனையில் பகீர்!"
-    ],
-    [
-     "news",
-     "Oneindia Tamil",
-     "https://news.google.com/rss/articles/CBMizgFBVV95cUxOd1FlQWZ3NzM3dHdKUXEzRFRrbDI4eVFNY3h1eFJkdk9pNTlzRHRuT21CbjRjSmd2WHVrUnYwdEtleUktSlZWaXBxVGcxN1RpekZDT2pmRG9kM0dXNEVQLVp4RkdMaVNXRF8tbFk1NWtTbDNORU1nNG4zNHJDckRtSl9sQmFUQUU1WTk5b3V5YVlVcmxwa3NzX0s3RkJ6dVhKWFdFbUJiM2ZEQ2hlWXJXM3J3NS1ZNGRJd1NDUTRPenJ6Q1NvaUFkeTJ3UDlRZw?oc=5",
-     "ta",
-     "\"காதலித்துப் பாருங்கள். அப்போதுதான் தெரியும்\" - சுவாதி கொலையாளி சஞ்சய்யின் வாக்குமூலம்"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "ad5fa6794e6",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2027-01-01T09:51:53Z",
-   "l": [
-    "en"
-   ],
-   "t": "केरल लॉटरी सुवर्ण केरलम SK-84 के आज 01/01/2027 के नतीजे: RU 863872 को मिला ₹1 करोड़ का पहला इनाम | पूरी लिस्ट देखें",
-   "s": "Onmanorama (अंग्रेज़ी) की रिपोर्ट के मुताबिक: केरल लॉटरी सुवर्ण केरलम SK-84 के आज 01/01/2027 के नतीजे: RU 863872 को मिला ₹1 करोड़ का पहला इनाम | पूरी लिस्ट देखें। मूल शीर्षक: “Kerala lottery Suvarna Keralam SK-84 result today 01/01/2027: ₹1 cr first prize for RU 863872 | Check complete list”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 200,
-   "m": 60,
-   "f": 80,
-   "q": 63,
-   "kw": "केरल लॉटरी सुवर्ण केरलम SK-84 के आज…",
-   "en": "Kerala lottery Suvarna Keralam SK-84 result today 01/01/2027: ₹1 cr first prize ",
-   "keys": [
-    "राष्ट्रीय",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: केरल लॉटरी सुवर्ण केरलम SK-84 के आज 01/01/2027 के नतीजे:…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — केरल लॉटरी सुवर्ण केरलम SK-84 के आज 01/01/2027 के नतीजे:…",
-    "केरल लॉटरी सुवर्ण केरलम SK-84 के आज 01/01/2027 के नतीजे:… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Onmanorama: केरल लॉटरी सुवर्ण केरलम SK-84 के आज 01/01/2027 के नतीजे: RU 863872 को मिला ₹1 करोड़ का पहला इनाम | पूरी लिस्ट देखें",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "केरल लॉटरी सुवर्ण…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Onmanorama",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV0VOMjNTOXVrakpzSmdSRWc4aTF4c3NOa2ZfS1dNcXN0MXpjU05MOEZPY2Vjam45Y0cybE5BX2RxQlpsalUxODJ6b0NEbENTNTN2TnNBRWY0M2dfQnB0UGdwYzk0NHhuVnBrRkpEaXEyVmZIMlhOZ1JsNFQ0VWFMT2gzZ1F6aVVHZzVzMWRmMFhjNFFxdjB5N3padXAwRDFQX2VZb2N2LXlWTFNfLWRmb3FUcjhMTW1rVTZ5SjZpOXg1RGpBM3Jvd2dmM2NoY2pHMDBZ?oc=5",
-     "en",
-     "Kerala lottery Suvarna Keralam SK-84 result today 01/01/2027: ₹1 cr first prize for RU 863872 | Check complete list"
-    ],
-    [
-     "news",
-     "www.theweek.in",
-     "https://news.google.com/rss/articles/CBMizwJBVV95cUxNc1Z6YVMzWDNZN1lTazB5YlJjaVBhU1ZKMFZPWnV3STBScGhGRjh2blRQOVluN1Z1TlZDR215anY1MHJPRHA0c01aQkpWWEdaaDVKaDdLeksyYjMxaHVkNGJScWs2VlhjU0txOGs3VVAtaFQ3M2QzUEFCdld5MExiM1l4alI1TzRqaHA3Sy1Zd1RxUTJPZzQyQUp2b3VxQzFiZk1Tc2szSHRkbk1mY1dyYU5wNjk2YmVzRDJTR0VVNnZDeTMyTHRVNHdhVU1lTE9lV3VDY2lLUDNjM1ZvNTBwTGxxRlI0VG5EOHZ3anFsRmlWbmk1X0VnU08zZkdQVlNweTJpOVRGSGZoYTFuOW42Rm40YVNXdmpNa0MxUXhoVVJIUVo4UmVRRFA1eUNkQl9vVnJmdnRySU96OEtBNXpXa3B0aEE3LS1RUVFPQTFyMA?oc=5",
-     "en",
-     "Kerala Lottery results Dhanalekshmi DL-84 weekly lottery Wednesday (December 30, 2026) winner list and how to claim prizes"
-    ],
-    [
-     "news",
-     "Mathrubhumi English",
-     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMmtoVEFydFBqWlROYVhnbTYxUEhCUmY4TnpBYk94eUdxMnctc1c5RUtpLTRRdnhQaE5jclNFZDd4Y0s2MzFETXZuck9YTG55c0w3SjBYNk5xWUduSDNrWTkyeW9SMmxoWFBjVnU3d2dSdU80V2dnMU9DZzdCMkFvOGV3el9Sdk5PdzEyMEZVUlVUY3lpUGhRRDJvdm9YRHM4SG5lX2xiZXNyVE1mVnJVMUxsZGZYXzV5RkZBZ3F0WW5EWm5TWnlKdXNYWi1yU2JJcVgwX2lIeHhlYlFEVXNV?oc=5",
-     "en",
-     "Kerala lottery result today (31.12.2026): Check Karunya Plus KN-656 winning numbers"
-    ],
-    [
-     "news",
-     "theopenpress.in",
-     "https://news.google.com/rss/articles/CBMif0FVX3lxTE41WncwUWVhRzREZ2lndThaZlkybnJ3dkFoWFFwdDJNbEY3REpNd01lWmhUWEg5X1JMaTZJZ3V3elEySVM5cWw0SHRLTUNGMVhUNEVDSEJRQXNURDA1Q1RKSC1Hb0JEeVFJTzB5MEE0Q0xkY055LXRsYjJZTFBqd3M?oc=5",
-     "en",
-     "Kerala Lottery Result Today: Samrudhi SM-87 ₹1 Crore Jackpot, Draw Time and Prize Details"
-    ],
-    [
-     "news",
-     "News18",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU2ZGMlFkYmZsblJzVmRwNVFyMXNyUi04a2tTajFCeHMycVhpektBdWtVazZWTTNoa1BQaURYcVJCcFlRd0RraWR1RE51dkFpaTl2eVMyYUdPWTdDM1dqN2xhZW5TaWRoRjVaRy01bkpiTlNMZEVyZ2dSX2Z3NmJac2llTmFVbnQ3ZWRLR1k3SXpMT2FWSnZxRXJsVVdoWDdPMGZnX0ozQ1BlOF9peGZwWA?oc=5",
-     "en",
-     "Kerala Lottery Result Live: DhanaLekshmi DL-84, December 30, 2026 Winners"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google पर 200+ सर्च",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a613c24abba",
-   "auto": 1,
-   "c": "टेक्नोलॉजी",
-   "ts": "2027-01-01T09:42:56Z",
-   "l": [
-    "en"
-   ],
-   "t": "मैंने पूरा साल घड़ियों के बारे में जानकारी जुटाने में बिताया है – ये 2026 की 18 सबसे अच्छी माइक्रोब्रांड रिलीज़ हैं",
-   "s": "Time+Tide Watches (अंग्रेज़ी) की रिपोर्ट के मुताबिक: मैंने पूरा साल घड़ियों के बारे में जानकारी जुटाने में बिताया है – ये 2026 की 18 सबसे अच्छी माइक्रोब्रांड रिलीज़ हैं। मूल शीर्षक: “I’ve spent all year covering watches – these are the 18 best microbrand releases of 2026”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "मैंने पूरा साल घड़ियों के बारे में…",
-   "en": "I’ve spent all year covering watches – these are the 18 best microbrand releases",
-   "keys": [
-    "टेक्नोलॉजी",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: मैंने पूरा साल घड़ियों के बारे में जानकारी जुटाने में…",
-    "टेक्नोलॉजी से जुड़ी बड़ी ख़बर — मैंने पूरा साल घड़ियों के बारे में जानकारी जुटाने में…",
-    "मैंने पूरा साल घड़ियों के बारे में जानकारी जुटाने में… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Time+Tide Watches: मैंने पूरा साल घड़ियों के बारे में जानकारी जुटाने में बिताया है – ये 2026 की 18 सबसे अच्छी माइक्रोब्रांड रिलीज़ हैं",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#Tech",
-    "#AI",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "मैंने पूरा साल घड़ियों…",
-    "टेक्नोलॉजी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Time+Tide Watches",
-     "https://news.google.com/rss/articles/CBMidkFVX3lxTE96eW5UUHNrYXEyR2tqU2ZiOFhna0hUVk1ibURNLUNRX19nTlNKa3cwb2pzMnhCWUtVaE9Ea2ZpTVdKOVg1NkNRUDR0MmhVbXVDbE54cXE0eXZRM3ZlVnV4dkF1ZzFxOFJCdU94eXREMDFsSXdEblE?oc=5",
-     "en",
-     "I’ve spent all year covering watches – these are the 18 best microbrand releases of 2026"
-    ],
-    [
-     "news",
-     "GQ India",
-     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JUmwya1RYVjRZR3RQZVZuQ1YzeVRfN0xXTjlOZGpPSWUzZzEwQlA5LXNWa2hvYjJFMWlyd1hmZTJBektRZFV0ZzF1cTBxd3VmT0I2T1V5MTFySzZTNzY4cDRIUjJxSnIyb1JzS1F6Mlo?oc=5",
-     "en",
-     "11 underrated watches from 2026 that deserve airtime right now"
-    ],
-    [
-     "news",
-     "aBlogtoWatch",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY2ppQ2VOYmdQZ0ZpUTlNS1F6WE5ocVdSOElDa2YxOWpKS0R3YWt4Zl9majQyWUJBVldETi14aEk0VWlQbFdSdUotSkJLZEEzU3ZrUEZrSFQzdjM2QTF1d1BuVk9kTWpINWc2dEJfc3Zmdlc3UFppYUpCOTlRTXFiVkxFemRBODZPeVlNdlZtWTJwMUU3OFZZRy1B?oc=5",
-     "en",
-     "Year In Review: The 10 Most Read Articles On aBlogtoWatch In 2026"
-    ],
-    [
-     "news",
-     "Monochrome Watches",
-     "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWdnVFpBUHB1LV92UWxZcV9VVGZhOXFFTmZNQ3BoSDJldU9RVGJieTdqWmVnZW9ZQmV5XzVsQUt4blVnLWFwSF8yV3o5M3ZfUjN3bkppTUlMblotMGk2bmRHRDVNN3FmNks3T1dOc0xBQXlTQWp6UHZpaHQtYlFkVS1EZVhSV3hJWjBzem5UczlXeUJsY1dPbXR3?oc=5",
-     "en",
-     "Recap: The Best Calendar Watches of 2026"
-    ],
-    [
-     "news",
-     "Hodinkee",
-     "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1NWZF9vYjg5VE5ld2thZHZlNm5PM0lLaVNySi1jMlMtV052NXRVbUF6Z2dDUnJhRjNnNkRPZ29YZ09VQzh1TkhZRlcyREZGWk1ETW0yVTdnb1pmVV9zMHpIbjk2Z2JzcWFlVEo4ZkpLbkxUcUlMeDJpdTVaNXdPRWZfbnRBel9GdVlVMEphR0xxRnYyMDJlaW5ZVDNwQQ?oc=5",
-     "en",
-     "Video The Watch I Wore Most In 2026, By Members Of The Hodinkee Family Around The World"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a9b718646af",
-   "auto": 1,
-   "c": "विदेश",
-   "ts": "2027-01-01T09:21:58Z",
-   "l": [
-    "bn"
-   ],
-   "t": "पाक-बांग्लादेश गठजोड़, पहियों को जाम करने की साजिश! सुवेंदु को धमकी देने के मामले में गिरफ्तार व्यक्ति को लेकर पुलिस का विस्फोटक बयान",
-   "s": "Sangbad Pratidin (बांग्ला) की रिपोर्ट के मुताबिक: पाक-बांग्लादेश गठजोड़, पहियों को जाम करने की साजिश! सुवेंदु को धमकी देने के मामले में गिरफ्तार व्यक्ति को लेकर पुलिस का विस्फोटक बयान। मूल शीर्षक: “পাক-বাংলাদেশ যোগ, চাক্কা জ্যামে উসকানি! শুভেন্দুকে হুমকি কাণ্ডে ধৃতকে নিয়ে বিস্ফোরক পুলিশ”। 5 प्रकाशनों ने यह ख़बर दी।",
-   "n": 5,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 85,
-   "f": 80,
-   "q": 75,
-   "kw": "पाक-बांग्लादेश गठजोड़, पहियों को जाम…",
-   "en": "",
-   "keys": [
-    "विदेश",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "ब्रेकिंग: पाक-बांग्लादेश गठजोड़, पहियों को जाम करने की साजिश!…",
-    "विदेश से जुड़ी बड़ी ख़बर — पाक-बांग्लादेश गठजोड़, पहियों को जाम करने की साजिश!…",
-    "पाक-बांग्लादेश गठजोड़, पहियों को जाम करने की साजिश!… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Sangbad Pratidin: पाक-बांग्लादेश गठजोड़, पहियों को जाम करने की साजिश! सुवेंदु को धमकी देने के मामले में गिरफ्तार व्यक्ति को लेकर पुलिस का…",
-    "5 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#WorldNews",
-    "#विदेश",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "पाक-बांग्लादेश गठजोड़,…",
-    "विदेश"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "Sangbad Pratidin",
-     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTFVXMUdORW9YS0JxZUhoMUNDbC1OTHF1a3RCaVNvZDdmeFYzV2dBMEEzVC1KaFVPQndTcHZxQUtQdkhxLTkxcHJXNjN5NEJIcnhvRFlwVk9DNmdCdkh6dHJVRFBERXhRT0YzM0FqNFJsU2I1aG5uZ3BDWV9RdmJ0ZUlsNURyMmZiSjJMSWtQS0JDM2kzT2RQaVFIWUY0YTF0WWI2WTgtQzVmQTl3NERNR0pwcWN5RmtXa0ZsTnV2cVJkSnk4Z2Rma091TlBSN0x5UnBwRDlIbjnSAeABQVVfeXFMTmJkQ0V3djlBRGl3WkxiZDROcm9TUnRma1h0dWxQa2c0czVNVW9JeEhTZWlLNzNiSm5ITzJrQWlEX2JPU09sQXoyU09wOUt1ZkYxa2J2bTRZMi13dUNtNzlJSTFJb0d4bEFmdlBDazhQYnVSY2o3N1BRNUJneU9LbVN5S1JEWEptbUZpeFJzS3R4ODl2WjgtejlaUDluMEktU1ZLSGxidEhpR1JobVFRZm05ZGZKVXJhdHBiSTFKRjFfYzFWV2llTU1oZUZmYVhYRzRheHNycFhLdEhFcnNBcjg?oc=5",
-     "bn",
-     "পাক-বাংলাদেশ যোগ, চাক্কা জ্যামে উসকানি! শুভেন্দুকে হুমকি কাণ্ডে ধৃতকে নিয়ে বিস্ফোরক পুলিশ"
-    ],
-    [
-     "news",
-     "Anandabazar Patrika",
-     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN0tlR1pDckotMEJTN0NZeXVGRThGNmZUU1lySGtGQ1ZETmdhS0xiVGNTMHpiRU1ZRE5RS1VEOTZDUURKYVozS2RlZERJTkF3NW5XelBKRGpwRDl5RzJuOVZyazd3aGE0VVF6SFJVdEN5cnhKUllvRVRad3hnVVJtOTZFOGQ0TkN3bjNyOFZKb0NNc050NXZDeWR6cldCSWF4NzhVNUdwZm9YU1FKQUlvZWxJVDlydXZtcjJBdXFvS2tUZkVPdnZFS1M4MHpSaWhpV2JUeWl2ektiSGVHYmJsaTl0bURHdw?oc=5",
-     "bn",
-     "‘আল্লাও তো একবার ক্ষমা করে দেন’! হুমকি দিয়ে ধৃত লরিচালক পুত্রের জন্য মুখ্যমন্ত্রীর কাছে আবেদন বৃদ্ধা মায়ের"
-    ],
-    [
-     "news",
-     "Asianet News Bangla",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZUhyYm1sTXVwUlRic3Z2ZnROeDRTOTdKV0FIZlRGdzd5WE83V2xZNWVZeEQxazE3Y1BvcmJtWjRjUWd3WU1KWnd0clNsY1J6bFc4QXFieTRlbGdfRFRFTy1Gc1lnWTFFcWJnbTdUbkxHazRuaWRES1hjMkNycHRHcGd2MkZtMkt5ZzNRWFJ3ZlNqMnZEWDMyeWswaURBdl9yVHFnbERiUmhsbml1bjRIeEhkUnYyMkHSAbwBQVVfeXFMTUhTd1VkVWFDWlZvRi02YTFIQUVlbEJEdklJMnB1a1lKazJHZXh6Ym82cDN3alg3MnhhTUVPc05GYVNldjdyNERVem5NQ05sVlhCeHJQM0VnOG1MXzBoMGs2QlNNdDhDTWtDREJFOTVBTGZCWF9tMVhKbUJlTmNFRFdKbGMzcUY0SUdGTmpTdnRSWERFZk00ajNwWkgwOWZ4c0hISTRxZE02N3d2VWVLTkhLMjhuWHFBdk1hMms?oc=5",
-     "bn",
-     "সোশ্যাল মিডিয়ায় মুখ্যমন্ত্রীকে হুমকি! তদন্তে নেমে ধৃতের সঙ্গে বাংলাদেশ-পাকিস্তানের যোগ পেল পুলিশ"
-    ],
-    [
-     "news",
-     "India Hood",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0NyOXZDVVYxNDBnelhDQlFiLXljOFlFOWNhUzR5QkpRQkx2Q240OGd4QUJJdF9yT0U1UWhOWmJESmM0cXNZTmtER1BtdmhGYmlrbFRZT1A5UTl1Tk5PeGNyUUQ0eVNjWmJiQURxekFlVDZrMUNaZVdPQlF6MWtoczY0MVNhZkVBX09fampCR2xrQzY5aTN0OERQMkx4S1owSGVXbzRuOA?oc=5",
-     "bn",
-     "‘চাক্কা জ্যাম’-এ পাক, বাংলাদেশ যোগ! মুখ্যমন্ত্রীকে হুমকি দেওয়া লরিচালকের গ্রেফতারির পর পুলিশের হাতে বড় তথ্য"
-    ],
-    [
-     "news",
-     "kolkatatv.org",
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUENIcEtiRjZFR3c4cHFpUnhOTTlvcEg4UThkbThkLVFwd0RMSEQ4aHZVdE5GLWVFWmx2QzRMSmptYzFzYmN5N0g4SGMyVnkzVDItQnZDSlB5RHB3Z0VZaUh2SU54bEtaMTd3N3hHbmhqeTBIaHpYOEk4dl9rX3hGNzA1aVh0YVVvQWx3ekNPTVNRbGJ3REZLdTMwSjV4cVFhd0Q2cGw0WlJoMGE2UVV3VWQ0R1Byem9UZUxWaUdKZVJLdw?oc=5",
-     "bn",
-     "মুখ্যমন্ত্রীকে হুমকির নেপথ্যে বড় কোনও ছক? রাহুলের মোবাইল ঘেঁটে তথ্যের খোঁজে পুলিশ"
-    ]
-   ],
-   "e": 87,
-   "sig": [
-    "5 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "5 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     5
-    ]
-   ]
-  },
-  {
-   "id": "a05dc5e9cb8",
-   "auto": 1,
-   "c": "राष्ट्रीय",
-   "ts": "2027-01-01T04:30:08Z",
-   "l": [
-    "en"
-   ],
-   "t": "आपने उनकी ज़िंदगी में कई साल जोड़ दिए हैं: अनुपम खेर ने पीएम मोदी से मुलाकात के बाद जताया आभार",
-   "s": "India Today (अंग्रेज़ी) की रिपोर्ट के मुताबिक: आपने उनकी ज़िंदगी में कई साल जोड़ दिए हैं: अनुपम खेर ने पीएम मोदी से मुलाकात के बाद जताया आभार। मूल शीर्षक: “You've added years to her life: Anupam Kher thanks PM Modi as he meets his mother”। 6 प्रकाशनों ने यह ख़बर दी।",
-   "n": 6,
-   "v": 0,
-   "top": 1,
-   "gt": 0,
-   "m": 60,
-   "f": 80,
-   "q": 65,
-   "kw": "आपने उनकी ज़िंदगी में कई साल जोड़ दिए…",
-   "en": "You've added years to her life: Anupam Kher thanks PM Modi as he meets his mothe",
-   "keys": [
-    "राष्ट्रीय",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: आपने उनकी ज़िंदगी में कई साल जोड़ दिए हैं: अनुपम खेर ने…",
-    "राष्ट्रीय से जुड़ी बड़ी ख़बर — आपने उनकी ज़िंदगी में कई साल जोड़ दिए हैं: अनुपम खेर ने…",
-    "आपने उनकी ज़िंदगी में कई साल जोड़ दिए हैं: अनुपम खेर ने… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "India Today: आपने उनकी ज़िंदगी में कई साल जोड़ दिए हैं: अनुपम खेर ने पीएम मोदी से मुलाकात के बाद जताया आभार",
-    "6 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस ख़बर पर आपकी क्या राय है? कमेंट में लिखिए",
-   "tags": [
-    "#India",
-    "#BreakingNews",
-    "#HindiNews",
-    "#Explained"
-   ],
-   "thumb": [
-    "आपने उनकी ज़िंदगी में…",
-    "राष्ट्रीय"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "India Today",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMHl2aTVrRXY0QkxDSUpUSGxFLVNwTmxobTY1UllfYmNRVGJyOXZxR3B2a1h0UVBpVXhPZkZkVjlNUFBSMjBsM2RxNmJBSjdOd1FzcDJJNWt2dG1yeVVlcERubDFWQmJjbjQzdVZtRUs0aWhHb052Z0t5clpMMkh3YWFRWTNPOC1za1p1NXgzWjdVZ25jVGJUbTJ3UHYzbEhabDRhQVdzVVR2TzRjNE5QSW55QlVMNEdkTWxhcXl4c1NiZWdIeUlmS2lUTdIB0AFBVV95cUxNbFphSkVET3NRS3d4aXpYU0pFQ2JRU0M5c1FhdnI4NkhDY1hkdEJrMm9ERXVXbl9pSURfZzJSQlJtRGgtallKZ3YzbEV1NUtNZDVZdE1vVEd5OV9weklPTTRDZ3NBbzd2VnJPN29QeFBkLUVsTGxCRHZVR2xkLXdERldVLThVdGxGTmVSaTE0MHcySDZodmFtOEdQYVZ1Ti1Lb2V3TjlEM2tXV1NCRFJIa0VNUkFDLVRZNVVxSlBVdFlHOTBVdVpjUjU0X2VqVVFG?oc=5",
-     "en",
-     "You've added years to her life: Anupam Kher thanks PM Modi as he meets his mother"
-    ],
-    [
-     "news",
-     "NDTV",
-     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRk5wYkhNaVhERTJRWExzWU1MUlRUSDRhM09hRE50SHBzQ1UybFFnTlVvVkN4RnhYLWtMeXJhOVgwY3M1cldteEx2eW5RbmxjdWphRmVaYk9ZcXBELUlJTUI1X2pnbkxUNHFYN1JyVnZwakJZVVRWakV2WlczUWJFRzY5YmE2YUN1SU9mZHBjZUtVakpObksyU1RHVU5rS3pjcHZISXhlNlExanpWTUpoZ2pnVHMxYnQ4NGxzZUtRb3dJb2l5ZmlpNDFaSlQ4c0Ny0gHYAUFVX3lxTE1xMmxSN0p4S2hNZ1V5X3JQYm1kczJ5akhCYXBaZWFhWlMtWXdrQUMyRmw4THBBODRpNEZKUndsbkZQb0lIVWVvUWVlaDZxeFpoamJjYjFvZjF6Zm94eURib0tiZXpIM3d5R1ZPYzdnWEhBM2pZUFNqZTgyTXRSTFFDNTdzNENqem0tNEp1NWFUZkljQVJfbE9SanhmZmU4UkMtalRVaEUyRXJmRTAyTGl6TS1CYUs2X0x2QS1NRXlraUROLXFHSUJDYjNxRjl3SUJza2pVeklWXw?oc=5",
-     "en",
-     "\"I Feel He Is My Son\": Anupam Kher's 96-Year-Old Mother Meets PM Narendra Modi At His Residence"
-    ],
-    [
-     "news",
-     "Daily Excelsior",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEkzOTllMFlfYUs3d1RNTGg2Zm1EUjN2MlVUMkVqaEhhT3FuWXpXMWJiZVBDdUdadm81X0MyR2g1Ry1abWYwWGhoLUhUeHBZVzBETmxWcnowZE1PdV82T3hGLUxPNVlSMEJ4WEoycEFrY2Mzd2djWlFCalI0M041dEQyQkpza0F2ektXcW5sdkxFYUhpRHhPRkxFTkxGbm5zVlotNkNoa3NscWx20gGwAUFVX3lxTE9EX1pzcUU5cThIYXgyS1Axdlg4aWJ6dzR3b1U4Z0hhRGtyamtoNW9fVE1Sa1dwd1dtcnJjd2s1d2d2ZkN4MERCVnlNaVNrNm9tb2YwcDJod1JNZ1NLYmYwVWhNM2RxbXpnY1VwVDlaNExtZk5DNlVJcUtHaURSc201VUZneGpMMmVmX3Z4dmVrMG55c1dmSTI1UWdtRmtTb0tuOVlHOTBueDJxMFdDMXFF?oc=5",
-     "en",
-     "Anupam Khers mother meets PM Narendra Modi, actor calls it most precious gift"
-    ],
-    [
-     "news",
-     "Dailyhunt",
-     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPc0M3OUhmR1hvOThEdG1uSlMzeVB1eGk5dVBSMkFlUHdhRVpWNzZRdXpiS011dUVnN2VhWHRBMWJSN3JlM3NmT3c2M0k4ME1ZV3p2ZmNzclVMdDVvdEFJVTY1TjktYi12b2JCSDY0UnVRR0tsSURjbkZsSWhGanVON1ctUFlaWGdXZVBrT1BKeXRfbExWbWRyM3RCbzctY2V4azkzTEN5a01vOEpfeUt0LWJER0tUOXBDbjFvRUptQlBQcUs5eDQ1dE4yN1hVTzBaX2o4MlR1M0oyM0pnWVZPYmFZMFBxMVVYTlktLThMXzFYZ2RJVFE?oc=5",
-     "en",
-     "A Long-Awaited Wish Fulfilled: Emotional New Year Note From Anupam Kher"
-    ],
-    [
-     "news",
-     "Social News XYZ",
-     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcURaYkF6Tm1ZbmJTTnNNUS1jX2c3TmhvaWkwb2R6VGpnNXZETXBkM0wyMFo0X3hwZzVlc09WZWQ3bjBhUm4xWDNXeDhRMkVlQTlpMU4tUTlSQmxGV0Z2T29EMDBoSzE1NDBMWW5BMTJndGdCT2FPb0JocHA5YU1kTWI4aHJMUEJqYXJjZk1waWc4MUxtVGpSZ2t2dkfSAZwBQVVfeXFMTXFEWmJBek5tWW5iU05zTVEtY19nN05ob2lpMG9kelRqZzV2RE1wZDNMMjBaNF94cGc1ZXNPVmVkN24wYVJuMVgzV3g4UTJFZUE5aTFOLVE5UkJsRldGdk9vRDAwaEsxNTQwTFluQTEyZ3RnQk9hT29CaHBwOWFNZE1iOGhyTFBCamFyY2ZNcGlnODFMbVRqUmdrdnZH?oc=5",
-     "en",
-     "New Delhi: Anupam Kher and his mother meet PM Modi #Gallery"
-    ],
-    [
-     "news",
-     "India.com",
-     "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTmZHSnkzcDJrR2ZHbGhBTjJiM09OdE92LXBfaFVWa2Jia0MyVTl0MmFqWkRBYUJ4SlVxZ0xWWlg5VS1RNnhwemtDZGctakVlbnZmVVVkbVRuamhSZTdQZFdKY1I3ZnVzMFVpTUF2S2VJZldyM3U4Zm5obURHRlRMYTkwdFVzY3owY0lzY0VhaTBNRk85Mzh3dXZIV3g3a3Z2VVI2MmQ4b2F3NEZkZlozSDFJMDVVSE83MmRicXU1ZDM5akwxamZlSHhNdGxsbzE2Mi11MXlpanA2T3JlMm1SX2NCd2F2ZUxaeWhycVZxSmFUZnJOOGw1MXFZY2gwUdIBgwJBVV95cUxQbTJUSkh0bkpJdUVGM0pzM2xmSVU2dTdTSGJ1QmUzcGdMRUpjVnl5eGFHUm9NV2lZbHNiYXZLeVJJUFNCTm1JdjdDNHZteDNFdGVrUF9rU3lWbnlYRlZzbDh3S3ZuV2l2VWsxR09nT25VdEoyMDEtYnpBbFB2MFRTTXFpMmlEZ1Z6a255Z255V1hKNHAxUlZSb3lRaVBZRlhSejItb1dYekFxdjR5MHFwbFlLaVdqaWVkR01ycUZTenhHdFZldzlYOUlHeDl5czZRcVhLX3ZBRk1IbF8wUWk1aWZ3ODJ6VlZ4U2w0LW4tdnlDZ1VKYk84RnFkWnk5SFZHU0Jz?oc=5",
-     "en",
-     "Anupam Kher's mother meets PM Narendra Modi at his residence, actor shares emotional note: 'Most precious New"
-    ]
-   ],
-   "e": 95,
-   "sig": [
-    "6 प्रकाशनों में, 1 भाषा में",
-    "Google News की मुख्य सुर्खी"
-   ],
-   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     6
-    ]
-   ]
   }
  ],
  "m": [
@@ -4183,112 +4231,38 @@
    ]
   },
   {
-   "id": "a08caac1d3f",
-   "auto": 1,
-   "c": "छुआछूत",
-   "ts": "2027-01-02T00:35:06Z",
-   "l": [
-    "en"
-   ],
-   "t": "ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध लागू करने का आग्रह किया गया",
-   "s": "urbanacres.in (अंग्रेज़ी) की रिपोर्ट के मुताबिक: ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध लागू करने का आग्रह किया गया। मूल शीर्षक: “Ongole Officials Urged to Enforce Manual Scavenging Ban”। 2 प्रकाशनों ने यह ख़बर दी।",
-   "n": 2,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "ओंगोल के अधिकारियों से मैन्युअल…",
-   "en": "Ongole Officials Urged to Enforce Manual Scavenging Ban",
-   "keys": [
-    "छुआछूत",
-    "अंग्रेज़ी"
-   ],
-   "hooks": [
-    "ब्रेकिंग: ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध…",
-    "छुआछूत से जुड़ी बड़ी ख़बर — ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध…",
-    "ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "urbanacres.in: ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध लागू करने का आग्रह किया गया",
-    "2 प्रकाशनों में यह ख़बर",
-    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Untouchability",
-    "#CasteDiscrimination",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "ओंगोल के अधिकारियों से…",
-    "छुआछूत"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
-   "src": [
-    [
-     "news",
-     "urbanacres.in",
-     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LRG5PQXRMRi1DSHdpU3ExS2QwZmVCemFsYTVKSE42NDdMVjRocWpaXzcwenpTTEZDWFhTSXBFOTVPMTcyd2dFcVNUVlhfUkF1bU1tbDB4RV81ejVtai1YbkdfZHRBQkE2ZDVHQndOaDk0NlloMEVETUVn?oc=5",
-     "en",
-     "Ongole Officials Urged to Enforce Manual Scavenging Ban"
-    ],
-    [
-     "news",
-     "The Hans India",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDBudWRLQnRIUVhNalNCbXkzbi1VM0tRNGVSRmM2SEZGWktkUkNzWUV5dzMwYmExbm9aMzZHZ181ajhlZlJqY3hTS3NialQ2UUlIMUxLTEpFYlAzMFNYMGFHR2RrMzZFNW9CeFYyS2xqR0RpVlNIQ0RGZUZuNEZYWkYxTHBfRmtMeHF6M1cxS21ZLU1Pc1RLVDhYR3doeU1hUzBnMzQ5aEM?oc=5",
-     "en",
-     "Officials asked to do away with manual scavenging"
-    ]
-   ],
-   "e": 57,
-   "sig": [
-    "2 प्रकाशनों में, 1 भाषा में"
-   ],
-   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
-   "hist": [
-    [
-     "2027-01-02T00:42:11Z",
-     2
-    ]
-   ]
-  },
-  {
    "id": "aea7a432776",
    "auto": 1,
    "c": "जाति जनगणना",
-   "ts": "2027-01-02T00:00:00Z",
+   "ts": "2027-01-02T07:00:19Z",
    "l": [
     "hi",
     "en"
    ],
-   "t": "दिल्ली में 10 जनवरी से जनगणना का दूसरा चरण, पहली बार जाति गणना",
-   "s": "Head Topics (हिंदी) की रिपोर्ट के मुताबिक: दिल्ली में 10 जनवरी से जनगणना का दूसरा चरण, पहली बार जाति गणना। 8 प्रकाशनों ने यह ख़बर दी, 2 भाषाओं में।",
-   "n": 8,
+   "t": "दिल्ली, राजस्थान और छत्तीसगढ़ में 10 जनवरी से जनगणना का दूसरा चरण, आज़ादी के बाद पहली बार दर्ज होगी हर जाति",
+   "s": "The Mooknayak (हिंदी) की रिपोर्ट के मुताबिक: दिल्ली, राजस्थान और छत्तीसगढ़ में 10 जनवरी से जनगणना का दूसरा चरण, आज़ादी के बाद पहली बार दर्ज होगी हर जाति। 4 प्रकाशनों ने यह ख़बर दी।",
+   "n": 10,
    "v": 0,
    "top": 0,
    "gt": 0,
    "m": 60,
    "f": 92,
    "q": 65,
-   "kw": "दिल्ली में 10 जनवरी से जनगणना का दूसरा…",
+   "kw": "दिल्ली, राजस्थान और छत्तीसगढ़ में 10…",
    "en": "",
    "keys": [
     "जाति जनगणना",
     "हिंदी"
    ],
    "hooks": [
-    "ब्रेकिंग: दिल्ली में 10 जनवरी से जनगणना का दूसरा चरण, पहली बार जाति…",
-    "जाति जनगणना से जुड़ी बड़ी ख़बर — दिल्ली में 10 जनवरी से जनगणना का दूसरा चरण, पहली बार जाति…",
-    "दिल्ली में 10 जनवरी से जनगणना का दूसरा चरण, पहली बार जाति… — पूरा मामला क्या है?"
+    "ब्रेकिंग: दिल्ली, राजस्थान और छत्तीसगढ़ में 10 जनवरी से जनगणना का…",
+    "जाति जनगणना से जुड़ी बड़ी ख़बर — दिल्ली, राजस्थान और छत्तीसगढ़ में 10 जनवरी से जनगणना का…",
+    "दिल्ली, राजस्थान और छत्तीसगढ़ में 10 जनवरी से जनगणना का… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "Head Topics: दिल्ली में 10 जनवरी से जनगणना का दूसरा चरण, पहली बार जाति गणना",
-    "Amar Ujala: दिल्ली: 10 जनवरी से दूसरे चरण की जनगणना, पहली बार जातिगत गिनती; 40 सवालों में दर्ज होगी आबादी की जानकारी",
-    "Dainik Bhaskar: जनगणना में पहली बार जाति संबंधी विवरण भी शामिल"
+    "The Mooknayak: दिल्ली, राजस्थान और छत्तीसगढ़ में 10 जनवरी से जनगणना का दूसरा चरण, आज़ादी के बाद पहली बार दर्ज होगी हर जाति",
+    "ETV Bharat: दिल्ली जनगणना 2027: 10 जनवरी से दूसरा चरण, पहली बार जातिगत गिनती; 40 सवालों में सिमटेगा पूरा ब्योरा",
+    "Amar Ujala: दिल्ली: 10 जनवरी से दूसरे चरण की जनगणना, पहली बार जातिगत गिनती; 40 सवालों में दर्ज होगी आबादी की जानकारी"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
    "tags": [
@@ -4298,12 +4272,26 @@
     "#HindiNews"
    ],
    "thumb": [
-    "दिल्ली में 10 जनवरी से…",
+    "दिल्ली, राजस्थान और…",
     "जाति जनगणना"
    ],
    "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
    "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
    "src": [
+    [
+     "news",
+     "The Mooknayak",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVFxVDEyWjI0d1ZQQWdaU2czUS1Sc2RIYXFtN1E0OTFXbnZ5R0JwRExJUzVjWmJNZ0l3RE5jdzBKeDhzREI0eGN3eTlwVkZEQkxxbURkY0xjSzJHOHZ1QmI0R1ZZYkpZbU1INzBUb0gyOVlacU5EUndvdzJvLWpCdFRUZzE2NnY3NGJpNlVUQnd6b1dyTS03ZmFzR0tSVlhOMXVLRnhtX09fMWM?oc=5",
+     "hi",
+     "दिल्ली, राजस्थान और छत्तीसगढ़ में 10 जनवरी से जनगणना का दूसरा चरण, आज़ादी के बाद पहली बार दर्ज होगी हर जाति"
+    ],
+    [
+     "news",
+     "ETV Bharat",
+     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa0hLcU5TWDE1S1FQY3hrNDQzYjFWSTlVc29wZjJjdHRIWk90WDRPbGZFLXV3dE9pSjN1d1pGLUZHamdvUWt3Q01SRnZ1T3M0eE4zaFk2VndXUC0zVHBQVjRtWkYyMU1CVGxWbXNHQTJBODVIMjlBVmQtSXNsa1FKMmV2YXZJTTd5dFVLcUdNdE5pMUFoMzNQdk01QXZDRHp4cXFpcXFLU215NXlWd21PVW53VDhpb0wxbUNNM1pYWGJQb2cwcHdILXpBMHg1bGltUXVOaGZDZUg4bnBtX0xV0gHkAUFVX3lxTE9lN290cTI4bDhycmo3am9JOWVmX3V2eWZhb2NIaTM5Qk9RalRFSkx4aFRoUGVGeE5EcHhRVU9MNkhVQ0NkMzdjZWQ0UjE4V1NrUldMU1ZXd0JsZXRNS0IzUWVvQXdfNG9jekh6dEVZcFlYSXFtNjllTUNmUUVCTjZ6NWZFYVdvYXhfcnBaTmt1QzlEUW5FM3J0bkxGSjcwOGxWZi13eUtSbmFLZnljVUc1UnpFbmktczdPdmE3NmlKU3F6Z2k4R1M3cnhmYjJ4OVlhU04tVjlDbkNHTDF5b1hHVUdQTQ?oc=5",
+     "hi",
+     "दिल्ली जनगणना 2027: 10 जनवरी से दूसरा चरण, पहली बार जातिगत गिनती; 40 सवालों में सिमटेगा पूरा ब्योरा"
+    ],
     [
      "news",
      "Head Topics",
@@ -4370,13 +4358,374 @@
    ],
    "e": 98,
    "sig": [
-    "8 प्रकाशनों में, 2 भाषाओं में"
+    "10 प्रकाशनों में, 2 भाषाओं में"
    ],
-   "w": "8 प्रकाशनों ने यह ख़बर दी, 2 भाषाओं में — कई जगह कवर हो रही है।",
+   "w": "10 प्रकाशनों ने यह ख़बर दी, 2 भाषाओं में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2027-01-02T00:42:11Z",
      8
+    ],
+    [
+     "2027-01-02T07:15:47Z",
+     10
+    ]
+   ]
+  },
+  {
+   "id": "a50a3f09cae",
+   "auto": 1,
+   "c": "आरक्षण",
+   "ts": "2027-01-02T03:52:52Z",
+   "l": [
+    "hi"
+   ],
+   "t": "आरक्षण के चक्कर में टिकट मिल गया#shortvideo #gorakhpuriyabhauji53",
+   "s": "Gorakhpuriya Bhauji - 53 (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: आरक्षण के चक्कर में टिकट मिल गया#shortvideo #gorakhpuriyabhauji53।",
+   "n": 1,
+   "v": 2437,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आरक्षण के चक्कर में टिकट मिल…",
+   "en": "",
+   "keys": [
+    "आरक्षण",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: आरक्षण के चक्कर में टिकट मिल गया#shortvideo…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — आरक्षण के चक्कर में टिकट मिल गया#shortvideo…",
+    "आरक्षण के चक्कर में टिकट मिल गया#shortvideo… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Gorakhpuriya Bhauji - 53 (YouTube): आरक्षण के चक्कर में टिकट मिल गया#shortvideo #gorakhpuriyabhauji53",
+    "अभी सिर्फ़ Gorakhpuriya Bhauji - 53 (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आरक्षण के चक्कर में…",
+    "आरक्षण"
+   ],
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Gorakhpuriya Bhauji - 53 (YouTube)",
+     "https://www.youtube.com/watch?v=VrzytUiYfOw",
+     "hi",
+     "आरक्षण के चक्कर में टिकट मिल गया#shortvideo #gorakhpuriyabhauji53"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~2,437 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~2,437 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a2dd5c985ee",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2027-01-02T03:00:40Z",
+   "l": [
+    "hi"
+   ],
+   "t": "आदिवासी ने बांस में पकाया अनोखा अंडा! 😱 अंग्रेज खाते ही खुश हो गया ❤️",
+   "s": "bittufact01 (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: आदिवासी ने बांस में पकाया अनोखा अंडा! 😱 अंग्रेज खाते ही खुश हो गया ❤️।",
+   "n": 1,
+   "v": 8806,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "आदिवासी ने बांस में पकाया अनोखा अंडा!…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: आदिवासी ने बांस में पकाया अनोखा अंडा! 😱 अंग्रेज खाते ही…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी ने बांस में पकाया अनोखा अंडा! 😱 अंग्रेज खाते ही…",
+    "आदिवासी ने बांस में पकाया अनोखा अंडा! 😱 अंग्रेज खाते ही… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "bittufact01 (YouTube): आदिवासी ने बांस में पकाया अनोखा अंडा! 😱 अंग्रेज खाते ही खुश हो गया ❤️",
+    "अभी सिर्फ़ bittufact01 (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "आदिवासी ने बांस में…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "bittufact01 (YouTube)",
+     "https://www.youtube.com/watch?v=bpy67acOw7k",
+     "hi",
+     "आदिवासी ने बांस में पकाया अनोखा अंडा! 😱 अंग्रेज खाते ही खुश हो गया ❤️"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~8,806 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~8,806 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "ab166a702ae",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2027-01-02T02:00:35Z",
+   "l": [
+    "hi"
+   ],
+   "t": "खायले नानी गुलर | Khayle Nani Gular | New Adivasi Song 2027 | Hashiram Alawe Gayatri Rajput #adivasi",
+   "s": "Hashiram Alawe Tribal  (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: खायले नानी गुलर | Khayle Nani Gular | New Adivasi Song 2027 | Hashiram Alawe Gayatri Rajput #adivasi।",
+   "n": 1,
+   "v": 5121,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "खायले नानी गुलर | Khayle Nani Gular |…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: खायले नानी गुलर | Khayle Nani Gular | New Adivasi Song…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — खायले नानी गुलर | Khayle Nani Gular | New Adivasi Song…",
+    "खायले नानी गुलर | Khayle Nani Gular | New Adivasi Song… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Hashiram Alawe Tribal  (YouTube): खायले नानी गुलर | Khayle Nani Gular | New Adivasi Song 2027 | Hashiram Alawe Gayatri Rajput #adivasi",
+    "अभी सिर्फ़ Hashiram Alawe Tribal  (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "खायले नानी गुलर |…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Hashiram Alawe Tribal  (YouTube)",
+     "https://www.youtube.com/watch?v=A5mGyw4NPEo",
+     "hi",
+     "खायले नानी गुलर | Khayle Nani Gular | New Adivasi Song 2027 | Hashiram Alawe Gayatri Rajput #adivasi"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~5,121 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,121 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a08caac1d3f",
+   "auto": 1,
+   "c": "छुआछूत",
+   "ts": "2027-01-02T00:35:06Z",
+   "l": [
+    "en"
+   ],
+   "t": "ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध लागू करने का आग्रह किया गया",
+   "s": "Urban Acres (अंग्रेज़ी) की रिपोर्ट के मुताबिक: ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध लागू करने का आग्रह किया गया। मूल शीर्षक: “Ongole Officials Urged to Enforce Manual Scavenging Ban”। 2 प्रकाशनों ने यह ख़बर दी।",
+   "n": 2,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 85,
+   "f": 92,
+   "q": 75,
+   "kw": "ओंगोल के अधिकारियों से मैन्युअल…",
+   "en": "Ongole Officials Urged to Enforce Manual Scavenging Ban",
+   "keys": [
+    "छुआछूत",
+    "अंग्रेज़ी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध…",
+    "छुआछूत से जुड़ी बड़ी ख़बर — ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध…",
+    "ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Urban Acres: ओंगोल के अधिकारियों से मैन्युअल स्केवेंजिंग पर प्रतिबंध लागू करने का आग्रह किया गया",
+    "2 प्रकाशनों में यह ख़बर",
+    "ताज़ा अपडेट: अंग्रेज़ी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Untouchability",
+    "#CasteDiscrimination",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "ओंगोल के अधिकारियों से…",
+    "छुआछूत"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें। पीड़ित (ख़ासकर यौन हिंसा पीड़िता/नाबालिग) की पहचान किसी भी रूप में न दिखाएँ।",
+   "src": [
+    [
+     "news",
+     "Urban Acres",
+     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LRG5PQXRMRi1DSHdpU3ExS2QwZmVCemFsYTVKSE42NDdMVjRocWpaXzcwenpTTEZDWFhTSXBFOTVPMTcyd2dFcVNUVlhfUkF1bU1tbDB4RV81ejVtai1YbkdfZHRBQkE2ZDVHQndOaDk0NlloMEVETUVn?oc=5",
+     "en",
+     "Ongole Officials Urged to Enforce Manual Scavenging Ban"
+    ],
+    [
+     "news",
+     "The Hans India",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDBudWRLQnRIUVhNalNCbXkzbi1VM0tRNGVSRmM2SEZGWktkUkNzWUV5dzMwYmExbm9aMzZHZ181ajhlZlJqY3hTS3NialQ2UUlIMUxLTEpFYlAzMFNYMGFHR2RrMzZFNW9CeFYyS2xqR0RpVlNIQ0RGZUZuNEZYWkYxTHBfRmtMeHF6M1cxS21ZLU1Pc1RLVDhYR3doeU1hUzBnMzQ5aEPSAa4BQVVfeXFMTlJnM3p2ckR0aEc3dXpDMjJIX29RS2oxbzhlUW4wUXBRZTFkd3hSX2pIUms4SmcwdE5IaVlZSUJidmZJQVJzbXIwRXlXQ0VSM2l4SUVnSF95NGVtZm9ob0ZFTWdINzB3NEZKNFZ5Q1Brb2FEV0JnTEQwNGxZMkxPa3VrRF9FQzVxOGw1ZzFYN1ZyQ0FQR2dLZWIwaE13MTdCb3dEMEZ0QXNadzRpVmF3?oc=5",
+     "en",
+     "Officials asked to do away with manual scavenging"
+    ],
+    [
+     "news",
+     "The Hans India",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDBudWRLQnRIUVhNalNCbXkzbi1VM0tRNGVSRmM2SEZGWktkUkNzWUV5dzMwYmExbm9aMzZHZ181ajhlZlJqY3hTS3NialQ2UUlIMUxLTEpFYlAzMFNYMGFHR2RrMzZFNW9CeFYyS2xqR0RpVlNIQ0RGZUZuNEZYWkYxTHBfRmtMeHF6M1cxS21ZLU1Pc1RLVDhYR3doeU1hUzBnMzQ5aEM?oc=5",
+     "en",
+     "Officials asked to do away with manual scavenging"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "2 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-02T00:42:11Z",
+     2
+    ]
+   ]
+  },
+  {
+   "id": "aab1230547c",
+   "auto": 1,
+   "c": "आदिवासी",
+   "ts": "2027-01-02T00:29:35Z",
+   "l": [
+    "hi"
+   ],
+   "t": "🎆 Adivasi Youth Dance in Massive Stadium Celebration #Christmas #ytshorts #yt #christian #dance",
+   "s": "Only Jesus Lives (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: 🎆 Adivasi Youth Dance in Massive Stadium Celebration #Christmas #ytshorts #yt #christian #dance।",
+   "n": 1,
+   "v": 2821,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "🎆 Adivasi Youth Dance in Massive…",
+   "en": "",
+   "keys": [
+    "आदिवासी",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: 🎆 Adivasi Youth Dance in Massive Stadium Celebration…",
+    "आदिवासी से जुड़ी बड़ी ख़बर — 🎆 Adivasi Youth Dance in Massive Stadium Celebration…",
+    "🎆 Adivasi Youth Dance in Massive Stadium Celebration… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Only Jesus Lives (YouTube): 🎆 Adivasi Youth Dance in Massive Stadium Celebration #Christmas #ytshorts #yt #christian #dance",
+    "अभी सिर्फ़ Only Jesus Lives (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Adivasi",
+    "#आदिवासी",
+    "#Tribal",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "🎆 Adivasi Youth Dance…",
+    "आदिवासी"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Only Jesus Lives (YouTube)",
+     "https://www.youtube.com/watch?v=Zw0myQLT2oM",
+     "hi",
+     "🎆 Adivasi Youth Dance in Massive Stadium Celebration #Christmas #ytshorts #yt #christian #dance"
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~2,821 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~2,821 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     1
     ]
    ]
   },
@@ -4485,6 +4834,87 @@
    ]
   },
   {
+   "id": "a35fb46af64",
+   "auto": 1,
+   "c": "संविधान",
+   "ts": "2027-01-01T23:18:19Z",
+   "l": [
+    "hi"
+   ],
+   "t": "संविधान प्रश्नोत्तरी व भाषण प्रतियोगिता होगी, 50 हजार तक का इनाम",
+   "s": "Dainik Bhaskar (हिंदी) की रिपोर्ट के मुताबिक: संविधान प्रश्नोत्तरी व भाषण प्रतियोगिता होगी, 50 हजार तक का इनाम। 2 प्रकाशनों ने यह ख़बर दी।",
+   "n": 2,
+   "v": 0,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "संविधान प्रश्नोत्तरी व भाषण…",
+   "en": "",
+   "keys": [
+    "संविधान",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: संविधान प्रश्नोत्तरी व भाषण प्रतियोगिता होगी, 50 हजार तक…",
+    "संविधान से जुड़ी बड़ी ख़बर — संविधान प्रश्नोत्तरी व भाषण प्रतियोगिता होगी, 50 हजार तक…",
+    "संविधान प्रश्नोत्तरी व भाषण प्रतियोगिता होगी, 50 हजार तक… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Dainik Bhaskar: संविधान प्रश्नोत्तरी व भाषण प्रतियोगिता होगी, 50 हजार तक का इनाम",
+    "Amar Ujala: Lalitpur News: संविधान ज्ञान प्रश्नोत्तरी और भाषण प्रतियोगिता पांच और छह को",
+    "Dainik Bhaskar: अनुसूचित जाति के विद्यार्थियों के लिए राष्ट्रव्यापी प्रतियोगिता: संविधान प्रश्नोत्तरी और भाषण में मिलेंगे 5."
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Constitution",
+    "#संविधान",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "संविधान प्रश्नोत्तरी व…",
+    "संविधान"
+   ],
+   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "news",
+     "Dainik Bhaskar",
+     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeEFuVjdBZzBzS3hqV1IxS2pCQ0JQQXNLdXZ4UEREUUVKYXFQa2NDR3JvV3RHTzRab0EteVI2U2lYQXJwQ1hWeVh4LUVIUmc3bmJJeUZySDRhQVluRjdoUlBJNm5aLWtQVktCemdVR3c1NkpmVlE0eVdzSzA3RU1yZHJkT0l4S2FUT0IyV1cyQ1RESXQ5YlVlRFNfN3VaQ2JDN000a2xfbUU4UUlPRzNDUjBsUi1KRDE3aGhUV3o5akxwSVB4X1hXOU9PU1M3QzFGM0tEWHBlR1JHRm5FYkMzUGZJZHJ6TXIxaXFxS0p30gHzAUFVX3lxTFBOT1NNQk1oNmx5Uzg4anQ0eXBJWS0wTWhObF9PZUFEMTRpaTluZUtGbThtS2NfMmNDOUN6M1BTR19wU1cyMWRmZ1JvTENqWGE1X3QwZXk4YUNpUmhubE9nYjRaUDJRQkw4ZWlWOGhWaUtjaVA3TGU2U2xKOG1XVjFJOUQwQjkwc2gwTkpRM1dWMGtoY2hmdUdWTUxpRmFYVGd5T0pmS25Remd5Q3pCaFBZM2VOR0JrZ1Fic2pBWFljQXg2cU1UdlotMG5mNzNuZlRsRjlyVFNKNExlUmhCWjR5X1JRdU5CNVdXQnZuV2M5UENNQQ?oc=5",
+     "hi",
+     "संविधान प्रश्नोत्तरी व भाषण प्रतियोगिता होगी, 50 हजार तक का इनाम"
+    ],
+    [
+     "news",
+     "Amar Ujala",
+     "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSnl1cVV5dTRxU0cxMnpGSWd3QUlzYlpSVEkzb3ZiVFVleXBScTFNeFZCcWpfQ1pRTmJjTUpZQl8waWIyWWhnTXNTYklBYUxaeS1vbG9Od2VsUzFfelFFYldZYW9oaFVXaWZyRTFEUzRZeTZYRlkydGpGdW56YjdwZFFfcUZ1S0Y2ZTFaRm96ZWtTQ2lPeTR2NE5xV1M1V0FqSnowWXJ5R29KSjV0d0FodVlNc2R5VGFiZDFIeGM1LUlCckQtdmkwdWphMWdBc05ZU0N1bmYyR3pYQmxKYzk5dzh4YUFXT0hiYVdjYmZoaU9lbU9vdVHSAfsBQVVfeXFMUHBhTkpFUDE2dTc2VHQ1RXhNLXBhNF9CLS1FNmgzY0lMVFFGRUYzV25NelkxZ3dFY2pfTzVVRkpBMkd3dlVnaVctbDRtaTVMQ3NpWnpQcWR1Z21BRi0zY2R6RV95ZmpJZ1RxSlhPN29ZNi1yUV94NmE5VGx6Qm0zVHBfdEMzX3Z5TjV3amctQlFHYlVMLWhsWUkzT2MtUTh2VUs5YWE3NEQtYmlQXzRtWm9iV2VEbVJrWDliSXpWTVk1MjNZOUxWdmt3eXdjNERXTnVuVlZ2enQtZ0RLM19PbjBwRlJuTkFrXzdiTlY0dzJhRVU1Q0x2ZU50a0E?oc=5",
+     "hi",
+     "Lalitpur News: संविधान ज्ञान प्रश्नोत्तरी और भाषण प्रतियोगिता पांच और छह को"
+    ],
+    [
+     "news",
+     "Dainik Bhaskar",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMjhtcngzbFFjTU5Kdl9GYS12ajZkZGdON0NDTmhMNDgwZTBNYWVyVFlObXZZY20zMmxTcDFmaVl1MnJoanBHSHo5cnJHWldjT1hrMF9XbmZwTURWUTlnZS03RzdsWUdoT1p2VHBpalR1ZUpFOG5HbnM4N0Q0RGNNbmpibGJfWlpJU2o0c0ZUb0d6bUctZGZESUlHRTFLVV9RcFhnaEhNT0VUdndud0htck50amQxUmR2LU5QdXIzRmpjMXE1Ymx0RXBSTdIB0AFBVV95cUxNUnpmVEN0alNPVnR3a19udG1EQWJIRkozZWFNYnhjWWZJLWVIdlZPbmZLMXNhT3l3NFJ2X3lYVEgySEJqQi1uUFNBOWxsR1VkN1BpWXJnYTZSOXVaYW1pU2NHcFU5M01PcEdXeTRiWEhkTVB5ZXdhYU4zbDFublV6QmdOdnlrV01vUmtVU0FHc2o1ckw1Vkl5VENhZzNmSmpEQUs3eWhUVW02VmNIdnlYQTdPMFRGT2pzUmJCR0l0ZWdBUWtkYlpxQ3AxV1h4LXVk?oc=5",
+     "hi",
+     "अनुसूचित जाति के विद्यार्थियों के लिए राष्ट्रव्यापी प्रतियोगिता: संविधान प्रश्नोत्तरी और भाषण में मिलेंगे 5."
+    ]
+   ],
+   "e": 57,
+   "sig": [
+    "2 प्रकाशनों में, 1 भाषा में"
+   ],
+   "w": "2 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     2
+    ]
+   ]
+  },
+  {
    "id": "ace92febe2f",
    "auto": 1,
    "c": "आरक्षण",
@@ -4567,70 +4997,70 @@
    ]
   },
   {
-   "id": "a09b2306676",
+   "id": "a13b42977ff",
    "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2027-01-01T20:08:46Z",
+   "c": "आरक्षण",
+   "ts": "2027-01-01T19:33:55Z",
    "l": [
     "hi"
    ],
-   "t": "Final Day🌤️Adivasi Football ClubGadiganj Barhait SBG JhFootball Champion 2026#radhafootbolllive",
-   "s": "Radha Football (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Final Day🌤️Adivasi Football ClubGadiganj Barhait SBG JhFootball Champion 2026#radhafootbolllive।",
+   "t": "चंद्रशेखर आजाद के आरक्षण वाले बयान पर स्वर्ण समाज का पलटवार!#chandrasekharravan #ugcrollback #trend",
+   "s": "jan Scope (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: चंद्रशेखर आजाद के आरक्षण वाले बयान पर स्वर्ण समाज का पलटवार!#chandrasekharravan #ugcrollback #trend।",
    "n": 1,
-   "v": 5847,
+   "v": 2001,
    "top": 0,
    "gt": 0,
    "m": 60,
    "f": 92,
    "q": 65,
-   "kw": "Final Day🌤️Adivasi Football…",
+   "kw": "चंद्रशेखर आजाद के आरक्षण वाले बयान पर…",
    "en": "",
    "keys": [
-    "आदिवासी",
+    "आरक्षण",
     "हिंदी"
    ],
    "hooks": [
-    "बड़ी ख़बर: Final Day🌤️Adivasi Football ClubGadiganj Barhait SBG…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — Final Day🌤️Adivasi Football ClubGadiganj Barhait SBG…",
-    "Final Day🌤️Adivasi Football ClubGadiganj Barhait SBG… — पूरा मामला क्या है?"
+    "बड़ी ख़बर: चंद्रशेखर आजाद के आरक्षण वाले बयान पर स्वर्ण समाज का…",
+    "आरक्षण से जुड़ी बड़ी ख़बर — चंद्रशेखर आजाद के आरक्षण वाले बयान पर स्वर्ण समाज का…",
+    "चंद्रशेखर आजाद के आरक्षण वाले बयान पर स्वर्ण समाज का… — पूरा मामला क्या है?"
    ],
    "facts": [
-    "Radha Football (YouTube): Final Day🌤️Adivasi Football ClubGadiganj Barhait SBG JhFootball Champion 2026#radhafootbolllive",
-    "अभी सिर्फ़ Radha Football (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "jan Scope (YouTube): चंद्रशेखर आजाद के आरक्षण वाले बयान पर स्वर्ण समाज का पलटवार!#chandrasekharravan #ugcrollback #trend",
+    "अभी सिर्फ़ jan Scope (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
     "ताज़ा अपडेट: हिंदी मीडिया"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
    "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
+    "#Reservation",
+    "#आरक्षण",
+    "#SocialJustice",
     "#TheMooknayak",
     "#HindiNews"
    ],
    "thumb": [
-    "Final Day🌤️Adivasi…",
-    "आदिवासी"
+    "चंद्रशेखर आजाद के…",
+    "आरक्षण"
    ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
+   "fmt": "मिथक बनाम सच / क़ानूनी प्रावधान वाला ग्राफ़िक",
    "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
    "src": [
     [
      "yt",
-     "Radha Football (YouTube)",
-     "https://www.youtube.com/watch?v=axASFyY-LBU",
+     "jan Scope (YouTube)",
+     "https://www.youtube.com/watch?v=gHHXmgAP4Js",
      "hi",
-     "Final Day🌤️Adivasi Football ClubGadiganj Barhait SBG JhFootball Champion 2026#radhafootbolllive"
+     "चंद्रशेखर आजाद के आरक्षण वाले बयान पर स्वर्ण समाज का पलटवार!#chandrasekharravan #ugcrollback #trend"
     ]
    ],
-   "e": 64,
+   "e": 57,
    "sig": [
     "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~5,847 व्यूज़/घंटा"
+    "YouTube: ~2,001 व्यूज़/घंटा"
    ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,847 व्यूज़/घंटा।",
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~2,001 व्यूज़/घंटा।",
    "hist": [
     [
-     "2027-01-02T00:42:11Z",
+     "2027-01-02T07:15:47Z",
      1
     ]
    ]
@@ -4956,8 +5386,8 @@
     "ml"
    ],
    "t": "जातिगत आरक्षण एक बड़ी गलती है; सभी राजनीतिक दलों की एनएसएस को अलग-थलग करने में भूमिका है -सुकुमारन नायर",
-   "s": "Brave India News (मलयालम) की रिपोर्ट के मुताबिक: जातिगत आरक्षण एक बड़ी गलती है; सभी राजनीतिक दलों की एनएसएस को अलग-थलग करने में भूमिका है -सुकुमारन नायर। मूल शीर्षक: “ജാതി സംവരണം വലിയ തെറ്റ്; എൻഎസ്എസിനെ ഒറ്റപ്പെടുത്തുന്നതിൽ എല്ലാ രാഷ്ട്രീയ പാർട്ടികൾക്കും പങ്കുണ്ടെന്ന് സുകുമാരൻ നായർ”। 4 प्रकाशनों ने यह ख़बर दी।",
-   "n": 4,
+   "s": "Brave India News (मलयालम) की रिपोर्ट के मुताबिक: जातिगत आरक्षण एक बड़ी गलती है; सभी राजनीतिक दलों की एनएसएस को अलग-थलग करने में भूमिका है -सुकुमारन नायर। मूल शीर्षक: “ജാതി സംവരണം വലിയ തെറ്റ്; എൻഎസ്എസിനെ ഒറ്റപ്പെടുത്തുന്നതിൽ എല്ലാ രാഷ്ട്രീയ പാർട്ടികൾക്കും പങ്കുണ്ടെന്ന് സുകുമാരൻ നായർ”। 5 प्रकाशनों ने यह ख़बर दी।",
+   "n": 6,
    "v": 0,
    "top": 0,
    "gt": 0,
@@ -4977,7 +5407,7 @@
    ],
    "facts": [
     "Brave India News: जातिगत आरक्षण एक बड़ी गलती है; सभी राजनीतिक दलों की एनएसएस को अलग-थलग करने में भूमिका है -सुकुमारन नायर",
-    "4 प्रकाशनों में यह ख़बर",
+    "5 प्रकाशनों में यह ख़बर",
     "ताज़ा अपडेट: मलयालम मीडिया"
    ],
    "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
@@ -5018,104 +5448,39 @@
     ],
     [
      "news",
+     "Express Kerala",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN2cwdlZfdENsV3phcDd3RlNsWjF0SHFhNEt4dWdIN2F4MG1JMURmdHlJTF9GcFpXYVhhS2FNVU13MGtzak9MQmxRdXNGeVNsb1BCUXhwRHh1Mk95MkpNbjIzYjJzRGU4S2tRZHNKTHkzQjQ4VDlFckxxSGdMZzUzczJuLTVfZjBnVWp2UUQwNEhjMG9XVFNqd0kyMzBWZE1TVjZBZzhVU1pab0FlVEd5cGpTVzQzSThC?oc=5",
+     "ml",
+     "എൻഎസ്എസിനെ ഒറ്റപ്പെടുത്തുന്നതിൽ എല്ലാ പാർട്ടികൾക്കും പങ്കുണ്ട്! ആഞ്ഞടിച്ച് ജി. സുകുമാരൻ നായർ"
+    ],
+    [
+     "news",
+     "Metro Journal Online",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNnVSVzFPZk5FcllLdEU4bHJuclRIeHk0QlFMQ2R0Zk5MYW9EU3VPczdDbl9WNlpRVXlmVThvWFV4VU1ta1dyNkxyemZKbXFpUEZ5cDhtUksxamVTOEJMQnZoVUJid0NIUUJZY2VqZkY1Zmp2WXNNblJPel9PdWpIdWxlZHpVbW1OZUtnRXBweGZnbUtZaTA0YlcyZWZiMDAzMjktRkYwUm7SAa4BQVVfeXFMTXI0bUl1YzYxTklmYlRIUWRPNzZ0ZVZuMDVGbkRSNnotT0JxdUpXSlZ4b1QyUllkZ2M0b0d0SGxDcnB6eVp1NWROdjRPWWc1MXlId0dta3pDa2JhZHMtako1UVREejVCeXdYbDhLYVgxb0lGaE9fR0x3cVd5N1dJdmxvRzN2RTI5WFZ5dXFBNy1kRTVWUGFhdzNUSWtQTFFoRkRNcmN6SzROYjRNT0dn?oc=5",
+     "ml",
+     "എൻഎസ്എസിനെ ഒറ്റപ്പെടുത്തുന്നതിൽ രാഷ്ട്രീയ പാർട്ടികൾക്കും പങ്ക്; ലക്ഷ്യം എല്ലാവർക്കും അറിയാം: ജി. സുകുമാരൻ നായർ"
+    ],
+    [
+     "news",
      "Thejas News",
      "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTm4zdzhscWMwLUVYRHBueVd4OFhQemE4MXBMOUxTS01ELWQtcnBKWnA2a1V3SW5MbVN5b3JBa3JhRUV3X1pEdmhIQVRCUUZXY3RRcEJveHV1Z0Z1SC1OaHBXS1M2SWtVNjYzdUpValdTQjFWOGMyMTN2ek0tTmoycjhYS0kwbWJwMllpVG0yWFhFejFjWFNaVWM3TG8yNHVXenFIaEFLTEpBNTAwd0RWb2NCWWVLMHBybW96YXNic2RUbE1BSmJBQmRwSUzSAdIBQVVfeXFMTm5XNzlPa0RnaUZncHVobmJ0TEc0UmRaeVJKWE0yNDY1MkEtUS1XbmU1UzZIN3RkaTByaklocTlpOE4wUU90S280WmEtMHdGZ0E5UW9kNVJrbzFrRG9sTExjYjlyRUVhMTB1V19Xbjhia05yU3EzaC0xUUpOcUU1WkNQYk81NnF2RThFdUlYWnlaTGNEdUdTSG1STjJDTHc3bUJHX29QT1Izakx3Q1F3OUd5R1NTQ052Z0J2b0lxS2paN1djaTZ5NWNXYTdjdFZ3N0VR?oc=5",
      "ml",
      "ജാതി സംവരണം തെറ്റ്; എന്‍എസ്എസിനെ ഒറ്റപ്പെടുത്തുന്നതില്‍ എല്ലാ രാഷ്ട്രീയ പാര്‍ട്ടികള്‍ക്കും പങ്കുണ്ടെന്ന്."
     ]
    ],
-   "e": 73,
+   "e": 89,
    "sig": [
-    "4 प्रकाशनों में, 1 भाषा में"
+    "6 प्रकाशनों में, 1 भाषा में"
    ],
-   "w": "4 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
+   "w": "6 प्रकाशनों ने यह ख़बर दी, 1 भाषा में — कई जगह कवर हो रही है।",
    "hist": [
     [
      "2027-01-02T00:42:11Z",
      4
-    ]
-   ]
-  },
-  {
-   "id": "a07cc1adc8a",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2027-01-01T12:29:39Z",
-   "l": [
-    "hi"
-   ],
-   "t": "💃 Energetic Adivasi Dance at Christmas Festival #ytshorts #christmasdance #christianshorts #dance",
-   "s": "Only Jesus Lives (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: 💃 Energetic Adivasi Dance at Christmas Festival #ytshorts #christmasdance #christianshorts #dance।",
-   "n": 1,
-   "v": 5735,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "💃 Energetic Adivasi Dance at Christmas…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: 💃 Energetic Adivasi Dance at Christmas Festival #ytshorts…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — 💃 Energetic Adivasi Dance at Christmas Festival #ytshorts…",
-    "💃 Energetic Adivasi Dance at Christmas Festival #ytshorts… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Only Jesus Lives (YouTube): 💃 Energetic Adivasi Dance at Christmas Festival #ytshorts #christmasdance #christianshorts #dance",
-    "Only Jesus Lives (YouTube): 💃 High-Energy Adivasi Tribal Dance Performance #Christmas #ytshorts #yt #dance #christmasdance",
-    "अभी सिर्फ़ Only Jesus Lives (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "💃 Energetic Adivasi…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "Only Jesus Lives (YouTube)",
-     "https://www.youtube.com/watch?v=URkiAJpoY20",
-     "hi",
-     "💃 Energetic Adivasi Dance at Christmas Festival #ytshorts #christmasdance #christianshorts #dance"
     ],
     [
-     "yt",
-     "Only Jesus Lives (YouTube)",
-     "https://www.youtube.com/watch?v=9sipnFFP_gs",
-     "hi",
-     "💃 High-Energy Adivasi Tribal Dance Performance #Christmas #ytshorts #yt #dance #christmasdance"
-    ],
-    [
-     "yt",
-     "Only Jesus Lives (YouTube)",
-     "https://www.youtube.com/watch?v=RBzffFCu1Cw",
-     "hi",
-     "💃 Adivasi Christmas Dance Celebration #Christmas #dance #adivasi #ytshorts #yt #christmasdance #b"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~5,735 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,735 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2027-01-02T00:42:11Z",
-     1
+     "2027-01-02T07:15:47Z",
+     6
     ]
    ]
   },
@@ -5334,6 +5699,75 @@
     [
      "2027-01-01T11:39:47Z",
      8
+    ]
+   ]
+  },
+  {
+   "id": "aa9ae7c3a3c",
+   "auto": 1,
+   "c": "अंबेडकर",
+   "ts": "2027-01-01T10:15:13Z",
+   "l": [
+    "hi"
+   ],
+   "t": "अम्बेडकर के बिना राजनीति नहीं कर पाओगे! Om Sudha | Ambedkar | Samvidhan #narendramodi #ambedkar",
+   "s": "Aazad Bauddh Official  (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: अम्बेडकर के बिना राजनीति नहीं कर पाओगे! Om Sudha | Ambedkar | Samvidhan #narendramodi #ambedkar।",
+   "n": 1,
+   "v": 5350,
+   "top": 0,
+   "gt": 0,
+   "m": 60,
+   "f": 92,
+   "q": 65,
+   "kw": "अम्बेडकर के बिना राजनीति नहीं कर…",
+   "en": "",
+   "keys": [
+    "अंबेडकर",
+    "हिंदी"
+   ],
+   "hooks": [
+    "बड़ी ख़बर: अम्बेडकर के बिना राजनीति नहीं कर पाओगे! Om Sudha |…",
+    "अंबेडकर से जुड़ी बड़ी ख़बर — अम्बेडकर के बिना राजनीति नहीं कर पाओगे! Om Sudha |…",
+    "अम्बेडकर के बिना राजनीति नहीं कर पाओगे! Om Sudha |… — पूरा मामला क्या है?"
+   ],
+   "facts": [
+    "Aazad Bauddh Official  (YouTube): अम्बेडकर के बिना राजनीति नहीं कर पाओगे! Om Sudha | Ambedkar | Samvidhan #narendramodi #ambedkar",
+    "अभी सिर्फ़ Aazad Bauddh Official  (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
+    "ताज़ा अपडेट: हिंदी मीडिया"
+   ],
+   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
+   "tags": [
+    "#Ambedkar",
+    "#JaiBhim",
+    "#अंबेडकर",
+    "#TheMooknayak",
+    "#HindiNews"
+   ],
+   "thumb": [
+    "अम्बेडकर के बिना…",
+    "अंबेडकर"
+   ],
+   "fmt": "स्टोरीटेलिंग वॉइसओवर + पुरानी तस्वीरें",
+   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
+   "src": [
+    [
+     "yt",
+     "Aazad Bauddh Official  (YouTube)",
+     "https://www.youtube.com/watch?v=A0KEP3LBo5w",
+     "hi",
+     "अम्बेडकर के बिना राजनीति नहीं कर पाओगे! Om Sudha | Ambedkar | Samvidhan #narendramodi #ambedkar"
+    ]
+   ],
+   "e": 64,
+   "sig": [
+    "1 प्रकाशन में, 1 भाषा में",
+    "YouTube: ~5,350 व्यूज़/घंटा"
+   ],
+   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,350 व्यूज़/घंटा।",
+   "hist": [
+    [
+     "2027-01-02T07:15:47Z",
+     1
     ]
    ]
   },
@@ -5606,75 +6040,6 @@
    "hist": [
     [
      "2027-01-01T11:39:47Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "a95843f8a1a",
-   "auto": 1,
-   "c": "अंबेडकर",
-   "ts": "2027-01-01T08:21:41Z",
-   "l": [
-    "hi"
-   ],
-   "t": "#Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to koregaon",
-   "s": "Prince Events & Band Barat pune  (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: #Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to koregaon।",
-   "n": 1,
-   "v": 6200,
-   "top": 0,
-   "gt": 0,
-   "m": 85,
-   "f": 92,
-   "q": 75,
-   "kw": "#Bhima koregaon events band barat 100…",
-   "en": "",
-   "keys": [
-    "अंबेडकर",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: #Bhima koregaon events band barat 100 years complete to dr…",
-    "अंबेडकर से जुड़ी बड़ी ख़बर — #Bhima koregaon events band barat 100 years complete to dr…",
-    "#Bhima koregaon events band barat 100 years complete to dr… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Prince Events & Band Barat pune  (YouTube): #Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to…",
-    "अभी सिर्फ़ Prince Events & Band Barat pune  (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Ambedkar",
-    "#JaiBhim",
-    "#अंबेडकर",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "#Bhima koregaon events…",
-    "अंबेडकर"
-   ],
-   "fmt": "स्टोरीटेलिंग वॉइसओवर + पुरानी तस्वीरें",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "Prince Events & Band Barat pune  (YouTube)",
-     "https://www.youtube.com/watch?v=qp1IEBk-pak",
-     "hi",
-     "#Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to koregaon"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~6,200 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~6,200 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2027-01-02T00:42:11Z",
      1
     ]
    ]
@@ -6123,75 +6488,6 @@
     [
      "2027-01-01T03:21:08Z",
      2
-    ]
-   ]
-  },
-  {
-   "id": "a6679fef30e",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2027-01-01T02:00:31Z",
-   "l": [
-    "hi"
-   ],
-   "t": "Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong",
-   "s": "Rakesh Dudwe Official (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong।",
-   "n": 1,
-   "v": 5900,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "Navlo Saal | नवलो साल | Singer Rakesh…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi…",
-    "Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Rakesh Dudwe Official (YouTube): Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong",
-    "अभी सिर्फ़ Rakesh Dudwe Official (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "Navlo Saal | नवलो साल…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "Rakesh Dudwe Official (YouTube)",
-     "https://www.youtube.com/watch?v=UAaByVTskQQ",
-     "hi",
-     "Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~5,900 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,900 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2027-01-02T00:42:11Z",
-     1
     ]
    ]
   },
@@ -6842,212 +7138,6 @@
     [
      "2026-12-31T22:46:30Z",
      5
-    ]
-   ]
-  },
-  {
-   "id": "ad37654fc28",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-31T15:14:36Z",
-   "l": [
-    "hi"
-   ],
-   "t": "🌿 जय आदिवासी! जय जोहार! 🚩",
-   "s": "Aadiwasi Bhil jhabua  (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: 🌿 जय आदिवासी! जय जोहार! 🚩।",
-   "n": 1,
-   "v": 5757,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "🌿 जय आदिवासी! जय जोहार! 🚩",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: 🌿 जय आदिवासी! जय जोहार! 🚩",
-    "आदिवासी से जुड़ी बड़ी ख़बर — 🌿 जय आदिवासी! जय जोहार! 🚩",
-    "🌿 जय आदिवासी! जय जोहार! 🚩 — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "Aadiwasi Bhil jhabua  (YouTube): 🌿 जय आदिवासी! जय जोहार! 🚩",
-    "अभी सिर्फ़ Aadiwasi Bhil jhabua  (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "🌿 जय आदिवासी! जय…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "Aadiwasi Bhil jhabua  (YouTube)",
-     "https://www.youtube.com/watch?v=dqOAGbzp-VM",
-     "hi",
-     "🌿 जय आदिवासी! जय जोहार! 🚩"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~5,757 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~5,757 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2027-01-01T11:39:47Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "a799a0c12e5",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-31T14:48:00Z",
-   "l": [
-    "bn"
-   ],
-   "t": "नए साल 2027 का जश्न: कैम्प फायर, ढमसा-मदल की धुन पर आदिवासी नृत्य, अलविदा साल के जश्न में सराबोर अरण्य सुंदरी जयपुर!",
-   "s": "News18 Bengali (बांग्ला) की रिपोर्ट के मुताबिक: नए साल 2027 का जश्न: कैम्प फायर, ढमसा-मदल की धुन पर आदिवासी नृत्य, अलविदा साल के जश्न में सराबोर अरण्य सुंदरी जयपुर!। मूल शीर्षक: “New Year 2027 Celebration: ক্যাম্প ফায়ার, ধামসা-মাদলের তালে আদিবাসী নাচ, বর্ষবিদায়ের উৎসবে জমজমাট অরণ্য সুন্দরী জয়পুর!”।",
-   "n": 1,
-   "v": 0,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "नए साल 2027 का जश्न: कैम्प फायर,…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "बांग्ला"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: नए साल 2027 का जश्न: कैम्प फायर, ढमसा-मदल की धुन पर…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — नए साल 2027 का जश्न: कैम्प फायर, ढमसा-मदल की धुन पर…",
-    "नए साल 2027 का जश्न: कैम्प फायर, ढमसा-मदल की धुन पर… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "News18 Bengali: नए साल 2027 का जश्न: कैम्प फायर, ढमसा-मदल की धुन पर आदिवासी नृत्य, अलविदा साल के जश्न में सराबोर अरण्य सुंदरी जयपुर!",
-    "अभी सिर्फ़ News18 Bengali की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: बांग्ला मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "नए साल 2027 का जश्न:…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "news",
-     "News18 Bengali",
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOFNuSjhTSG1ydGp1MDJnMlJ5enRLTVJkN3ZpZUNOczliREkxZjB1RTVRMDhEaFZfQVp2ZlFPbTdzMkNlcDhheGNKbG1FU0RSWE5zNkVhQlZtUnFNeWxxVGRORWtXcXZyVUVHWk5tWC1BalN3d1ZtdE9Vd1pkMWh1SzdpQ1dxS2UtV3pwT05xdzFQM2QxNWdCaGVSTGlXTS1VNGNadDNIS3JsbklMTlRSOTBfS251RE84V19wTVBlVVNnQWYtRmxhcHhaMjIyNGFEMDV4eQ?oc=5",
-     "bn",
-     "New Year 2027 Celebration: ক্যাম্প ফায়ার, ধামসা-মাদলের তালে আদিবাসী নাচ, বর্ষবিদায়ের উৎসবে জমজমাট অরণ্য সুন্দরী জয়পুর!"
-    ]
-   ],
-   "e": 49,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें।",
-   "hist": [
-    [
-     "2026-12-31T22:46:30Z",
-     1
-    ]
-   ]
-  },
-  {
-   "id": "a26ec9d53a6",
-   "auto": 1,
-   "c": "आदिवासी",
-   "ts": "2026-12-31T13:01:19Z",
-   "l": [
-    "hi"
-   ],
-   "t": "आदिवासी के बाद सड़क पर किसानों का उतरा जनसैलाब! पुलिस से भिड़े, मोदी के मंत्री को घेरा, सड़क जाम!",
-   "s": "The Live Tv (YouTube) (हिंदी) की रिपोर्ट के मुताबिक: आदिवासी के बाद सड़क पर किसानों का उतरा जनसैलाब! पुलिस से भिड़े, मोदी के मंत्री को घेरा, सड़क जाम!।",
-   "n": 1,
-   "v": 10619,
-   "top": 0,
-   "gt": 0,
-   "m": 60,
-   "f": 92,
-   "q": 65,
-   "kw": "आदिवासी के बाद सड़क पर किसानों का उतरा…",
-   "en": "",
-   "keys": [
-    "आदिवासी",
-    "हिंदी"
-   ],
-   "hooks": [
-    "बड़ी ख़बर: आदिवासी के बाद सड़क पर किसानों का उतरा जनसैलाब! पुलिस से…",
-    "आदिवासी से जुड़ी बड़ी ख़बर — आदिवासी के बाद सड़क पर किसानों का उतरा जनसैलाब! पुलिस से…",
-    "आदिवासी के बाद सड़क पर किसानों का उतरा जनसैलाब! पुलिस से… — पूरा मामला क्या है?"
-   ],
-   "facts": [
-    "The Live Tv (YouTube): आदिवासी के बाद सड़क पर किसानों का उतरा जनसैलाब! पुलिस से भिड़े, मोदी के मंत्री को घेरा, सड़क जाम!",
-    "अभी सिर्फ़ The Live Tv (YouTube) की रिपोर्ट — दूसरे स्रोत से पुष्टि करें",
-    "ताज़ा अपडेट: हिंदी मीडिया"
-   ],
-   "ask": "इस मुद्दे पर आपकी आवाज़ — कमेंट में लिखिए",
-   "tags": [
-    "#Adivasi",
-    "#आदिवासी",
-    "#Tribal",
-    "#TheMooknayak",
-    "#HindiNews"
-   ],
-   "thumb": [
-    "आदिवासी के बाद सड़क पर…",
-    "आदिवासी"
-   ],
-   "fmt": "हेडलाइन + 3 तथ्य वाला टेक्स्ट-रील, स्रोत स्क्रीन पर दिखाएँ",
-   "risk": "स्वचालित विषय — सिर्फ़ शीर्षक पर आधारित, अनुवाद मशीन से। वीडियो बनाने से पहले मूल ख़बर खोलकर तथ्य जाँचें।",
-   "src": [
-    [
-     "yt",
-     "The Live Tv (YouTube)",
-     "https://www.youtube.com/watch?v=30mDlNp1I6U",
-     "hi",
-     "आदिवासी के बाद सड़क पर किसानों का उतरा जनसैलाब! पुलिस से भिड़े, मोदी के मंत्री को घेरा, सड़क जाम!"
-    ]
-   ],
-   "e": 64,
-   "sig": [
-    "1 प्रकाशन में, 1 भाषा में",
-    "YouTube: ~10,619 व्यूज़/घंटा"
-   ],
-   "w": "अभी सिर्फ़ एक प्रकाशन में मिली — दूसरा स्रोत मिलने तक पुष्टि करें। YouTube पर ~10,619 व्यूज़/घंटा।",
-   "hist": [
-    [
-     "2026-12-31T22:46:30Z",
-     1
     ]
    ]
   }
@@ -8556,306 +8646,296 @@
  },
  "gt": [
   {
-   "q": "ప్రధాన మంత్రి కిసాన్ సమ్మాన్ నిధి",
-   "n": 5000,
-   "news": [
-    [
-     "PM Kisan: పీఎం కిసాన్ నిధుల విడుదలకు కేంద్రం గ్రీన్ సిగ్నల్.. రైతుల అకౌంట్లో పడేది అప్పుడే..!",
-     "TV9 Telugu",
-     "https://tv9telugu.com/business/pm-kisan-25th-installment-update-rs-2000-payment-expected-in-february-2027-check-ekyc-and-beneficiary-status-1992729.html"
-    ],
-    [
-     "PM Kisan Money: రైతుల అకౌంట్లలో రూ.4.66 లక్షల కోట్లు జమ.. పీఎం కిసాన్ రైతులకు కీలక అప్‌డేట్!",
-     "News18 Telugu",
-     "https://telugu.news18.com/news/national-international/pm-kisan-hits-rs-4-66-lakh-cr-agri-loans-rs-14-34-lakh-cr-kmv-ws-n-3290230.html"
-    ],
-    [
-     "PM Kisan: వచ్చే నెలలో పీఎం కిసాన్ 25వ విడత నిధులు..!",
-     "Goodreturns",
-     "https://telugu.goodreturns.in/news/reports-suggest-that-the-final-installment-of-funds-under-the-pm-kisan-scheme-is-likely-to-be-releas-061827.html"
-    ]
-   ]
-  },
-  {
-   "q": "mathrubhumi",
-   "n": 5000,
-   "news": [
-    [
-     "‘ഞങ്ങളെ ഭീഷണിപ്പെടുത്തരുത്, കൂടുതൽ കരുത്തോടെ യുദ്ധത്തിനു തയാർ’; മുന്നറിയിപ്പുമായി ഇറാൻ",
-     "Manorama Online",
-     "https://www.manoramaonline.com/news/latest-news/2026/12/31/iran-readiness-us-military-conflict.html"
-    ],
-    [
-     "ഇറാന് നേരെ വീണ്ടും അമേരിക്ക-ഇസ്രായേൽ സംയുക്ത ആക്രമണം; സ്ഥിരീകരിച്ച് ട്രംപും ഇറാനും, തിരിച്ചടിയിൽ ടെൽ അവീവിൽ സ്ഫോടനങ്ങൾ",
-     "Asianet News Malayalam",
-     "https://www.asianetnews.com/international-news/joint-us-israel-attack-on-iran-once-again-confirmed-by-both-trump-and-iran-articleshow-0ex5mfi"
-    ],
-    [
-     "മേഖലാസുരക്ഷ: 5 രാജ്യങ്ങളുടെ യോഗം വിളിച്ച് ഇറാൻ",
-     "Deshabhimani",
-     "https://www.deshabhimani.com/News/world/regional-security-iran-convenes-meeting-of-5-countries-en5"
-    ]
-   ]
-  },
-  {
-   "q": "महंगाई भत्ता",
+   "q": "nakhrewaalii",
    "n": 2000,
    "news": [
     [
-     "त्रिपुरा में DA/DR में 3% बढ़ोतरी, अब 47% होगा भत्ता | Tap to know more | Inshorts",
-     "Inshorts",
-     "https://inshorts.com/hi/news/%E0%A4%A4-%E0%A4%B0-%E0%A4%AA-%E0%A4%B0--%E0%A4%AE---da-dr-%E0%A4%AE---3--%E0%A4%AC%E0%A4%A2--%E0%A4%A4%E0%A4%B0---%E0%A4%85%E0%A4%AC-47--%E0%A4%B9-%E0%A4%97--%E0%A4%AD%E0%A4%A4-%E0%A4%A4--1798783335045"
+     "Exclusive: \"I Have Tried to Run Away From Acting, But It Keeps Pulling Me Back\" – Pragati Srivastava | Filmfare.com",
+     "Filmfare",
+     "https://www.filmfare.com/features/exclusive-i-have-tried-to-run-away-from-acting-but-it-keeps-pulling-me-back-pragati-srivastava-87990.html"
     ],
     [
-     "असम सरकार ने कर्मचारियों का महंगाई भत्ता तीन प्रतिशत बढ़ाया",
-     "ThePrint Hindi",
-     "https://hindi.theprint.in/india/economy/assam-government-increased-dearness-allowance-of-employees-by-three-percent/1117856/"
+     "Nakhrewaalii begins streaming on Netflix: Ansh Duggal and Pragati Srivastavas romantic comedy arrives on OTT",
+     "Bollywood Hungama",
+     "https://www.bollywoodhungama.com/news/features/nakhrewaalii-begins-streaming-on-netflix-ansh-duggal-and-pragati-srivastavas-romantic-comedy-arrives-on-ott/"
     ],
     [
-     "DA Hike: कर्मचारियों और पेंशनर्स को नए साल का तोहफा, DA में 3% की बढ़ोतरी, इस राज्य में 63% महंगाई भत्ता",
-     "Prabhat Khabar",
-     "https://www.prabhatkhabar.com/business/da-hike-assam-govt-hikes-dadr-by-3-percent-to-63-percent-for-employees-and-pensioners"
+     "I haven’t fully processed it yet says Pragati Srivastava as ‘Nakhrewaalii’ trends on Netflix",
+     "The Tribune",
+     "https://www.tribuneindia.com/news/entertainment/i-havent-fully-processed-it-yet-says-pragati-srivastava-as-nakhrewaalii-trends-on-netflix/"
     ]
    ]
   },
   {
-   "q": "பொங்கல்",
+   "q": "తెలంగాణ",
    "n": 1000,
    "news": [
     [
-     "பொங்கல் பரிசுத் தொகுப்பில் 2 தேங்காய் வழங்க வேண்டும்: அன்புமணி",
-     "DinaMani",
-     "https://www.dinamani.com/tamilnadu/2026/Dec/31/two-coconuts-pongal-gift-hamper-anbumani"
-    ],
-    [
-     "பொங்கல் - கரும்பு கொள்முதலுக்கு அரசு விரைவாக அறிவிப்பு வெளியிட கோரிக்கை..",
-     "Polimer News",
-     "https://www.polimernews.com/tamilnadunews/pongal-demand-for-the-government-to-quickly-announce-sugarcane-procurement-12951082"
-    ],
-    [
-     "சின்னமனூர் பகுதியில் தைப்பொங்களுக்காக அறுவடைக்கு தயார் நிலையில் கரும்புகள்",
-     "Maalai Malar",
-     "https://www.maalaimalar.com/news/tamilnadu/sugarcane-crops-in-the-chinnamanur-area-are-ready-for-harvest-for-the-thai-pongal-festival"
-    ]
-   ]
-  },
-  {
-   "q": "മമിത ബൈജു",
-   "n": 1000,
-   "news": [
-    [
-     "‘അമ്മയുടെ പൊന്നേ, നിന്നെയോർത്ത് അഭിമാനിക്കുന്നു’; മമിതയോട് മിനി ബൈജു",
-     "Manorama Online",
-     "https://www.manoramaonline.com/movies/movie-news/2027/01/01/mamitha-baiju-irandu-vaanam-mini-baiju-viral-comment.html"
-    ],
-    [
-     "ഇരണ്ടു വാനം സൂപ്പര്‍ഹിറ്റായതിന്‍റെ പാതി ക്രെഡിറ്റും മമിതയ്ക്ക്; സ്വപ്നസാഫല്യമെന്ന് വിഷ്ണു വിശാല്‍",
-     "Manorama News",
-     "https://www.manoramanews.com/entertainment/latest/2026/12/31/mamitha-deserves-50-percent-of-the-credit-vishnu-vishal-celebrates-irandu-vaanams-success.html"
-    ],
-    [
-     "ലക്കി ഫാക്ടർ മമിത ബൈജു വീണ്ടും; 101 കോടി പിന്നിട്ട് തമിഴ് ചിത്രം ഇരണ്ടു വാനം",
-     "Reporter Tv",
-     "https://www.reporterlive.com/entertainment/entertainment-news/2027/01/01/mamitha-baiju-vishnu-vishal-starrer-irandu-vaanam-hits-the-100cr-club"
-    ]
-   ]
-  },
-  {
-   "q": "భారతీయ రైల్వేలు",
-   "n": 200,
-   "news": [
-    [
-     "New Railway Act: రైళ్లపై రాళ్లేస్తే ₹3వేలు.. దుప్పట్లు పట్టుకెళితే ₹2వేలు ఫైన్‌",
+     "IAS: తెలంగాణలో భారీగా ఐఏఎస్‌ల బదిలీ",
      "Eenadu",
-     "https://www.eenadu.net/telugu-news/india/railway-act-amended-rs-3k-fine-for-stone-pelting-damaging-seats-rs-2k-for-linen-theft/0701/127000586"
+     "https://www.eenadu.net/telugu-news/telangana/large-number-of-ias-officers-transferred-in-telangana/1801/127001150"
     ],
     [
-     "రైలు ప్రయాణికులకు అలర్ట్... కొత్త రైల్వే రూల్స్... ఈ 24 ప్రశ్నలకు సమాధానాలు తెలుసుకోండి!",
-     "News18 Telugu",
-     "https://telugu.news18.com/news/business/railways-amendment-act-2026-ministry-of-railways-answered-24-key-questions-on-penalties-security-and-high-speed-trains-ss-ws-bkl-3290725.html"
+     "తెలంగాణలో భారీగా ఐఏఎస్‌ల బదిలీలు.. పలువురికి కొత్త బాధ్యతలు!",
+     "Sakshi",
+     "https://www.sakshi.com/telugu-news/telangana/telangana-ias-transfers-30-officers-postings-3003643"
     ],
     [
-     "Railway Minister | రైళ్ల నుంచి 35 లక్షల బెడ్‌షీట్లు, 64 లక్షల టవల్స్‌ చోరీ: రైల్వే మంత్రి",
-     "Namasthe Telangana",
-     "https://www.ntnews.com/national/35-lakh-bedsheets-64-lakh-towels-stolen-from-trains-in-4-years-railway-minister-ashwini-vaishnaw-told-the-rajya-sabha-2597374"
+     "GHMC కి కొత్త కమిషనర్, కలెక్టర్ల మార్పు - భారీ ప్రక్షాళన.. ఎవరెక్కడ..!!",
+     "Oneindia Telugu",
+     "https://telugu.oneindia.com/news/telangana/telangana-ias-transfers-harikiran-appointed-as-ghmc-commissioner-appoints-new-collectors-521745.html"
     ]
    ]
   },
   {
-   "q": "news today",
+   "q": "icici bank near me",
+   "n": 1000,
+   "news": [
+    [
+     "ICICI Bank confirms digital banking outage due to technical glitch, rules out cyber breach",
+     "ET CIO",
+     "https://cio.economictimes.indiatimes.com/news/corporate-news/icici-bank-confirms-digital-banking-outage-due-to-technical-glitch-rules-out-cyber-breach/137214772"
+    ],
+    [
+     "ICICI faces digital banking outage, customers report app and internet banking failures",
+     "Telegraph India",
+     "https://www.telegraphindia.com/business/icici-bank-digital-banking-outage-disrupts-mobile-app-and-internet-banking-services-prnt/cid/2197008"
+    ],
+    [
+     "Video | ICICI App Services Hit By Outage. 'No Cyber-Breach,' Says Bank",
+     "NDTV",
+     "https://www.ndtv.com/video/icici-app-services-hit-by-outage-no-cyber-breach-says-bank-1219295"
+    ]
+   ]
+  },
+  {
+   "q": "ఇండియన్ అడ్మినిస్ట్రేటివ్ సర్వీస్",
+   "n": 500,
+   "news": [
+    [
+     "IAS సీనియారిటీ రూల్స్ చేంజ్.. వారంతా 2026 బ్యాచ్‌గానే!",
+     "Oneindia Telugu",
+     "https://telugu.oneindia.com/news/india/centre-amends-ias-seniority-rules-fixing-2026-as-allotment-year-for-officers-under-supreme-court-jud-521625.html"
+    ],
+    [
+     "IAS సీనియారిటీ రూల్స్ మార్పు: 2026 బ్యాచ్ కింద అధికారుల ఏకీకరణ",
+     "Prime9News Telugu",
+     "https://prime9news.com/national-news_slides/ias-seniority-rules-change-all-officers-2026-batch"
+    ]
+   ]
+  },
+  {
+   "q": "वृंदा दिनेश",
+   "n": 500,
+   "news": [
+    [
+     "वृंदा दिनेश ने दोहरे शतक से मचाया तहलका, WPL में RCB के लिए खेलने से पहले रचा इतिहास",
+     "India TV Hindi",
+     "https://www.indiatv.in/sports/cricket/vrinda-dinesh-creates-a-stir-with-a-double-century-makes-history-ahead-of-playing-for-rcb-in-the-wpl-2027-01-01-1262599"
+    ],
+    [
+     "7 छक्के और तूफानी दोहरा शतक... RCB की बैटर ने बल्ले से मचाई सनसनी, स्मृति मंधाना-हरमनप्रीत कौर भी नहीं कर सकीं ऐसा",
+     "AajTak",
+     "https://www.aajtak.in/sports/cricket/story/vrinda-dinesh-double-century-201-runs-senior-women-one-day-trophy-karnataka-vs-assam-rcb-wpl-2027-tspoa-dskc-2736064-2027-01-01"
+    ],
+    [
+     "प्रदेश में किसी महिला क्रिकेटर का पहला दोहरा शतक: बेटी वृंदा के बल्ले से निकले 201* रन, वीडियो कॉल पर मां क...",
+     "Dainik Bhaskar",
+     "https://www.bhaskar.com/g/local/rajasthan/jaipur/news/first-double-century-by-a-woman-cricketer-in-the-state-dbp-140159204.html"
+    ]
+   ]
+  },
+  {
+   "q": "விஜய்",
+   "n": 500,
+   "news": [
+    [
+     "முதல்வர் விஜய் நாளை சிவகங்கை வருகை: பாதுகாப்புப் பணியில் 4,800 போலீஸார்!",
+     "DinaMani",
+     "https://www.dinamani.com/tamilnadu/2027/Jan/02/chief-minister-vijay-to-visit-sivaganga-tomorrow-4800-police-personnel-deployed-for-security"
+    ],
+    [
+     "முதல்-அமைச்சர் விஜய் நாளை சிவகங்கை பயணம்; கீழடி அருங்காட்சியகத்தையும் பார்வையிடுகிறார்",
+     "Daily Thanthi",
+     "https://www.dailythanthi.com/news/tamilnadu/chief-minister-vijay-to-visit-sivaganga-tomorrow-will-also-tour-the-keeladi-museum"
+    ],
+    [
+     "வீரமங்கை வேலுநாச்சியார் நினைவு தினம் - முதல்வர், தலைவர்கள் புகழ் அஞ்சலி",
+     "Hindu Tamil Thisai",
+     "https://www.hindutamil.in/news/tamilnadu/death-anniversary-of-the-veera-magai-velu-nachiyar-cm-and-leaders-pay-tributes"
+    ]
+   ]
+  },
+  {
+   "q": "ప్రభుత్వం",
    "n": 200,
    "news": [
     [
-     "Deadly slide: On the avalanches in Kashmir",
-     "The Hindu",
-     "https://www.thehindu.com/opinion/editorial/deadly-slide-on-the-avalanches-in-kashmir/article71880531.ece"
+     "ఏపీ ప్రభుత్వ ఉద్యోగులకు శుభవార్త.. ఓపీఎస్‌లోకి మారేందుకు గడువు పొడిగింపు",
+     "Samayam Telugu",
+     "https://telugu.samayam.com/andhra-pradesh/news/andhra-pradesh-government-extends-deadline-for-ops-one-time-option-for-eligible-cps-employees-until-january-15-2027/articleshow/137238830.cms"
     ],
     [
-     "\"Please, Save Us\": MLA Of Avalanche-Hit Gurez In J&K Breaks Down, Makes An Appeal",
-     "NDTV",
-     "https://www.ndtv.com/india-news/please-save-us-mla-of-avalanche-hit-gurez-in-j-k-breaks-down-makes-an-appeal-12539283"
+     "CPS To OPS : సీపీఎస్ నుంచి ఓపీఎస్‌కు మారే గడువు జనవరి 15 వరకు పొడిగింపు | Hindustan Times Telugu",
+     "Hindustan Times",
+     "https://www.hindustantimes.com/telugu/andhra-pradesh/ap-cps-to-ops-one-time-option-last-date-extends-t-january15th-how-to-conversion-261798863768126.html"
     ],
     [
-     "Miracle in Gurez: After five days under snow, youth pulled out alive from avalanche site; 120 airlifted",
-     "The New Indian Express",
-     "https://www.newindianexpress.com/india/2027/Jan/01/miracle-in-gurez-after-5-days-under-snow-youth-pulled-out-alive-from-avalanche-site-120-airlifted"
+     "ఓపీఎస్‌లోకి మారేందుకు ఏపీ ఉద్యోగులకు మరో అవకాశం.. గడువు పొడిగింపు",
+     "AP7AM",
+     "https://www.ap7am.com/tn/892302/old-pension-scheme-another-chance-for-employees-to-switch-as-deadline-extended"
     ]
    ]
   },
   {
-   "q": "दैनिक जागरण",
-   "n": 100,
-   "news": []
-  },
-  {
-   "q": "bf bf",
-   "n": 100,
+   "q": "కింజరాపు అచ్చెన్నాయుడు",
+   "n": 200,
    "news": [
     [
-     "Anthony Davis hoping to pull off \"something special' with the Warriors",
-     "ESPN",
-     "https://www.espn.com/nba/story/_/id/50940995/anthony-davis-aiming-do-special-warriors"
+     "భూములిస్తే మూలపేటలో మరింత అభివృద్ధి",
+     "Eenadu",
+     "https://www.eenadu.net/telugu-news/districts/srikakulam-news/10/127000256"
     ],
     [
-     "Warriors’ Anthony Davis breaks down negotiations with Will Richard for No. 3 jersey",
-     "Yahoo Sports",
-     "https://sports.yahoo.com/nba/articles/warriors-anthony-davis-breaks-down-002132678.html"
+     "ఏపీలో టమాటా, ఉల్లి రైతులకు మంత్రి అచ్చెన్నాయుడు భరోసా..",
+     "Andhrajyothy",
+     "https://www.andhrajyothy.com/2027/videos/abn-videos/ap-government-steps-in-to-support-tomato-and-onion-farmers-as-prices-fall-1591291.html"
     ],
     [
-     "Warriors ‘look forward’ to retiring Draymond Green’s jersey after finalizing trade - The Athletic",
-     "The New York Times",
-     "https://www.nytimes.com/athletic/7901702/2026/12/31/warriors-draymond-green-trade-jersey-retirement/"
+     "Farmers Struggle: టమాటా పండించిన పాపానికి అప్పులపాలవుతున్న రైతులు.. కష్టపడి పండిస్తే చివరికి కిలో ఎంతంటే..?",
+     "News18 Telugu",
+     "https://telugu.news18.com/news/andhra-pradesh/chittoor-tomato-prices-crash-farmers-heavy-losses-ctr-gvj-local18-ws-l-3291137.html?utm_source=District%20Widget&utm_medium=Mobile&utm_campaign=telugu"
     ]
    ]
   },
   {
-   "q": "আধার",
-   "n": 100,
+   "q": "विवाह",
+   "n": 200,
    "news": [
     [
-     "ওটিপি ছাড়া আধার কার্ডে মোবাইল নম্বর আপডেট, কীভাবে করবেন? জানুন",
-     "Aajkaal",
-     "https://www.aajkaal.in/india/aadhaar-update-how-to-update-the-mobile-number-linked-to-your-aadhaar-card-without-an-otp-find-out-here-526066"
+     "इस साल के दोगुने विवाह मुहूर्त: 18 जनवरी से शुरू होगा सीजन, 92 शुद्ध मुहूर्त, मई-जून में सबसे ज्यादा शादियां",
+     "Dainik Bhaskar",
+     "https://www.bhaskar.com/local/mp/bhopal/news/vivah-muhurat-2027-bhopal-shubh-tithi-calendar-list-140166452.html"
     ],
     [
-     "নতুন বছরের উপহার! আধার কার্ড ধারকদের স্বস্তি দিল UIDAI",
-     "India Hood Bangla",
-     "https://indiahood.in/news/india/uidai-extends-the-free-aadhaar-card-email-update-service-through-the-official-aadhaar-anc-31-12/458208/"
+     "Marriage Muhurat 2027: साल 2027 में 92 दिन बजेगी शहनाई, मई-जून में सबसे ज्यादा विवाह मुहूर्त, 18 जनवरी",
+     "ABP News",
+     "https://www.abplive.com/lifestyle/religion/marriage-muhurat-2027-shubh-vivah-92-dates-january-to-december-may-june-wedding-3234487"
     ],
     [
-     "আধার কার্ডে বিনামূল্যে তথ্য আপডেটের সুযোগ, হাতে আর মাত্র দু'দিন!",
-     "TheWall",
-     "https://www.thewall.in/India/aadhaar-card-three-free-services-email-update-deadline-31-december-2026-uidai/tid/213054"
+     "New Year 2027: डेस्टिनेशन वेडिंग का प्लान है? नोट कर लें लॉन्ग वीकेंड के शुभ मुहूर्त, एस्ट्रोलॉजर जय मदान ने बताया",
+     "NDTV India",
+     "https://ndtv.in/faith/new-year-2027-destination-wedding-long-weekend-dates-share-astrologer-jaya-madan-12533126"
     ]
    ]
   }
  ],
  "health": {
-  "at": "2027-01-02T00:42:11Z",
-  "ok": 108,
-  "all": 108,
-  "gt": 10
+  "at": "2027-01-02T07:15:47Z",
+  "ok": 105,
+  "all": 107,
+  "gt": 9
  },
  "yt": {
   "ver": 2,
-  "at": "2027-01-02T00:42:11Z",
+  "at": "2027-01-02T07:15:47Z",
   "err": "",
   "p": [
    {
-    "t": "Aaj Ki Taja Khabar LIVE | Hindi News | Headlines Today | 1 January News | Top News | Breaking News",
-    "ch": "ABP NEWS",
-    "u": "https://www.youtube.com/watch?v=8skuGlQjqXQ",
-    "ts": "2027-01-01T23:59:00Z",
-    "v": 128354,
-    "vph": 128354
+    "t": "Trey Yingst: This is a ‘LARGE-SCALE ATTACK’",
+    "ch": "Fox News",
+    "u": "https://www.youtube.com/watch?v=gt9pi_7ya3s",
+    "ts": "2027-01-01T23:50:19Z",
+    "v": 2172891,
+    "vph": 292665
    },
    {
-    "t": "Breaking News LIVE: नए साल पर साइबर अटैक? | Bank of Maharashtra | Cyber Attack Attempt | New Rules",
-    "ch": "ABP NEWS",
-    "u": "https://www.youtube.com/watch?v=jgN6fy7BeAA",
-    "ts": "2027-01-01T17:45:27Z",
-    "v": 489237,
-    "vph": 70436
+    "t": "Las noticias de la mañana, viernes 1 de enero de 2027 | Noticias Telemundo",
+    "ch": "Noticias Telemundo",
+    "u": "https://www.youtube.com/watch?v=JEE5BDB4yV4",
+    "ts": "2027-01-01T12:57:41Z",
+    "v": 2008095,
+    "vph": 109722
+   },
+   {
+    "t": "‘This will go on hours, if not days’: Strikes on Iran expected to continue",
+    "ch": "Fox News Clips",
+    "u": "https://www.youtube.com/watch?v=Ltivxgg1XGA",
+    "ts": "2027-01-02T00:22:39Z",
+    "v": 670121,
+    "vph": 97322
+   },
+   {
+    "t": "BREAKING: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+    "ch": "NBC News",
+    "u": "https://www.youtube.com/watch?v=pBWyhM5FOQU",
+    "ts": "2027-01-02T00:22:18Z",
+    "v": 634914,
+    "vph": 92131
+   },
+   {
+    "t": "Today Breaking News ! आज 02 जनवरी 2027 के मुख्य समाचार बड़ी खबरें, PM Modi, UP, Bihar, Delhi, SBI",
+    "ch": "DLS News",
+    "u": "https://www.youtube.com/watch?v=7B9yaB1711c",
+    "ts": "2027-01-01T23:02:57Z",
+    "v": 675861,
+    "vph": 82282
+   },
+   {
+    "t": "BREAKING: Iranian state media reports explosions in Tehran",
+    "ch": "Fox News",
+    "u": "https://www.youtube.com/watch?v=-FQl4KC15LA",
+    "ts": "2027-01-01T23:05:00Z",
+    "v": 607768,
+    "vph": 74301
+   },
+   {
+    "t": "Congress-SP Breaking News LIVE: कांग्रेस-सपा गठबंधन पर बड़ी खबर | Akhilesh Yadav | Rahul Gandhi",
+    "ch": "IndiaTV",
+    "u": "https://www.youtube.com/watch?v=rN2JChgHMrk",
+    "ts": "2027-01-02T01:04:15Z",
+    "v": 395542,
+    "vph": 63877
+   },
+   {
+    "t": "CM कमल योजना पर खबर करने वाले पत्रकारों को उठा ले गई पुलिस !",
+    "ch": "4PM",
+    "u": "https://www.youtube.com/watch?v=PxfHoSIu7SU",
+    "ts": "2027-01-01T15:05:05Z",
+    "v": 870262,
+    "vph": 53792
+   },
+   {
+    "t": "Syed Suhail | Bharat Ki Baat Batata Hoon | 1 January 2027 से Aadhar Card का ये नियम बदला #ndtvindia",
+    "ch": "NDTV India",
+    "u": "https://www.youtube.com/watch?v=rN7Y1rc1V5o",
+    "ts": "2027-01-01T12:03:35Z",
+    "v": 992900,
+    "vph": 51704
+   },
+   {
+    "t": "Iranian officials involved in WMD development targeted in strike, Israeli officials say",
+    "ch": "Fox News",
+    "u": "https://www.youtube.com/watch?v=n0L9BUDp750",
+    "ts": "2027-01-02T01:25:36Z",
+    "v": 268033,
+    "vph": 45924
+   },
+   {
+    "t": "Israel Shaken After Iran Unleashes Missile Fury; Tel Aviv Rocked; 'Rush To Shelters' Orders Issued",
+    "ch": "Times Of India",
+    "u": "https://www.youtube.com/watch?v=dbm1ur36zuc",
+    "ts": "2027-01-02T02:30:24Z",
+    "v": 209898,
+    "vph": 44129
    },
    {
     "t": "din bhar ki khabar |news of the day, hindi news india | top | NEET | rahul gandhi | protest #dblive",
     "ch": "DB Live",
     "u": "https://www.youtube.com/watch?v=10pSicG2JJk",
     "ts": "2027-01-01T12:45:33Z",
-    "v": 688672,
-    "vph": 57658
-   },
-   {
-    "t": "INDIA NEW YEAR 2027 LIVE: Mumbai Marine Drive Countdown & New Delhi Celebrations | Breaking | N18G",
-    "ch": "moneycontrol",
-    "u": "https://www.youtube.com/watch?v=Yve7Vcd40Vg",
-    "ts": "2027-01-01T15:30:37Z",
-    "v": 524296,
-    "vph": 57032
-   },
-   {
-    "t": "2027 New Year Rasipalan | புத்தாண்டு ராசிபலன் | Astrology | எப்படி இருக்கும் புது வருடம்? | Sun News",
-    "ch": "Sun News",
-    "u": "https://www.youtube.com/watch?v=Rh5w9P-fhBI",
-    "ts": "2027-01-01T02:38:14Z",
-    "v": 1246675,
-    "vph": 56497
-   },
-   {
-    "t": "Celebrate New Year's Eve with CBC | Cross-Canada Countdown Live!",
-    "ch": "CBC News",
-    "u": "https://www.youtube.com/watch?v=NeRINCw5wb8",
-    "ts": "2027-01-01T07:45:58Z",
-    "v": 943100,
-    "vph": 55682
-   },
-   {
-    "t": "India | Bangladesh | Pakistan | ঢাকায় টার্গেট ভারত! প্রত্যাঘাত দিল্লির",
-    "ch": "Calcutta News",
-    "u": "https://www.youtube.com/watch?v=MeHj5rim5UE",
-    "ts": "2027-01-01T18:32:09Z",
-    "v": 229555,
-    "vph": 37220
-   },
-   {
-    "t": "ஸ்டாலின் இல்லத்திற்கு வருகை தந்த துரைமுருகன், OPS.",
-    "ch": "NewsTamil 24X7",
-    "u": "https://www.youtube.com/watch?v=OjO2VBOLZ3c",
-    "ts": "2027-01-01T09:06:02Z",
-    "v": 547413,
-    "vph": 35084
-   },
-   {
-    "t": "Syed Suhail | Bharat Ki Baat Batata Hoon | 1 January 2027 में ये सब हो जाएगा सस्ता? देखें पूरी लिस्ट",
-    "ch": "NDTV India",
-    "u": "https://www.youtube.com/watch?v=hE-B4QquYAI",
-    "ts": "2027-01-01T01:41:29Z",
-    "v": 797542,
-    "vph": 34658
-   },
-   {
-    "t": "DECODE Live: Sudhir Chaudhary | Ashwini Vaishnaw Interview | Cyber Attacks | Indigenous WhatsApp",
-    "ch": "DD News",
-    "u": "https://www.youtube.com/watch?v=x3tptvyL_kg",
-    "ts": "2027-01-01T16:27:54Z",
-    "v": 284719,
-    "vph": 34560
-   },
-   {
-    "t": "New Year 2027: नए साल पर योगी की पुलिस का सख्त पहरा! #shorts #ndtvindia #viral",
-    "ch": "NDTV India",
-    "u": "https://www.youtube.com/watch?v=k50fpbOYfo8",
-    "ts": "2027-01-01T08:14:21Z",
-    "v": 520470,
-    "vph": 31612
-   },
-   {
-    "t": "1 January 2027 से आधार में इस बदलाव के लिए देने होंगे पैसे! | Aadhar Card New Rules | New Bank Rules",
-    "ch": "NDTV India",
-    "u": "https://www.youtube.com/watch?v=Nav4Vc0DMYo",
-    "ts": "2027-01-01T06:26:17Z",
-    "v": 566218,
-    "vph": 31000
+    "v": 813819,
+    "vph": 43981
    }
   ],
   "m": [
@@ -8864,96 +8944,96 @@
     "ch": "KD HINDI GK ",
     "u": "https://www.youtube.com/watch?v=lt997SWY7wE",
     "ts": "2027-01-01T08:30:07Z",
-    "v": 256606,
-    "vph": 15839
+    "v": 301888,
+    "vph": 13263
+   },
+   {
+    "t": "आदिवासी ने बांस में पकाया अनोखा अंडा! 😱 अंग्रेज खाते ही खुश हो गया ❤️",
+    "ch": "bittufact01",
+    "u": "https://www.youtube.com/watch?v=bpy67acOw7k",
+    "ts": "2027-01-02T03:00:40Z",
+    "v": 37441,
+    "vph": 8806
+   },
+   {
+    "t": "अम्बेडकर के बिना राजनीति नहीं कर पाओगे! Om Sudha | Ambedkar | Samvidhan #narendramodi #ambedkar",
+    "ch": "Aazad Bauddh Official ",
+    "u": "https://www.youtube.com/watch?v=A0KEP3LBo5w",
+    "ts": "2027-01-01T10:15:13Z",
+    "v": 112400,
+    "vph": 5350
+   },
+   {
+    "t": "खायले नानी गुलर | Khayle Nani Gular | New Adivasi Song 2027 | Hashiram Alawe Gayatri Rajput #adivasi",
+    "ch": "Hashiram Alawe Tribal ",
+    "u": "https://www.youtube.com/watch?v=A5mGyw4NPEo",
+    "ts": "2027-01-02T02:00:35Z",
+    "v": 26904,
+    "vph": 5121
    },
    {
     "t": "#Bhima koregaon events band barat 100 years complete to dr Babasaheb Ambedkar visited to koregaon",
     "ch": "Prince Events & Band Barat pune ",
     "u": "https://www.youtube.com/watch?v=qp1IEBk-pak",
     "ts": "2027-01-01T08:21:41Z",
-    "v": 101316,
-    "vph": 6200
-   },
-   {
-    "t": "Navlo Saal | नवलो साल | Singer Rakesh Dudwe | New Adivasi Song 2027 | #adivasisong",
-    "ch": "Rakesh Dudwe Official",
-    "u": "https://www.youtube.com/watch?v=UAaByVTskQQ",
-    "ts": "2027-01-01T02:00:31Z",
-    "v": 133888,
-    "vph": 5900
-   },
-   {
-    "t": "Final Day🌤️Adivasi Football ClubGadiganj Barhait SBG JhFootball Champion 2026#radhafootbolllive",
-    "ch": "Radha Football",
-    "u": "https://www.youtube.com/watch?v=axASFyY-LBU",
-    "ts": "2027-01-01T20:08:46Z",
-    "v": 26645,
-    "vph": 5847
+    "v": 110709,
+    "vph": 4834
    },
    {
     "t": "💃 High-Energy Adivasi Tribal Dance Performance #Christmas #ytshorts #yt #dance #christmasdance",
     "ch": "Only Jesus Lives",
     "u": "https://www.youtube.com/watch?v=9sipnFFP_gs",
     "ts": "2027-01-01T11:29:30Z",
-    "v": 75774,
-    "vph": 5735
+    "v": 91287,
+    "vph": 4617
    },
    {
-    "t": "💃 Adivasi Christmas Dance Celebration #Christmas #dance #adivasi #ytshorts #yt #christmasdance #b",
+    "t": "💃 Energetic Adivasi Dance at Christmas Festival #ytshorts #christmasdance #christianshorts #dance",
     "ch": "Only Jesus Lives",
-    "u": "https://www.youtube.com/watch?v=RBzffFCu1Cw",
-    "ts": "2027-01-01T02:29:10Z",
-    "v": 100433,
-    "vph": 4521
+    "u": "https://www.youtube.com/watch?v=URkiAJpoY20",
+    "ts": "2027-01-01T12:29:39Z",
+    "v": 61845,
+    "vph": 3295
    },
    {
-    "t": "#आदिवासी",
-    "ch": "Mukesh Solanki..Ms...",
-    "u": "https://www.youtube.com/watch?v=WnKvxu3FZAk",
-    "ts": "2027-01-01T04:34:07Z",
-    "v": 88451,
-    "vph": 4393
-   },
-   {
-    "t": "🙏 हम आदिवासी रे ❤️ jay johar #shorts",
-    "ch": "Azai studios, Jay Chhattisgarh, jay Johar ",
-    "u": "https://www.youtube.com/watch?v=BBEPOl3loJI",
-    "ts": "2027-01-01T05:30:02Z",
-    "v": 64856,
-    "vph": 3377
-   },
-   {
-    "t": "Dr. Ambedkar Aaj Ke Hero Hote | Nehru Aur Patel Se Upar Kyu? | Baba Saheb Ambedkar History",
-    "ch": "\nInquilab Zindabad - Ranjeet ",
-    "u": "https://www.youtube.com/watch?v=v9d8Rpb5Wo4",
-    "ts": "2027-01-01T04:35:32Z",
-    "v": 60759,
-    "vph": 3021
-   },
-   {
-    "t": "Agniveer Big Update! अब राज्यों में मिल रहा है अग्निवीरों को आरक्षण |क्या आपके राज्य में मिलेगा?",
-    "ch": "Sarkari Crown",
-    "u": "https://www.youtube.com/watch?v=zm5GU5V82Uc",
-    "ts": "2027-01-01T18:15:13Z",
-    "v": 18219,
-    "vph": 2825
-   },
-   {
-    "t": "जय जोहार! जय आदिवासी! 🌿🔥#JaiJohar #JaiAdivasi #AdivasiPride #TribalPride #AdivasiCulture",
+    "t": "जय जोहार! जय आदिवासी! 🌿🔥#JaiJohar #JaiAdivasi",
     "ch": "Aadiwasi Bhil jhabua ",
-    "u": "https://www.youtube.com/watch?v=ddw6-2rCBWI",
-    "ts": "2027-01-01T06:26:17Z",
-    "v": 46086,
-    "vph": 2523
+    "u": "https://www.youtube.com/watch?v=KXK3dHqPGRA",
+    "ts": "2027-01-01T11:24:38Z",
+    "v": 56269,
+    "vph": 2834
    },
    {
-    "t": "जनवरी 1948 – खरसावां गोलीकांड 🏹🌿यह दिन आदिवासी समाज के इतिहास में एक दुखद और महत्वपूर्ण दिन है।",
-    "ch": "BM sarna official 07",
-    "u": "https://www.youtube.com/watch?v=rBlsLS6NSFo",
-    "ts": "2027-01-01T03:21:19Z",
-    "v": 53366,
-    "vph": 2500
+    "t": "आरक्षण के चक्कर में टिकट मिल गया#shortvideo #gorakhpuriyabhauji53",
+    "ch": "Gorakhpuriya Bhauji - 53",
+    "u": "https://www.youtube.com/watch?v=VrzytUiYfOw",
+    "ts": "2027-01-02T03:52:52Z",
+    "v": 8241,
+    "vph": 2437
+   },
+   {
+    "t": "बाळासाहेब आंबेडकर यांचे भिमाकोरेगाव विजस्तंभास अभिवादन२०२७✊#bhimakoregaon #balasahebambedkar #ststus",
+    "ch": "Jay Bhim",
+    "u": "https://www.youtube.com/watch?v=TSx-HljPHNg",
+    "ts": "2027-01-01T08:46:38Z",
+    "v": 47376,
+    "vph": 2107
+   },
+   {
+    "t": "बाबासाहेब अंबेडकर की 10 बातें जो आपको पता होनी चाहिए | Dr. B. R. Ambedkar Facts #shorts #jaybhim",
+    "ch": "Ambedkarite Dastak",
+    "u": "https://www.youtube.com/watch?v=qA9keuAO0l8",
+    "ts": "2027-01-01T18:52:54Z",
+    "v": 24960,
+    "vph": 2016
+   },
+   {
+    "t": "चंद्रशेखर आजाद के आरक्षण वाले बयान पर स्वर्ण समाज का पलटवार!#chandrasekharravan #ugcrollback #trend",
+    "ch": "jan Scope",
+    "u": "https://www.youtube.com/watch?v=gHHXmgAP4Js",
+    "ts": "2027-01-01T19:33:55Z",
+    "v": 23406,
+    "vph": 2001
    }
   ]
  }
