@@ -247,7 +247,7 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
 @media(min-width:761px){#ib{bottom:20px}}
 body:has(#ib:not([hidden])) #toast{bottom:calc(166px + env(safe-area-inset-bottom))}
 .hs2{padding-inline-start:24px;margin:0 0 14px}.hs2 li{padding:6px 0;font-size:17px}
-#flt,#howB,#ytM{display:none}
+#flt,#ytM{display:none}
 
 /* फ़ोन: ख़बर पहले, कम स्क्रॉल, अँगूठे की पहुँच में बटन */
 button,a,select,input,.bl{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
@@ -268,7 +268,7 @@ button,a,select,input,.bl{touch-action:manipulation;-webkit-tap-highlight-color:
 #ytM{display:block;width:100%;margin-top:10px}
 #words{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}#words::-webkit-scrollbar{display:none}.pg{gap:24px}
 #feed .row2{display:grid;grid-template-columns:minmax(0,1fr)}#feed .row2 select{max-width:none}#feed .chips{margin-inline:-16px;padding-inline:16px}#more{width:100%}
-#howB{display:block;width:100%;margin-top:16px;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}#how:not(.on) .cols{display:none}
+#howB{width:100%}
 .ph{padding-top:calc(12px + env(safe-area-inset-top));padding-inline:16px}.ph h2{font-size:24px;line-height:1.22}.ph .cl{top:calc(8px + env(safe-area-inset-top))}
 .da{display:grid;grid-template-columns:repeat(4,auto);gap:6px;margin-top:10px}.da button{padding:4px 4px;font-size:14px;line-height:1.2}
 .tabs{margin:10px -12px 0;gap:0;justify-content:space-between}.tab{padding:8px 9px;font-size:15px}
@@ -277,14 +277,66 @@ button,a,select,input,.bl{touch-action:manipulation;-webkit-tap-highlight-color:
 #sheet .in{padding-inline:18px;overscroll-behavior:contain}.shh{position:sticky;top:-20px;background:var(--bg);z-index:1;padding-block:8px}
 }
 @media(max-width:374px){.tab{padding-inline:6px;font-size:14px}.da button{font-size:13px}.hero h1{font-size:30px}}
+/* ===== पन्नों वाला ढाँचा: body[data-page] तय करता है कि क्या दिखे ===== */
+main>section{display:none}
+body[data-page=home] :is(#best,#how),body[data-page=feed] #feed,body[data-page=buzz] :is(#pulse,#yt:not([hidden])),body[data-page=plan] #plan{display:block}
+body:is([data-page=buzz],[data-page=plan]) #ctl,body:not([data-page=home]) .hero{display:none}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}main{flex:1}
+#pulse,#plan{background:none;border:0}#how{padding-block:28px}#howB{color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5);margin-top:14px}#how:not(.on) .cols{display:none}#how h2{font-size:26px}
+.band{padding-inline:max(4vw,16px,env(safe-area-inset-left),env(safe-area-inset-right))}
+/* हेडर: ब्रांड, पन्ने, अकाउंट — हर पन्ने पर एक ही जगह */
+#top{padding-block:calc(12px + env(safe-area-inset-top)) 0}#top .wrap{width:100%}body:not([data-page=home]) #top{padding-bottom:20px}body[data-page=home][data-mode=p] #top{padding-bottom:0}
+.bar{flex-wrap:nowrap;gap:12px 22px}.brand{margin-inline-end:0;flex:none}#lgM{height:46px}#clock,#lcount{display:none}.modes{margin-inline-start:auto;flex:none}
+#tn{display:flex;gap:2px;margin-inline-start:10px}#tn button{position:relative;border:0;background:none;color:#fff;font-weight:600;min-height:48px;padding:0 14px;white-space:nowrap}#tn svg{display:none}#tn button:hover{background:rgba(255,255,255,.12);border-radius:6px}
+#tn button[aria-current=true]::after{content:"";position:absolute;inset:auto 14px 4px;height:4px;background:var(--sun)}
+.ct{font-style:normal;font-weight:700;font-size:14px;line-height:20px;min-width:20px;padding:0 5px;border-radius:10px;background:var(--sun);color:#17203a;display:inline-block;text-align:center;margin-inline-start:7px}.ct:empty{display:none}
+.stale{margin-top:10px}
+/* होम */
+.hero{margin-top:10px;grid-template-columns:minmax(0,1fr) minmax(0,600px);gap:24px 48px}body[data-mode=p] .hero{grid-template-columns:minmax(0,1fr) minmax(0,600px)}
+.hero .txt{padding-block:10px 26px}.hero h1{font-size:clamp(38px,4.3vw,60px)}.hero p{font-size:17px;margin-top:10px}.ar{margin-top:16px}#radT{min-height:0;font-size:15px;padding:4px 0 16px}
+#best{padding-block:34px 56px}.grid5{margin-top:20px;gap:0 clamp(28px,3.6vw,56px)}
+.lead{border-top-width:6px;border-radius:0 0 8px 8px;padding:clamp(18px,2vw,28px);gap:14px}.lead h3{font-size:clamp(28px,3vw,42px);line-height:1.14}.lead .sc b{font-size:48px}.lead li{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:16px}
+.rk{position:relative;padding:14px 0 10px;gap:2px 14px;grid-template-columns:40px minmax(0,1fr) auto}.rk .no{font-size:42px;grid-row:span 2}.rk h3 button::after{content:"";position:absolute;inset:0}.rk:hover h3 button{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.rb{grid-column:2/-1;display:flex;align-items:center;gap:8px}.rb .meta{flex:1}.rk .rb .acts{flex-wrap:nowrap;gap:0;margin:0 -10px 0 0;position:relative;z-index:1}
+.ic{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:none;color:var(--mute)}.ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.ic:hover{background:var(--line);color:var(--ink)}.ic[aria-pressed=true]{color:var(--acc)}.ic[data-sv][aria-pressed=true] svg{fill:currentColor}
+/* फ़ीड, चर्चा, कतार */
+#feed,#pulse,#plan,#yt{padding-block:30px 48px}#yt{padding-top:0}.it{border-radius:6px}.it .sc b{font-size:27px}
+main{display:flow-root}body[data-page=buzz] main{display:flex;flex-direction:column}#pulse{order:-1}
+#plan .lede{max-width:80ch}.steps{gap:8px}.steps span{border:1px solid var(--line);border-radius:6px;padding:5px 12px;background:var(--card);color:var(--ink);font-size:15.5px}.qrow input,.qrow select{background:var(--card)}
+@media(min-width:1101px){
+ body[data-page=feed] main{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:0 56px;width:100%;max-width:calc(1240px + 8vw);margin-inline:auto;padding-inline:max(4vw,16px);align-content:start}
+ body[data-page=feed] :is(#feed,#pulse){display:block;padding-inline:0;grid-row:1}body[data-page=feed] #feed{grid-column:1}body[data-page=feed] #pulse{grid-column:2;position:sticky;top:64px;align-self:start;max-height:calc(100vh - 64px);overflow-y:auto;scrollbar-width:thin;padding-bottom:24px}
+ body[data-page=feed] .pg{grid-template-columns:minmax(0,1fr);gap:24px;margin-top:16px}body[data-page=feed] #pulse h2{font-size:26px}body[data-page=feed] #pulse .lede{font-size:15px}body[data-page=feed] #words{max-height:127px;overflow:hidden}body[data-page=feed] #words .chip{min-height:38px;padding:3px 10px}
+}
+@media(min-width:761px) and (max-width:1100px){.hero,body[data-mode=p] .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.hero .txt{display:block}#rad{order:0;margin-top:0}.hero h1{font-size:38px}#sub{display:none}body[data-mode=p] .soc{margin-bottom:0}.soc{font-size:15px}#tn{margin-inline-start:0}#tn button{padding:0 9px}.bar{gap:12px}.brand,body[data-mode=m] .brand span,.brand span{font-size:21px;gap:12px}.brand span,body[data-mode=m] .brand span{padding-inline-start:12px}#lgM{height:38px}.mode{padding:4px 11px}.grid5{grid-template-columns:minmax(0,1fr)}.rest{margin-top:22px}}
+@media(max-width:760px){
+ #tn{display:none}#top{padding-block:calc(9px + env(safe-area-inset-top)) 0}body:not([data-page=home]) #top{padding-bottom:10px}body[data-mode=m]:not([data-page=home]) #top{padding-bottom:16px}
+ .bar{gap:8px}.modes{order:0;flex-basis:auto}.mode{flex:none;padding:4px 10px;font-size:15px;min-height:42px}.brand{font-size:21px;gap:9px}.brand span,body[data-mode=m] .brand span{font-size:16px;padding-inline-start:9px}#lgM{height:30px}
+ .hero,body[data-mode=p] .hero{grid-template-columns:minmax(0,1fr);gap:0;margin-top:8px}.hero h1{font-size:28px}#rad{margin-top:0}#radT{font-size:13.5px;padding:0 0 8px}
+ .ar{order:4;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding-inline:16px}.ar::-webkit-scrollbar{display:none}.ar .m2{flex:none}#arS{order:3}.hero .txt{display:contents}
+ .ar #arS{display:none}body[data-mode=m] .ar{margin-bottom:20px}.soc{margin:2px 0 6px}
+ #best{padding-block:18px 32px}.t5h{align-items:center;flex-wrap:nowrap;gap:10px}.t5h h2{font-size:25px;white-space:nowrap}#bestL{display:none}.t5h .tools{width:auto;display:flex;flex:none;gap:6px}.t5h .tools .btn{font-size:0;line-height:0;width:46px;padding:0;display:grid;place-content:center}.t5h .tools .btn::before{content:"";width:22px;height:22px;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+ #brf{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 15V4M8 8l4-4 4 4M5 13v7h14v-7'/%3E%3C/svg%3E")}#brl{--i:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10v4h4l5 4V6L8 10zM17 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E")}#brl[aria-pressed=true]{background:var(--fill);color:#fff}
+ .grid5{margin-top:12px;gap:14px}.lead{border-radius:0;padding:16px;gap:10px}.lead h3{font-size:25px;line-height:1.2}.lead .sc b{font-size:38px}.lead li{font-size:15.5px}
+ .rk{grid-template-columns:28px minmax(0,1fr) auto;gap:2px 10px;padding:12px 0 6px}.rk .no{font-size:32px}.rk h3{font-size:18.5px}.sc b{font-size:25px}
+ #feed,#pulse,#plan{padding-block:20px 32px}#feed>.wrap>h2,#pulse h2,#plan h2{font-size:27px}#feed .row2{margin-top:12px}
+ #bn button{position:relative}#bn .ct{position:absolute;top:5px;left:calc(50% + 6px);margin:0;font-size:12px;line-height:17px;min-width:17px;padding:0 4px;background:var(--fill);color:#fff}#how{padding-block:22px}#how h2{font-size:22px}
+}
+@media(max-width:374px){.brand{font-size:18px}.brand span,body[data-mode=m] .brand span{font-size:14px}#lgM{height:25px}.mode{padding:4px 7px;font-size:14px}}
 </style>
 </head>
-<body data-mode="p">
+<body data-mode="p" data-page="home">
 
 <header id="top" class="band">
  <div class="wrap">
   <div class="bar">
    <div class="brand"><svg id="lgM" viewBox="8.8 3.2 244.8 63.4" role="img" aria-label="द मूकनायक"><path fill="currentColor" fill-rule="evenodd" d="M66.78 66.21C66.68 66.20 66.33 66.16 66.00 66.12C64.04 65.89 61.86 64.67 60.92 63.29C60.78 63.08 60.60 62.82 60.52 62.73C60.23 62.38 60.06 61.94 59.74 60.71L59.42 59.47L59.41 58.38C59.41 57.17 59.48 56.72 59.91 55.22C60.15 54.41 60.19 54.32 60.82 53.44C61.86 51.98 63.52 50.85 65.68 50.12C66.45 49.86 66.70 49.69 66.82 49.33C66.90 49.07 66.94 37.89 66.86 37.56C66.70 36.94 66.41 36.86 64.31 36.84C61.10 36.82 61.18 36.76 61.12 39.22C61.06 41.51 60.93 42.31 60.41 43.53C60.27 43.88 60.07 44.35 59.97 44.59C59.87 44.83 59.66 45.20 59.50 45.40C59.35 45.61 59.09 45.96 58.94 46.17C58.71 46.50 58.15 47.03 57.38 47.66C55.56 49.14 50.61 49.70 47.84 48.73C43.66 47.26 41.24 43.97 41.23 39.72C41.21 34.13 44.97 30.99 51.92 30.82C54.31 30.76 54.16 30.98 54.16 27.68L54.16 25.33L53.98 25.10C53.64 24.66 54.16 24.69 46.02 24.69C37.65 24.69 38.35 24.73 38.06 24.16L37.91 23.84L37.91 21.47L37.91 19.09L38.06 18.82C38.15 18.66 38.31 18.49 38.41 18.42L38.61 18.31L74.76 18.30C103.98 18.28 110.95 18.27 111.14 18.20C111.75 17.99 111.87 17.67 111.62 16.96L111.49 16.59L111.48 12.06L111.47 7.53L111.33 7.34C111.07 6.98 110.75 6.88 109.74 6.86C108.32 6.83 108.08 6.62 108.02 5.39C107.93 3.76 107.73 3.81 113.34 3.81C118.94 3.81 118.78 3.77 118.77 5.17C118.75 6.57 118.51 6.79 116.91 6.87C115.87 6.92 115.59 7.00 115.35 7.33L115.22 7.51L115.19 12.18C115.16 15.62 115.13 16.90 115.08 17.06C114.72 18.08 115.05 18.25 117.53 18.29C120.83 18.35 121.22 18.20 120.90 16.97C120.82 16.65 120.81 15.78 120.80 10.55L120.80 4.50L120.92 4.30C121.44 3.40 124.45 3.63 124.51 4.58C124.51 4.66 124.52 5.49 124.52 6.44L124.53 8.16L124.68 8.41C124.95 8.89 125.17 8.97 126.45 8.99C128.96 9.04 128.98 9.02 128.95 6.34C128.93 3.88 128.93 3.88 130.33 3.81C131.77 3.73 132.37 3.86 132.67 4.31L132.81 4.52L132.81 10.49L132.81 16.47L132.68 17.05C132.42 18.12 132.93 18.42 134.76 18.27C135.99 18.17 136.19 17.96 135.96 17.05C135.85 16.62 135.84 16.26 135.84 10.52L135.84 4.45L135.97 4.27C136.05 4.17 136.20 4.03 136.31 3.95L136.52 3.81L139.97 3.81L143.42 3.81L143.63 3.95C144.04 4.24 144.09 4.37 144.09 5.15C144.08 6.70 143.91 6.83 141.79 6.80L140.46 6.79L140.15 6.94C139.35 7.34 139.34 8.47 140.14 8.87C140.43 9.01 140.51 9.02 141.74 9.02C143.67 9.04 143.98 9.31 143.85 10.83C143.75 11.91 143.41 12.09 141.47 12.05L140.47 12.03L140.16 12.19C139.48 12.54 139.32 13.65 139.85 14.36C140.15 14.76 140.24 14.78 141.88 14.78C144.08 14.78 144.42 15.12 144.00 16.91C143.80 17.76 143.87 17.99 144.38 18.19C144.56 18.27 152.60 18.28 198.38 18.29C227.95 18.30 252.24 18.32 252.35 18.34C253.00 18.46 253.08 18.81 253.08 21.44C253.08 23.76 253.05 24.02 252.80 24.34C252.52 24.71 252.98 24.69 243.79 24.69C233.99 24.69 234.56 24.65 234.24 25.34C234.11 25.63 234.07 28.20 234.19 28.63C234.36 29.24 234.98 29.19 235.97 28.49C237.84 27.16 240.95 26.96 244.02 27.98C245.29 28.40 247.38 30.22 248.01 31.47C248.12 31.68 248.28 31.96 248.37 32.09C248.67 32.52 248.87 32.97 249.04 33.58C249.13 33.90 249.29 34.47 249.41 34.84C249.78 36.06 249.92 37.92 249.76 39.32C249.43 42.10 247.96 44.75 246.03 46.03C245.76 46.22 245.36 46.48 245.16 46.62C244.95 46.76 244.69 46.91 244.56 46.95C244.44 46.99 243.98 47.17 243.53 47.35C242.04 47.95 240.46 48.13 238.32 47.94C236.83 47.80 236.75 47.62 236.75 44.58C236.75 41.98 236.75 41.98 238.25 41.96C241.33 41.92 242.92 39.60 242.07 36.36C241.18 32.98 236.30 32.70 234.72 35.95C234.13 37.16 234.16 36.60 234.16 44.31L234.15 51.09L234.02 51.39C233.77 51.93 233.76 51.93 230.88 51.94C226.84 51.94 227.10 52.13 227.09 49.12C227.09 47.04 227.07 46.87 226.83 46.61C226.67 46.43 226.37 46.47 226.06 46.71C224.77 47.68 224.12 47.98 222.64 48.28C220.75 48.66 219.14 48.58 217.16 47.99C215.19 47.41 212.73 45.07 211.96 43.05C211.84 42.73 211.63 42.23 211.50 41.94C210.68 40.15 210.69 35.74 211.51 33.91C211.65 33.60 211.85 33.11 211.95 32.82C212.06 32.54 212.24 32.16 212.36 31.98C212.48 31.80 212.74 31.43 212.93 31.15C213.75 29.94 215.50 28.48 216.60 28.06C219.83 26.86 223.21 27.13 225.48 28.77C226.92 29.81 227.09 29.66 227.10 27.28C227.12 25.57 227.09 25.35 226.80 25.03C226.48 24.66 226.99 24.68 215.48 24.70C203.80 24.72 204.69 24.69 204.33 25.08C204.06 25.37 204.06 25.19 204.07 38.39L204.07 51.13L203.94 51.39C203.87 51.54 203.72 51.71 203.61 51.78L203.41 51.91L200.44 51.91L197.47 51.91L197.26 51.78C197.14 51.71 196.99 51.54 196.92 51.41L196.78 51.16L196.77 48.84C196.76 46.02 196.78 46.27 196.60 46.09C196.31 45.81 195.73 45.97 195.03 46.54C192.66 48.45 186.70 48.93 183.51 47.48C183.18 47.33 182.73 47.13 182.52 47.04C182.10 46.87 181.95 46.78 181.00 46.09C180.37 45.64 179.43 44.72 179.10 44.25C179.00 44.10 178.74 43.74 178.54 43.47C178.34 43.19 178.09 42.79 177.99 42.56C177.89 42.34 177.67 41.92 177.50 41.63C177.26 41.22 177.13 40.88 176.94 40.17C176.80 39.67 176.63 39.11 176.56 38.93C176.18 37.97 175.98 36.39 175.97 34.25C175.97 32.09 175.96 32.10 177.69 31.96C181.56 31.65 183.00 30.01 183.00 25.94C183.00 25.40 182.82 25.03 182.47 24.85L182.22 24.72L176.44 24.71L170.66 24.70L170.40 24.82C170.23 24.90 170.10 25.02 170.01 25.19L169.87 25.44L169.87 38.14C169.87 45.72 169.85 50.94 169.82 51.09C169.74 51.42 169.57 51.63 169.28 51.78L169.03 51.91L166.16 51.91L163.28 51.91L162.97 51.75C162.73 51.63 162.62 51.53 162.51 51.31L162.37 51.02L162.36 38.21L162.34 25.40L162.17 25.17C161.82 24.71 161.89 24.72 159.03 24.71C156.19 24.71 156.21 24.70 155.85 25.12C155.61 25.41 155.62 24.89 155.61 38.44L155.59 51.16L155.47 51.37C155.39 51.50 155.22 51.65 155.03 51.75L154.72 51.91L151.85 51.91L148.97 51.91L148.68 51.76C148.11 51.49 148.16 52.15 148.12 43.86L148.09 36.57L147.96 36.40C147.89 36.30 147.74 36.16 147.62 36.09L147.41 35.97L145.19 35.97C142.26 35.97 142.03 36.08 142.59 37.13C143.62 39.07 143.56 43.10 142.49 44.76C142.35 44.97 142.15 45.30 142.04 45.49C141.34 46.74 139.05 48.31 137.26 48.78C135.12 49.33 131.45 49.21 129.88 48.53C129.62 48.42 129.15 48.21 128.83 48.07C128.22 47.81 127.10 47.04 126.54 46.51C125.64 45.64 125.16 44.97 124.38 43.46C123.79 42.33 123.50 39.41 123.77 37.56C124.01 36.00 124.13 35.56 124.56 34.84C124.72 34.57 124.95 34.18 125.07 33.98C125.56 33.14 127.35 31.57 128.33 31.13C129.73 30.49 130.66 30.16 131.44 30.04C132.89 29.80 133.01 29.79 140.16 29.77C147.98 29.75 147.54 29.77 147.81 29.47C148.11 29.12 148.14 28.88 148.15 27.09C148.15 25.19 148.09 24.98 147.48 24.75C147.25 24.67 105.57 24.66 105.24 24.75C104.96 24.83 104.64 25.04 104.47 25.27C104.33 25.47 104.25 28.18 104.38 28.61C104.56 29.19 105.32 29.12 106.20 28.45C106.65 28.11 107.07 27.95 108.56 27.54L109.28 27.35L110.69 27.35C112.25 27.35 112.22 27.35 113.90 27.89C115.28 28.33 117.14 29.77 117.89 30.99C118.00 31.17 118.26 31.57 118.45 31.86C118.65 32.16 118.87 32.59 118.95 32.81C119.02 33.04 119.21 33.59 119.38 34.04C120.19 36.24 120.19 39.55 119.39 41.66C119.22 42.10 119.04 42.60 118.98 42.75C118.61 43.75 117.26 45.34 116.14 46.09C115.88 46.27 115.52 46.51 115.35 46.62C115.18 46.74 114.69 46.97 114.26 47.14C112.25 47.92 112.03 47.97 109.94 47.96C107.74 47.96 107.38 47.87 107.08 47.25L106.91 46.91L106.91 44.75C106.91 41.88 106.85 41.99 108.47 41.96C109.44 41.95 109.90 41.87 110.36 41.63C112.35 40.61 112.97 38.53 112.08 35.91C111.26 33.50 107.50 32.90 105.60 34.87L105.09 35.41L104.82 36.16C104.34 37.51 104.37 36.97 104.37 44.18C104.38 50.84 104.37 51.16 104.13 51.50C103.84 51.90 103.81 51.91 100.88 51.91C97.00 51.91 97.23 52.09 97.25 49.05C97.26 46.25 97.08 46.02 95.68 47.08C94.55 47.93 93.41 48.31 91.38 48.50C89.93 48.64 87.42 48.18 86.43 47.61C86.24 47.50 85.94 47.32 85.76 47.22C84.77 46.66 83.49 45.38 82.85 44.33C82.69 44.06 82.47 43.71 82.37 43.56C82.27 43.40 82.04 42.86 81.87 42.37C81.70 41.87 81.49 41.28 81.41 41.05C80.88 39.58 80.96 35.93 81.55 34.36C81.69 34.01 81.87 33.49 81.96 33.21C82.05 32.93 82.22 32.55 82.34 32.37C83.17 31.01 83.30 30.83 84.05 30.05C85.49 28.55 86.95 27.80 89.19 27.40C91.11 27.06 94.39 27.69 95.44 28.61C96.29 29.35 96.68 29.49 96.98 29.17C97.23 28.91 97.25 28.73 97.25 27.10L97.25 25.53L97.11 25.25C97.02 25.07 96.88 24.92 96.72 24.83L96.47 24.68L85.78 24.70L75.09 24.72L74.78 24.88C74.55 24.99 74.44 25.10 74.34 25.30L74.20 25.56L74.21 37.73L74.22 49.91L74.38 50.26C74.55 50.62 74.79 50.83 75.36 51.12C76.81 51.85 78.43 53.37 79.10 54.62C79.25 54.92 79.47 55.32 79.59 55.52C79.71 55.73 79.89 56.20 80.00 56.59C80.11 56.97 80.32 57.67 80.47 58.14C80.90 59.46 81.16 61.82 81.12 64.06C81.09 65.33 81.05 65.49 80.67 65.77L80.50 65.90L78.13 65.90C74.84 65.89 75.05 66.04 74.99 63.66C74.94 61.80 74.85 60.72 74.69 60.14C73.95 57.39 73.09 56.33 71.03 55.67C67.88 54.65 65.03 55.95 65.14 58.36C65.19 59.65 66.11 60.53 67.71 60.81C69.03 61.05 69.01 61.01 68.99 63.65L68.97 65.62L68.84 65.79C68.55 66.17 67.72 66.34 66.78 66.21ZM39.02 59.61C38.36 59.12 38.14 58.79 37.97 58.06C37.85 57.55 37.82 57.52 37.08 56.95C36.64 56.61 36.11 56.19 35.43 55.65C35.17 55.43 34.79 55.15 34.59 55.03C34.38 54.90 34.09 54.69 33.94 54.56C33.78 54.43 33.43 54.19 33.15 54.02C32.88 53.85 32.47 53.58 32.25 53.41C32.03 53.25 31.68 53.03 31.49 52.93C31.30 52.83 30.96 52.63 30.74 52.48C30.52 52.33 30.10 52.08 29.81 51.94C29.52 51.79 29.13 51.58 28.94 51.46C28.75 51.35 28.33 51.14 28.01 51.00C27.68 50.86 27.23 50.63 27.00 50.50C26.77 50.36 26.26 50.14 25.87 50.01C25.48 49.87 24.87 49.65 24.51 49.50C23.78 49.21 23.17 49.04 21.63 48.73C19.81 48.35 19.44 48.00 18.97 46.13C18.85 45.66 18.62 44.96 18.45 44.56C18.28 44.16 18.06 43.53 17.97 43.15C17.88 42.78 17.68 42.18 17.53 41.83C17.38 41.48 17.15 40.81 17.03 40.36C16.90 39.90 16.68 39.26 16.53 38.93C15.81 37.37 15.89 36.71 16.87 36.08C17.06 35.96 17.36 35.74 17.53 35.60C17.70 35.45 18.08 35.18 18.38 34.99C18.67 34.80 18.96 34.58 19.03 34.50C19.10 34.43 19.34 34.25 19.58 34.12C19.81 33.98 20.15 33.73 20.35 33.56C20.54 33.40 20.88 33.15 21.11 33.01C21.34 32.87 21.68 32.64 21.85 32.48C22.03 32.33 22.31 32.13 22.48 32.03C22.64 31.94 22.92 31.74 23.09 31.59C23.27 31.45 23.57 31.23 23.78 31.10C23.99 30.96 24.30 30.74 24.47 30.59C24.64 30.45 24.99 30.20 25.25 30.03C25.51 29.87 25.83 29.63 25.97 29.50C26.78 28.71 27.56 28.70 28.49 29.45C28.79 29.69 29.14 29.96 29.28 30.05C29.42 30.13 29.68 30.33 29.87 30.49C30.06 30.65 30.38 30.91 30.60 31.06C30.81 31.22 31.37 31.64 31.84 32.00C32.31 32.36 32.88 32.79 33.11 32.96C33.34 33.12 33.67 33.37 33.84 33.52C34.02 33.67 34.34 33.91 34.56 34.06C34.78 34.21 35.06 34.42 35.18 34.53C35.31 34.64 35.59 34.86 35.82 35.02C36.93 35.79 37.05 36.14 36.79 37.78C36.65 38.66 36.55 40.42 36.59 41.09C36.86 44.97 37.08 46.66 37.53 48.12C37.68 48.62 37.90 49.50 38.02 50.06C38.16 50.75 38.34 51.36 38.55 51.91C38.72 52.35 38.95 53.02 39.06 53.40C39.23 53.99 39.68 55.20 39.97 55.86C40.03 55.98 40.19 56.15 40.39 56.27C41.87 57.22 42.14 58.82 40.71 58.19C40.21 57.96 40.16 57.91 39.99 57.35C39.91 57.07 39.75 56.79 39.56 56.53C39.39 56.32 39.17 56.00 39.07 55.83C38.96 55.65 38.72 55.38 38.53 55.22C38.33 55.05 38.11 54.79 38.00 54.57C37.89 54.37 37.69 54.07 37.54 53.90C37.39 53.73 37.17 53.41 37.04 53.19C36.91 52.96 36.68 52.64 36.53 52.47C36.39 52.30 36.15 51.96 36.00 51.72C35.86 51.48 35.63 51.17 35.50 51.03C35.37 50.89 35.17 50.62 35.06 50.42C34.95 50.22 34.74 49.93 34.60 49.77C34.45 49.60 34.21 49.27 34.06 49.03C33.92 48.79 33.68 48.46 33.53 48.30C33.38 48.13 33.17 47.84 33.06 47.64C32.95 47.44 32.73 47.14 32.57 46.97C32.41 46.80 32.18 46.48 32.07 46.27C31.95 46.05 31.71 45.70 31.52 45.49C31.33 45.27 31.10 44.95 31.00 44.78C30.90 44.61 30.68 44.30 30.50 44.10C30.33 43.90 30.12 43.61 30.03 43.45C29.95 43.29 29.72 42.97 29.51 42.73C29.31 42.50 29.03 42.10 28.91 41.85L28.67 41.39L28.72 40.49C28.82 38.40 26.95 37.26 25.54 38.56C24.28 39.72 24.97 41.59 26.78 41.93C27.49 42.07 27.65 42.16 27.91 42.55C28.04 42.75 28.28 43.06 28.44 43.25C28.60 43.44 28.84 43.77 28.97 43.99C29.10 44.21 29.34 44.54 29.51 44.74C29.68 44.93 29.89 45.23 29.98 45.40C30.07 45.57 30.26 45.83 30.40 45.99C30.55 46.15 30.77 46.45 30.89 46.66C31.02 46.86 31.24 47.18 31.40 47.37C31.56 47.55 31.80 47.89 31.94 48.12C32.07 48.35 32.32 48.69 32.49 48.88C32.66 49.07 32.87 49.36 32.96 49.54C33.05 49.71 33.26 50.01 33.43 50.19C33.59 50.38 33.82 50.69 33.93 50.88C34.03 51.06 34.28 51.40 34.47 51.62C34.66 51.85 34.90 52.18 35.01 52.37C35.11 52.55 35.32 52.83 35.46 52.99C35.61 53.15 35.82 53.45 35.94 53.65C36.05 53.85 36.29 54.18 36.48 54.39C36.66 54.60 36.90 54.92 37.01 55.12C37.12 55.31 37.36 55.62 37.53 55.82C37.76 56.07 37.89 56.28 37.99 56.56C38.10 56.89 38.20 57.03 38.55 57.37C39.02 57.84 39.62 58.56 39.77 58.86C40.10 59.49 39.57 60.03 39.02 59.61ZM52.34 42.84C53.55 42.41 54.10 41.25 54.17 38.99C54.23 36.89 54.08 36.74 52.16 36.87C50.43 36.99 49.87 37.18 49.06 37.93C46.66 40.14 49.20 43.95 52.34 42.84ZM134.84 42.71C136.60 42.22 137.55 40.25 137.04 38.16C136.50 35.94 133.01 35.28 131.19 37.06C128.73 39.47 131.44 43.67 134.84 42.71ZM93.53 42.12C96.15 41.83 97.62 39.76 97.16 36.99C96.76 34.54 94.26 33.17 91.48 33.86C87.17 34.94 87.68 41.65 92.10 42.12C92.81 42.19 92.91 42.19 93.53 42.12ZM223.96 42.03C227.11 41.38 228.19 37.16 225.81 34.81C223.89 32.92 219.95 33.47 218.84 35.79C218.05 37.45 218.04 38.43 218.81 39.99L219.18 40.74L219.73 41.19C220.86 42.12 222.22 42.39 223.96 42.03ZM191.97 41.85C193.97 41.41 195.54 39.91 196.25 37.77C196.76 36.24 196.74 36.42 196.75 30.62C196.76 24.04 197.12 24.69 193.49 24.69C190.31 24.69 190.15 24.76 190.17 26.28C190.25 30.78 189.15 33.85 187.08 34.90C186.54 35.17 185.42 35.61 184.91 35.75C183.76 36.06 183.55 36.53 183.93 37.98C184.61 40.57 186.95 42.03 190.31 41.97C191.10 41.95 191.69 41.91 191.97 41.85ZM14.10 36.03C13.61 35.77 13.67 35.29 14.25 34.78C14.33 34.71 14.50 34.51 14.63 34.33C14.83 34.06 14.93 33.99 15.31 33.84C15.66 33.71 15.80 33.62 15.98 33.40C16.13 33.22 16.36 33.04 16.62 32.91C16.85 32.79 17.19 32.56 17.39 32.38C17.59 32.21 17.93 31.97 18.15 31.84C18.37 31.72 18.66 31.50 18.78 31.36C18.91 31.22 19.20 31.02 19.43 30.91C19.68 30.78 19.95 30.59 20.10 30.42C20.24 30.26 20.53 30.05 20.75 29.94C20.97 29.83 21.31 29.59 21.50 29.41C21.69 29.23 22.04 28.98 22.29 28.85C22.57 28.71 22.81 28.54 22.93 28.39C23.03 28.25 23.29 28.06 23.51 27.94C23.73 27.83 24.05 27.60 24.22 27.44C24.39 27.27 24.77 26.99 25.06 26.81C25.35 26.63 25.69 26.41 25.83 26.31C26.57 25.77 27.34 26.22 26.96 26.95C26.78 27.29 26.30 27.75 25.79 28.06C25.51 28.23 25.21 28.44 25.12 28.53C25.04 28.62 24.78 28.81 24.54 28.95C24.31 29.08 23.98 29.32 23.81 29.47C23.64 29.62 23.31 29.85 23.08 29.99C22.85 30.13 22.50 30.38 22.31 30.55C22.12 30.72 21.81 30.95 21.61 31.06C21.41 31.17 21.12 31.38 20.95 31.52C20.79 31.67 20.50 31.88 20.31 32.00C20.12 32.11 19.84 32.31 19.69 32.44C19.53 32.57 19.20 32.81 18.94 32.97C18.68 33.14 18.34 33.39 18.19 33.53C18.03 33.67 17.71 33.90 17.47 34.05C17.23 34.19 16.96 34.38 16.88 34.47C16.79 34.56 16.49 34.78 16.21 34.97C15.93 35.15 15.53 35.46 15.31 35.65C14.81 36.10 14.45 36.21 14.10 36.03ZM13.80 33.41C13.34 33.29 13.04 33.06 11.34 31.53C11.09 31.31 10.69 30.97 10.43 30.76C8.82 29.46 8.84 29.24 10.79 27.92C11.00 27.77 11.35 27.52 11.57 27.36C12.54 26.64 12.94 26.36 13.42 26.04C13.70 25.85 14.02 25.61 14.13 25.51C14.25 25.41 14.57 25.18 14.84 25.00C15.12 24.82 15.47 24.57 15.62 24.44C15.78 24.31 16.12 24.06 16.38 23.88C17.04 23.43 18.04 22.71 18.48 22.38C18.69 22.22 19.07 21.94 19.34 21.75C20.25 21.10 20.86 20.66 21.19 20.40C22.13 19.69 22.71 19.88 23.09 21.03C23.14 21.20 23.33 21.58 23.50 21.87C23.67 22.17 23.90 22.66 24.00 22.98C24.11 23.29 24.29 23.71 24.41 23.91C24.90 24.71 25.04 25.14 24.97 25.58C24.91 25.90 24.08 26.73 23.53 27.01C23.32 27.11 23.03 27.32 22.88 27.47C22.72 27.62 22.40 27.86 22.16 28.00C21.92 28.15 21.57 28.40 21.40 28.57C21.22 28.73 20.89 28.96 20.66 29.06C20.40 29.19 20.18 29.35 20.05 29.50C19.94 29.64 19.68 29.84 19.41 29.98C19.17 30.10 18.81 30.36 18.62 30.53C18.44 30.71 18.11 30.95 17.91 31.07C17.70 31.18 17.38 31.42 17.19 31.60C17.00 31.77 16.71 31.98 16.55 32.05C16.38 32.12 16.10 32.32 15.92 32.49C15.15 33.21 14.34 33.56 13.80 33.41ZM66.34 30.66C66.53 30.56 66.64 30.45 66.75 30.22L66.91 29.91L66.92 27.79C66.95 24.57 67.06 24.69 64.03 24.69C61.00 24.69 61.11 24.57 61.14 27.79L61.16 29.91L61.29 30.20C61.55 30.77 61.75 30.81 64.16 30.79C65.96 30.78 66.11 30.77 66.34 30.66ZM128.76 18.14C129.18 17.95 129.24 17.75 129.06 17.02C128.94 16.51 128.93 16.32 128.95 14.69L128.97 12.91L128.83 12.62C128.58 12.12 128.49 12.10 126.88 12.07C124.52 12.04 124.46 12.11 124.52 14.84L124.55 16.41L124.40 16.88C124.16 17.64 124.21 17.88 124.67 18.12C125.13 18.35 128.24 18.37 128.76 18.14Z"/></svg><b id="lgP">राजन चौधरी</b><span>ट्रेंड रडार</span></div>
+<nav id="tn" aria-label="पन्ने">
+ <button data-go="top" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M5 10v10h14V10"/></svg>होम</button>
+ <button data-go="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>फ़ीड</button>
+ <button data-go="buzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-6 4 4 7-9M15 6h5v5"/></svg>चर्चा</button>
+ <button data-go="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>कतार<i class="ct"></i></button>
+</nav>
    <div class="live" id="clock">—</div>
    <div id="lcount"></div>
    <div class="modes" role="group" aria-label="अकाउंट चुनें">
@@ -292,12 +344,12 @@ button,a,select,input,.bl{touch-action:manipulation;-webkit-tap-highlight-color:
     <button class="mode" id="mM" aria-pressed="false">द मूकनायक</button>
    </div>
   </div>
+    <div class="stale" id="stale"></div>
+    <div class="stale" id="off" role="status">ऑफ़लाइन — आख़िरी बार सहेजे गए ट्रेंड दिख रहे हैं। कतार, स्क्रिप्ट और पोस्टर बिना इंटरनेट के भी चलेंगे।</div>
   <div class="hero">
    <div class="txt">
     <h1 id="ttl">आज किस विषय पर रील बनाएँ</h1>
     <p id="sub"></p>
-    <div class="stale" id="stale"></div>
-    <div class="stale" id="off" role="status">ऑफ़लाइन — आख़िरी बार सहेजे गए ट्रेंड दिख रहे हैं। कतार, स्क्रिप्ट और पोस्टर बिना इंटरनेट के भी चलेंगे।</div>
     <div class="ar"><button id="chk" class="m2">अभी जाँचें</button><button id="ntf" class="m2" hidden>सूचना चालू करें</button><button id="ins" class="m2" hidden>ऐप इंस्टॉल करें</button><button id="new" class="m2">अपना विषय जोड़ें</button><button id="set" class="m2">सेटिंग</button><a id="cl" class="m2" hidden href="https://claude.ai/artifact/HdWYu1BCimcFTrXXY9gLag" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">Claude ऐप में खोलें</a><span id="scan"></span><span id="arS">ऑटो-रिफ्रेश: जाँच हो रही है…</span></div>
     <nav class="soc" aria-label="राजन चौधरी के सोशल मीडिया"><a href="https://www.instagram.com/editorrajan_" target="_blank" rel="noopener"><b>Instagram</b>@editorrajan_</a><a href="https://www.youtube.com/@chroniclerajan" target="_blank" rel="noopener"><b>YouTube</b>@chroniclerajan</a><a href="https://www.facebook.com/editorrajan" target="_blank" rel="noopener"><b>Facebook</b>editorrajan</a><a href="https://x.com/EditorRajan" target="_blank" rel="noopener"><b>X</b>@EditorRajan</a></nav>
    </div>
@@ -362,7 +414,7 @@ button,a,select,input,.bl{touch-action:manipulation;-webkit-tap-highlight-color:
   <p class="lede">जिन विषयों पर वीडियो बनाना है, उन्हें यहाँ जोड़ें और स्थिति बदलते रहें। पोस्ट का समय डालें और कैलेंडर में ले जाएँ। यह सूची सिर्फ़ इसी डिवाइस में रहती है — सेटिंग से बैकअप लें।</p>
   <div class="steps" id="qstat"></div>
   <div id="queue"></div>
-  <div class="tools"><button class="btn ghost" id="qn">अपना विषय जोड़ें</button><button class="btn ghost" id="ics">कैलेंडर फ़ाइल (.ics)</button><button class="btn ghost" id="csv">एक्सेल सूची (.csv)</button></div>
+  <div class="tools"><button class="btn" id="qn">अपना विषय जोड़ें</button><button class="btn ghost" data-go="saved">सेव किए विषय</button><button class="btn ghost" id="ics">कैलेंडर फ़ाइल (.ics)</button><button class="btn ghost" id="csv">एक्सेल सूची (.csv)</button></div>
  </div>
 </section>
 
@@ -431,8 +483,8 @@ button,a,select,input,.bl{touch-action:manipulation;-webkit-tap-highlight-color:
 <nav id="bn" aria-label="ऐप">
  <button data-go="top" aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7M5 10v10h14V10"/></svg>होम</button>
  <button data-go="feed"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>फ़ीड</button>
- <button data-go="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>सेव</button>
- <button data-go="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>कतार</button>
+ <button data-go="buzz"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l5-6 4 4 7-9M15 6h5v5"/></svg>चर्चा</button>
+ <button data-go="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>कतार<i class="ct"></i></button>
  <button data-go="set"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h10M18 8h2M4 16h2M10 16h10"/><circle cx="16" cy="8" r="2"/><circle cx="8" cy="16" r="2"/></svg>सेटिंग</button>
 </nav>
 <div id="sheet"><div class="in" role="dialog" aria-modal="true" aria-labelledby="shT"><div class="shh"><h2 id="shT"></h2><button class="mini" id="shX" style="min-height:44px">बंद करें</button></div><div id="shB"></div></div></div>
@@ -1041,7 +1093,7 @@ function tick(){
  else if(booted&&!live&&!D.p.length&&!D.m.length){st.style.display='block';st.textContent='ताज़ा ट्रेंड नहीं आ सके। इंटरनेट जाँचें और “अभी जाँचें” दबाएँ।'}
  else if(booted&&!live&&m>180){st.style.display='block';st.textContent='डेटा '+Math.round(m/60)+' घंटे पुराना है — नए ट्रेंड के लिए Claude से कहें: “ट्रेंड रडार रिफ्रेश करो”।'}else if(HL&&HL.ok<HL.all*.7){st.style.display='block';st.textContent='पिछले स्कैन में कई फ़ीड नहीं मिलीं, इसलिए कुछ नई ख़बरें छूटी हो सकती हैं।'}else st.style.display='none';
  const ck=HL?Math.max(0,Math.round((now-Date.parse(HL.at))/6e4)):m,ag=x=>x<1?'अभी-अभी':x<60?x+' मिनट पहले':Math.round(x/60)+' घंटे पहले';
- $('#arS').textContent=!booted&&!live?'ताज़ा ख़बरें लोड हो रही हैं…':live?`आख़िरी स्कैन ${ag(ck)}`+(HL?`: ${HL.all} में से ${HL.ok} फ़ीड मिलीं${HL.gt?', Google Trends भी':', Google Trends नहीं मिला'}`:'')+'। यह पेज हर 2 मिनट ख़ुद जाँचता है।':!D.p.length&&!D.m.length?'लाइव डेटा नहीं मिला। यह पेज हर 2 मिनट फिर कोशिश करेगा।':'लाइव डेटा नहीं मिला। दिखाया गया डेटा '+fmtT(new Date(SCAN))+' का है।';
+ $('#arS').textContent=!booted&&!live?'ताज़ा ख़बरें लोड हो रही हैं…':live?`आख़िरी स्कैन ${ag(ck)}`+(HL?`, ${HL.all} में से ${HL.ok} फ़ीड मिलीं${HL.gt?'':', Google Trends नहीं मिला'}`:'')+'।':!D.p.length&&!D.m.length?'लाइव डेटा नहीं मिला। यह पेज हर 2 मिनट फिर कोशिश करेगा।':'लाइव डेटा नहीं मिला। दिखाया गया डेटा '+fmtT(new Date(SCAN))+' का है।';
 }
 function wins(){
  const p=pool(),act=!!(cat||lng||qq),on=fltOn||act;
@@ -1049,12 +1101,13 @@ function wins(){
  $('#wins').innerHTML=W.map(w=>`<button class="chip" data-w="${w[0]}" aria-pressed="${w[0]===win}">${w[1]}<em>${p.filter(i=>inWin(i,w[0])).length}</em></button>`).join('');
 }
 const metaL=it=>`<div class="meta">${badges(it)}<span class="cat">${esc(it.c)}</span><span>${esc(age(it))}</span>${trust(it)}${reg(it).length?`<span>${reg(it).map(x=>LN[x]).join(', ')} से</span>`:''}${facts2(it)}</div>`;
+const IC={q:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>',s:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg>'};
 const scB=it=>{const s=score(it);return `<div class="sc"><b>${s}%</b><small>${lab(s)}</small></div>`};
 function card(it,i,out){
  const o=out?`<div class="out">चुनी गई समय-सीमा से बाहर की ख़बर</div>`:'',q=queue.some(x=>x.id===it.id)?'कतार में है':'कतार में जोड़ें',v=isSv(it.id)?'सेव है':'सेव करें';
  if(i===0){const F=[...new Set(it.facts)].filter(f=>nz(f)!==nz(it.t)).slice(0,3);
   return `<article class="lead">${metaL(it)}<h3>${esc(it.t)}</h3>${scB(it)}${F.length?`<ul>${F.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}${o}<div class="acts"><button class="btn" data-open="${it.id}">कैप्शन और स्क्रिप्ट खोलें</button><button class="btn ghost" data-add="${it.id}">${q}</button><button class="btn ghost" data-sv="${it.id}" aria-pressed="${isSv(it.id)}">${v}</button></div></article>`}
- return `<article class="rk"><div class="no">${i+1}</div><h3><button data-open="${it.id}">${esc(it.t)}</button></h3>${scB(it)}${metaL(it)}${o}<div class="acts"><button class="lk" data-open="${it.id}">खोलें</button><button class="lk" data-add="${it.id}">${q}</button><button class="lk" data-sv="${it.id}" aria-pressed="${isSv(it.id)}">${v}</button></div></article>`;
+ return `<article class="rk"><div class="no">${i+1}</div><h3><button data-open="${it.id}">${esc(it.t)}</button></h3>${scB(it)}<div class="rb">${metaL(it)}<div class="acts"><button class="ic" data-add="${it.id}" title="${q}" aria-label="${q}" aria-pressed="${queue.some(x=>x.id===it.id)}">${IC.q}</button><button class="ic" data-sv="${it.id}" title="${v}" aria-label="${v}" aria-pressed="${isSv(it.id)}">${IC.s}</button></div></div>${o}</article>`;
 }
 /* रडार: कोण = श्रेणी, केंद्र से दूरी = उम्र, आकार = स्कोर, भरा = 2+ प्रकाशन, पीला = बढ़ रहा */
 const PH=0.8453,FACE=new Image();FACE.src='icons/rajan-face.webp';FACE.onload=()=>{if($('#pc')&&cur)draw()};
@@ -1071,7 +1124,7 @@ function radar(top){
  let at=0;const S={};ord.forEach((k,i)=>{const w=wt[i]/tot*Math.PI;S[k]=[at,at+w];at+=w});
  const arc=q=>`M${cx-q} ${cy}A${q} ${q} 0 0 1 ${cx+q} ${cy}`;
  let g=[1,6].map(h=>`<path class="rg" d="${arc(rad(h))}"/>`).join('')+`<path class="rg" d="${arc(R)}"/><path class="rg" d="M${cx-R} ${cy}H${cx+R}"/>`;
- g+=(me&&sm?[[24,'1 दिन+']]:[[1,'1 घंटा'],[6,'6 घंटे'],[24,'1 दिन+']]).map(([h,t])=>`<text x="${cx+(h===24?R:rad(h))}" y="${cy+19}" text-anchor="middle">${t}</text>`).join('')+(me&&!sm?"":`<text x="${me?cx-rad(1):cx}" y="${cy+19}" text-anchor="middle">${me?"1 घंटा":"अभी"}</text>`);
+ g+=(me&&W<700?[[24,'1 दिन+']]:[[1,'1 घंटा'],[6,'6 घंटे'],[24,'1 दिन+']]).map(([h,t])=>`<text x="${cx+(h===24?R:rad(h))}" y="${cy+19}" text-anchor="middle">${t}</text>`).join('')+(me&&W>=700?"":`<text x="${me?cx-rad(1):cx}" y="${cy+19}" text-anchor="middle">${me?"1 घंटा":"अभी"}</text>`);
  for(const k of ord){const [a,b]=S[k],m=(a+b)/2,[x0,y]=pt(m,R+12),c=Math.cos(m),lw=k.length*(sm?6.2:7),x=c>.35?Math.max(lw,x0):c<-.35?Math.min(W-lw,x0):x0;if(a>0){const p=pt(a,me?r0:R*.17),q=pt(a,R);g+=`<path class="rs" d="M${p}L${q}"/>`}for(let d=5;d<lw;d+=9)LB.push([c>.35?x-d:c<-.35?x+d:x-lw/2+d,y,7]);g+=`<text x="${x}" y="${y+(Math.abs(c)<.35?-2:4)}" text-anchor="${c>.35?'end':c<-.35?'start':'middle'}">${esc(k)}</text>`}
  const pw=r0*1.74,ph=pw*PH,P=me?[[cx+pw*.02,cy-ph*.62,pw*.27],[cx,cy-r0*.2,r0*.98]]:[];P.push(...LB); /* बिंदु श्रेणी के नाम पर न चढ़ें */let bl='';
  for(const it of L){
@@ -1085,7 +1138,7 @@ function radar(top){
  box.innerHTML=`<svg viewBox="0 0 ${W} ${H0}" style="--cx:${cx}px;--cy:${cy}px" role="group" aria-label="रडार: ${L.length} विषय"><defs><linearGradient id="swg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".45"/></linearGradient><clipPath id="hc"><rect x="0" y="0" width="${W}" height="${cy}"/></clipPath></defs>${g}${me?`<path d="${arc(r0)}Z" fill="#7d0a1e"/>`:''}<g clip-path="url(#hc)"><path class="sw" d="M${cx} ${cy}L${e}A${R} ${R} 0 0 1 ${f}Z"/></g>${me?`<image href="icons/rajan.webp" x="${cx-pw/2}" y="${cy-ph}" width="${pw}" height="${ph}" role="img" aria-label="राजन चौधरी"/>`:''}${bl}</svg>`;
  $('#radT').innerHTML=RT;
 }
-const RT='बीच के जितना पास, उतनी ताज़ा ख़बर। भरा बिंदु: 2 या ज़्यादा प्रकाशन। पीला: तेज़ी से बढ़ रही।';
+const RT='बीच के पास: ताज़ा। भरा बिंदु: 2+ प्रकाशन। पीला: बढ़ रही।';
 const sweep=()=>{const w=$('.sw');if(w){w.classList.remove('go');void w.getBoundingClientRect();w.classList.add('go')}};
 for(const ev of ['mouseover','focusin'])$('#radS').addEventListener(ev,e=>{const b=e.target.closest('.bl');if(b){$('#radT').innerHTML='<b></b>';$('#radT b').textContent=b.dataset.tt}});
 $('#radS').addEventListener('mouseleave',()=>{$('#radT').innerHTML=RT});
@@ -1112,7 +1165,7 @@ function render(){
  const none={nu:'पिछली बार के बाद कोई नया विषय नहीं जुड़ा।',all:`पिछले ${wl} में इस श्रेणी का कोई नया सत्यापित अपडेट नहीं मिला। बड़ी समय-सीमा चुनें।`,sure:'इस समय-सीमा में किसी ख़बर को 3 प्रकाशनों ने नहीं छापा। बड़ी समय-सीमा चुनें।',rise:'अभी कोई ख़बर तेज़ी से नए स्रोतों में नहीं फैल रही। अगले स्कैन के बाद फिर देखें।',watch:watch.length?'आपके शब्दों पर अभी कोई ख़बर नहीं। बड़ी समय-सीमा चुनें या सेटिंग में शब्द बदलें।':'सेटिंग में अपने शब्द जोड़ें (जैसे “आरक्षण”, “लखनऊ”) — उन पर ख़बर आते ही यहाँ दिखेगी।',saved:'अभी कुछ सेव नहीं है। किसी विषय पर “सेव करें” दबाएँ।'};
  $('#list').innerHTML=L.length?L.slice(0,lim).map(it=>`<button class="it" data-open="${it.id}"><span class="t">${esc(age(it))}<br> <b>${esc(it.c)}</b></span><span><h3>${esc(it.t)}</h3><span class="meta">${badges(it)}${trust(it)}<span>${it.own?'':it.l.map(x=>LN[x]).join(', ')}</span>${facts2(it)}</span></span>${scB(it)}</button>`).join(''):`<div class="empty">${none[view]}</div>`;
  $('#more').hidden=L.length<=lim;$('#more').textContent=`और ${L.length-lim} विषय दिखाएँ`;
- tube();pulse();shown=true;
+ tube();pulse();shown=true;navMark();
  renderQ();
 }
 
@@ -1204,13 +1257,14 @@ function body(){
  }
 }
 /* परतें: ड्रॉअर, शीट, प्रॉम्प्टर — फ़ोन का “वापस” बटन सबसे ऊपर वाली परत बंद करता है */
-const layers=[];let noHist=false;
-try{history.replaceState({l:0},'')}catch(e){noHist=true}
+const layers=[];let noHist=false,toHome=false,page=(history.state&&['feed','buzz','plan'].includes(history.state.pg))?history.state.pg:'home';document.body.dataset.page=page; /* रीफ़्रेश पर वही पन्ना */
+try{history.replaceState({l:0,pg:page,sub:page!=='home'},'')}catch(e){noHist=true}
 function inertAll(){const n=layers.length;for(const q of ['#top','#ctl','main','#bn'])$(q).inert=n>0;$('#dr').inert=n>0&&layers[n-1].k!=='dr';document.documentElement.style.overflow=n?'hidden':''}
-function push(k,off){const f=document.activeElement;layers.push({k,off,f});if(!noHist)try{history.pushState({l:layers.length},'')}catch(e){noHist=true}inertAll()}
+function push(k,off){const f=document.activeElement;layers.push({k,off,f});if(!noHist)try{history.pushState({l:layers.length,pg:page,sub:page!=='home'},'')}catch(e){noHist=true}inertAll()}
 function drop(){const x=layers.pop();x.off();inertAll();try{x.f&&x.f.isConnected&&x.f.focus()}catch(e){}}
 function back(){if(!layers.length)return;if(!noHist&&history.state&&history.state.l===layers.length)history.back();else drop()}
-window.addEventListener('popstate',e=>{const l=(e.state&&e.state.l)||0;while(layers.length>l)drop()});
+window.addEventListener('popstate',e=>{const l=(e.state&&e.state.l)||0,n=layers.length;while(layers.length>l)drop();if(n===layers.length&&e.state&&e.state.pg&&e.state.pg!==page)turn(e.state.pg);
+ if(toHome){toHome=false;if(page!=='home'){history.replaceState({l:0,pg:'home'},'');turn('home')}}});
 function dAct(){$('#dSv').textContent=isSv(cur.id)?'सेव है':'सेव करें';$('#dQ').textContent=queue.some(q=>q.id===cur.id)?'कतार में है':'कतार में जोड़ें'}
 function open(id){
  const it=find(id);if(!it){toast('यह विषय अब साइट से हट चुका है');return}
@@ -1229,7 +1283,7 @@ function renderQ(){
  let fix=false;
  const rows=queue.map((q,i)=>{const it=find(q.id);if(it&&!q.it){q.it=it;fix=true}return [q,i,it]}).filter(r=>r[2]).sort((a,b)=>(a[0].d||'9')<(b[0].d||'9')?-1:1);
  if(fix)saveQ();
- $('#queue').innerHTML=rows.length?rows.map(([q,i,it])=>{const late=q.d&&q.s!==ST[4]&&Date.parse(q.d)<Date.now();return `<div class="qrow"><button class="l" data-open="${it.id}">${esc(it.t)}<br><small style="color:var(--mute);font-weight:400">${md(it)==='m'?'द मूकनायक':'मेरे अकाउंट'} · ${esc(it.c)}${late?' · <b class="late">समय निकल गया</b>':''}</small></button><select data-qi="${i}" aria-label="स्थिति">${ST.map(s=>`<option ${s===q.s?'selected':''}>${s}</option>`).join('')}</select><input class="dt" type="datetime-local" data-qd="${i}" value="${esc(q.d||'')}" aria-label="पोस्ट का समय"><button class="x" data-rm="${i}" aria-label="हटाएँ">✕</button><input class="nt" data-qn="${i}" value="${esc(q.n||'')}" placeholder="नोट — लोकेशन, मेहमान, फ़ुटेज…" aria-label="नोट"></div>`}).join(''):'<div class="empty" style="margin-top:12px">अभी कतार ख़ाली है। किसी विषय पर “कतार में जोड़ें” दबाएँ।</div>';
+ $('#queue').innerHTML=rows.length?rows.map(([q,i,it])=>{const late=q.d&&q.s!==ST[4]&&Date.parse(q.d)<Date.now();return `<div class="qrow"><button class="l" data-open="${it.id}">${esc(it.t)}<br><small style="color:var(--mute);font-weight:400">${md(it)==='m'?'द मूकनायक':'मेरे अकाउंट'} · ${esc(it.c)}${late?' · <b class="late">समय निकल गया</b>':''}</small></button><select data-qi="${i}" aria-label="स्थिति">${ST.map(s=>`<option ${s===q.s?'selected':''}>${s}</option>`).join('')}</select><input class="dt" type="datetime-local" data-qd="${i}" value="${esc(q.d||'')}" aria-label="पोस्ट का समय"><button class="x" data-rm="${i}" aria-label="हटाएँ">✕</button><input class="nt" data-qn="${i}" value="${esc(q.n||'')}" placeholder="नोट — लोकेशन, मेहमान, फ़ुटेज…" aria-label="नोट"></div>`}).join(''):'<div class="empty" style="margin-top:12px">अभी कतार ख़ाली है। किसी विषय पर “कतार में जोड़ें” दबाएँ।<br><button class="btn" data-go="feed" style="margin-top:12px">फ़ीड से विषय चुनें</button></div>';
 }
 function add(id){if(queue.some(q=>q.id===id)){toast('पहले से कतार में है');return}const it=find(id);if(!it)return;queue.push({id,s:ST[0],at:Date.now(),d:'',n:'',it});saveQ();toast('कतार में जोड़ा गया');render()}
 
@@ -1396,21 +1450,26 @@ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;ls.se
  if(shK==='ins'&&$('#sheet').classList.contains('on'))$('#shB').innerHTML='<p>ऐप इंस्टॉल के लिए तैयार है।</p><button class="btn" id="ins2" style="width:100%">इंस्टॉल करें</button>';else offer()});
 window.addEventListener('appinstalled',()=>{ask=null;ls.set('tr-inst',1);$('#ins').hidden=$('#ib').hidden=true;setTimeout(offerNote,2500);if(shK==='ins'&&$('#sheet').classList.contains('on'))back();toast('ऐप इंस्टॉल हो गया')});
 setTimeout(async()=>{await offer();offerNote()},1500);
+/* पन्ने: होम, फ़ीड, चर्चा, कतार। फ़ोन का “वापस” पहले होम पर लाता है, फिर ऐप से बाहर */
+const PG={top:'home',feed:'feed',saved:'feed',nu:'feed',buzz:'buzz',plan:'plan'};
+function turn(p){page=p;document.body.dataset.page=p;if(shown)render();navMark();window.scrollTo(0,0)}
 function go(k){
  if(k==='set'){settings();return}
- if(k==='nu')k='feed';else if(k==='saved'||k==='feed'){view=k==='saved'?'saved':'all';lim=20;render()}
- const id=k==='saved'?'feed':k,y=id==='top'?0:document.getElementById(id).getBoundingClientRect().top+scrollY-(getComputedStyle($('#ctl')).position==='sticky'?$('#ctl').offsetHeight:0);
- window.scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+ if(k==='saved'||k==='feed'){view=k==='saved'?'saved':'all';lim=20}
+ const p=PG[k];if(!noHist&&!layers.length&&p!==page)try{
+  if(p==='home'&&history.state&&history.state.sub){toHome=true;history.back();return}
+  const st={l:0,pg:p,sub:p!=='home'};page==='home'?history.pushState(st,''):history.replaceState(st,'');
+ }catch(e){noHist=true}
+ turn(p);
 }
-function navMark(){const y=scrollY+innerHeight*.45,at=i=>document.getElementById(i).getBoundingClientRect().top+scrollY<=y;const k=at('plan')?'plan':at('feed')?(view==='saved'?'saved':'feed'):'top';document.querySelectorAll('#bn button').forEach(b=>b.setAttribute('aria-current',b.dataset.go===k))}
-window.addEventListener('scroll',navMark,{passive:true});
+function navMark(){document.querySelectorAll('#bn button,#tn button').forEach(b=>b.setAttribute('aria-current',PG[b.dataset.go]===page));document.querySelectorAll('.ct').forEach(c=>{c.textContent=queue.length||''})}
 /* लिंक, शॉर्टकट और फ़ोन के “शेयर” से आया विषय — फ़ॉर्म सिर्फ़ भरता है, जोड़ना आपके हाथ में */
 function entry(){
  const h=location.hash,q=new URLSearchParams(location.search);
- if(q.has('st')||q.has('sx')||q.has('su')){const x=(q.get('sx')||'')+' '+(q.get('su')||''),u=(x.match(/https:\/\/\S+/)||[''])[0],t=(q.get('st')||(q.get('sx')||'').replace(/https?:\/\/\S+/g,'')).trim();try{history.replaceState({l:0},'',location.pathname)}catch(e){}newTopic({t:t.split('\n')[0].slice(0,160),u});return}
+ if(q.has('st')||q.has('sx')||q.has('su')){const x=(q.get('sx')||'')+' '+(q.get('su')||''),u=(x.match(/https:\/\/\S+/)||[''])[0],t=(q.get('st')||(q.get('sx')||'').replace(/https?:\/\/\S+/g,'')).trim();try{history.replaceState({l:0,pg:page,sub:!!(history.state&&history.state.sub)},'',location.pathname)}catch(e){}newTopic({t:t.split('\n')[0].slice(0,160),u});return}
  const m=/^#t=([a-z0-9-]+)$/i.exec(h);
  const f=/^#n=([a-z0-9,-]+)$/i.exec(h);
- if(upNow||m||f||h==='#queue'||h==='#new'||h==='#saved')try{history.replaceState({l:0},'',location.pathname+location.search)}catch(e){}
+ if(upNow||m||f||h==='#queue'||h==='#new'||h==='#saved')try{history.replaceState({l:0,pg:page,sub:!!(history.state&&history.state.sub)},'',location.pathname+location.search)}catch(e){}
  if(f){showFresh(f[1].split(','));return}
  if(m){const it=find(m[1]);if(it&&md(it)!==mode){mode=md(it);render()}open(m[1])}else if(h==='#queue')go('plan');else if(h==='#saved')go('saved');else if(h==='#new')newTopic();
 }
@@ -1436,7 +1495,7 @@ async function aiCap(){
 
 document.addEventListener('click',e=>{
  const t=e.target.closest('button,a');if(!t)return;
- if(t.id==='mP'||t.id==='mM'){mode=t.id==='mP'?'p':'m';ls.set('tr-mode',mode);try{history.replaceState({l:0},'',mode==='m'?'#mooknayak':'#personal')}catch(_){}cat='';lim=20;render();return}
+ if(t.id==='mP'||t.id==='mM'){mode=t.id==='mP'?'p':'m';ls.set('tr-mode',mode);try{history.replaceState({l:0,pg:page,sub:!!(history.state&&history.state.sub)},'',mode==='m'?'#mooknayak':'#personal')}catch(_){}cat='';lim=20;render();return}
  if(t.dataset.w){win=t.dataset.w;ls.set('tr-win',win);render();return}
  if(t.dataset.open){open(t.dataset.open);return}
  if(t.dataset.add){add(t.dataset.add);return}
