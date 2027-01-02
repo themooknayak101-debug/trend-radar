@@ -63,19 +63,40 @@ async function notice(items, total, cfg) {
 self.addEventListener('periodicsync', e => { if (e.tag === 'trends') e.waitUntil(check()); });
 async function check() {
   const c = await caches.open(DATA), cfg = await conf();
-  if (cfg.notify === 'off' || !cfg.seen.length) return;
+  if (cfg.notify === 'off') return;
   const r = await fetch(url('data.json'), { cache: 'no-cache' });
   if (!r.ok) return;
   c.put(url('data.json'), r.clone());
-  const j = await r.json(), seen = new Set(cfg.seen), all = j.p.map(i => ({ ...i, m: 'p' })).concat(j.m.map(i => ({ ...i, m: 'm' })));
+  const j = await r.json();
+  await appCheck(c, j.app);
+  if (!cfg.seen.length) return;
+  const seen = new Set(cfg.seen), all = j.p.map(i => ({ ...i, m: 'p' })).concat(j.m.map(i => ({ ...i, m: 'm' })));
   const fresh = all.filter(i => !seen.has(i.id) && (!cfg.acct || i.m === cfg.acct));
   cfg.seen = all.map(i => i.id);
   await c.put(url('__cfg'), new Response(JSON.stringify(cfg)));
   const list = cfg.notify === 'watch' ? fresh.filter(i => cfg.watch.some(w => nz(i.t + ' ' + i.c).includes(nz(w)))) : fresh;
   if (list.length) await notice(list, list.length, cfg);
 }
+/* ऐप बंद हो और कोड का नया संस्करण आया हो तो एक बार सूचना; खुला ऐप ख़ुद बताता है */
+async function appCheck(c, v) {
+  const page = await (await caches.open(V)).match(url('./'));
+  const had = ((page ? await page.text() : '').match(/name="app-version" content="([^"]+)"/) || [])[1], told = await c.match(url('__app'));
+  if (!v || !had || had === 'dev' || had === v || told && await told.text() === v) return;
+  if ((await self.clients.matchAll({ type: 'window' })).length) return;
+  await self.registration.showNotification('ट्रेंड रडार का नया संस्करण आया है', { lang: 'hi', tag: 'app-up', body: 'अपडेट करने के लिए दबाएँ।',
+    icon: url('icons/icon-192.png'), badge: url('icons/badge-96.png'), data: { up: 1 }, actions: [{ action: 'up', title: 'अपडेट करें' }] });
+  await c.put(url('__app'), new Response(v));
+}
 self.addEventListener('notificationclick', e => {
   e.notification.close();
+  if ((e.notification.data || {}).up) {   // खुली खिड़की ख़ुद को अपडेट करती है, नहीं तो ऐप खुलकर करता है
+    e.waitUntil(self.clients.matchAll({ type: 'window' }).then(async cs => {
+      const w = cs.find(x => x.url.startsWith(self.registration.scope));
+      if (w) { try { await w.focus(); } catch (_) {} w.postMessage({ up: 1 }); return; }
+      return self.clients.openWindow(url('./#up=1'));
+    }));
+    return;
+  }
   const d = e.notification.data || {}, one = d.id && (e.action === 'top' || !(d.ids && d.ids.length > 1)), ids = (d.ids || []).slice(0, 20);
   const msg = one ? { open: d.id } : { fresh: ids }, to = one ? './#t=' + d.id : ids.length ? './#n=' + ids.join(',') : './';
   if (self.navigator.clearAppBadge) self.navigator.clearAppBadge().catch(() => {});
