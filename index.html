@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#c20d2a">
+<meta name="app-version" content="dev">
 <meta name="description" content="भारत के ट्रेंडिंग विषय, वायरल-संभावना स्कोर, कैप्शन, स्क्रिप्ट और पोस्टर — हिंदी कंटेंट क्रिएटर के लिए।">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
@@ -244,6 +245,7 @@ textarea{width:100%;min-height:300px;border:1px solid var(--line);background:var
 #ib img{width:44px;height:44px;border-radius:10px}#ib b{display:block;font-size:16px;line-height:1.25}#ib small{font-size:14px;line-height:1.35;color:var(--mute);display:block}
 #ib .btn{padding-inline:14px}#ib .x{border:0;background:none;padding:0;min-width:40px;min-height:46px;font-size:18px;color:var(--mute)}
 @media(min-width:761px){#ib{bottom:20px}}
+body:has(#ib:not([hidden])) #toast{bottom:calc(166px + env(safe-area-inset-bottom))}
 .hs2{padding-inline-start:24px;margin:0 0 14px}.hs2 li{padding:6px 0;font-size:17px}
 #flt,#howB,#ytM{display:none}
 
@@ -1366,7 +1368,24 @@ async function install(){
  const a=ask;ask=null;$('#ins').hidden=true;a.prompt();const c=await a.userChoice;if(c&&c.outcome!=='accepted')ls.set('tr-ib',Date.now());
  if(shK==='set'&&$('#sheet').classList.contains('on'))settings();
 }
-function bar(k){const n=k==='ntf';$('#ib').dataset.k=k;$('#ib b').textContent=n?'नए ट्रेंड की सूचना':'ट्रेंड रडार ऐप';$('#ib small').textContent=n?'नई ख़बर आते ही पता चले':onPhone?'होम स्क्रीन से सीधे खुलेगा':'अपनी अलग विंडो में, एक क्लिक पर';$('#ibI').textContent=n?'चालू करें':'इंस्टॉल करें';$('#ib').hidden=false}
+function bar(k){const n=k==='ntf',u=k==='up';$('#ib').dataset.k=k;$('#ib b').textContent=u?'नया संस्करण आया है':n?'नए ट्रेंड की सूचना':'ट्रेंड रडार ऐप';$('#ib small').textContent=u?'एक क्लिक में अपडेट':n?'नई ख़बर आते ही पता चले':onPhone?'होम स्क्रीन से सीधे खुलेगा':'अपनी अलग विंडो में, एक क्लिक पर';$('#ibI').textContent=u?'अपडेट करें':n?'चालू करें':'इंस्टॉल करें';$('#ib').hidden=false}
+/* ऐप का अपडेट: प्रकाशन के समय कोड की छाप app-version और data.json के "app" में लिखी जाती है (scripts/stamp.py) */
+const APPV=document.querySelector('meta[name="app-version"]').content,upNow=/[#&]up=1/.test(location.hash);
+let upV='',upSkip='';
+async function checkApp(v){
+ if(APPV==='dev'||!v||v===APPV||!standalone())return;
+ try{ /* नया पेज सर्वर पर सचमुच पहुँच चुका हो तभी बताओ, वरना दबाने पर पुराना ही खुलेगा */
+  if(upV!==v){if(!(await(await fetch('./',{cache:'reload'})).text()).includes(`name="app-version" content="${v}"`))return;upV=v}
+ }catch(e){return}
+ if(upNow&&ls.get('tr-uptry','')!==v){ls.set('tr-uptry',v);return applyUp()}
+ if(upSkip!==v&&!layers.length)bar('up');
+ if(document.hidden&&granted()&&notify!=='off'&&reg0&&ls.get('tr-upnt','')!==v)try{await reg0.showNotification('ट्रेंड रडार का नया संस्करण आया है',{lang:'hi',tag:'app-up',body:'अपडेट करने के लिए दबाएँ।',icon:'icons/icon-192.png',badge:'icons/badge-96.png',data:{up:1},actions:[{action:'up',title:'अपडेट करें'}]});ls.set('tr-upnt',v)}catch(e){}
+}
+async function applyUp(){
+ $('#ibI').disabled=true;$('#ibI').textContent='हो रहा है…';
+ try{await Promise.all(['./','poster.js','manifest.webmanifest'].map(u=>fetch(u,{cache:'reload'})));if(reg0)await reg0.update()}catch(e){}
+ ls.set('tr-updone',APPV);location.reload();
+}
 function offerNote(){if(window.top!==window||!window.Notification||Notification.permission!=='default'||!$('#ib').hidden||layers.length||Date.now()-ls.get('tr-ibn',0)<3*864e5||(isIOS&&!standalone()))return;bar('ntf')}
 async function offer(){
  if(standalone()||(!onPhone&&!ask&&!macSaf&&!/chrome\//i.test(UA))||(window.claude&&window.claude.use)||window.top!==window||ls.get('tr-inst',0)||Date.now()-ls.get('tr-ib',0)<3*864e5)return;
@@ -1391,7 +1410,7 @@ function entry(){
  if(q.has('st')||q.has('sx')||q.has('su')){const x=(q.get('sx')||'')+' '+(q.get('su')||''),u=(x.match(/https:\/\/\S+/)||[''])[0],t=(q.get('st')||(q.get('sx')||'').replace(/https?:\/\/\S+/g,'')).trim();try{history.replaceState({l:0},'',location.pathname)}catch(e){}newTopic({t:t.split('\n')[0].slice(0,160),u});return}
  const m=/^#t=([a-z0-9-]+)$/i.exec(h);
  const f=/^#n=([a-z0-9,-]+)$/i.exec(h);
- if(m||f||h==='#queue'||h==='#new'||h==='#saved')try{history.replaceState({l:0},'',location.pathname+location.search)}catch(e){}
+ if(upNow||m||f||h==='#queue'||h==='#new'||h==='#saved')try{history.replaceState({l:0},'',location.pathname+location.search)}catch(e){}
  if(f){showFresh(f[1].split(','));return}
  if(m){const it=find(m[1]);if(it&&md(it)!==mode){mode=md(it);render()}open(m[1])}else if(h==='#queue')go('plan');else if(h==='#saved')go('saved');else if(h==='#new')newTopic();
 }
@@ -1433,7 +1452,7 @@ document.addEventListener('click',e=>{
  if(D2.nt){setNotify(D2.nt);return}
  if(D2.na!==undefined){acct=D2.na;ls.set('tr-acct',acct);swCfg();settings();return}
  if(D2.wx!==undefined){watch.splice(+D2.wx,1);ls.set('tr-watch',watch);swCfg();render();settings();return}
- const F={shX:back,set:settings,'new':()=>newTopic(),qn:()=>newTopic(),ics,csv,ins:install,ins2:install,ibI:()=>{if($('#ib').dataset.k==='ntf'){$('#ib').hidden=true;setNotify('all')}else install()},ibX:()=>{const n=$('#ib').dataset.k==='ntf';ls.set(n?'tr-ibn':'tr-ib',Date.now());$('#ib').hidden=true;if(!n)setTimeout(offerNote,4000)},tsB:testNote,ytM:()=>{ytAll=true;tube()},howB:()=>{const o=$('#how').classList.toggle('on');$('#howB').setAttribute('aria-expanded',o);$('#howB').textContent=o?'छिपाएँ':'पूरी जानकारी देखें'},flt:()=>{if(cat||lng||qq){cat=lng=qq='';$('#q').value='';fltOn=false;render();return}fltOn=!fltOn;wins();if(fltOn)$('#q').focus()},ntf:()=>setNotify(notify==='off'?'all':notify),
+ const F={shX:back,set:settings,'new':()=>newTopic(),qn:()=>newTopic(),ics,csv,ins:install,ins2:install,ibI:()=>{if($('#ib').dataset.k==='up')applyUp();else if($('#ib').dataset.k==='ntf'){$('#ib').hidden=true;setNotify('all')}else install()},ibX:()=>{if($('#ib').dataset.k==='up'){upSkip=upV;$('#ib').hidden=true;return}const n=$('#ib').dataset.k==='ntf';ls.set(n?'tr-ibn':'tr-ib',Date.now());$('#ib').hidden=true;if(!n)setTimeout(offerNote,4000)},tsB:testNote,ytM:()=>{ytAll=true;tube()},howB:()=>{const o=$('#how').classList.toggle('on');$('#howB').setAttribute('aria-expanded',o);$('#howB').textContent=o?'छिपाएँ':'पूरी जानकारी देखें'},flt:()=>{if(cat||lng||qq){cat=lng=qq='';$('#q').value='';fltOn=false;render();return}fltOn=!fltOn;wins();if(fltOn)$('#q').focus()},ntf:()=>setNotify(notify==='off'?'all':notify),
   brf:()=>share(briefTxt()),brl:()=>say(t,brief().map((i,n)=>`${n+1}. ${i.t}।`).join('\n')),more:()=>{lim+=20;render()},
   dSv:()=>toggleSave(cur.id),dQ:()=>{add(cur.id);dAct()},dSh:()=>share(shareTxt(cur)),dWa:()=>{const a=document.createElement('a');a.href='https://wa.me/?text='+encodeURIComponent(shareTxt(cur));a.target='_blank';a.rel='noopener';a.click()},
   tpO:tpOpen,scL:()=>say(t,$('#scT').value),scC:()=>copy($('#scT').value),scR:()=>{delete scr[cur.id];ls.set('tr-scr',scr);body()},
@@ -1477,6 +1496,7 @@ async function pull(manual){
   if(!r.ok)throw new Error('http');
   offline=r.headers.get('x-tr-cache')==='1';const j=await r.json();
   if(!j||!Array.isArray(j.p)||!Array.isArray(j.m)||isNaN(Date.parse(j.scan)))throw new Error('bad');
+  checkApp(j.app);
   live=true;HL=j.health&&j.health.all?j.health:null;YT=j.yt&&typeof j.yt==='object'?j.yt:null;
   if(j.scan===SCAN&&booted){if(shown)tube();if(manual)toast('अभी कोई नया अपडेट नहीं');tick();return}
   const seen=booted?new Set(D.p.concat(D.m).map(keyOf)):new Set(ls.get('tr-seen2',[]));
@@ -1506,8 +1526,9 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden){unbadge()
 /* लाइव साइट पर ताज़ा डेटा आने तक ढाँचा दिखाओ, पुराना अंदरूनी डेटा नहीं */
 if(/^http/.test(location.protocol)&&!window.claude){for(const q of queue)if(!q.it)q.it=find(q.id);D={p:[],m:[]};head();$('#top5').innerHTML='<div class="sk big"></div><div>'+'<div class="sk"></div>'.repeat(4)+'</div>';renderQ()}else render();
 tick();
-if('serviceWorker' in navigator&&!window.claude&&window.top===window){navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{reg0=r;swCfg();unpush()}).catch(()=>{});navigator.serviceWorker.addEventListener('message',e=>{const d=e.data||{};if(d.open&&find(d.open)){open(d.open);return}pull(false).then(()=>{if(d.fresh&&d.fresh.length)showFresh(d.fresh);else if(d.open)open(d.open)})})}
+if('serviceWorker' in navigator&&!window.claude&&window.top===window){navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{reg0=r;swCfg();unpush()}).catch(()=>{});navigator.serviceWorker.addEventListener('message',e=>{const d=e.data||{};if(d.up){applyUp();return}if(d.open&&find(d.open)){open(d.open);return}pull(false).then(()=>{if(d.fresh&&d.fresh.length)showFresh(d.fresh);else if(d.open)open(d.open)})})}
 unbadge();
+{const o=ls.get('tr-updone','');if(o){ls.set('tr-updone','');if(o!==APPV)toast('ऐप अपडेट हो गया')}}
 window.addEventListener('online',()=>pull(false));window.addEventListener('offline',()=>{offline=true;tick()});
 pull(false);
 setInterval(tick,1000);
