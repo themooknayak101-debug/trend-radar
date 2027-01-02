@@ -151,6 +151,17 @@ JUNK = re.compile(
     r"|(दोपहर|सुबह|शाम|रात|आज|दिन भर) की (\d+ )?(बड़ी|मुख्य|प्रमुख|ताज़ा|ताजा|टॉप)[^।|]{0,12}(ख़बर|खबर|न्यूज़|समाचार|सुर्खियाँ|सुर्खियां)"
     r"|राशिफल|horoscope|लाइव स्कोर|live score|लाइव मैच|live cricket|न्यूज़ बुलेटिन|समाचार बुलेटिन)", re.I)
 SKIP_SOURCES = {"vietnam.vn"}
+# YouTube पर गाने, स्टेटस, व्लॉग: ख़बर नहीं। शीर्षक में गंभीर शब्द (हत्या, FIR, गिरफ़्तार…) हो तो रहने दो
+YT_JUNK = re.compile(r"(?<![\w\u0900-\u097F])(songs?|सॉन्ग|सॉंग|सांग|गीत|गाना|गाने|dj|remix|lyrics|whatsapp status|स्टेटस|comedy|कॉमेडी|vlogs?|व्लॉग|dance|डांस|shortvideo)(?![\w\u0900-\u097F])", re.I)
+
+
+def yt_junk(title):
+    bare = re.sub(r"#\S+", " ", title)          # सिर्फ़ हैशटैग वाला शीर्षक
+    if len([w for w in SPLIT.split(bare) if len(w) > 1]) < 3:
+        return True
+    low = title.lower().replace("\u093c", "")
+    return bool(YT_JUNK.search(low)) and not any(w.replace("\u093c", "") in low for w in STRONG + ["fir", "एफआईआर", "मुकदमा", "पुलिस", "police"])
+
 
 # Google News की संपादित सुर्खियाँ (खोज से ज़्यादा भरोसेमंद): (भाषा, सेक्शन, श्रेणी)
 HEADS = [(x, "", "राष्ट्रीय") for x in LANGS] + [
@@ -441,7 +452,7 @@ def youtube(q, lang, cat, news=False):
         hrs = max(1.0, (NOW - pub).total_seconds() / 3600)
         views = int(it.get("statistics", {}).get("viewCount", 0))
         title = clean_title(html.unescape(it["snippet"]["title"]))
-        if not title or JUNK.search(title):
+        if not title or JUNK.search(title) or yt_junk(title):
             continue
         out.append({"title": title[:400],
                     "source": it["snippet"]["channelTitle"] + " (YouTube)",
@@ -811,7 +822,7 @@ def merge(old, new, corpus=(), mode="p"):
     for it in old:
         age = NOW - parse_iso(it.get("ts"))
         limit = dt.timedelta(hours=KEEP_AUTO_H) if it.get("auto") else dt.timedelta(days=KEEP_DAYS)
-        if it.get("auto") and (JUNK.search(it.get("t", "")) or all(x[1].lower() in SKIP_SOURCES for x in it.get("src", [])) or off_topic(it, mode) or not (readable(it["t"]) or it.get("l") == ["en"])):
+        if it.get("auto") and (JUNK.search(it.get("t", "")) or all(x[1].lower() in SKIP_SOURCES for x in it.get("src", [])) or off_topic(it, mode) or it.get("src") and all(x[0] == "yt" for x in it["src"]) and yt_junk(it["t"]) or not (readable(it["t"]) or it.get("l") == ["en"])):
             continue
         if it.get("ever") or age < limit:
             keep[it["id"]] = it

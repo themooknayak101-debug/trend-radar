@@ -180,6 +180,11 @@ main :focus-visible,#ctl :focus-visible,.pb :focus-visible,#sheet :focus-visible
 #how .w i{display:block;height:8px;background:var(--sun)}
 @media(max-width:820px){.cols{grid-template-columns:1fr}}
 
+.sec{margin-top:44px}.sec h2{font-size:28px}.dy{display:grid;grid-template-columns:7.5em minmax(0,1fr) auto;gap:6px 16px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}#days{margin-top:14px}.dy b{color:var(--acc);font-weight:650}.dy small{display:block;color:var(--mute);font-size:15px}.dy .btn:disabled{opacity:.6;cursor:default}
+.vw{grid-column:1/-1;display:flex;align-items:center;gap:12px;color:var(--mute)}.qrow .vw input{max-width:190px}
+#learn .cb{grid-template-columns:104px minmax(0,1fr) auto 58px;min-height:38px}#learn .cb small{color:var(--mute);font-size:14px}
+@media(max-width:560px){.dy{grid-template-columns:minmax(0,1fr) auto}.dy b{grid-column:1/-1}.dy .btn{padding-inline:12px;font-size:15px}}
+
 /* विषय का पैनल */
 #dr{position:fixed;inset:0;z-index:20;display:none}#dr.on{display:block}
 #dr .sh{position:absolute;inset:0;background:rgba(10,15,32,.6)}
@@ -415,6 +420,8 @@ main{display:flow-root}body[data-page=buzz] main{display:flex;flex-direction:col
   <div class="steps" id="qstat"></div>
   <div id="queue"></div>
   <div class="tools"><button class="btn" id="qn">अपना विषय जोड़ें</button><button class="btn ghost" data-go="saved">सेव किए विषय</button><button class="btn ghost" id="ics">कैलेंडर फ़ाइल (.ics)</button><button class="btn ghost" id="csv">एक्सेल सूची (.csv)</button></div>
+  <div class="sec"><h2>आने वाली तिथियाँ</h2><p class="lede">पहले से तैयारी के लिए। जोड़ते ही कतार में उस दिन सुबह 9 बजे का समय लग जाता है।</p><div id="days"></div></div>
+  <div class="sec"><h2>आपके नतीजे</h2><div id="learn"></div></div>
  </div>
 </section>
 
@@ -1044,7 +1051,7 @@ let live=false,booted=false,shown=false,offline=false,nextAt=Date.now()+120000;
 let lng='',win=ls.get('tr-win','all'),cat='',qq='',cur=null,tab='cap',plat='ig',tone='brk',sample=null;
 const arr=v=>Array.isArray(v)?v:[];
 const ST=['आइडिया','स्क्रिप्ट','शूट','एडिट','पोस्ट हो गया'];
-const cleanQ=q=>q&&q.id?{id:String(q.id).replace(/[^a-z0-9-]/gi,'').slice(0,40),s:ST.includes(q.s)?q.s:ST[0],at:+q.at||Date.now(),d:/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(q.d||'')?q.d:'',n:String(q.n||'').slice(0,500),it:clean(q.it)}:null;
+const cleanQ=q=>q&&q.id?{id:String(q.id).replace(/[^a-z0-9-]/gi,'').slice(0,40),s:ST.includes(q.s)?q.s:ST[0],at:+q.at||Date.now(),d:/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(q.d||'')?q.d:'',n:String(q.n||'').slice(0,500),v:Math.max(0,Math.round(+q.v||0)),sc:Math.max(0,Math.min(100,Math.round(+q.sc||0))),it:clean(q.it)}:null;
 let queue=arr(ls.get('tr-queue-v1',[])).map(cleanQ).filter(Boolean),saved=arr(ls.get('tr-saved',[])).map(x=>clean(x)).filter(Boolean);
 let watch=arr(ls.get('tr-watch',[])).map(String),notify=ls.get('tr-notify','all'),scr=ls.get('tr-scr',{})||{};
 let GT=[],HL=null,YT=null,ytAll=false,fltOn=false;const phone=matchMedia('(max-width:760px)');
@@ -1165,7 +1172,7 @@ function render(){
  const none={nu:'पिछली बार के बाद कोई नया विषय नहीं जुड़ा।',all:`पिछले ${wl} में इस श्रेणी का कोई नया सत्यापित अपडेट नहीं मिला। बड़ी समय-सीमा चुनें।`,sure:'इस समय-सीमा में किसी ख़बर को 3 प्रकाशनों ने नहीं छापा। बड़ी समय-सीमा चुनें।',rise:'अभी कोई ख़बर तेज़ी से नए स्रोतों में नहीं फैल रही। अगले स्कैन के बाद फिर देखें।',watch:watch.length?'आपके शब्दों पर अभी कोई ख़बर नहीं। बड़ी समय-सीमा चुनें या सेटिंग में शब्द बदलें।':'सेटिंग में अपने शब्द जोड़ें (जैसे “आरक्षण”, “लखनऊ”) — उन पर ख़बर आते ही यहाँ दिखेगी।',saved:'अभी कुछ सेव नहीं है। किसी विषय पर “सेव करें” दबाएँ।'};
  $('#list').innerHTML=L.length?L.slice(0,lim).map(it=>`<button class="it" data-open="${it.id}"><span class="t">${esc(age(it))}<br> <b>${esc(it.c)}</b></span><span><h3>${esc(it.t)}</h3><span class="meta">${badges(it)}${trust(it)}<span>${it.own?'':it.l.map(x=>LN[x]).join(', ')}</span>${facts2(it)}</span></span>${scB(it)}</button>`).join(''):`<div class="empty">${none[view]}</div>`;
  $('#more').hidden=L.length<=lim;$('#more').textContent=`और ${L.length-lim} विषय दिखाएँ`;
- tube();pulse();shown=true;navMark();
+ learn();days();tube();pulse();shown=true;navMark();
  renderQ();
 }
 
@@ -1283,9 +1290,31 @@ function renderQ(){
  let fix=false;
  const rows=queue.map((q,i)=>{const it=find(q.id);if(it&&!q.it){q.it=it;fix=true}return [q,i,it]}).filter(r=>r[2]).sort((a,b)=>(a[0].d||'9')<(b[0].d||'9')?-1:1);
  if(fix)saveQ();
- $('#queue').innerHTML=rows.length?rows.map(([q,i,it])=>{const late=q.d&&q.s!==ST[4]&&Date.parse(q.d)<Date.now();return `<div class="qrow"><button class="l" data-open="${it.id}">${esc(it.t)}<br><small style="color:var(--mute);font-weight:400">${md(it)==='m'?'द मूकनायक':'मेरे अकाउंट'} · ${esc(it.c)}${late?' · <b class="late">समय निकल गया</b>':''}</small></button><select data-qi="${i}" aria-label="स्थिति">${ST.map(s=>`<option ${s===q.s?'selected':''}>${s}</option>`).join('')}</select><input class="dt" type="datetime-local" data-qd="${i}" value="${esc(q.d||'')}" aria-label="पोस्ट का समय"><button class="x" data-rm="${i}" aria-label="हटाएँ">✕</button><input class="nt" data-qn="${i}" value="${esc(q.n||'')}" placeholder="नोट — लोकेशन, मेहमान, फ़ुटेज…" aria-label="नोट"></div>`}).join(''):'<div class="empty" style="margin-top:12px">अभी कतार ख़ाली है। किसी विषय पर “कतार में जोड़ें” दबाएँ।<br><button class="btn" data-go="feed" style="margin-top:12px">फ़ीड से विषय चुनें</button></div>';
+ $('#queue').innerHTML=rows.length?rows.map(([q,i,it])=>{const late=q.d&&q.s!==ST[4]&&Date.parse(q.d)<Date.now();return `<div class="qrow"><button class="l" data-open="${it.id}">${esc(it.t)}<br><small style="color:var(--mute);font-weight:400">${md(it)==='m'?'द मूकनायक':'मेरे अकाउंट'} · ${esc(it.c)}${late?' · <b class="late">समय निकल गया</b>':''}</small></button><select data-qi="${i}" aria-label="स्थिति">${ST.map(s=>`<option ${s===q.s?'selected':''}>${s}</option>`).join('')}</select><input class="dt" type="datetime-local" data-qd="${i}" value="${esc(q.d||'')}" aria-label="पोस्ट का समय"><button class="x" data-rm="${i}" aria-label="हटाएँ">✕</button><input class="nt" data-qn="${i}" value="${esc(q.n||'')}" placeholder="नोट — लोकेशन, मेहमान, फ़ुटेज…" aria-label="नोट">${q.s===ST[4]?`<label class="vw">कितने व्यूज़ आए?<input type="number" min="0" inputmode="numeric" data-qv="${i}" value="${q.v||''}" placeholder="जैसे 12000"></label>`:''}</div>`}).join(''):'<div class="empty" style="margin-top:12px">अभी कतार ख़ाली है। किसी विषय पर “कतार में जोड़ें” दबाएँ।<br><button class="btn" data-go="feed" style="margin-top:12px">फ़ीड से विषय चुनें</button></div>';
 }
-function add(id){if(queue.some(q=>q.id===id)){toast('पहले से कतार में है');return}const it=find(id);if(!it)return;queue.push({id,s:ST[0],at:Date.now(),d:'',n:'',it});saveQ();toast('कतार में जोड़ा गया');render()}
+/* आपके नतीजे: पोस्ट किए विषयों के व्यूज़ से, सिर्फ़ इसी डिवाइस में */
+function learn(){
+ const L=queue.filter(q=>q.it&&q.s===ST[4]&&q.v>0),n=x=>Math.round(x).toLocaleString('en-IN'),e=$('#learn');
+ if(L.length<3){e.innerHTML=`<p class="lede">पोस्ट करने के बाद स्थिति “${ST[4]}” करें और व्यूज़ भरें। 3 पोस्ट के बाद यहाँ दिखेगा कि आपके दर्शकों पर कौन-सा विषय और समय चलता है। अभी ${L.length} पोस्ट।</p>`;return}
+ const grp=(f)=>{const m={};for(const q of L){const k=f(q);if(k)(m[k]=m[k]||[]).push(q.v)}return Object.entries(m).map(([k,a])=>[k,a.reduce((x,y)=>x+y,0)/a.length,a.length]).sort((a,b)=>b[1]-a[1]).slice(0,6)};
+ const slot=q=>{if(!q.d)return'';const h=+q.d.slice(11,13);return h<5?'देर रात':h<12?'सुबह':h<16?'दोपहर':h<20?'शाम':'रात'};
+ const box=(t,G)=>G.length?`<div><h3>${t}</h3>${G.map(([k,v,c])=>`<div class="cb"><span>${esc(k)}</span><div class="track"><i style="width:${Math.max(2,Math.round(v/G[0][1]*100))}%"></i></div><b>${n(v)}</b><small>${c} पोस्ट</small></div>`).join('')}</div>`:'';
+ const avg=L.reduce((s,q)=>s+q.v,0)/L.length,top=[...L].sort((a,b)=>b.v-a.v)[0];
+ e.innerHTML=`<p class="lede">${L.length} पोस्ट, औसत ${n(avg)} व्यूज़। सबसे आगे: “${esc(top.it.t.slice(0,70))}” (${n(top.v)})।${L.length<10?' पोस्ट अभी कम हैं, इसलिए इसे इशारा मानें, नतीजा नहीं।':''}</p><div class="pg">${box('विषय के हिसाब से औसत',grp(q=>q.it.c))}${box('पोस्ट के समय के हिसाब से',grp(slot))}${box('रडार के स्कोर के हिसाब से',grp(q=>q.sc?(q.sc>=80?'80% या ज़्यादा':q.sc>=65?'65 से 79%':'65% से कम'):''))}</div>`;
+}
+/* आने वाली बहुजन तिथियाँ (न्याय दर्पण की days सूची से) */
+const DAYS=[["01-01",1818,"भीमा कोरेगांव की लड़ाई — शौर्य दिवस"],["01-03",1831,"सावित्रीबाई फुले की जयंती"],["01-03",1903,"जयपाल सिंह मुंडा की जयंती"],["01-17",2016,"रोहित वेमुला की पुण्यतिथि"],["01-19",1990,"ओशो की पुण्यतिथि"],["01-24",1924,"कर्पूरी ठाकुर की जयंती"],["01-26",1950,"भारत का संविधान लागू हुआ"],["02-07",1898,"रमाबाई आंबेडकर की जयंती"],["02-23",1876,"संत गाडगे बाबा की जयंती"],["03-10",1897,"सावित्रीबाई फुले की पुण्यतिथि"],["03-15",1934,"मान्यवर कांशीराम की जयंती"],["03-20",1927,"महाड़ सत्याग्रह"],["04-11",1827,"ज्योतिबा फुले की जयंती"],["04-14",1891,"डॉ. भीमराव आंबेडकर की जयंती"],["05-06",1922,"छत्रपति शाहू महाराज की पुण्यतिथि"],["06-09",1900,"बिरसा मुंडा का शहादत दिवस"],["06-26",1874,"छत्रपति शाहू महाराज की जयंती"],["08-01",1920,"अण्णाभाऊ साठे की जयंती"],["08-07",1990,"मंडल आयोग की सिफ़ारिशें लागू करने की घोषणा"],["08-25",1918,"बी.पी. मंडल की जयंती"],["08-28",1863,"अय्यंकाली की जयंती"],["09-17",1879,"पेरियार की जयंती"],["09-24",1873,"सत्यशोधक समाज की स्थापना"],["09-24",1932,"पूना पैक्ट पर हस्ताक्षर"],["10-09",2006,"मान्यवर कांशीराम की पुण्यतिथि"],["10-14",1956,"नागपुर में डॉ. आंबेडकर की धम्म दीक्षा"],["11-15",1875,"बिरसा मुंडा की जयंती"],["11-26",1949,"संविधान सभा ने संविधान अपनाया — संविधान दिवस"],["11-28",1890,"ज्योतिबा फुले की पुण्यतिथि"],["12-06",1956,"डॉ. आंबेडकर का महापरिनिर्वाण दिवस"],["12-11",1931,"ओशो की जयंती"],["12-18",1756,"गुरु घासीदास की जयंती"],["12-20",1956,"संत गाडगे बाबा की पुण्यतिथि"],["12-24",1973,"पेरियार की पुण्यतिथि"],["12-25",1927,"मनुस्मृति दहन दिवस (महाड़)"]];
+function dayList(){
+ const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kolkata'}).format(new Date()).split('-').map(Number),t0=Date.UTC(p[0],p[1]-1,p[2]),f=new Intl.DateTimeFormat('hi-IN',{day:'numeric',month:'long',timeZone:'UTC'});
+ return DAYS.map(([md,y,t])=>{const [m,d]=md.split('-').map(Number);let yr=p[0];if(Date.UTC(yr,m-1,d)<t0)yr++;const at=Date.UTC(yr,m-1,d);return{id:'d'+yr+md.replace('-','')+y,y,t,yr,n:Math.round((at-t0)/864e5),iso:yr+'-'+md,lab:f.format(at)}}).sort((a,b)=>a.n-b.n).slice(0,6);
+}
+function days(){$('#days').innerHTML=dayList().map(x=>{const on=queue.some(q=>q.id===x.id);return `<div class="dy"><b>${x.lab}</b><span>${esc(x.t)}<small>${x.y}, ${x.n===0?'आज':x.n===1?'कल':x.n+' दिन बाद'}</small></span><button class="btn ghost" data-dy="${x.id}"${on?' disabled':''}>${on?'कतार में है':'कतार में जोड़ें'}</button></div>`}).join('')}
+function addDay(id){
+ const x=dayList().find(d=>d.id===id);if(!x||queue.some(q=>q.id===id))return;const t=`${x.lab}: ${x.t}`,k=x.yr-x.y;
+ const it=clean({id,own:1,mm:'m',c:'बहुजन तिथि',ts:new Date().toISOString(),ev:x.iso+'T03:30:00Z',l:['hi'],t,s:`${x.t}। यह घटना ${x.y} की है, ${x.yr} में ${k} साल।`,w:'तय तारीख़ वाला विषय: पहले से तैयारी का समय मिलता है।',sig:['तिथि-सूची से जोड़ा गया'],e:55,m:70,f:95,q:60,hooks:[`${k} साल पहले: ${x.t}`,`${x.t} — आज यह क्यों याद रखना ज़रूरी है?`,`${x.t} — पूरी कहानी क्या है?`],facts:[`साल: ${x.y}`,`${x.yr} में ${k} साल`],ask:'आप इस दिन को कैसे याद करते हैं? कमेंट में लिखिए',tags:['#JaiBhim','#Bahujan','#TheMooknayak'],thumb:[x.t.slice(0,60),x.lab],fmt:'पुरानी तस्वीरें + टाइमलाइन, स्रोत सहित',risk:'तारीख़ और तथ्य किसी किताब या भरोसेमंद स्रोत से मिलाकर ही पोस्ट करें।',src:[]});
+ queue.push({id,s:ST[0],at:Date.now(),d:x.iso+'T09:00',n:'',v:0,sc:0,it});saveQ();render();toast('कतार में जोड़ा गया, समय सुबह 9 बजे');
+}
+function add(id){if(queue.some(q=>q.id===id)){toast('पहले से कतार में है');return}const it=find(id);if(!it)return;queue.push({id,s:ST[0],at:Date.now(),d:'',n:'',v:0,sc:score(it),it});saveQ();toast('कतार में जोड़ा गया');render()}
 
 /* ---------- फ़ाइल, शेयर, आवाज़ ---------- */
 function dl(name,data,type){const u=URL.createObjectURL(data instanceof Blob?data:new Blob([data],{type})),a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000)}
@@ -1317,7 +1346,7 @@ function ics(){
 function csv(){
  if(!queue.length){toast('कतार ख़ाली है');return}
  const c=v=>{v=String(v||'');if(/^[=+\-@\t]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};
- dl('trend-radar-queue.csv','\ufeff'+[['विषय','अकाउंट','श्रेणी','स्थिति','पोस्ट का समय','नोट','स्रोत']].concat(queue.filter(q=>q.it).map(q=>[q.it.t,md(q.it)==='m'?'द मूकनायक':'मेरे अकाउंट',q.it.c,q.s,(q.d||'').replace('T',' '),q.n,(q.it.src[0]||[])[2]])).map(r=>r.map(c).join(',')).join('\r\n'),'text/csv');
+ dl('trend-radar-queue.csv','\ufeff'+[['विषय','अकाउंट','श्रेणी','स्थिति','पोस्ट का समय','व्यूज़','रडार स्कोर','नोट','स्रोत']].concat(queue.filter(q=>q.it).map(q=>[q.it.t,md(q.it)==='m'?'द मूकनायक':'मेरे अकाउंट',q.it.c,q.s,(q.d||'').replace('T',' '),q.v,q.sc,q.n,(q.it.src[0]||[])[2]])).map(r=>r.map(c).join(',')).join('\r\n'),'text/csv');
 }
 
 /* ---------- पोस्टर ---------- */
@@ -1372,7 +1401,7 @@ function settings(){
  <div class="sg"><h3>बैकअप</h3><p>कतार, सेव विषय, स्क्रिप्ट और अलर्ट शब्द एक फ़ाइल में। दूसरे फ़ोन पर वही फ़ाइल लौटाएँ।</p><div class="tools"><button class="btn ghost" id="bkD">बैकअप डाउनलोड करें</button><button class="btn ghost" id="bkU">बैकअप लौटाएँ</button><input type="file" id="bkF" accept="application/json,.json" hidden></div></div>`);
 }
 function newTopic(p){p=p||{};
- sheet('new','अपना विषय जोड़ें',`<form id="nF"><div class="fld"><label for="nT">शीर्षक</label><input id="nT" required maxlength="160" value="${esc(p.t||'')}"></div><div class="fld"><label for="nU">लिंक (वैकल्पिक)</label><input id="nU" type="url" inputmode="url" placeholder="https://" value="${esc(p.u||'')}"></div><div class="fld"><label for="nX">तथ्य — हर लाइन में एक</label><textarea id="nX">${esc(p.x||'')}</textarea></div><div class="fld"><label for="nG">हैशटैग (वैकल्पिक)</label><input id="nG" placeholder="#लखनऊ #शिक्षा"></div><div class="fld"><label for="nM">अकाउंट</label><select id="nM"><option value="p" ${mode==='p'?'selected':''}>मेरे अकाउंट</option><option value="m" ${mode==='m'?'selected':''}>द मूकनायक</option></select></div><button class="btn">कतार में जोड़ें</button></form>`);
+ sheet('new','अपना विषय जोड़ें',`<form id="nF"><div class="fld"><label for="nT">शीर्षक</label><input id="nT" required maxlength="160" value="${esc(p.t||'')}"></div><div class="fld"><label for="nU">लिंक (वैकल्पिक)</label><input id="nU" type="url" inputmode="url" placeholder="https://" value="${esc(p.u||'')}"></div><div class="fld"><label for="nX">तथ्य — हर लाइन में एक</label><textarea id="nX">${esc(p.x||'')}</textarea></div><div class="fld"><label for="nG">हैशटैग (वैकल्पिक)</label><input id="nG" placeholder="#लखनऊ #शिक्षा"></div><div class="fld"><label for="nM">अकाउंट</label><select id="nM"><option value="p" ${(p.m||mode)==='p'?'selected':''}>मेरे अकाउंट</option><option value="m" ${(p.m||mode)==='m'?'selected':''}>द मूकनायक</option></select></div><button class="btn">कतार में जोड़ें</button></form>`);
  $('#nT').focus();
 }
 function saveNew(){
@@ -1466,7 +1495,7 @@ function navMark(){document.querySelectorAll('#bn button,#tn button').forEach(b=
 /* लिंक, शॉर्टकट और फ़ोन के “शेयर” से आया विषय — फ़ॉर्म सिर्फ़ भरता है, जोड़ना आपके हाथ में */
 function entry(){
  const h=location.hash,q=new URLSearchParams(location.search);
- if(q.has('st')||q.has('sx')||q.has('su')){const x=(q.get('sx')||'')+' '+(q.get('su')||''),u=(x.match(/https:\/\/\S+/)||[''])[0],t=(q.get('st')||(q.get('sx')||'').replace(/https?:\/\/\S+/g,'')).trim();try{history.replaceState({l:0,pg:page,sub:!!(history.state&&history.state.sub)},'',location.pathname)}catch(e){}newTopic({t:t.split('\n')[0].slice(0,160),u});return}
+ if(q.has('st')||q.has('sx')||q.has('su')){const x=(q.get('sx')||'')+' '+(q.get('su')||''),u=(x.match(/https:\/\/\S+/)||[''])[0],t=(q.get('st')||(q.get('sx')||'').replace(/https?:\/\/\S+/g,'')).trim();try{history.replaceState({l:0,pg:page,sub:!!(history.state&&history.state.sub)},'',location.pathname)}catch(e){}newTopic({t:t.split('\n')[0].slice(0,160),u,m:q.get('sm')==='m'?'m':''});return}
  const m=/^#t=([a-z0-9-]+)$/i.exec(h);
  const f=/^#n=([a-z0-9,-]+)$/i.exec(h);
  if(upNow||m||f||h==='#queue'||h==='#new'||h==='#saved')try{history.replaceState({l:0,pg:page,sub:!!(history.state&&history.state.sub)},'',location.pathname+location.search)}catch(e){}
@@ -1498,6 +1527,7 @@ document.addEventListener('click',e=>{
  if(t.id==='mP'||t.id==='mM'){mode=t.id==='mP'?'p':'m';ls.set('tr-mode',mode);try{history.replaceState({l:0,pg:page,sub:!!(history.state&&history.state.sub)},'',mode==='m'?'#mooknayak':'#personal')}catch(_){}cat='';lim=20;render();return}
  if(t.dataset.w){win=t.dataset.w;ls.set('tr-win',win);render();return}
  if(t.dataset.open){open(t.dataset.open);return}
+ if(t.dataset.dy){addDay(t.dataset.dy);return}
  if(t.dataset.add){add(t.dataset.add);return}
  if(t.dataset.rm!==undefined){const x=queue.splice(+t.dataset.rm,1)[0];saveQ();render();toast('कतार से हटाया: '+(x.it?x.it.t.slice(0,30)+'…':''));return}
  const D2=t.dataset;
@@ -1536,6 +1566,7 @@ document.addEventListener('input',e=>{const t=e.target;
  if(t.id==='scT'){scr[cur.id]=t.value;const k=Object.keys(scr);if(k.length>80)delete scr[k[0]];ls.set('tr-scr',scr);$('#scN').textContent=dur(t.value)}
  if(t.id==='poH'){po.h=t.value;poKeep();draw()}if(t.id==='poU'){po.sub=t.value;poKeep();draw()}
  if(t.id==='tpS'){tp.sp=+t.value;ls.set('tr-tps',tp.sp)}if(t.id==='tpF'){tp.fs=+t.value;ls.set('tr-tpf',tp.fs);tpSet()}
+ if(t.dataset.qv!==undefined){queue[+t.dataset.qv].v=Math.max(0,Math.round(+t.value||0));saveQ();learn()}
  if(t.dataset.qn!==undefined){queue[+t.dataset.qn].n=t.value.slice(0,500);saveQ()}});
 document.addEventListener('change',e=>{const t=e.target;
  if(t.id==='srt'){srt=t.value;render()}
@@ -1543,7 +1574,7 @@ document.addEventListener('change',e=>{const t=e.target;
  if(t.id==='bkF'&&t.files[0])restore(t.files[0]);
  if(t.id==='poF'&&t.files[0])createImageBitmap(t.files[0]).then(b=>{po.img=b;posterTab()}).catch(()=>toast('यह फ़ोटो नहीं खुल सकी'))});
 document.addEventListener('input',e=>{if(e.target.id==='q'){qq=nz(e.target.value.trim());render()}if(e.target.id==='capT')$('#cnt').textContent=e.target.value.length+' अक्षर'});
-document.addEventListener('change',e=>{if(e.target.id==='cat'){cat=e.target.value;render()}if(e.target.id==='lng'){lng=e.target.value;render()}if(e.target.dataset.qi!==undefined){queue[+e.target.dataset.qi].s=e.target.value;saveQ();renderQ()}});
+document.addEventListener('change',e=>{if(e.target.id==='cat'){cat=e.target.value;render()}if(e.target.id==='lng'){lng=e.target.value;render()}if(e.target.dataset.qi!==undefined){queue[+e.target.dataset.qi].s=e.target.value;saveQ();document.activeElement&&document.activeElement.blur();renderQ();learn()}});
 window.addEventListener('hashchange',()=>{const m=location.hash==='#mooknayak'?'m':location.hash==='#personal'?'p':null;if(m&&m!==mode){mode=m;render()}else if(/^#[tn]=/.test(location.hash))entry()});
 
 const POLL=120000;
