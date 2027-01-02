@@ -174,6 +174,24 @@ M_RULES = [
     ("अल्पसंख्यक", "अल्पसंख्यक मुस्लिम मुसलमान ईसाई वक्फ मदरसा मस्जिद चर्च समान_नागरिक minorit muslim christian waqf"),
     ("संविधान", "संविधान constitution"),
 ]
+# ये वाक्यांश मुद्दे के शब्द जैसे दिखते हैं पर मुद्दा नहीं हैं; मिलान से पहले हटाए जाते हैं।
+# शीर्षक में मुद्दे का कोई और शब्द हो (जैसे दलित) तो ख़बर फिर भी रहती है। न्याय दर्पण की nd-config → mask सूची से।
+M_MASK = " ".join((
+    # टिकट, होटल और दूसरे अर्थ वाला reservation
+    "रेलवे_आरक्षण रेल_आरक्षण ट्रेन_आरक्षण ट्रेन_में_आरक्षण टिकट_आरक्षण आरक्षण_चार्ट आरक्षण_काउंटर आरक्षण_केंद्र आरक्षण_टिकट",
+    "railway_reservation train_reservation ticket_reservation reservation_chart reservation_counter reservation_centre reservation_center",
+    "table_reservation hotel_reservation restaurant_reservation without_reservation expressed_reservation express_reservation",
+    "have_reservations has_reservations reservations_about reservations_over indian_reservation native_american_reservation",
+    # कोटा: आयात, हज, गैस; और कोटा शहर
+    "lpg_quota export_quota import_quota fertiliser_quota fertilizer_quota tatkal_quota hajj_quota haj_quota sugar_quota fishing_quota",
+    "visa_quota fuel_quota ration_quota water_quota immigration_quota हज_कोटा तत्काल_कोटा कोटा_कोचिंग कोटा_शहर",
+    # ज़िले और संस्थान
+    "अंबेडकर_नगर अंबेडकरनगर अम्बेडकर_नगर अम्बेडकरनगर आंबेडकर_नगर आंबेडकरनगर ambedkar_nagar ambedkar_stadium ambedkar_hospital",
+    "अंबेडकर_स्टेडियम अंबेडकर_अस्पताल आंबेडकर_अस्पताल पेरियार_नदी पेरियार_टाइगर periyar_river periyar_tiger periyar_national_park",
+    "periyar_wildlife periyar_university periyar_lake periyar_valley periyar_dam किन्नर_कैलाश",
+    # minority/christian के दूसरे अर्थ
+    "minority_stake minority_share minority_investor minority_interest minority_government christian_bale christian_horner",
+    "christian_eriksen christian_pulisic christian_louboutin christian_dior christian_michel christian_medical_college christian_stewart"))
 FOREIGN = "बांग्लादेश ढाका हसीना पाकिस्तान वियतनाम चीन चीनी नेपाल काठमांडू म्यांमार श्रीलंका इजराइल गाजा ईरान रूस यूक्रेन ब्रिटेन अमेरिका अमेरिकी ट्रंप राउलिंग क्यूबा कांगो सिंगापुर इजरायल तेल_अवीव ऑस्ट्रेलिया कनाडा अफगानिस्तान cuba congo singapore us_launches bangladesh dhaka hasina pakistan vietnam china nepal myanmar israel gaza iran russia ukraine britain u.s. trump rowling"
 HOME = "भारत भारतीय इंडिया india indian"
 # एक ही समूह के अलग संस्करण/भाषाएँ एक प्रकाशन गिने जाएँ
@@ -251,6 +269,7 @@ def lex(words):
 
 
 M_LEX = [(c, lex(w)) for c, w in M_RULES]
+M_MASK_RE = lex(M_MASK)
 FOREIGN_RE, HOME_RE = lex(FOREIGN), lex(HOME)
 NATIVE = {}   # द मूकनायक के मूल-भाषा वाले खोज-शब्द: शीर्षक में हों तो विषय से मेल पक्का
 for _l, _q, _c in QUERIES["m"]:
@@ -272,6 +291,7 @@ def m_cat(hi, orig, lang):
     t = (hi + " " + orig).replace("\u093c", "")
     if FOREIGN_RE.search(t) and not HOME_RE.search(t):
         return None
+    t = M_MASK_RE.sub(" | ", t)
     for c, rx in M_LEX:
         if rx.search(t):
             return c
